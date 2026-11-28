@@ -1,36 +1,1388 @@
 {
- "generated": "2026-11-28T23:46+01:00",
- "date": "2026-11-28",
+ "generated": "2026-11-29T00:11+01:00",
+ "date": "2026-11-29",
  "matches": [
   {
-   "id": "foot-401882796",
+   "id": "foot-401875031",
    "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-11-28T13:00:00+00:00",
-   "time": "14:00",
-   "home": "Betis",
-   "away": "Rayo",
-   "state": "post",
-   "xgH": 2.17,
-   "xgA": 1.11,
-   "pH": 62,
-   "pD": 20,
-   "pA": 18,
-   "edate": "20261128",
+   "league": "Serie A",
+   "code": "ita.1",
+   "kickoff": "2026-11-29T11:30:00+00:00",
+   "time": "12:30",
+   "home": "Udinese",
+   "away": "Fiorentina",
+   "state": "pre",
+   "xgH": 1.89,
+   "xgA": 1.88,
+   "pH": 39,
+   "pD": 21,
+   "pA": 39,
+   "edate": "20261129",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Betis ou nul",
-     "p": 0.8159,
-     "prob": 82,
-     "fair": 1.23,
-     "stars": 5,
-     "why": "10 derniers matchs : Betis 17 marqués / 11 encaissés · Rayo 13 / 19"
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.7269,
+     "prob": 73,
+     "fair": 1.38,
+     "stars": 4,
+     "why": "10 derniers matchs : Udinese 9 marqués / 23 encaissés · Fiorentina 17 / 21"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Betis",
+     "label": "Victoire Udinese",
+     "p": 0.3943,
+     "prob": 39,
+     "fair": 2.54,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-1",
+     "p": 0.0773,
+     "prob": 8,
+     "fair": 12.94,
+     "stars": 1,
+     "value": "2-1"
+    },
+    "fun": {
+     "market": "wh_o25",
+     "label": "Udinese gagne et plus de 2,5 buts",
+     "p": 0.3099,
+     "prob": 31,
+     "fair": 3.23,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Jurgen Ekkelenkamp marque",
+     "p": 0.32,
+     "prob": 32,
+     "fair": 3.12,
+     "stars": 1,
+     "player": "Jurgen Ekkelenkamp",
+     "team": "Udinese",
+     "pid": "270817",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "3 buts et 1 passe en 12 matchs · 10 derniers matchs : 2 buts, 0 passe · Udinese annoncé gagnant (39 %) · 1,9 buts attendus pour Udinese"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Jurgen Ekkelenkamp buteur ou passeur",
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
+     "stars": 1,
+     "player": "Jurgen Ekkelenkamp",
+     "team": "Udinese",
+     "base": [
+      12,
+      3,
+      1
+     ],
+     "pid": "270817",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "3 buts et 1 passe en 12 matchs · 10 derniers matchs : 2 buts, 0 passe · Udinese annoncé gagnant (39 %) · 1,9 buts attendus pour Udinese"
+    }
+   }
+  },
+  {
+   "id": "foot-401879229",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-11-29T12:00:00+00:00",
+   "time": "13:00",
+   "home": "Everton",
+   "away": "Liverpool",
+   "state": "pre",
+   "xgH": 1.02,
+   "xgA": 1.39,
+   "pH": 27,
+   "pD": 27,
+   "pA": 46,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Liverpool",
+     "p": 0.7255,
+     "prob": 73,
+     "fair": 1.38,
+     "stars": 4,
+     "why": "10 derniers matchs : Everton 10 marqués / 14 encaissés · Liverpool 16 / 8"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Liverpool",
+     "p": 0.4555,
+     "prob": 46,
+     "fair": 2.2,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 0-1",
+     "p": 0.1252,
+     "prob": 13,
+     "fair": 7.99,
+     "stars": 1,
+     "value": "0-1"
+    },
+    "fun": {
+     "market": "scw",
+     "label": "Alexander Isak marque et Liverpool gagne",
+     "p": 0.2847,
+     "prob": 28,
+     "fair": 3.51,
+     "stars": 1,
+     "player": "Alexander Isak",
+     "team": "Liverpool",
+     "side": "a"
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Alexander Isak marque",
+     "p": 0.42,
+     "prob": 42,
+     "fair": 2.38,
+     "stars": 1,
+     "player": "Alexander Isak",
+     "team": "Liverpool",
+     "pid": "235662",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "7 buts et 0 passe en 10 matchs · 10 derniers matchs : 7 buts, 0 passe (joué 9 sur 10) · Liverpool favori (46 %) · 1,4 but attendu pour Liverpool"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Alexander Isak buteur ou passeur",
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
+     "stars": 1,
+     "player": "Alexander Isak",
+     "team": "Liverpool",
+     "base": [
+      10,
+      7,
+      0
+     ],
+     "pid": "235662",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "7 buts et 0 passe en 10 matchs · 10 derniers matchs : 7 buts, 0 passe (joué 9 sur 10) · Liverpool favori (46 %) · 1,4 but attendu pour Liverpool"
+    }
+   }
+  },
+  {
+   "id": "foot-401882787",
+   "sport": "foot",
+   "league": "LaLiga",
+   "code": "esp.1",
+   "kickoff": "2026-11-29T13:00:00+00:00",
+   "time": "14:00",
+   "home": "Valencia",
+   "away": "Osasuna",
+   "state": "pre",
+   "xgH": 1.45,
+   "xgA": 1.02,
+   "pH": 47,
+   "pD": 26,
+   "pA": 27,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Valencia ou nul",
+     "p": 0.7338,
+     "prob": 73,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Valencia 8 marqués / 16 encaissés · Osasuna 10 / 22"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Valencia",
+     "p": 0.47,
+     "prob": 47,
+     "fair": 2.13,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-0",
+     "p": 0.1219,
+     "prob": 12,
+     "fair": 8.2,
+     "stars": 1,
+     "value": "1-0"
+    },
+    "fun": {
+     "market": "htft_h",
+     "label": "Valencia mène à la mi-temps et gagne le match",
+     "p": 0.2823,
+     "prob": 28,
+     "fair": 3.54,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Umar Sadiq marque",
+     "p": 0.2,
+     "prob": 20,
+     "fair": 5.0,
+     "stars": 1,
+     "player": "Umar Sadiq",
+     "team": "Valencia",
+     "pid": "211770",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "2 buts et 0 passe en 6 matchs · 10 derniers matchs : 1 but, 0 passe (joué 3 sur 10) · Valencia favori (47 %) · 1,5 but attendu pour Valencia"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Umar Sadiq buteur ou passeur",
+     "p": 0.21,
+     "prob": 21,
+     "fair": 4.76,
+     "stars": 1,
+     "player": "Umar Sadiq",
+     "team": "Valencia",
+     "base": [
+      6,
+      2,
+      0
+     ],
+     "pid": "211770",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "2 buts et 0 passe en 6 matchs · 10 derniers matchs : 1 but, 0 passe (joué 3 sur 10) · Valencia favori (47 %) · 1,5 but attendu pour Valencia"
+    }
+   }
+  },
+  {
+   "id": "foot-401876393",
+   "sport": "foot",
+   "league": "Ligue 1",
+   "code": "fra.1",
+   "kickoff": "2026-11-29T14:00:00+00:00",
+   "time": "15:00",
+   "home": "Auxerre",
+   "away": "Marseille",
+   "state": "pre",
+   "xgH": 1.85,
+   "xgA": 2.3,
+   "pH": 32,
+   "pD": 20,
+   "pA": 49,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.7828,
+     "prob": 78,
+     "fair": 1.28,
+     "stars": 4,
+     "why": "10 derniers matchs : Auxerre 12 marqués / 20 encaissés · Marseille 20 / 17"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Marseille",
+     "p": 0.4859,
+     "prob": 49,
+     "fair": 2.06,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.0772,
+     "prob": 8,
+     "fair": 12.95,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "wa_o25",
+     "label": "Marseille gagne et plus de 2,5 buts",
+     "p": 0.4078,
+     "prob": 41,
+     "fair": 2.45,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Amine Gouiri marque",
+     "p": 0.5,
+     "prob": 50,
+     "fair": 2.0,
+     "stars": 2,
+     "player": "Amine Gouiri",
+     "team": "Marseille",
+     "pid": "259743",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "8 buts et 4 passes en 11 matchs · 10 derniers matchs : 6 buts, 4 passes · Marseille favori (49 %) · 2,3 buts attendus pour Marseille"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Amine Gouiri buteur ou passeur",
+     "p": 0.66,
+     "prob": 66,
+     "fair": 1.52,
+     "stars": 3,
+     "player": "Amine Gouiri",
+     "team": "Marseille",
+     "base": [
+      11,
+      8,
+      4
+     ],
+     "pid": "259743",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "8 buts et 4 passes en 11 matchs · 10 derniers matchs : 6 buts, 4 passes · Marseille favori (49 %) · 2,3 buts attendus pour Marseille"
+    }
+   }
+  },
+  {
+   "id": "foot-401874992",
+   "sport": "foot",
+   "league": "Serie A",
+   "code": "ita.1",
+   "kickoff": "2026-11-29T14:00:00+00:00",
+   "time": "15:00",
+   "home": "Sassuolo",
+   "away": "Napoli",
+   "state": "pre",
+   "xgH": 1.36,
+   "xgA": 2.34,
+   "pH": 21,
+   "pD": 19,
+   "pA": 59,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Napoli",
+     "p": 0.7863,
+     "prob": 79,
+     "fair": 1.27,
+     "stars": 4,
+     "why": "10 derniers matchs : Sassuolo 13 marqués / 28 encaissés · Napoli 16 / 12"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Napoli",
+     "p": 0.5932,
+     "prob": 59,
+     "fair": 1.69,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.092,
+     "prob": 9,
+     "fair": 10.87,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "htft_a",
+     "label": "Napoli mène à la mi-temps et gagne le match",
+     "p": 0.3894,
+     "prob": 39,
+     "fair": 2.57,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Kevin De Bruyne marque",
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
+     "stars": 1,
+     "player": "Kevin De Bruyne",
+     "team": "Napoli",
+     "pid": "134947",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Napoli favori (59 %) · 2,3 buts attendus pour Napoli"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Kevin De Bruyne buteur ou passeur",
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
+     "stars": 1,
+     "player": "Kevin De Bruyne",
+     "team": "Napoli",
+     "base": [
+      12,
+      4,
+      1
+     ],
+     "pid": "134947",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Napoli favori (59 %) · 2,3 buts attendus pour Napoli"
+    }
+   }
+  },
+  {
+   "id": "foot-401879231",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-11-29T14:05:00+00:00",
+   "time": "15:05",
+   "home": "Brighton",
+   "away": "Newcastle",
+   "state": "pre",
+   "xgH": 2.6,
+   "xgA": 1.13,
+   "pH": 69,
+   "pD": 17,
+   "pA": 14,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Brighton ou nul",
+     "p": 0.857,
+     "prob": 86,
+     "fair": 1.17,
+     "stars": 5,
+     "why": "10 derniers matchs : Brighton 22 marqués / 9 encaissés · Newcastle 13 / 16"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Brighton",
+     "p": 0.6907,
+     "prob": 69,
+     "fair": 1.45,
+     "stars": 3
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-1",
+     "p": 0.0916,
+     "prob": 9,
+     "fair": 10.91,
+     "stars": 1,
+     "value": "2-1"
+    },
+    "fun": {
+     "market": "wh_btts",
+     "label": "Brighton gagne et les deux équipes marquent",
+     "p": 0.3902,
+     "prob": 39,
+     "fair": 2.56,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Pascal Gross marque",
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
+     "stars": 1,
+     "player": "Pascal Gross",
+     "team": "Brighton",
+     "pid": "132659",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "4 buts et 4 passes en 11 matchs · 10 derniers matchs : 4 buts, 4 passes · Brighton favori (69 %) · 2,6 buts attendus pour Brighton"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Pascal Gross buteur ou passeur",
+     "p": 0.6,
+     "prob": 60,
+     "fair": 1.67,
+     "stars": 3,
+     "player": "Pascal Gross",
+     "team": "Brighton",
+     "base": [
+      11,
+      4,
+      4
+     ],
+     "pid": "132659",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "4 buts et 4 passes en 11 matchs · 10 derniers matchs : 4 buts, 4 passes · Brighton favori (69 %) · 2,6 buts attendus pour Brighton"
+    }
+   }
+  },
+  {
+   "id": "foot-401879230",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-11-29T14:05:00+00:00",
+   "time": "15:05",
+   "home": "C Palace",
+   "away": "Hull",
+   "state": "pre",
+   "xgH": 1.32,
+   "xgA": 1.7,
+   "pH": 30,
+   "pD": 24,
+   "pA": 46,
+   "edate": "20261129",
+   "picks": {
+    "winner": {
+     "market": "2",
+     "label": "Victoire Hull",
+     "p": 0.4635,
+     "prob": 46,
+     "fair": 2.16,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.093,
+     "prob": 9,
+     "fair": 10.75,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3582,
+     "prob": 36,
+     "fair": 2.79,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Oliver McBurnie marque",
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
+     "stars": 1,
+     "player": "Oliver McBurnie",
+     "team": "Hull",
+     "pid": "193010",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "4 buts et 2 passes en 11 matchs · 10 derniers matchs : 4 buts, 2 passes · Hull favori (46 %) · 1,7 buts attendus pour Hull"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Oliver McBurnie buteur ou passeur",
+     "p": 0.56,
+     "prob": 56,
+     "fair": 1.79,
+     "stars": 2,
+     "player": "Oliver McBurnie",
+     "team": "Hull",
+     "base": [
+      11,
+      4,
+      2
+     ],
+     "pid": "193010",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "4 buts et 2 passes en 11 matchs · 10 derniers matchs : 4 buts, 2 passes · Hull favori (46 %) · 1,7 buts attendus pour Hull"
+    }
+   }
+  },
+  {
+   "id": "foot-401879228",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-11-29T14:05:00+00:00",
+   "time": "15:05",
+   "home": "Fulham",
+   "away": "Bournemouth",
+   "state": "pre",
+   "xgH": 1.2,
+   "xgA": 1.24,
+   "pH": 35,
+   "pD": 27,
+   "pA": 37,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Bournemouth",
+     "p": 0.6466,
+     "prob": 65,
+     "fair": 1.55,
+     "stars": 3,
+     "why": "10 derniers matchs : Fulham 9 marqués / 10 encaissés · Bournemouth 17 / 12"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Bournemouth",
+     "p": 0.3728,
+     "prob": 37,
+     "fair": 2.68,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 0-1",
+     "p": 0.108,
+     "prob": 11,
+     "fair": 9.26,
+     "stars": 1,
+     "value": "0-1"
+    },
+    "fun": {
+     "market": "htft_a",
+     "label": "Bournemouth mène à la mi-temps et gagne le match",
+     "p": 0.2161,
+     "prob": 22,
+     "fair": 4.63,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Evanilson marque",
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
+     "stars": 1,
+     "player": "Evanilson",
+     "team": "Bournemouth",
+     "pid": "102368",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "6 buts et 4 passes en 11 matchs · 10 derniers matchs : 6 buts, 3 passes · Bournemouth annoncé gagnant (37 %) · 1,2 but attendu pour Bournemouth"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Evanilson buteur ou passeur",
+     "p": 0.5,
+     "prob": 50,
+     "fair": 2.0,
+     "stars": 2,
+     "player": "Evanilson",
+     "team": "Bournemouth",
+     "base": [
+      11,
+      6,
+      4
+     ],
+     "pid": "102368",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "6 buts et 4 passes en 11 matchs · 10 derniers matchs : 6 buts, 3 passes · Bournemouth annoncé gagnant (37 %) · 1,2 but attendu pour Bournemouth"
+    }
+   }
+  },
+  {
+   "id": "foot-401879224",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-11-29T14:05:00+00:00",
+   "time": "15:05",
+   "home": "Sunderland",
+   "away": "Spurs",
+   "state": "pre",
+   "xgH": 0.91,
+   "xgA": 1.1,
+   "pH": 30,
+   "pD": 31,
+   "pA": 40,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Spurs",
+     "p": 0.7018,
+     "prob": 70,
+     "fair": 1.42,
+     "stars": 4,
+     "why": "10 derniers matchs : Sunderland 7 marqués / 15 encaissés · Spurs 12 / 8"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Spurs",
+     "p": 0.3966,
+     "prob": 40,
+     "fair": 2.52,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 0-1",
+     "p": 0.1469,
+     "prob": 15,
+     "fair": 6.81,
+     "stars": 1,
+     "value": "0-1"
+    },
+    "fun": {
+     "market": "wa_nil",
+     "label": "Spurs gagne sans encaisser de but",
+     "p": 0.2679,
+     "prob": 27,
+     "fair": 3.73,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Dominic Solanke marque",
+     "p": 0.17,
+     "prob": 17,
+     "fair": 5.88,
+     "stars": 1,
+     "player": "Dominic Solanke",
+     "team": "Spurs",
+     "pid": "194115",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · Spurs annoncé gagnant (40 %) · 1,1 but attendu pour Spurs"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Dominic Solanke buteur ou passeur",
+     "p": 0.24,
+     "prob": 24,
+     "fair": 4.17,
+     "stars": 1,
+     "player": "Dominic Solanke",
+     "team": "Spurs",
+     "base": [
+      11,
+      2,
+      1
+     ],
+     "pid": "194115",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · Spurs annoncé gagnant (40 %) · 1,1 but attendu pour Spurs"
+    }
+   }
+  },
+  {
+   "id": "foot-401884724",
+   "sport": "foot",
+   "league": "Bundesliga",
+   "code": "ger.1",
+   "kickoff": "2026-11-29T14:30:00+00:00",
+   "time": "15:30",
+   "home": "Freiburg",
+   "away": "RB Leipzig",
+   "state": "pre",
+   "xgH": 2.04,
+   "xgA": 1.88,
+   "pH": 43,
+   "pD": 21,
+   "pA": 36,
+   "edate": "20261129",
+   "picks": {
+    "winner": {
+     "market": "1",
+     "label": "Victoire Freiburg",
+     "p": 0.428,
+     "prob": 43,
+     "fair": 2.34,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-1",
+     "p": 0.0777,
+     "prob": 8,
+     "fair": 12.87,
+     "stars": 1,
+     "value": "2-1"
+    },
+    "fun": {
+     "market": "wh_o25",
+     "label": "Freiburg gagne et plus de 2,5 buts",
+     "p": 0.3462,
+     "prob": 35,
+     "fair": 2.89,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Igor Matanovic marque",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
+     "stars": 1,
+     "player": "Igor Matanovic",
+     "team": "Freiburg",
+     "pid": "310883",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 10 matchs · Freiburg annoncé gagnant (43 %) · 2,0 buts attendus pour Freiburg"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Igor Matanovic buteur ou passeur",
+     "p": 0.47,
+     "prob": 47,
+     "fair": 2.13,
+     "stars": 1,
+     "player": "Igor Matanovic",
+     "team": "Freiburg",
+     "base": [
+      10,
+      5,
+      1
+     ],
+     "pid": "310883",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 10 matchs · Freiburg annoncé gagnant (43 %) · 2,0 buts attendus pour Freiburg"
+    }
+   }
+  },
+  {
+   "id": "foot-401882794",
+   "sport": "foot",
+   "league": "LaLiga",
+   "code": "esp.1",
+   "kickoff": "2026-11-29T15:15:00+00:00",
+   "time": "16:15",
+   "home": "Deportivo",
+   "away": "Barcelona",
+   "state": "pre",
+   "xgH": 1.24,
+   "xgA": 3.11,
+   "pH": 12,
+   "pD": 14,
+   "pA": 75,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Barcelona",
+     "p": 0.8821,
+     "prob": 88,
+     "fair": 1.13,
+     "stars": 5,
+     "why": "10 derniers matchs : Deportivo 11 marqués / 14 encaissés · Barcelona 39 / 13"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Barcelona",
+     "p": 0.745,
+     "prob": 75,
+     "fair": 1.34,
+     "stars": 4
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-3",
+     "p": 0.0802,
+     "prob": 8,
+     "fair": 12.46,
+     "stars": 1,
+     "value": "1-3"
+    },
+    "fun": {
+     "market": "a3",
+     "label": "Barcelona gagne avec 3 buts d'écart ou plus",
+     "p": 0.3655,
+     "prob": 37,
+     "fair": 2.74,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Raphinha marque",
+     "p": 0.59,
+     "prob": 59,
+     "fair": 1.69,
+     "stars": 2,
+     "player": "Raphinha",
+     "team": "Barcelona",
+     "pid": "231050",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "15 buts et 3 passes en 12 matchs · 10 derniers matchs : 10 buts, 2 passes (joué 9 sur 10) · Barcelona favori (75 %) · 3,1 buts attendus pour Barcelona"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Raphinha buteur ou passeur",
+     "p": 0.66,
+     "prob": 66,
+     "fair": 1.52,
+     "stars": 3,
+     "player": "Raphinha",
+     "team": "Barcelona",
+     "base": [
+      12,
+      15,
+      3
+     ],
+     "pid": "231050",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "15 buts et 3 passes en 12 matchs · 10 derniers matchs : 10 buts, 2 passes (joué 9 sur 10) · Barcelona favori (75 %) · 3,1 buts attendus pour Barcelona"
+    }
+   }
+  },
+  {
+   "id": "foot-401876386",
+   "sport": "foot",
+   "league": "Ligue 1",
+   "code": "fra.1",
+   "kickoff": "2026-11-29T16:15:00+00:00",
+   "time": "17:15",
+   "home": "Toulouse",
+   "away": "Rennes",
+   "state": "pre",
+   "xgH": 2.29,
+   "xgA": 1.7,
+   "pH": 51,
+   "pD": 20,
+   "pA": 29,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.7594,
+     "prob": 76,
+     "fair": 1.32,
+     "stars": 4,
+     "why": "10 derniers matchs : Toulouse 16 marqués / 13 encaissés · Rennes 20 / 20"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Toulouse",
+     "p": 0.5126,
+     "prob": 51,
+     "fair": 1.95,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-1",
+     "p": 0.0826,
+     "prob": 8,
+     "fair": 12.11,
+     "stars": 1,
+     "value": "2-1"
+    },
+    "fun": {
+     "market": "wh_btts",
+     "label": "Toulouse gagne et les deux équipes marquent",
+     "p": 0.3481,
+     "prob": 35,
+     "fair": 2.87,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Casper Tengstedt marque",
+     "p": 0.47,
+     "prob": 47,
+     "fair": 2.13,
+     "stars": 1,
+     "player": "Casper Tengstedt",
+     "team": "Toulouse",
+     "pid": "306664",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 9 matchs · Toulouse favori (51 %) · 2,3 buts attendus pour Toulouse"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Casper Tengstedt buteur ou passeur",
+     "p": 0.55,
+     "prob": 55,
+     "fair": 1.82,
+     "stars": 2,
+     "player": "Casper Tengstedt",
+     "team": "Toulouse",
+     "base": [
+      9,
+      5,
+      1
+     ],
+     "pid": "306664",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 9 matchs · Toulouse favori (51 %) · 2,3 buts attendus pour Toulouse"
+    }
+   }
+  },
+  {
+   "id": "foot-401878753",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-11-29T16:30:00+00:00",
+   "time": "17:30",
+   "home": "Arsenal",
+   "away": "Man City",
+   "state": "pre",
+   "xgH": 1.68,
+   "xgA": 1.04,
+   "pH": 52,
+   "pD": 24,
+   "pA": 23,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Arsenal ou nul",
+     "p": 0.766,
+     "prob": 77,
+     "fair": 1.31,
+     "stars": 4,
+     "why": "10 derniers matchs : Arsenal 14 marqués / 7 encaissés · Man City 20 / 13"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Arsenal",
+     "p": 0.5236,
+     "prob": 52,
+     "fair": 1.91,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-0",
+     "p": 0.1112,
+     "prob": 11,
+     "fair": 9.0,
+     "stars": 1,
+     "value": "1-0"
+    },
+    "fun": {
+     "market": "htft_h",
+     "label": "Arsenal mène à la mi-temps et gagne le match",
+     "p": 0.3239,
+     "prob": 32,
+     "fair": 3.09,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Kai Havertz marque",
+     "p": 0.24,
+     "prob": 24,
+     "fair": 4.17,
+     "stars": 1,
+     "player": "Kai Havertz",
+     "team": "Arsenal",
+     "pid": "231182",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "3 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · Arsenal favori (52 %) · 1,7 buts attendus pour Arsenal"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Kai Havertz buteur ou passeur",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
+     "stars": 1,
+     "player": "Kai Havertz",
+     "team": "Arsenal",
+     "base": [
+      11,
+      3,
+      1
+     ],
+     "pid": "231182",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "3 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · Arsenal favori (52 %) · 1,7 buts attendus pour Arsenal"
+    }
+   }
+  },
+  {
+   "id": "foot-401884725",
+   "sport": "foot",
+   "league": "Bundesliga",
+   "code": "ger.1",
+   "kickoff": "2026-11-29T16:30:00+00:00",
+   "time": "17:30",
+   "home": "Hoffenheim",
+   "away": "Augsburg",
+   "state": "pre",
+   "xgH": 2.31,
+   "xgA": 2.09,
+   "pH": 44,
+   "pD": 20,
+   "pA": 36,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.8155,
+     "prob": 82,
+     "fair": 1.23,
+     "stars": 5,
+     "why": "10 derniers matchs : Hoffenheim 16 marqués / 18 encaissés · Augsburg 23 / 21"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Hoffenheim",
+     "p": 0.4434,
+     "prob": 44,
+     "fair": 2.26,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-1",
+     "p": 0.0684,
+     "prob": 7,
+     "fair": 14.62,
+     "stars": 1,
+     "value": "2-1"
+    },
+    "fun": {
+     "market": "wh_o25",
+     "label": "Hoffenheim gagne et plus de 2,5 buts",
+     "p": 0.3824,
+     "prob": 38,
+     "fair": 2.62,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Adam Daghim marque",
+     "p": 0.28,
+     "prob": 28,
+     "fair": 3.57,
+     "stars": 1,
+     "player": "Adam Daghim",
+     "team": "Hoffenheim",
+     "pid": "338854",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "2 buts et 2 passes en 10 matchs · Hoffenheim annoncé gagnant (44 %) · 2,3 buts attendus pour Hoffenheim"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Adam Daghim buteur ou passeur",
+     "p": 0.46,
+     "prob": 46,
+     "fair": 2.17,
+     "stars": 1,
+     "player": "Adam Daghim",
+     "team": "Hoffenheim",
+     "base": [
+      10,
+      2,
+      2
+     ],
+     "pid": "338854",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "2 buts et 2 passes en 10 matchs · Hoffenheim annoncé gagnant (44 %) · 2,3 buts attendus pour Hoffenheim"
+    }
+   }
+  },
+  {
+   "id": "foot-401874769",
+   "sport": "foot",
+   "league": "Serie A",
+   "code": "ita.1",
+   "kickoff": "2026-11-29T17:00:00+00:00",
+   "time": "18:00",
+   "home": "AS Roma",
+   "away": "Monza",
+   "state": "pre",
+   "xgH": 3.8,
+   "xgA": 1.11,
+   "pH": 84,
+   "pD": 9,
+   "pA": 6,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "AS Roma ou nul",
+     "p": 0.936,
+     "prob": 94,
+     "fair": 1.07,
+     "stars": 5,
+     "why": "10 derniers matchs : AS Roma 28 marqués / 11 encaissés · Monza 17 / 18"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire AS Roma",
+     "p": 0.8425,
+     "prob": 84,
+     "fair": 1.19,
+     "stars": 5
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 3-1",
+     "p": 0.0749,
+     "prob": 7,
+     "fair": 13.35,
+     "stars": 1,
+     "value": "3-1"
+    },
+    "fun": {
+     "market": "wh_nil",
+     "label": "AS Roma gagne sans encaisser de but",
+     "p": 0.3227,
+     "prob": 32,
+     "fair": 3.1,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Donyell Malen marque",
+     "p": 0.67,
+     "prob": 67,
+     "fair": 1.49,
+     "stars": 3,
+     "player": "Donyell Malen",
+     "team": "AS Roma",
+     "pid": "259481",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "12 buts et 2 passes en 11 matchs · 10 derniers matchs : 7 buts, 2 passes (joué 9 sur 10) · AS Roma favori (84 %) · 3,8 buts attendus pour AS Roma"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Donyell Malen buteur ou passeur",
+     "p": 0.74,
+     "prob": 74,
+     "fair": 1.35,
+     "stars": 4,
+     "player": "Donyell Malen",
+     "team": "AS Roma",
+     "base": [
+      11,
+      12,
+      2
+     ],
+     "pid": "259481",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "12 buts et 2 passes en 11 matchs · 10 derniers matchs : 7 buts, 2 passes (joué 9 sur 10) · AS Roma favori (84 %) · 3,8 buts attendus pour AS Roma"
+    }
+   }
+  },
+  {
+   "id": "foot-401882795",
+   "sport": "foot",
+   "league": "LaLiga",
+   "code": "esp.1",
+   "kickoff": "2026-11-29T17:30:00+00:00",
+   "time": "18:30",
+   "home": "Celta Vigo",
+   "away": "Villarreal",
+   "state": "pre",
+   "xgH": 1.06,
+   "xgA": 1.07,
+   "pH": 35,
+   "pD": 30,
+   "pA": 35,
+   "edate": "20261129",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Villarreal",
+     "p": 0.6514,
+     "prob": 65,
+     "fair": 1.54,
+     "stars": 3,
+     "why": "10 derniers matchs : Celta Vigo 10 marqués / 8 encaissés · Villarreal 15 / 13"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Villarreal",
+     "p": 0.3548,
+     "prob": 35,
+     "fair": 2.82,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 0-1",
+     "p": 0.1269,
+     "prob": 13,
+     "fair": 7.88,
+     "stars": 1,
+     "value": "0-1"
+    },
+    "fun": {
+     "market": "wa_nil",
+     "label": "Villarreal gagne sans encaisser de but",
+     "p": 0.2277,
+     "prob": 23,
+     "fair": 4.39,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Georges Mikautadze marque",
+     "p": 0.15,
+     "prob": 15,
+     "fair": 6.67,
+     "stars": 1,
+     "player": "Georges Mikautadze",
+     "team": "Villarreal",
+     "pid": "300002",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "3 buts et 1 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe · Villarreal annoncé gagnant (35 %) · 1,1 but attendu pour Villarreal"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Georges Mikautadze buteur ou passeur",
+     "p": 0.19,
+     "prob": 19,
+     "fair": 5.26,
+     "stars": 1,
+     "player": "Georges Mikautadze",
+     "team": "Villarreal",
+     "base": [
+      13,
+      3,
+      1
+     ],
+     "pid": "300002",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "3 buts et 1 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe · Villarreal annoncé gagnant (35 %) · 1,1 but attendu pour Villarreal"
+    }
+   }
+  },
+  {
+   "id": "foot-401884727",
+   "sport": "foot",
+   "league": "Bundesliga",
+   "code": "ger.1",
+   "kickoff": "2026-11-29T18:30:00+00:00",
+   "time": "19:30",
+   "home": "Dortmund",
+   "away": "Leverkusen",
+   "state": "pre",
+   "xgH": 2.15,
+   "xgA": 1.09,
+   "pH": 62,
+   "pD": 20,
+   "pA": 18,
+   "edate": "20261129",
+   "picks": {
+    "winner": {
+     "market": "1",
+     "label": "Victoire Dortmund",
      "p": 0.6164,
      "prob": 62,
      "fair": 1.62,
@@ -39,1677 +1391,310 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0983,
+     "p": 0.0987,
      "prob": 10,
-     "fair": 10.17,
+     "fair": 10.14,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.4155,
-     "prob": 42,
-     "fair": 2.41,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Abde Ezzalzouli marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
-     "stars": 1,
-     "player": "Abde Ezzalzouli",
-     "team": "Betis",
-     "pid": "300912",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 10 matchs · Betis favori (62 %) · 2,2 buts attendus pour Betis"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Abde Ezzalzouli buteur ou passeur",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
-     "stars": 1,
-     "player": "Abde Ezzalzouli",
-     "team": "Betis",
-     "base": [
-      10,
-      3,
-      0
-     ],
-     "pid": "300912",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 10 matchs · Betis favori (62 %) · 2,2 buts attendus pour Betis"
-    }
-   }
-  },
-  {
-   "id": "foot-401875081",
-   "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-11-28T14:00:00+00:00",
-   "time": "15:00",
-   "home": "Frosinone",
-   "away": "Parma",
-   "state": "post",
-   "xgH": 2.16,
-   "xgA": 0.98,
-   "pH": 64,
-   "pD": 20,
-   "pA": 16,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Frosinone ou nul",
-     "p": 0.8382,
-     "prob": 84,
-     "fair": 1.19,
-     "stars": 5,
-     "why": "10 derniers matchs : Frosinone 22 marqués / 19 encaissés · Parma 10 / 19"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Frosinone",
-     "p": 0.6412,
-     "prob": 64,
-     "fair": 1.56,
-     "stars": 3
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1005,
-     "prob": 10,
-     "fair": 9.95,
-     "stars": 1,
-     "value": "2-0"
-    },
-    "fun": {
-     "market": "h2",
-     "label": "Frosinone gagne avec 2 buts d'écart ou plus",
-     "p": 0.407,
+     "p": 0.4064,
      "prob": 41,
      "fair": 2.46,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Antonio Raimondo marque",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
+     "label": "Felix Nmecha marque",
+     "p": 0.45,
+     "prob": 45,
+     "fair": 2.22,
      "stars": 1,
-     "player": "Antonio Raimondo",
-     "team": "Frosinone",
-     "pid": "319265",
-     "stats_league": "ita.1",
+     "player": "Felix Nmecha",
+     "team": "Dortmund",
+     "pid": "281122",
+     "stats_league": "ger.1",
      "season": 2026,
-     "why": "8 buts et 0 passe en 10 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 7 sur 10) · Frosinone favori (64 %) · 2,2 buts attendus pour Frosinone"
+     "why": "5 buts et 0 passe en 10 matchs · Dortmund favori (62 %) · 2,2 buts attendus pour Dortmund"
     },
     "decisive": {
      "market": "dec",
-     "label": "Antonio Raimondo buteur ou passeur",
-     "p": 0.42,
-     "prob": 42,
-     "fair": 2.38,
+     "label": "Felix Nmecha buteur ou passeur",
+     "p": 0.48,
+     "prob": 48,
+     "fair": 2.08,
      "stars": 1,
-     "player": "Antonio Raimondo",
-     "team": "Frosinone",
+     "player": "Felix Nmecha",
+     "team": "Dortmund",
      "base": [
       10,
-      8,
+      5,
       0
      ],
-     "pid": "319265",
-     "stats_league": "ita.1",
+     "pid": "281122",
+     "stats_league": "ger.1",
      "season": 2026,
-     "why": "8 buts et 0 passe en 10 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 7 sur 10) · Frosinone favori (64 %) · 2,2 buts attendus pour Frosinone"
+     "why": "5 buts et 0 passe en 10 matchs · Dortmund favori (62 %) · 2,2 buts attendus pour Dortmund"
     }
    }
   },
   {
-   "id": "foot-401884721",
+   "id": "foot-401876389",
    "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-11-28T14:30:00+00:00",
-   "time": "15:30",
-   "home": "Cologne",
-   "away": "Elversberg",
-   "state": "post",
-   "xgH": 1.6,
-   "xgA": 1.37,
-   "pH": 43,
-   "pD": 24,
-   "pA": 33,
-   "edate": "20261128",
+   "league": "Ligue 1",
+   "code": "fra.1",
+   "kickoff": "2026-11-29T19:45:00+00:00",
+   "time": "20:45",
+   "home": "Lyon",
+   "away": "Monaco",
+   "state": "pre",
+   "xgH": 1.37,
+   "xgA": 0.9,
+   "pH": 48,
+   "pD": 28,
+   "pA": 25,
+   "edate": "20261129",
    "picks": {
     "main": {
      "market": "1N",
-     "label": "Cologne ou nul",
-     "p": 0.6729,
-     "prob": 67,
-     "fair": 1.49,
-     "stars": 3,
-     "why": "10 derniers matchs : Cologne 11 marqués / 15 encaissés · Elversberg 17 / 19"
+     "label": "Lyon ou nul",
+     "p": 0.7543,
+     "prob": 75,
+     "fair": 1.33,
+     "stars": 4,
+     "why": "10 derniers matchs : Lyon 14 marqués / 9 encaissés · Monaco 13 / 12"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Cologne",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.09,
-     "prob": 9,
-     "fair": 11.11,
-     "stars": 1,
-     "value": "2-1"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3449,
-     "prob": 34,
-     "fair": 2.9,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Said El Mala marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
-     "stars": 1,
-     "player": "Said El Mala",
-     "team": "Cologne",
-     "pid": "380795",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "3 buts et 1 passe en 9 matchs · 10 derniers matchs : 4 buts, 1 passe (joué 9 sur 10) · Cologne annoncé gagnant (43 %) · 1,6 buts attendus pour Cologne"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Said El Mala buteur ou passeur",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
-     "stars": 1,
-     "player": "Said El Mala",
-     "team": "Cologne",
-     "base": [
-      9,
-      3,
-      1
-     ],
-     "pid": "380795",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "3 buts et 1 passe en 9 matchs · 10 derniers matchs : 4 buts, 1 passe (joué 9 sur 10) · Cologne annoncé gagnant (43 %) · 1,6 buts attendus pour Cologne"
-    }
-   }
-  },
-  {
-   "id": "foot-401884722",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-11-28T14:30:00+00:00",
-   "time": "15:30",
-   "home": "Hamburg",
-   "away": "Bayern",
-   "state": "post",
-   "xgH": 0.86,
-   "xgA": 2.34,
-   "pH": 12,
-   "pD": 17,
-   "pA": 70,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Bayern",
-     "p": 0.8786,
-     "prob": 88,
-     "fair": 1.14,
-     "stars": 5,
-     "why": "10 derniers matchs : Hamburg 10 marqués / 24 encaissés · Bayern 30 / 10"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Bayern",
-     "p": 0.7038,
-     "prob": 70,
-     "fair": 1.42,
-     "stars": 4
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-2",
-     "p": 0.1115,
-     "prob": 11,
-     "fair": 8.97,
-     "stars": 1,
-     "value": "0-2"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3975,
-     "prob": 40,
-     "fair": 2.52,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Michael Olise marque",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
-     "stars": 1,
-     "player": "Michael Olise",
-     "team": "Bayern",
-     "pid": "286831",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · Bayern favori (70 %) · 2,3 buts attendus pour Bayern"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Michael Olise buteur ou passeur",
-     "p": 0.51,
-     "prob": 51,
-     "fair": 1.96,
-     "stars": 2,
-     "player": "Michael Olise",
-     "team": "Bayern",
-     "base": [
-      10,
-      6,
-      3
-     ],
-     "pid": "286831",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · Bayern favori (70 %) · 2,3 buts attendus pour Bayern"
-    }
-   }
-  },
-  {
-   "id": "foot-401884723",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-11-28T14:30:00+00:00",
-   "time": "15:30",
-   "home": "Mainz",
-   "away": "Union Berlin",
-   "state": "post",
-   "xgH": 2.24,
-   "xgA": 1.18,
-   "pH": 61,
-   "pD": 20,
-   "pA": 19,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Mainz ou nul",
-     "p": 0.8092,
-     "prob": 81,
-     "fair": 1.24,
-     "stars": 5,
-     "why": "10 derniers matchs : Mainz 19 marqués / 22 encaissés · Union Berlin 8 / 26"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Mainz",
-     "p": 0.6133,
-     "prob": 61,
-     "fair": 1.63,
-     "stars": 3
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0968,
-     "prob": 10,
-     "fair": 10.33,
-     "stars": 1,
-     "value": "2-1"
-    },
-    "fun": {
-     "market": "htft_h",
-     "label": "Mainz mène à la mi-temps et gagne le match",
-     "p": 0.4024,
-     "prob": 40,
-     "fair": 2.49,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Phillip Tietz marque",
-     "p": 0.49,
-     "prob": 49,
-     "fair": 2.04,
-     "stars": 1,
-     "player": "Phillip Tietz",
-     "team": "Mainz",
-     "pid": "234376",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "6 buts et 0 passe en 10 matchs · 10 derniers matchs : 7 buts, 0 passe · Mainz favori (61 %) · 2,2 buts attendus pour Mainz"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Phillip Tietz buteur ou passeur",
-     "p": 0.52,
-     "prob": 52,
-     "fair": 1.92,
-     "stars": 2,
-     "player": "Phillip Tietz",
-     "team": "Mainz",
-     "base": [
-      10,
-      6,
-      0
-     ],
-     "pid": "234376",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "6 buts et 0 passe en 10 matchs · 10 derniers matchs : 7 buts, 0 passe · Mainz favori (61 %) · 2,2 buts attendus pour Mainz"
-    }
-   }
-  },
-  {
-   "id": "foot-401884719",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-11-28T14:30:00+00:00",
-   "time": "15:30",
-   "home": "Paderborn",
-   "away": "Schalke",
-   "state": "post",
-   "xgH": 0.87,
-   "xgA": 0.54,
-   "pH": 41,
-   "pD": 37,
-   "pA": 21,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "u25",
-     "label": "Moins de 2,5 buts",
-     "p": 0.832,
-     "prob": 83,
-     "fair": 1.2,
-     "stars": 5,
-     "why": "10 derniers matchs : Paderborn 8 marqués / 15 encaissés · Schalke 5 / 11"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Paderborn",
-     "p": 0.4131,
-     "prob": 41,
-     "fair": 2.42,
+     "label": "Victoire Lyon",
+     "p": 0.4781,
+     "prob": 48,
+     "fair": 2.09,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.2133,
-     "prob": 21,
-     "fair": 4.69,
+     "p": 0.1423,
+     "prob": 14,
+     "fair": 7.03,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
-     "label": "Paderborn gagne sans encaisser de but",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
+     "label": "Lyon gagne sans encaisser de but",
+     "p": 0.3044,
+     "prob": 30,
+     "fair": 3.29,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Stefano Marino marque",
-     "p": 0.2,
-     "prob": 20,
-     "fair": 5.0,
-     "stars": 1,
-     "player": "Stefano Marino",
-     "team": "Paderborn",
-     "pid": "332543",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "2 buts et 0 passe en 10 matchs · 10 derniers matchs : 5 buts, 0 passe · Paderborn annoncé gagnant (41 %) · 0,9 but attendu pour Paderborn"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Stefano Marino buteur ou passeur",
-     "p": 0.22,
-     "prob": 22,
-     "fair": 4.55,
-     "stars": 1,
-     "player": "Stefano Marino",
-     "team": "Paderborn",
-     "base": [
-      10,
-      2,
-      0
-     ],
-     "pid": "332543",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "2 buts et 0 passe en 10 matchs · 10 derniers matchs : 5 buts, 0 passe · Paderborn annoncé gagnant (41 %) · 0,9 but attendu pour Paderborn"
-    }
-   }
-  },
-  {
-   "id": "foot-401879227",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-11-28T15:00:00+00:00",
-   "time": "16:00",
-   "home": "Leeds",
-   "away": "Coventry",
-   "state": "post",
-   "xgH": 1.88,
-   "xgA": 0.8,
-   "pH": 63,
-   "pD": 22,
-   "pA": 15,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Leeds ou nul",
-     "p": 0.847,
-     "prob": 85,
-     "fair": 1.18,
-     "stars": 5,
-     "why": "10 derniers matchs : Leeds 13 marqués / 9 encaissés · Coventry 13 / 18"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Leeds",
-     "p": 0.6291,
-     "prob": 63,
-     "fair": 1.59,
-     "stars": 3
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1295,
-     "prob": 13,
-     "fair": 7.72,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "htft_h",
-     "label": "Leeds mène à la mi-temps et gagne le match",
-     "p": 0.4035,
-     "prob": 40,
-     "fair": 2.48,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Dominic Calvert-Lewin marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
-     "stars": 1,
-     "player": "Dominic Calvert-Lewin",
-     "team": "Leeds",
-     "pid": "197717",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 2 passes en 11 matchs · 10 derniers matchs : 4 buts, 2 passes · Leeds favori (63 %) · 1,9 buts attendus pour Leeds"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Dominic Calvert-Lewin buteur ou passeur",
-     "p": 0.55,
-     "prob": 55,
-     "fair": 1.82,
-     "stars": 2,
-     "player": "Dominic Calvert-Lewin",
-     "team": "Leeds",
-     "base": [
-      11,
-      4,
-      2
-     ],
-     "pid": "197717",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 2 passes en 11 matchs · 10 derniers matchs : 4 buts, 2 passes · Leeds favori (63 %) · 1,9 buts attendus pour Leeds"
-    }
-   }
-  },
-  {
-   "id": "foot-401879226",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-11-28T15:00:00+00:00",
-   "time": "16:00",
-   "home": "Man Utd",
-   "away": "Brentford",
-   "state": "post",
-   "xgH": 1.33,
-   "xgA": 1.77,
-   "pH": 29,
-   "pD": 23,
-   "pA": 48,
-   "edate": "20261128",
-   "picks": {
-    "winner": {
-     "market": "2",
-     "label": "Victoire Brentford",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.094,
-     "prob": 9,
-     "fair": 10.64,
-     "stars": 1,
-     "value": "1-2"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3758,
-     "prob": 38,
-     "fair": 2.66,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Keane Lewis-Potter marque",
-     "p": 0.28,
-     "prob": 28,
-     "fair": 3.57,
-     "stars": 1,
-     "player": "Keane Lewis-Potter",
-     "team": "Brentford",
-     "pid": "284490",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 1 passe en 11 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford favori (48 %) · 1,8 buts attendus pour Brentford"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Keane Lewis-Potter buteur ou passeur",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
-     "stars": 1,
-     "player": "Keane Lewis-Potter",
-     "team": "Brentford",
-     "base": [
-      11,
-      4,
-      1
-     ],
-     "pid": "284490",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 1 passe en 11 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford favori (48 %) · 1,8 buts attendus pour Brentford"
-    }
-   }
-  },
-  {
-   "id": "foot-401882790",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-11-28T15:15:00+00:00",
-   "time": "16:15",
-   "home": "Málaga",
-   "away": "Athletic",
-   "state": "post",
-   "xgH": 0.72,
-   "xgA": 1.36,
-   "pH": 20,
-   "pD": 28,
-   "pA": 52,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Athletic",
-     "p": 0.8035,
-     "prob": 80,
-     "fair": 1.24,
-     "stars": 5,
-     "why": "10 derniers matchs : Málaga 8 marqués / 17 encaissés · Athletic 14 / 7"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Athletic",
-     "p": 0.5233,
-     "prob": 52,
-     "fair": 1.91,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1702,
-     "prob": 17,
-     "fair": 5.87,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Athletic gagne sans encaisser de but",
-     "p": 0.3634,
-     "prob": 36,
-     "fair": 2.75,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Álex Berenguer marque",
-     "p": 0.28,
-     "prob": 28,
-     "fair": 3.57,
-     "stars": 1,
-     "player": "Álex Berenguer",
-     "team": "Athletic",
-     "pid": "209579",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "4 buts et 4 passes en 13 matchs · 10 derniers matchs : 4 buts, 4 passes · Athletic favori (52 %) · 1,4 but attendu pour Athletic"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Álex Berenguer buteur ou passeur",
-     "p": 0.47,
-     "prob": 47,
-     "fair": 2.13,
-     "stars": 1,
-     "player": "Álex Berenguer",
-     "team": "Athletic",
-     "base": [
-      13,
-      4,
-      4
-     ],
-     "pid": "209579",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "4 buts et 4 passes en 13 matchs · 10 derniers matchs : 4 buts, 4 passes · Athletic favori (52 %) · 1,4 but attendu pour Athletic"
-    }
-   }
-  },
-  {
-   "id": "foot-401876394",
-   "sport": "foot",
-   "league": "Ligue 1",
-   "code": "fra.1",
-   "kickoff": "2026-11-28T16:15:00+00:00",
-   "time": "17:15",
-   "home": "Angers",
-   "away": "Lens",
-   "state": "post",
-   "xgH": 1.02,
-   "xgA": 1.59,
-   "pH": 24,
-   "pD": 25,
-   "pA": 51,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Lens",
-     "p": 0.7573,
-     "prob": 76,
-     "fair": 1.32,
-     "stars": 4,
-     "why": "10 derniers matchs : Angers 9 marqués / 21 encaissés · Lens 13 / 14"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Lens",
-     "p": 0.5061,
-     "prob": 51,
-     "fair": 1.98,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1176,
-     "prob": 12,
-     "fair": 8.51,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "htft_a",
-     "label": "Lens mène à la mi-temps et gagne le match",
-     "p": 0.3095,
-     "prob": 31,
-     "fair": 3.23,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Florian Thauvin marque",
+     "label": "Ernest Nuamah marque",
      "p": 0.29,
      "prob": 29,
      "fair": 3.45,
      "stars": 1,
-     "player": "Florian Thauvin",
-     "team": "Lens",
-     "pid": "156898",
+     "player": "Ernest Nuamah",
+     "team": "Lyon",
+     "pid": "333310",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "5 buts et 7 passes en 11 matchs · 10 derniers matchs : 2 buts, 7 passes · Lens favori (51 %) · 1,6 buts attendus pour Lens"
+     "why": "4 buts et 1 passe en 9 matchs · Lyon favori (48 %) · 1,4 but attendu pour Lyon"
     },
     "decisive": {
      "market": "dec",
-     "label": "Florian Thauvin buteur ou passeur",
-     "p": 0.6,
-     "prob": 60,
-     "fair": 1.67,
-     "stars": 3,
-     "player": "Florian Thauvin",
-     "team": "Lens",
+     "label": "Ernest Nuamah buteur ou passeur",
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
+     "stars": 1,
+     "player": "Ernest Nuamah",
+     "team": "Lyon",
      "base": [
-      11,
-      5,
-      7
+      9,
+      4,
+      1
      ],
-     "pid": "156898",
+     "pid": "333310",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "5 buts et 7 passes en 11 matchs · 10 derniers matchs : 2 buts, 7 passes · Lens favori (51 %) · 1,6 buts attendus pour Lens"
+     "why": "4 buts et 1 passe en 9 matchs · Lyon favori (48 %) · 1,4 but attendu pour Lyon"
     }
    }
   },
   {
-   "id": "foot-401874826",
+   "id": "foot-401874994",
    "sport": "foot",
    "league": "Serie A",
    "code": "ita.1",
-   "kickoff": "2026-11-28T17:00:00+00:00",
-   "time": "18:00",
-   "home": "Torino",
-   "away": "Lazio",
-   "state": "post",
-   "xgH": 0.95,
-   "xgA": 1.77,
-   "pH": 20,
-   "pD": 23,
-   "pA": 57,
-   "edate": "20261128",
+   "kickoff": "2026-11-29T19:45:00+00:00",
+   "time": "20:45",
+   "home": "Como",
+   "away": "Juventus",
+   "state": "pre",
+   "xgH": 1.61,
+   "xgA": 0.89,
+   "pH": 54,
+   "pD": 25,
+   "pA": 21,
+   "edate": "20261129",
    "picks": {
     "main": {
-     "market": "N2",
-     "label": "Nul ou Lazio",
-     "p": 0.7993,
-     "prob": 80,
-     "fair": 1.25,
+     "market": "1N",
+     "label": "Como ou nul",
+     "p": 0.7925,
+     "prob": 79,
+     "fair": 1.26,
      "stars": 4,
-     "why": "10 derniers matchs : Torino 13 marqués / 14 encaissés · Lazio 26 / 9"
+     "why": "10 derniers matchs : Como 17 marqués / 8 encaissés · Juventus 16 / 12"
     },
     "winner": {
-     "market": "2",
-     "label": "Victoire Lazio",
-     "p": 0.5667,
-     "prob": 57,
-     "fair": 1.76,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.116,
-     "prob": 12,
-     "fair": 8.62,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "htft_a",
-     "label": "Lazio mène à la mi-temps et gagne le match",
-     "p": 0.3563,
-     "prob": 36,
-     "fair": 2.81,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Tijjani Noslin marque",
-     "p": 0.32,
-     "prob": 32,
-     "fair": 3.12,
-     "stars": 1,
-     "player": "Tijjani Noslin",
-     "team": "Lazio",
-     "pid": "323113",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 4 passes en 11 matchs · 10 derniers matchs : 6 buts, 4 passes · Lazio favori (57 %) · 1,8 buts attendus pour Lazio"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Tijjani Noslin buteur ou passeur",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
-     "stars": 1,
-     "player": "Tijjani Noslin",
-     "team": "Lazio",
-     "base": [
-      11,
-      6,
-      4
-     ],
-     "pid": "323113",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 4 passes en 11 matchs · 10 derniers matchs : 6 buts, 4 passes · Lazio favori (57 %) · 1,8 buts attendus pour Lazio"
-    }
-   }
-  },
-  {
-   "id": "foot-401878752",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-11-28T17:30:00+00:00",
-   "time": "18:30",
-   "home": "Ipswich",
-   "away": "Aston Villa",
-   "state": "post",
-   "xgH": 1.32,
-   "xgA": 1.83,
-   "pH": 28,
-   "pD": 23,
-   "pA": 50,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Aston Villa",
-     "p": 0.7243,
-     "prob": 72,
-     "fair": 1.38,
-     "stars": 4,
-     "why": "10 derniers matchs : Ipswich 13 marqués / 21 encaissés · Aston Villa 14 / 13"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Aston Villa",
-     "p": 0.496,
-     "prob": 50,
-     "fair": 2.02,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0948,
-     "prob": 9,
-     "fair": 10.54,
-     "stars": 1,
-     "value": "1-2"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3861,
-     "prob": 39,
-     "fair": 2.59,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Nicolas Jackson marque",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
-     "stars": 1,
-     "player": "Nicolas Jackson",
-     "team": "Aston Villa",
-     "pid": "308524",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "6 buts et 1 passe en 10 matchs · Aston Villa favori (50 %) · 1,8 buts attendus pour Aston Villa"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Nicolas Jackson buteur ou passeur",
-     "p": 0.54,
+     "market": "1",
+     "label": "Victoire Como",
+     "p": 0.5437,
      "prob": 54,
-     "fair": 1.85,
-     "stars": 2,
-     "player": "Nicolas Jackson",
-     "team": "Aston Villa",
-     "base": [
-      10,
-      6,
-      1
-     ],
-     "pid": "308524",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "6 buts et 1 passe en 10 matchs · Aston Villa favori (50 %) · 1,8 buts attendus pour Aston Villa"
-    }
-   }
-  },
-  {
-   "id": "foot-401882793",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-11-28T17:30:00+00:00",
-   "time": "18:30",
-   "home": "Elche",
-   "away": "Atlético",
-   "state": "post",
-   "xgH": 0.88,
-   "xgA": 1.5,
-   "pH": 22,
-   "pD": 26,
-   "pA": 52,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Atlético",
-     "p": 0.7784,
-     "prob": 78,
-     "fair": 1.28,
-     "stars": 4,
-     "why": "10 derniers matchs : Elche 12 marqués / 12 encaissés · Atlético 19 / 7"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Atlético",
-     "p": 0.5173,
-     "prob": 52,
-     "fair": 1.93,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1381,
-     "prob": 14,
-     "fair": 7.24,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Atlético gagne sans encaisser de but",
-     "p": 0.3212,
-     "prob": 32,
-     "fair": 3.11,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Álex Baena marque",
-     "p": 0.22,
-     "prob": 22,
-     "fair": 4.55,
-     "stars": 1,
-     "player": "Álex Baena",
-     "team": "Atlético",
-     "pid": "297373",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "6 buts et 3 passes en 13 matchs · 10 derniers matchs : 3 buts, 3 passes · Atlético favori (52 %) · 1,5 buts attendus pour Atlético"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Álex Baena buteur ou passeur",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
-     "stars": 1,
-     "player": "Álex Baena",
-     "team": "Atlético",
-     "base": [
-      13,
-      6,
-      3
-     ],
-     "pid": "297373",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "6 buts et 3 passes en 13 matchs · 10 derniers matchs : 3 buts, 3 passes · Atlético favori (52 %) · 1,5 buts attendus pour Atlético"
-    }
-   }
-  },
-  {
-   "id": "foot-401884726",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-11-28T17:30:00+00:00",
-   "time": "18:30",
-   "home": "Stuttgart",
-   "away": "Frankfurt",
-   "state": "post",
-   "xgH": 1.82,
-   "xgA": 1.32,
-   "pH": 49,
-   "pD": 23,
-   "pA": 28,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Stuttgart ou nul",
-     "p": 0.7208,
-     "prob": 72,
-     "fair": 1.39,
-     "stars": 4,
-     "why": "10 derniers matchs : Stuttgart 15 marqués / 15 encaissés · Frankfurt 16 / 20"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Stuttgart",
-     "p": 0.4916,
-     "prob": 49,
-     "fair": 2.03,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0946,
-     "prob": 9,
-     "fair": 10.57,
-     "stars": 1,
-     "value": "2-1"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3841,
-     "prob": 38,
-     "fair": 2.6,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Ermedin Demirovic marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
-     "stars": 1,
-     "player": "Ermedin Demirovic",
-     "team": "Stuttgart",
-     "pid": "269136",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "5 buts et 0 passe en 10 matchs · 10 derniers matchs : 5 buts, 1 passe · Stuttgart favori (49 %) · 1,8 buts attendus pour Stuttgart"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Ermedin Demirovic buteur ou passeur",
-     "p": 0.45,
-     "prob": 45,
-     "fair": 2.22,
-     "stars": 1,
-     "player": "Ermedin Demirovic",
-     "team": "Stuttgart",
-     "base": [
-      10,
-      5,
-      0
-     ],
-     "pid": "269136",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "5 buts et 0 passe en 10 matchs · 10 derniers matchs : 5 buts, 1 passe · Stuttgart favori (49 %) · 1,8 buts attendus pour Stuttgart"
-    }
-   }
-  },
-  {
-   "id": "foot-401876391",
-   "sport": "foot",
-   "league": "Ligue 1",
-   "code": "fra.1",
-   "kickoff": "2026-11-28T19:45:00+00:00",
-   "time": "20:45",
-   "home": "Le Havre AC",
-   "away": "Strasbourg",
-   "state": "post",
-   "xgH": 1.49,
-   "xgA": 1.78,
-   "pH": 33,
-   "pD": 23,
-   "pA": 45,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Strasbourg",
-     "p": 0.6747,
-     "prob": 67,
-     "fair": 1.48,
-     "stars": 3,
-     "why": "10 derniers matchs : Le Havre AC 10 marqués / 24 encaissés · Strasbourg 18 / 19"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Strasbourg",
-     "p": 0.4458,
-     "prob": 45,
-     "fair": 2.24,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0896,
-     "prob": 9,
-     "fair": 11.16,
-     "stars": 1,
-     "value": "1-2"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.4139,
-     "prob": 41,
-     "fair": 2.42,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Gessime Yassine marque",
-     "p": 0.28,
-     "prob": 28,
-     "fair": 3.57,
-     "stars": 1,
-     "player": "Gessime Yassine",
-     "team": "Strasbourg",
-     "pid": "379012",
-     "stats_league": "fra.1",
-     "season": 2026,
-     "why": "4 buts et 3 passes en 11 matchs · 10 derniers matchs : 2 buts, 4 passes · Strasbourg annoncé gagnant (45 %) · 1,8 buts attendus pour Strasbourg"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Gessime Yassine buteur ou passeur",
-     "p": 0.49,
-     "prob": 49,
-     "fair": 2.04,
-     "stars": 1,
-     "player": "Gessime Yassine",
-     "team": "Strasbourg",
-     "base": [
-      11,
-      4,
-      3
-     ],
-     "pid": "379012",
-     "stats_league": "fra.1",
-     "season": 2026,
-     "why": "4 buts et 3 passes en 11 matchs · 10 derniers matchs : 2 buts, 4 passes · Strasbourg annoncé gagnant (45 %) · 1,8 buts attendus pour Strasbourg"
-    }
-   }
-  },
-  {
-   "id": "foot-401876390",
-   "sport": "foot",
-   "league": "Ligue 1",
-   "code": "fra.1",
-   "kickoff": "2026-11-28T19:45:00+00:00",
-   "time": "20:45",
-   "home": "Le Mans",
-   "away": "Lille",
-   "state": "post",
-   "xgH": 0.99,
-   "xgA": 1.2,
-   "pH": 30,
-   "pD": 29,
-   "pA": 41,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Lille",
-     "p": 0.6982,
-     "prob": 70,
-     "fair": 1.43,
-     "stars": 3,
-     "why": "10 derniers matchs : Le Mans 13 marqués / 19 encaissés · Lille 12 / 8"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Lille",
-     "p": 0.4086,
-     "prob": 41,
-     "fair": 2.45,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1341,
-     "prob": 13,
-     "fair": 7.46,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Lille gagne sans encaisser de but",
-     "p": 0.2597,
-     "prob": 26,
-     "fair": 3.85,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Olivier Giroud marque",
-     "p": 0.19,
-     "prob": 19,
-     "fair": 5.26,
-     "stars": 1,
-     "player": "Olivier Giroud",
-     "team": "Lille",
-     "pid": "88965",
-     "stats_league": "fra.1",
-     "season": 2026,
-     "why": "3 buts et 2 passes en 10 matchs · 10 derniers matchs : 2 buts, 0 passe (joué 9 sur 10) · Lille annoncé gagnant (41 %) · 1,2 but attendu pour Lille"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Olivier Giroud buteur ou passeur",
-     "p": 0.26,
-     "prob": 26,
-     "fair": 3.85,
-     "stars": 1,
-     "player": "Olivier Giroud",
-     "team": "Lille",
-     "base": [
-      10,
-      3,
-      2
-     ],
-     "pid": "88965",
-     "stats_league": "fra.1",
-     "season": 2026,
-     "why": "3 buts et 2 passes en 10 matchs · 10 derniers matchs : 2 buts, 0 passe (joué 9 sur 10) · Lille annoncé gagnant (41 %) · 1,2 but attendu pour Lille"
-    }
-   }
-  },
-  {
-   "id": "foot-401876388",
-   "sport": "foot",
-   "league": "Ligue 1",
-   "code": "fra.1",
-   "kickoff": "2026-11-28T19:45:00+00:00",
-   "time": "20:45",
-   "home": "Nice",
-   "away": "Troyes",
-   "state": "post",
-   "xgH": 2.1,
-   "xgA": 0.93,
-   "pH": 64,
-   "pD": 20,
-   "pA": 16,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Nice ou nul",
-     "p": 0.8435,
-     "prob": 84,
-     "fair": 1.19,
-     "stars": 5,
-     "why": "10 derniers matchs : Nice 17 marqués / 15 encaissés · Troyes 10 / 18"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Nice",
-     "p": 0.6438,
-     "prob": 64,
-     "fair": 1.55,
-     "stars": 3
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1065,
-     "prob": 11,
-     "fair": 9.39,
-     "stars": 1,
-     "value": "2-0"
-    },
-    "fun": {
-     "market": "h2",
-     "label": "Nice gagne avec 2 buts d'écart ou plus",
-     "p": 0.4054,
-     "prob": 41,
-     "fair": 2.47,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Elye Wahi marque",
-     "p": 0.56,
-     "prob": 56,
-     "fair": 1.79,
-     "stars": 2,
-     "player": "Elye Wahi",
-     "team": "Nice",
-     "pid": "311118",
-     "stats_league": "fra.1",
-     "season": 2026,
-     "why": "6 buts et 2 passes en 10 matchs · 10 derniers matchs : 9 buts, 2 passes · Nice favori (64 %) · 2,1 buts attendus pour Nice"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Elye Wahi buteur ou passeur",
-     "p": 0.65,
-     "prob": 65,
-     "fair": 1.54,
-     "stars": 3,
-     "player": "Elye Wahi",
-     "team": "Nice",
-     "base": [
-      10,
-      6,
-      2
-     ],
-     "pid": "311118",
-     "stats_league": "fra.1",
-     "season": 2026,
-     "why": "6 buts et 2 passes en 10 matchs · 10 derniers matchs : 9 buts, 2 passes · Nice favori (64 %) · 2,1 buts attendus pour Nice"
-    }
-   }
-  },
-  {
-   "id": "foot-401876387",
-   "sport": "foot",
-   "league": "Ligue 1",
-   "code": "fra.1",
-   "kickoff": "2026-11-28T19:45:00+00:00",
-   "time": "20:45",
-   "home": "PSG",
-   "away": "Lorient",
-   "state": "post",
-   "xgH": 1.45,
-   "xgA": 0.55,
-   "pH": 59,
-   "pD": 27,
-   "pA": 14,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "PSG ou nul",
-     "p": 0.8591,
-     "prob": 86,
-     "fair": 1.16,
-     "stars": 5,
-     "why": "10 derniers matchs : PSG 23 marqués / 10 encaissés · Lorient 10 / 9"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire PSG",
-     "p": 0.5926,
-     "prob": 59,
-     "fair": 1.69,
+     "fair": 1.84,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1953,
-     "prob": 20,
-     "fair": 5.12,
+     "p": 0.1319,
+     "prob": 13,
+     "fair": 7.58,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "htft_h",
-     "label": "PSG mène à la mi-temps et gagne le match",
-     "p": 0.3622,
-     "prob": 36,
-     "fair": 2.76,
+     "label": "Como mène à la mi-temps et gagne le match",
+     "p": 0.3354,
+     "prob": 34,
+     "fair": 2.98,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Ferran Torres marque",
-     "p": 0.21,
-     "prob": 21,
-     "fair": 4.76,
+     "label": "Tasos Douvikas marque",
+     "p": 0.29,
+     "prob": 29,
+     "fair": 3.45,
      "stars": 1,
-     "player": "Ferran Torres",
-     "team": "PSG",
-     "pid": "265869",
-     "stats_league": "fra.1",
+     "player": "Tasos Douvikas",
+     "team": "Como",
+     "pid": "262071",
+     "stats_league": "ita.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 11 matchs · 10 derniers matchs : 3 buts, 1 passe · PSG favori (59 %) · 1,5 but attendu pour PSG"
+     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Como favori (54 %) · 1,6 buts attendus pour Como"
     },
     "decisive": {
      "market": "dec",
-     "label": "Ferran Torres buteur ou passeur",
-     "p": 0.27,
-     "prob": 27,
-     "fair": 3.7,
+     "label": "Tasos Douvikas buteur ou passeur",
+     "p": 0.31,
+     "prob": 31,
+     "fair": 3.23,
      "stars": 1,
-     "player": "Ferran Torres",
-     "team": "PSG",
+     "player": "Tasos Douvikas",
+     "team": "Como",
      "base": [
-      11,
+      12,
       5,
-      1
+      0
      ],
-     "pid": "265869",
-     "stats_league": "fra.1",
+     "pid": "262071",
+     "stats_league": "ita.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 11 matchs · 10 derniers matchs : 3 buts, 1 passe · PSG favori (59 %) · 1,5 but attendu pour PSG"
+     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Como favori (54 %) · 1,6 buts attendus pour Como"
     }
    }
   },
   {
-   "id": "foot-401874977",
+   "id": "foot-401882788",
    "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-11-28T19:45:00+00:00",
-   "time": "20:45",
-   "home": "Inter Milan",
-   "away": "Genoa",
-   "state": "post",
-   "xgH": 2.11,
-   "xgA": 1.03,
-   "pH": 62,
-   "pD": 20,
-   "pA": 18,
-   "edate": "20261128",
+   "league": "LaLiga",
+   "code": "esp.1",
+   "kickoff": "2026-11-29T20:00:00+00:00",
+   "time": "21:00",
+   "home": "Real Sociedad",
+   "away": "Sevilla",
+   "state": "pre",
+   "xgH": 2.12,
+   "xgA": 1.55,
+   "pH": 51,
+   "pD": 21,
+   "pA": 28,
+   "edate": "20261129",
    "picks": {
     "main": {
      "market": "1N",
-     "label": "Inter Milan ou nul",
-     "p": 0.824,
-     "prob": 82,
-     "fair": 1.21,
-     "stars": 5,
-     "why": "10 derniers matchs : Inter Milan 27 marqués / 16 encaissés · Genoa 13 / 13"
+     "label": "Real Sociedad ou nul",
+     "p": 0.7176,
+     "prob": 72,
+     "fair": 1.39,
+     "stars": 4,
+     "why": "10 derniers matchs : Real Sociedad 20 marqués / 17 encaissés · Sevilla 12 / 15"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Inter Milan",
-     "p": 0.6212,
-     "prob": 62,
-     "fair": 1.61,
-     "stars": 3
+     "label": "Victoire Real Sociedad",
+     "p": 0.5087,
+     "prob": 51,
+     "fair": 1.97,
+     "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0993,
-     "prob": 10,
-     "fair": 10.08,
+     "p": 0.0887,
+     "prob": 9,
+     "fair": 11.27,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Inter Milan mène à la mi-temps et gagne le match",
-     "p": 0.4048,
+     "market": "wh_o25",
+     "label": "Real Sociedad gagne et plus de 2,5 buts",
+     "p": 0.3977,
      "prob": 40,
-     "fair": 2.47,
+     "fair": 2.51,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Marcus Thuram marque",
-     "p": 0.38,
-     "prob": 38,
-     "fair": 2.63,
+     "label": "Orri Óskarsson marque",
+     "p": 0.28,
+     "prob": 28,
+     "fair": 3.57,
      "stars": 1,
-     "player": "Marcus Thuram",
-     "team": "Inter Milan",
-     "pid": "217331",
-     "stats_league": "ita.1",
+     "player": "Orri Óskarsson",
+     "team": "Real Sociedad",
+     "pid": "341367",
+     "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 3 passes en 11 matchs · 10 derniers matchs : 7 buts, 3 passes · Inter Milan favori (62 %) · 2,1 buts attendus pour Inter Milan"
+     "why": "4 buts et 0 passe en 11 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 8 sur 10) · Real Sociedad favori (51 %) · 2,1 buts attendus pour Real Sociedad"
     },
     "decisive": {
      "market": "dec",
-     "label": "Marcus Thuram buteur ou passeur",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
-     "player": "Marcus Thuram",
-     "team": "Inter Milan",
+     "label": "Orri Óskarsson buteur ou passeur",
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
+     "stars": 1,
+     "player": "Orri Óskarsson",
+     "team": "Real Sociedad",
      "base": [
       11,
-      6,
-      3
+      4,
+      0
      ],
-     "pid": "217331",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 3 passes en 11 matchs · 10 derniers matchs : 7 buts, 3 passes · Inter Milan favori (62 %) · 2,1 buts attendus pour Inter Milan"
-    }
-   }
-  },
-  {
-   "id": "foot-401882789",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-11-28T20:00:00+00:00",
-   "time": "21:00",
-   "home": "Real Madrid",
-   "away": "Alavés",
-   "state": "post",
-   "xgH": 2.62,
-   "xgA": 0.75,
-   "pH": 77,
-   "pD": 14,
-   "pA": 8,
-   "edate": "20261128",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Real Madrid ou nul",
-     "p": 0.9161,
-     "prob": 92,
-     "fair": 1.09,
-     "stars": 5,
-     "why": "10 derniers matchs : Real Madrid 23 marqués / 9 encaissés · Alavés 13 / 17"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Real Madrid",
-     "p": 0.7721,
-     "prob": 77,
-     "fair": 1.3,
-     "stars": 4
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1179,
-     "prob": 12,
-     "fair": 8.48,
-     "stars": 1,
-     "value": "2-0"
-    },
-    "fun": {
-     "market": "h3",
-     "label": "Real Madrid gagne avec 3 buts d'écart ou plus",
-     "p": 0.3421,
-     "prob": 34,
-     "fair": 2.92,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Kylian Mbappé marque",
-     "p": 0.65,
-     "prob": 65,
-     "fair": 1.54,
-     "stars": 3,
-     "player": "Kylian Mbappé",
-     "team": "Real Madrid",
-     "pid": "231388",
+     "pid": "341367",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "13 buts et 3 passes en 13 matchs · 10 derniers matchs : 10 buts, 3 passes · Real Madrid favori (77 %) · 2,6 buts attendus pour Real Madrid"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Kylian Mbappé buteur ou passeur",
-     "p": 0.74,
-     "prob": 74,
-     "fair": 1.35,
-     "stars": 4,
-     "player": "Kylian Mbappé",
-     "team": "Real Madrid",
-     "base": [
-      13,
-      13,
-      3
-     ],
-     "pid": "231388",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "13 buts et 3 passes en 13 matchs · 10 derniers matchs : 10 buts, 3 passes · Real Madrid favori (77 %) · 2,6 buts attendus pour Real Madrid"
+     "why": "4 buts et 0 passe en 11 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 8 sur 10) · Real Sociedad favori (51 %) · 2,1 buts attendus pour Real Sociedad"
     }
    }
   },
@@ -1790,7 +1775,7 @@
    "time": "00:00",
    "home": "Florida Panthers",
    "away": "Tampa Bay Lightning",
-   "state": "PRE",
+   "state": "LIVE",
    "xgH": 2.92,
    "xgA": 3.23,
    "pH": 37,
@@ -1803,7 +1788,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.5774,
+     "p": 0.5775,
      "prob": 58,
      "fair": 1.73,
      "stars": 2,
@@ -2620,31 +2605,31 @@
   }
  ],
  "summary": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "yesterday": {
-   "n": 208,
-   "ok": 105
+   "n": 122,
+   "ok": 63
   },
   "foot": 20,
   "nhl": 13,
   "top": [
    {
-    "label": "Connor McDavid : au moins 1 point",
-    "prob": 74,
-    "time": "04:00",
-    "match": "Seattle Kraken – Edmonton Oilers"
+    "label": "AS Roma ou nul",
+    "prob": 94,
+    "time": "18:00",
+    "match": "AS Roma – Monza"
    },
    {
-    "label": "Nikita Kucherov : au moins 1 point",
-    "prob": 73,
-    "time": "00:00",
-    "match": "Florida Panthers – Tampa Bay Lightning"
+    "label": "Nul ou Barcelona",
+    "prob": 88,
+    "time": "16:15",
+    "match": "Deportivo – Barcelona"
    },
    {
-    "label": "Jack Hughes : au moins 1 point",
-    "prob": 72,
-    "time": "01:00",
-    "match": "New Jersey Devils – Winnipeg Jets"
+    "label": "Brighton ou nul",
+    "prob": 86,
+    "time": "15:05",
+    "match": "Brighton – Newcastle"
    }
   ]
  }
