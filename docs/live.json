@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:29+01:00",
+ "generated": "2026-11-29T16:54+01:00",
  "date": "2026-11-29",
  "matches": [
   {
@@ -357,7 +357,7 @@
    "time": "15:00",
    "home": "Sassuolo",
    "away": "Napoli",
-   "state": "in",
+   "state": "post",
    "xgH": 1.17,
    "xgA": 1.91,
    "pH": 23,
@@ -401,38 +401,36 @@
     },
     "player": {
      "market": "scorer",
-     "label": "Scott McTominay marque",
-     "p": 0.26,
-     "prob": 26,
-     "fair": 3.85,
-     "stars": 1,
-     "player": "Scott McTominay",
-     "team": "Napoli",
-     "lineup": "start",
-     "pid": "255850",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 9 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · titulaire · Napoli favori (55 %) · 1,9 buts attendus pour Napoli"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Scott McTominay buteur ou passeur",
+     "label": "Kevin De Bruyne marque",
      "p": 0.29,
      "prob": 29,
      "fair": 3.45,
      "stars": 1,
-     "player": "Scott McTominay",
+     "player": "Kevin De Bruyne",
      "team": "Napoli",
-     "base": [
-      9,
-      3,
-      0
-     ],
-     "lineup": "start",
-     "pid": "255850",
+     "pid": "134947",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 9 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · titulaire · Napoli favori (55 %) · 1,9 buts attendus pour Napoli"
+     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Napoli favori (55 %) · 1,9 buts attendus pour Napoli"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Kevin De Bruyne buteur ou passeur",
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
+     "stars": 1,
+     "player": "Kevin De Bruyne",
+     "team": "Napoli",
+     "base": [
+      12,
+      4,
+      1
+     ],
+     "pid": "134947",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Napoli favori (55 %) · 1,9 buts attendus pour Napoli"
     }
    }
   },
@@ -1053,26 +1051,26 @@
    "home": "Arsenal",
    "away": "Man City",
    "state": "pre",
-   "xgH": 1.68,
-   "xgA": 1.04,
+   "xgH": 1.5,
+   "xgA": 0.86,
    "pH": 52,
-   "pD": 24,
-   "pA": 23,
+   "pD": 26,
+   "pA": 22,
    "edate": "20261129",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Arsenal ou nul",
-     "p": 0.766,
-     "prob": 77,
-     "fair": 1.31,
+     "p": 0.7848,
+     "prob": 78,
+     "fair": 1.27,
      "stars": 4,
      "why": "10 derniers matchs : Arsenal 14 marqués / 7 encaissés · Man City 20 / 13"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Arsenal",
-     "p": 0.5238,
+     "p": 0.5227,
      "prob": 52,
      "fair": 1.91,
      "stars": 2
@@ -1080,40 +1078,41 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1109,
-     "prob": 11,
-     "fair": 9.02,
+     "p": 0.1423,
+     "prob": 14,
+     "fair": 7.03,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Arsenal mène à la mi-temps et gagne le match",
-     "p": 0.324,
-     "prob": 32,
-     "fair": 3.09,
+     "market": "wh_nil",
+     "label": "Arsenal gagne sans encaisser de but",
+     "p": 0.3296,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Kai Havertz marque",
-     "p": 0.24,
-     "prob": 24,
-     "fair": 4.17,
+     "p": 0.22,
+     "prob": 22,
+     "fair": 4.55,
      "stars": 1,
      "player": "Kai Havertz",
      "team": "Arsenal",
+     "lineup": "start",
      "pid": "231182",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "3 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · Arsenal favori (52 %) · 1,7 buts attendus pour Arsenal"
+     "why": "3 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Arsenal favori (52 %) · 1,5 but attendu pour Arsenal"
     },
     "decisive": {
      "market": "dec",
      "label": "Kai Havertz buteur ou passeur",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Kai Havertz",
      "team": "Arsenal",
@@ -1122,10 +1121,11 @@
       3,
       1
      ],
+     "lineup": "start",
      "pid": "231182",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "3 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · Arsenal favori (52 %) · 1,7 buts attendus pour Arsenal"
+     "why": "3 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Arsenal favori (52 %) · 1,5 but attendu pour Arsenal"
     }
    }
   },
@@ -1139,67 +1139,68 @@
    "home": "Hoffenheim",
    "away": "Augsburg",
    "state": "pre",
-   "xgH": 2.31,
-   "xgA": 2.09,
-   "pH": 44,
-   "pD": 20,
-   "pA": 36,
+   "xgH": 2.02,
+   "xgA": 1.94,
+   "pH": 41,
+   "pD": 21,
+   "pA": 38,
    "edate": "20261129",
    "picks": {
     "main": {
      "market": "o25",
      "label": "Plus de 2,5 buts",
-     "p": 0.8155,
-     "prob": 82,
-     "fair": 1.23,
-     "stars": 5,
+     "p": 0.7567,
+     "prob": 76,
+     "fair": 1.32,
+     "stars": 4,
      "why": "10 derniers matchs : Hoffenheim 16 marqués / 18 encaissés · Augsburg 23 / 21"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Hoffenheim",
-     "p": 0.4434,
-     "prob": 44,
-     "fair": 2.26,
+     "p": 0.4111,
+     "prob": 41,
+     "fair": 2.43,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0684,
-     "prob": 7,
-     "fair": 14.62,
+     "p": 0.0753,
+     "prob": 8,
+     "fair": 13.28,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Hoffenheim gagne et plus de 2,5 buts",
-     "p": 0.3824,
-     "prob": 38,
-     "fair": 2.62,
+     "p": 0.334,
+     "prob": 33,
+     "fair": 2.99,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Adam Daghim marque",
-     "p": 0.28,
-     "prob": 28,
-     "fair": 3.57,
+     "p": 0.25,
+     "prob": 25,
+     "fair": 4.0,
      "stars": 1,
      "player": "Adam Daghim",
      "team": "Hoffenheim",
+     "lineup": "start",
      "pid": "338854",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "2 buts et 2 passes en 10 matchs · Hoffenheim annoncé gagnant (44 %) · 2,3 buts attendus pour Hoffenheim"
+     "why": "2 buts et 2 passes en 10 matchs · titulaire · Hoffenheim annoncé gagnant (41 %) · 2,0 buts attendus pour Hoffenheim"
     },
     "decisive": {
      "market": "dec",
      "label": "Adam Daghim buteur ou passeur",
-     "p": 0.46,
-     "prob": 46,
-     "fair": 2.17,
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
      "stars": 1,
      "player": "Adam Daghim",
      "team": "Hoffenheim",
@@ -1208,10 +1209,11 @@
       2,
       2
      ],
+     "lineup": "start",
      "pid": "338854",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "2 buts et 2 passes en 10 matchs · Hoffenheim annoncé gagnant (44 %) · 2,3 buts attendus pour Hoffenheim"
+     "why": "2 buts et 2 passes en 10 matchs · titulaire · Hoffenheim annoncé gagnant (41 %) · 2,0 buts attendus pour Hoffenheim"
     }
    }
   },
@@ -1866,8 +1868,8 @@
  "summary": {
   "date": "2026-11-29",
   "yesterday": {
-   "n": 205,
-   "ok": 94
+   "n": 210,
+   "ok": 95
   },
   "foot": 20,
   "nhl": 2,
@@ -1879,16 +1881,16 @@
     "match": "AS Roma – Monza"
    },
    {
-    "label": "Plus de 2,5 buts",
-    "prob": 82,
-    "time": "17:30",
-    "match": "Hoffenheim – Augsburg"
-   },
-   {
     "label": "Como ou nul",
     "prob": 79,
     "time": "20:45",
     "match": "Como – Juventus"
+   },
+   {
+    "label": "Arsenal ou nul",
+    "prob": 78,
+    "time": "17:30",
+    "match": "Arsenal – Man City"
    }
   ]
  }

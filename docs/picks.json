@@ -82780,7 +82780,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401874992|2|": {
   "match": "foot-401874992",
@@ -82804,7 +82804,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874992|exact|": {
   "match": "foot-401874992",
@@ -82828,7 +82828,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401879231|1N|": {
   "match": "foot-401879231",
@@ -83707,7 +83707,7 @@
   "away": "Man City",
   "market": "1N",
   "label": "Arsenal ou nul",
-  "p": 0.766,
+  "p": 0.7848,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -83731,7 +83731,7 @@
   "away": "Man City",
   "market": "1",
   "label": "Victoire Arsenal",
-  "p": 0.5238,
+  "p": 0.5227,
   "stars": 2,
   "player": null,
   "pid_player": null,
@@ -83755,7 +83755,7 @@
   "away": "Man City",
   "market": "scorer",
   "label": "Kai Havertz marque",
-  "p": 0.24,
+  "p": 0.22,
   "stars": 1,
   "player": "Kai Havertz",
   "pid_player": "231182",
@@ -83779,7 +83779,7 @@
   "away": "Man City",
   "market": "dec",
   "label": "Kai Havertz buteur ou passeur",
-  "p": 0.33,
+  "p": 0.3,
   "stars": 1,
   "player": "Kai Havertz",
   "pid_player": "231182",
@@ -83798,30 +83798,6 @@
   ],
   "result": null
  },
- "foot-401878753|htft_h|": {
-  "match": "foot-401878753",
-  "sport": "foot",
-  "league": "Premier League",
-  "date": "2026-11-29",
-  "home": "Arsenal",
-  "away": "Man City",
-  "market": "htft_h",
-  "label": "Arsenal mène à la mi-temps et gagne le match",
-  "p": 0.324,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401878753|exact|": {
   "match": "foot-401878753",
   "sport": "foot",
@@ -83831,7 +83807,7 @@
   "away": "Man City",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.1109,
+  "p": 0.1423,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -83855,8 +83831,8 @@
   "away": "Augsburg",
   "market": "o25",
   "label": "Plus de 2,5 buts",
-  "p": 0.8155,
-  "stars": 5,
+  "p": 0.7567,
+  "stars": 4,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -83879,7 +83855,7 @@
   "away": "Augsburg",
   "market": "1",
   "label": "Victoire Hoffenheim",
-  "p": 0.4434,
+  "p": 0.4111,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -83903,7 +83879,7 @@
   "away": "Augsburg",
   "market": "scorer",
   "label": "Adam Daghim marque",
-  "p": 0.28,
+  "p": 0.25,
   "stars": 1,
   "player": "Adam Daghim",
   "pid_player": "338854",
@@ -83927,7 +83903,7 @@
   "away": "Augsburg",
   "market": "dec",
   "label": "Adam Daghim buteur ou passeur",
-  "p": 0.46,
+  "p": 0.41,
   "stars": 1,
   "player": "Adam Daghim",
   "pid_player": "338854",
@@ -83955,7 +83931,7 @@
   "away": "Augsburg",
   "market": "wh_o25",
   "label": "Hoffenheim gagne et plus de 2,5 buts",
-  "p": 0.3824,
+  "p": 0.334,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -83979,7 +83955,7 @@
   "away": "Augsburg",
   "market": "exact",
   "label": "Score exact 2-1",
-  "p": 0.0684,
+  "p": 0.0753,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -85270,7 +85246,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874992|dec|Scott McTominay": {
   "match": "foot-401874992",
@@ -85322,7 +85298,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401879231|h2|": {
   "match": "foot-401879231",
@@ -85430,6 +85406,30 @@
   "market": "wh_o25",
   "label": "Toulouse gagne et plus de 2,5 buts",
   "p": 0.4094,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401878753|wh_nil|": {
+  "match": "foot-401878753",
+  "sport": "foot",
+  "league": "Premier League",
+  "date": "2026-11-29",
+  "home": "Arsenal",
+  "away": "Man City",
+  "market": "wh_nil",
+  "label": "Arsenal gagne sans encaisser de but",
+  "p": 0.3296,
   "stars": 1,
   "player": null,
   "pid_player": null,
