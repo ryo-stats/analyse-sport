@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:19+01:00",
+ "generated": "2026-11-29T12:44+01:00",
  "date": "2026-11-29",
  "nhl_date": "2026-11-29",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Serie A",
    "kickoff": "2026-11-29T11:30:00+00:00",
    "time": "12:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "1-0",
    "home": "Udinese",
    "away": "Fiorentina",
    "form_h": "NDDND",
@@ -296,7 +296,6 @@
     "Fiorentina : 16e, 9 points, 17 buts marqués et 28 encaissés en 12 matchs.",
     "Udinese : 9 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
     "Fiorentina : 17 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat.",
-    "Udinese : attaque revue à la baisse (−7 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -8018,7 +8017,7 @@
     "fun": {
      "market": "a3",
      "label": "Minnesota Wild gagne par 3 buts d'écart ou plus",
-     "p": 0.3654,
+     "p": 0.3653,
      "prob": 37,
      "fair": 2.74,
      "stars": 1
@@ -8027,15 +8026,15 @@
      {
       "market": "wa_o65",
       "label": "Minnesota Wild gagne et plus de 6,5 buts",
-      "p": 0.3411,
+      "p": 0.3407,
       "prob": 34,
-      "fair": 2.93,
+      "fair": 2.94,
       "stars": 1
      },
      {
       "market": "wa_by1",
       "label": "Minnesota Wild gagne d'un seul but (prolongation comprise)",
-      "p": 0.1864,
+      "p": 0.1865,
       "prob": 19,
       "fair": 5.36,
       "stars": 1
@@ -8142,7 +8141,7 @@
      },
      "p_goal": 36,
      "p_point": 61,
-     "p_assist": 39
+     "p_assist": 38
     },
     {
      "name": "David Pastrnak",
@@ -8184,7 +8183,7 @@
      },
      "p_goal": 31,
      "p_point": 59,
-     "p_assist": 41
+     "p_assist": 40
     },
     {
      "name": "Elias Lindholm",
@@ -8392,7 +8391,7 @@
     "main": {
      "market": "win_h",
      "label": "Victoire Boston Bruins",
-     "p": 0.696,
+     "p": 0.6959,
      "prob": 70,
      "fair": 1.44,
      "stars": 3,
@@ -8401,7 +8400,7 @@
     "winner": {
      "market": "win_h",
      "label": "Victoire Boston Bruins",
-     "p": 0.696,
+     "p": 0.6959,
      "prob": 70,
      "fair": 1.44,
      "stars": 3,
@@ -8410,16 +8409,16 @@
     "fun": {
      "market": "wh_o65",
      "label": "Boston Bruins gagne et plus de 6,5 buts",
-     "p": 0.3797,
+     "p": 0.3793,
      "prob": 38,
-     "fair": 2.63,
+     "fair": 2.64,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "h3",
       "label": "Boston Bruins gagne par 3 buts d'écart ou plus",
-      "p": 0.3289,
+      "p": 0.3287,
       "prob": 33,
       "fair": 3.04,
       "stars": 1
@@ -8427,9 +8426,9 @@
      {
       "market": "wh_by1",
       "label": "Boston Bruins gagne d'un seul but (prolongation comprise)",
-      "p": 0.1913,
+      "p": 0.1914,
       "prob": 19,
-      "fair": 5.23,
+      "fair": 5.22,
       "stars": 1
      }
     ],
@@ -40859,7 +40858,7 @@
  },
  "second": {
   "foot": {
-   "ok": 20,
+   "ok": 19,
    "elo": {
     "fra.1": 702,
     "eng.1": 856,
@@ -40874,7 +40873,7 @@
    "ok": 2,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 92874 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 92959 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
