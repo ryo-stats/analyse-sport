@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:49+01:00",
+ "generated": "2026-11-29T15:14+01:00",
  "date": "2026-11-29",
  "matches": [
   {
@@ -97,7 +97,7 @@
    "time": "13:00",
    "home": "Everton",
    "away": "Liverpool",
-   "state": "in",
+   "state": "post",
    "xgH": 0.92,
    "xgA": 1.27,
    "pH": 27,
@@ -142,24 +142,23 @@
     "player": {
      "market": "scorer",
      "label": "Alexander Isak marque",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
+     "p": 0.38,
+     "prob": 38,
+     "fair": 2.63,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
-     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 10 matchs · 10 derniers matchs : 7 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool annoncé gagnant (44 %) · 1,3 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 10 matchs · 10 derniers matchs : 6 buts, 0 passe (joué 9 sur 10) · Liverpool annoncé gagnant (44 %) · 1,3 but attendu pour Liverpool"
     },
     "decisive": {
      "market": "dec",
      "label": "Alexander Isak buteur ou passeur",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
+     "p": 0.39,
+     "prob": 39,
+     "fair": 2.56,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
@@ -168,11 +167,10 @@
       7,
       0
      ],
-     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 10 matchs · 10 derniers matchs : 7 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool annoncé gagnant (44 %) · 1,3 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 10 matchs · 10 derniers matchs : 6 buts, 0 passe (joué 9 sur 10) · Liverpool annoncé gagnant (44 %) · 1,3 but attendu pour Liverpool"
     }
    }
   },
@@ -273,7 +271,7 @@
    "time": "15:00",
    "home": "Auxerre",
    "away": "Marseille",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.51,
    "xgA": 2.2,
    "pH": 26,
@@ -284,7 +282,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Marseille",
-     "p": 0.7369,
+     "p": 0.7368,
      "prob": 74,
      "fair": 1.36,
      "stars": 4,
@@ -303,16 +301,16 @@
      "label": "Score exact 1-2",
      "p": 0.0893,
      "prob": 9,
-     "fair": 11.19,
+     "fair": 11.2,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
-     "market": "wa_o25",
-     "label": "Marseille gagne et plus de 2,5 buts",
-     "p": 0.4199,
-     "prob": 42,
-     "fair": 2.38,
+     "market": "htft_a",
+     "label": "Marseille mène à la mi-temps et gagne le match",
+     "p": 0.3422,
+     "prob": 34,
+     "fair": 2.92,
      "stars": 1
     },
     "player": {
@@ -361,8 +359,8 @@
    "time": "15:00",
    "home": "Sassuolo",
    "away": "Napoli",
-   "state": "pre",
-   "xgH": 1.16,
+   "state": "in",
+   "xgH": 1.17,
    "xgA": 1.91,
    "pH": 23,
    "pD": 22,
@@ -398,7 +396,7 @@
     "fun": {
      "market": "wa_o25",
      "label": "Napoli gagne et plus de 2,5 buts",
-     "p": 0.3754,
+     "p": 0.3755,
      "prob": 38,
      "fair": 2.66,
      "stars": 1
@@ -449,7 +447,7 @@
    "time": "15:05",
    "home": "Brighton",
    "away": "Newcastle",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.2,
    "xgA": 1.02,
    "pH": 64,
@@ -486,7 +484,7 @@
     "fun": {
      "market": "h2",
      "label": "Brighton gagne avec 2 buts d'écart ou plus",
-     "p": 0.4094,
+     "p": 0.4095,
      "prob": 41,
      "fair": 2.44,
      "stars": 1
@@ -537,7 +535,7 @@
    "time": "15:05",
    "home": "C Palace",
    "away": "Hull",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.12,
    "xgA": 1.51,
    "pH": 28,
@@ -565,7 +563,7 @@
     "fun": {
      "market": "htft_a",
      "label": "Hull mène à la mi-temps et gagne le match",
-     "p": 0.2788,
+     "p": 0.2787,
      "prob": 28,
      "fair": 3.59,
      "stars": 1
@@ -616,7 +614,7 @@
    "time": "15:05",
    "home": "Fulham",
    "away": "Bournemouth",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.09,
    "xgA": 1.16,
    "pH": 34,
@@ -704,7 +702,7 @@
    "time": "15:05",
    "home": "Sunderland",
    "away": "Spurs",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.7,
    "xgA": 1.02,
    "pH": 25,
@@ -1072,7 +1070,7 @@
     "winner": {
      "market": "1",
      "label": "Victoire Arsenal",
-     "p": 0.5236,
+     "p": 0.5238,
      "prob": 52,
      "fair": 1.91,
      "stars": 2
@@ -1080,16 +1078,16 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1112,
+     "p": 0.1109,
      "prob": 11,
-     "fair": 9.0,
+     "fair": 9.02,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "htft_h",
      "label": "Arsenal mène à la mi-temps et gagne le match",
-     "p": 0.3239,
+     "p": 0.324,
      "prob": 32,
      "fair": 3.09,
      "stars": 1
@@ -1866,8 +1864,8 @@
  "summary": {
   "date": "2026-11-29",
   "yesterday": {
-   "n": 195,
-   "ok": 92
+   "n": 200,
+   "ok": 93
   },
   "foot": 20,
   "nhl": 2,
@@ -1885,10 +1883,10 @@
     "match": "Deportivo – Barcelona"
    },
    {
-    "label": "Brighton ou nul",
-    "prob": 84,
-    "time": "15:05",
-    "match": "Brighton – Newcastle"
+    "label": "Plus de 2,5 buts",
+    "prob": 82,
+    "time": "17:30",
+    "match": "Hoffenheim – Augsburg"
    }
   ]
  }
