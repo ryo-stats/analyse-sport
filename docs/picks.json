@@ -83348,7 +83348,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884724|scorer|Igor Matanovic": {
   "match": "foot-401884724",
@@ -83372,7 +83372,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884724|dec|Igor Matanovic": {
   "match": "foot-401884724",
@@ -83400,7 +83400,7 @@
   "kinds": [
    "decisive"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884724|wh_o25|": {
   "match": "foot-401884724",
@@ -83424,7 +83424,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884724|exact|": {
   "match": "foot-401884724",
@@ -83448,7 +83448,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882794|N2|": {
   "match": "foot-401882794",
@@ -84118,30 +84118,6 @@
   ],
   "result": null
  },
- "foot-401882795|N2|": {
-  "match": "foot-401882795",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-11-29",
-  "home": "Celta Vigo",
-  "away": "Villarreal",
-  "market": "N2",
-  "label": "Nul ou Villarreal",
-  "p": 0.6513,
-  "stars": 3,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "main"
-  ],
-  "result": null
- },
  "foot-401882795|2|": {
   "match": "foot-401882795",
   "sport": "foot",
@@ -84151,7 +84127,7 @@
   "away": "Villarreal",
   "market": "2",
   "label": "Victoire Villarreal",
-  "p": 0.3549,
+  "p": 0.3572,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -84175,7 +84151,7 @@
   "away": "Villarreal",
   "market": "scorer",
   "label": "Georges Mikautadze marque",
-  "p": 0.15,
+  "p": 0.13,
   "stars": 1,
   "player": "Georges Mikautadze",
   "pid_player": "300002",
@@ -84199,7 +84175,7 @@
   "away": "Villarreal",
   "market": "dec",
   "label": "Georges Mikautadze buteur ou passeur",
-  "p": 0.19,
+  "p": 0.17,
   "stars": 1,
   "player": "Georges Mikautadze",
   "pid_player": "300002",
@@ -84227,7 +84203,7 @@
   "away": "Villarreal",
   "market": "wa_nil",
   "label": "Villarreal gagne sans encaisser de but",
-  "p": 0.2275,
+  "p": 0.2597,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -84251,7 +84227,7 @@
   "away": "Villarreal",
   "market": "exact",
   "label": "Score exact 0-1",
-  "p": 0.1267,
+  "p": 0.1575,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -84275,7 +84251,7 @@
   "away": "Leverkusen",
   "market": "1",
   "label": "Victoire Dortmund",
-  "p": 0.6164,
+  "p": 0.6163,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -84351,7 +84327,7 @@
   "away": "Leverkusen",
   "market": "o35",
   "label": "Plus de 3,5 buts",
-  "p": 0.4064,
+  "p": 0.4058,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -84856,7 +84832,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "nhl-2026020428|win_a|": {
   "match": "nhl-2026020428",
@@ -85441,6 +85417,30 @@
   "group": "fun",
   "kinds": [
    "fun"
+  ],
+  "result": null
+ },
+ "foot-401882795|u25|": {
+  "match": "foot-401882795",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-29",
+  "home": "Celta Vigo",
+  "away": "Villarreal",
+  "market": "u25",
+  "label": "Moins de 2,5 buts",
+  "p": 0.7374,
+  "stars": 4,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
   ],
   "result": null
  }
