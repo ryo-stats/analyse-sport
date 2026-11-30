@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:28+01:00",
+ "generated": "2026-11-30T12:30+01:00",
  "date": "2026-11-30",
  "nhl_date": "2026-11-30",
  "foot": [
@@ -3595,20 +3595,20 @@
    ]
   },
   "picks": {
-   "n": 2504,
-   "rate": 55,
+   "n": 2514,
+   "rate": 54,
    "expected": 52,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2504,
-     "ok": 1369,
-     "rate": 55,
+     "n": 2514,
+     "ok": 1370,
+     "rate": 54,
      "expected": 52
     },
     "foot": {
-     "n": 1467,
-     "ok": 790,
+     "n": 1477,
+     "ok": 791,
      "rate": 54,
      "expected": 51
     },
@@ -3643,16 +3643,16 @@
     {
      "date": "2026-11-29",
      "all": {
-      "n": 111,
-      "ok": 62,
-      "rate": 56,
-      "expected": 53
+      "n": 121,
+      "ok": 63,
+      "rate": 52,
+      "expected": 51
      },
      "foot": {
-      "n": 69,
-      "ok": 42,
-      "rate": 61,
-      "expected": 53
+      "n": 79,
+      "ok": 43,
+      "rate": 54,
+      "expected": 50
      },
      "nhl": {
       "n": 42,
@@ -5362,18 +5362,26 @@
     {
      "sport": "foot",
      "league": "Serie A",
-     "n": 248,
+     "n": 250,
      "ok": 143,
-     "rate": 58,
+     "rate": 57,
      "expected": 51
     },
     {
      "sport": "foot",
      "league": "LaLiga",
-     "n": 214,
+     "n": 216,
      "ok": 112,
      "rate": 52,
      "expected": 52
+    },
+    {
+     "sport": "foot",
+     "league": "Premier League",
+     "n": 212,
+     "ok": 105,
+     "rate": 50,
+     "expected": 49
     },
     {
      "sport": "foot",
@@ -5393,26 +5401,18 @@
     },
     {
      "sport": "foot",
-     "league": "Premier League",
-     "n": 208,
-     "ok": 104,
-     "rate": 50,
-     "expected": 50
-    },
-    {
-     "sport": "foot",
      "league": "Ligue 1",
-     "n": 193,
+     "n": 194,
      "ok": 115,
-     "rate": 60,
-     "expected": 50
+     "rate": 59,
+     "expected": 49
     },
     {
      "sport": "foot",
      "league": "Bundesliga",
-     "n": 185,
+     "n": 186,
      "ok": 114,
-     "rate": 62,
+     "rate": 61,
      "expected": 53
     },
     {
@@ -5427,13 +5427,13 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1062,
+     "n": 1071,
      "announced": 34,
      "actual": 35
     },
     {
      "stars": 2,
-     "n": 450,
+     "n": 451,
      "announced": 55,
      "actual": 55
     },
@@ -5492,6 +5492,19 @@
      "match": "Valencia – Osasuna",
      "label": "Umar Sadiq marque",
      "prob": 18,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882787",
+     "score": "1-1",
+     "match": "Valencia – Osasuna",
+     "label": "Umar Sadiq buteur ou passeur",
+     "prob": 20,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -5570,6 +5583,19 @@
      "match": "Udinese – Fiorentina",
      "label": "Franco Mastantuono marque",
      "prob": 36,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875031",
+     "score": "1-0",
+     "match": "Udinese – Fiorentina",
+     "label": "Franco Mastantuono buteur ou passeur",
+     "prob": 39,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -5700,6 +5726,19 @@
      "match": "Sunderland – Spurs",
      "label": "Dominic Solanke marque",
      "prob": 16,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879224",
+     "score": "0-2",
+     "match": "Sunderland – Spurs",
+     "label": "Dominic Solanke buteur ou passeur",
+     "prob": 23,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -5906,6 +5945,19 @@
      "mid": "foot-401874992",
      "score": "0-0",
      "match": "Sassuolo – Napoli",
+     "label": "Scott McTominay buteur ou passeur",
+     "prob": 29,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401874992",
+     "score": "0-0",
+     "match": "Sassuolo – Napoli",
      "label": "Napoli gagne et plus de 2,5 buts",
      "prob": 38,
      "stars": 1,
@@ -5947,6 +5999,19 @@
      "match": "Real Sociedad – Sevilla",
      "label": "Orri Óskarsson marque",
      "prob": 24,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882788",
+     "score": "2-4",
+     "match": "Real Sociedad – Sevilla",
+     "label": "Orri Óskarsson buteur ou passeur",
+     "prob": 26,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -6257,6 +6322,19 @@
      "mid": "foot-401876389",
      "score": "1-3",
      "match": "Lyon – Monaco",
+     "label": "Ernest Nuamah buteur ou passeur",
+     "prob": 32,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Ligue 1",
+     "mid": "foot-401876389",
+     "score": "1-3",
+     "match": "Lyon – Monaco",
      "label": "Lyon gagne sans encaisser de but",
      "prob": 36,
      "stars": 1,
@@ -6374,6 +6452,19 @@
      "mid": "foot-401884725",
      "score": "0-4",
      "match": "Hoffenheim – Augsburg",
+     "label": "Adam Daghim buteur ou passeur",
+     "prob": 41,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884725",
+     "score": "0-4",
+     "match": "Hoffenheim – Augsburg",
      "label": "Hoffenheim gagne et plus de 2,5 buts",
      "prob": 33,
      "stars": 1,
@@ -6430,6 +6521,19 @@
      "prob": 33,
      "stars": 1,
      "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879228",
+     "score": "1-2",
+     "match": "Fulham – Bournemouth",
+     "label": "Evanilson buteur ou passeur",
+     "prob": 47,
+     "stars": 1,
+     "ok": true,
      "fun": false
     },
     {
@@ -6571,6 +6675,19 @@
      "match": "Everton – Liverpool",
      "label": "Alexander Isak marque",
      "prob": 39,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879229",
+     "score": "1-1",
+     "match": "Everton – Liverpool",
+     "label": "Alexander Isak buteur ou passeur",
+     "prob": 40,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -7274,6 +7391,19 @@
      "label": "Pascal Gross marque",
      "prob": 31,
      "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-29",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879231",
+     "score": "0-1",
+     "match": "Brighton – Newcastle",
+     "label": "Pascal Gross buteur ou passeur",
+     "prob": 54,
+     "stars": 2,
      "ok": false,
      "fun": false
     },
@@ -37426,14 +37556,7 @@
     "esp.1": 872,
     "ita.1": 880
    },
-   "elo_fetch": {
-    "esp.1": {
-     "2026": 138
-    },
-    "ita.1": {
-     "2026": 128
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
