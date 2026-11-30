@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:48+01:00",
+ "generated": "2026-11-30T23:53+01:00",
  "date": "2026-11-30",
  "nhl_date": "2026-11-30",
  "foot": [
@@ -393,14 +393,14 @@
    "league": "Serie A",
    "kickoff": "2026-11-30T19:45:00+00:00",
    "time": "20:45",
-   "state": "in",
-   "score": "0-0",
+   "state": "post",
+   "score": "0-1",
    "home": "Cagliari",
    "away": "Milan",
-   "form_h": "DVDDD",
-   "form_a": "VVVDV",
-   "rank_h": 11,
-   "rank_a": 5,
+   "form_h": "DDVDD",
+   "form_a": "VVVVD",
+   "rank_h": 12,
+   "rank_a": 4,
    "pH": 21,
    "pD": 23,
    "pA": 56,
@@ -431,15 +431,34 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 5,
+      "g": 4,
       "a": 0
      },
-     "p_goal": 35,
-     "p_dec": 36,
+     "p_goal": 33,
+     "p_dec": 35,
      "pid": "290545",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "M'Bala Nzola",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Cagliari",
+     "goals": 2,
+     "assists": 0,
+     "apps": 5,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 16,
+     "p_dec": 16,
+     "pid": "261173",
+     "stats_league": "ita.1",
+     "season": 2026
     },
     {
      "name": "Paul Mendy",
@@ -456,11 +475,10 @@
       "a": 2
      },
      "p_goal": 12,
-     "p_dec": 26,
+     "p_dec": 27,
      "pid": "418819",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Michel Adopo",
@@ -476,12 +494,11 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 9,
-     "p_dec": 23,
+     "p_goal": 10,
+     "p_dec": 24,
      "pid": "272745",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Alessandro Romano",
@@ -498,32 +515,10 @@
       "a": 0
      },
      "p_goal": 6,
-     "p_dec": 10,
+     "p_dec": 11,
      "pid": "6729",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "M'Bala Nzola",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Cagliari",
-     "goals": 2,
-     "assists": 0,
-     "apps": 5,
-     "l10": {
-      "n": 10,
-      "gp": 5,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 5,
-     "p_dec": 5,
-     "pid": "261173",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     },
     {
      "name": "Alieu Fadera",
@@ -543,32 +538,10 @@
      "p_dec": 10,
      "pid": "324705",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
-    {
-     "name": "Christian Pulisic",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Milan",
-     "goals": 5,
-     "assists": 1,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 5,
-      "a": 1
-     },
-     "p_goal": 28,
-     "p_dec": 34,
-     "pid": "225607",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
-    },
     {
      "name": "Adrien Rabiot",
      "pos": "Milieu",
@@ -580,15 +553,54 @@
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 4,
+      "g": 5,
       "a": 5
      },
-     "p_goal": 26,
-     "p_dec": 49,
+     "p_goal": 28,
+     "p_dec": 51,
      "pid": "176203",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Christian Pulisic",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Milan",
+     "goals": 5,
+     "assists": 1,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 1
+     },
+     "p_goal": 28,
+     "p_dec": 34,
+     "pid": "225607",
+     "stats_league": "ita.1",
+     "season": 2026
+    },
+    {
+     "name": "Alphadjo Cissè",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Milan",
+     "goals": 6,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 4,
+      "a": 0
+     },
+     "p_goal": 28,
+     "p_dec": 29,
+     "pid": "359754",
+     "stats_league": "ita.1",
+     "season": 2026
     },
     {
      "name": "Diego Moreira",
@@ -608,8 +620,7 @@
      "p_dec": 43,
      "pid": "340678",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Gonçalo Ramos",
@@ -629,29 +640,7 @@
      "p_dec": 31,
      "pid": "288896",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Alphadjo Cissè",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Milan",
-     "goals": 6,
-     "assists": 0,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 5,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 11,
-     "pid": "359754",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     },
     {
      "name": "Mario Gila",
@@ -671,19 +660,17 @@
      "p_dec": 8,
      "pid": "324097",
      "stats_league": "ita.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Cagliari : 11e, 16 points, 10 buts marqués et 17 encaissés en 12 matchs.",
-    "Milan : 5e, 27 points, 28 buts marqués et 14 encaissés en 12 matchs.",
-    "Cagliari : 9 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Milan : 24 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : M'Bala Nzola (remplaçant), Alphadjo Cissè (remplaçant) ne commencent pas le match."
+    "Cagliari : 12e, 16 points, 10 buts marqués et 18 encaissés en 13 matchs.",
+    "Milan : 4e, 30 points, 29 buts marqués et 14 encaissés en 13 matchs.",
+    "Cagliari : 8 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
+    "Milan : 24 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Milan est favori sans écraser le match (56 %).",
-   "stakes": "Milan (5e) est dans la course à l'Europe.",
+   "stakes": "Milan (4e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "main": {
      "market": "N2",
@@ -739,38 +726,36 @@
     ],
     "player": {
      "market": "scorer",
-     "label": "Christian Pulisic marque",
+     "label": "Adrien Rabiot marque",
      "p": 0.28,
      "prob": 28,
      "fair": 3.57,
      "stars": 1,
-     "player": "Christian Pulisic",
+     "player": "Adrien Rabiot",
      "team": "Milan",
-     "lineup": "start",
-     "pid": "225607",
+     "pid": "176203",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 9 matchs · titulaire · Milan favori (56 %) · 1,8 buts attendus pour Milan"
+     "why": "5 buts et 6 passes en 10 matchs · 10 derniers matchs : 5 buts, 5 passes (joué 8 sur 10) · Milan favori (56 %) · 1,8 buts attendus pour Milan"
     },
     "decisive": {
      "market": "dec",
-     "label": "Christian Pulisic buteur ou passeur",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
-     "stars": 1,
-     "player": "Christian Pulisic",
+     "label": "Adrien Rabiot buteur ou passeur",
+     "p": 0.51,
+     "prob": 51,
+     "fair": 1.96,
+     "stars": 2,
+     "player": "Adrien Rabiot",
      "team": "Milan",
      "base": [
-      9,
+      10,
       5,
-      1
+      6
      ],
-     "lineup": "start",
-     "pid": "225607",
+     "pid": "176203",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 9 matchs · titulaire · Milan favori (56 %) · 1,8 buts attendus pour Milan"
+     "why": "5 buts et 6 passes en 10 matchs · 10 derniers matchs : 5 buts, 5 passes (joué 8 sur 10) · Milan favori (56 %) · 1,8 buts attendus pour Milan"
     }
    },
    "second": {
@@ -789,14 +774,14 @@
    "league": "LaLiga",
    "kickoff": "2026-11-30T20:00:00+00:00",
    "time": "21:00",
-   "state": "pre",
-   "score": null,
+   "state": "post",
+   "score": "0-0",
    "home": "Espanyol",
    "away": "Getafe",
-   "form_h": "VNVDD",
-   "form_a": "NDDDV",
-   "rank_h": 12,
-   "rank_a": 18,
+   "form_h": "NVNVD",
+   "form_a": "NDDDD",
+   "rank_h": 11,
+   "rank_a": 17,
    "pH": 49,
    "pD": 30,
    "pA": 21,
@@ -830,12 +815,11 @@
       "g": 4,
       "a": 0
      },
-     "p_goal": 42,
-     "p_dec": 44,
+     "p_goal": 43,
+     "p_dec": 45,
      "pid": "318773",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Bryan Zaragoza",
@@ -852,32 +836,30 @@
       "a": 1
      },
      "p_goal": 11,
-     "p_dec": 19,
+     "p_dec": 20,
      "pid": "311571",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Marcos Fernández",
-     "pos": "Attaquant",
+     "name": "Edu Expósito",
+     "pos": "Milieu",
      "side": "h",
      "team": "Espanyol",
      "goals": 1,
-     "assists": 1,
-     "apps": 10,
+     "assists": 0,
+     "apps": 12,
      "l10": {
       "n": 10,
-      "gp": 8,
+      "gp": 9,
       "g": 1,
-      "a": 1
+      "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 18,
-     "pid": "354621",
+     "p_goal": 11,
+     "p_dec": 15,
+     "pid": "255272",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Leandro Cabrera",
@@ -897,29 +879,7 @@
      "p_dec": 10,
      "pid": "133259",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Edu Expósito",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Espanyol",
-     "goals": 1,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 3,
-     "p_dec": 4,
-     "pid": "255272",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     },
     {
      "name": "Tyrhys Dolan",
@@ -935,12 +895,31 @@
       "g": 0,
       "a": 1
      },
-     "p_goal": 2,
-     "p_dec": 6,
+     "p_goal": 8,
+     "p_dec": 18,
      "pid": "306520",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
+    },
+    {
+     "name": "Marcos Fernández",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Espanyol",
+     "goals": 1,
+     "assists": 1,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 6,
+     "p_dec": 15,
+     "pid": "354621",
+     "stats_league": "esp.1",
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -955,15 +934,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 3,
+      "g": 2,
       "a": 2
      },
-     "p_goal": 20,
-     "p_dec": 31,
+     "p_goal": 18,
+     "p_dec": 30,
      "pid": "284854",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Enes Ünal",
@@ -979,12 +957,51 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 12,
-     "p_dec": 19,
+     "p_goal": 13,
+     "p_dec": 20,
      "pid": "218122",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Ivan Azón",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Getafe",
+     "goals": 1,
+     "assists": 1,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 8,
+     "p_dec": 15,
+     "pid": "310259",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Orel Mangala",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Getafe",
+     "goals": 1,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 10,
+     "pid": "228424",
+     "stats_league": "esp.1",
+     "season": 2026
     },
     {
      "name": "Ramón Terrats",
@@ -1004,84 +1021,37 @@
      "p_dec": 10,
      "pid": "309838",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Orel Mangala",
+     "name": "Francho Serrano",
      "pos": "Milieu",
-     "side": "a",
-     "team": "Getafe",
-     "goals": 1,
-     "assists": 0,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 7,
-     "p_dec": 9,
-     "pid": "228424",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Ivan Azón",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Getafe",
-     "goals": 1,
-     "assists": 1,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 2,
-     "p_dec": 4,
-     "pid": "310259",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "bench"
-    },
-    {
-     "name": "Andrés García",
-     "pos": "Défenseur",
      "side": "a",
      "team": "Getafe",
      "goals": 0,
      "assists": 1,
-     "apps": 12,
+     "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 10,
       "g": 0,
       "a": 1
      },
      "p_goal": 1,
-     "p_dec": 7,
-     "pid": "356080",
+     "p_dec": 9,
+     "pid": "307186",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Espanyol : 12e, 15 points, 14 buts marqués et 14 encaissés en 13 matchs.",
-    "Getafe : 18e, 12 points, 8 buts marqués et 21 encaissés en 13 matchs.",
-    "Espanyol : 9 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
-    "Getafe : 7 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Espanyol : attaque revue à la baisse (−9 %) d'après la compo officielle.",
-    "Getafe : attaque revue à la baisse (−4 %) d'après la compo officielle (Ivan Azón ne commence pas).",
-    "Compositions officielles prises en compte : les joueurs clés sont titulaires."
+    "Espanyol : 11e, 16 points, 14 buts marqués et 14 encaissés en 14 matchs.",
+    "Getafe : 17e, 13 points, 8 buts marqués et 21 encaissés en 14 matchs.",
+    "Espanyol : 8 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
+    "Getafe : 6 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Espanyol est favori sans écraser le match (49 %). Le nul est une issue sérieuse (30 %).",
-   "stakes": "Getafe (18e) est en zone de relégation : match vital.",
+   "stakes": "Getafe (17e) lutte pour le maintien, 1 point d'avance sur la zone rouge.",
    "picks": {
     "main": {
      "market": "1N",
@@ -1103,7 +1073,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.182,
+     "p": 0.1821,
      "prob": 18,
      "fair": 5.49,
      "stars": 1,
@@ -1112,7 +1082,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Espanyol gagne sans encaisser de but",
-     "p": 0.3586,
+     "p": 0.3587,
      "prob": 36,
      "fair": 2.79,
      "stars": 1
@@ -1121,9 +1091,9 @@
      {
       "market": "scw",
       "label": "Roberto Fernández marque et Espanyol gagne",
-      "p": 0.3163,
+      "p": 0.3232,
       "prob": 32,
-      "fair": 3.16,
+      "fair": 3.09,
       "stars": 1,
       "player": "Roberto Fernández",
       "team": "Espanyol",
@@ -1141,24 +1111,23 @@
     "player": {
      "market": "scorer",
      "label": "Roberto Fernández marque",
-     "p": 0.42,
-     "prob": 42,
-     "fair": 2.38,
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
      "stars": 1,
      "player": "Roberto Fernández",
      "team": "Espanyol",
-     "lineup": "start",
      "pid": "318773",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Espanyol favori (49 %) · 1,2 but attendu pour Espanyol"
+     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe · Espanyol favori (49 %) · 1,2 but attendu pour Espanyol"
     },
     "decisive": {
      "market": "dec",
      "label": "Roberto Fernández buteur ou passeur",
-     "p": 0.44,
-     "prob": 44,
-     "fair": 2.27,
+     "p": 0.45,
+     "prob": 45,
+     "fair": 2.22,
      "stars": 1,
      "player": "Roberto Fernández",
      "team": "Espanyol",
@@ -1167,11 +1136,10 @@
       7,
       0
      ],
-     "lineup": "start",
      "pid": "318773",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Espanyol favori (49 %) · 1,2 but attendu pour Espanyol"
+     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe · Espanyol favori (49 %) · 1,2 but attendu pour Espanyol"
     }
    },
    "second": {
@@ -1192,12 +1160,12 @@
    "league": "NHL",
    "kickoff": "2026-11-30T18:00:00+00:00",
    "time": "19:00",
-   "state": "LIVE",
-   "score": "2-2",
+   "state": "OFF",
+   "score": "2-3",
    "home": "Nashville Predators",
    "away": "Ottawa Senators",
-   "rec_h": "14-6-6 · 3e Central · 1 victoire de suite",
-   "rec_a": "17-8-3 · 1e Atlantic · 1 défaite de suite",
+   "rec_h": "14-7-6 · 4e Central · 1 défaite de suite",
+   "rec_a": "18-8-3 · 1e Atlantic · 1 victoire de suite",
    "winH": 42,
    "winA": 58,
    "pH": 33,
@@ -1219,31 +1187,31 @@
    ],
    "goalie_h": {
     "name": "Juuse Saros",
-    "starts": 18,
-    "shots": 558,
-    "saves": 510,
-    "sv": "91,4 % d'arrêts",
+    "starts": 19,
+    "shots": 588,
+    "saves": 537,
+    "sv": "91,3 % d'arrêts",
     "note": ""
    },
    "goalie_a": {
     "name": "Linus Ullmark",
-    "starts": 15,
-    "shots": 357,
-    "saves": 333,
-    "sv": "93,3 % d'arrêts",
+    "starts": 16,
+    "shots": 385,
+    "saves": 359,
+    "sv": "93,2 % d'arrêts",
     "note": ""
    },
    "squad_h": [
     {
      "name": "Steven Stamkos",
      "pos": "Centre",
-     "cur": "13 buts, 12 passes en 26",
+     "cur": "14 buts, 13 passes en 27",
      "new": false,
      "side": "h",
      "team": "Nashville Predators",
-     "goals": 13,
-     "assists": 12,
-     "gp": 26,
+     "goals": 14,
+     "assists": 13,
+     "gp": 27,
      "pid": 8474564,
      "l10": {
       "n": 10,
@@ -1251,20 +1219,20 @@
       "g": 4,
       "a": 4
      },
-     "p_goal": 32,
-     "p_point": 49,
+     "p_goal": 33,
+     "p_point": 50,
      "p_assist": 25
     },
     {
      "name": "Filip Forsberg",
      "pos": "Ailier",
-     "cur": "11 buts, 18 passes en 26",
+     "cur": "11 buts, 18 passes en 27",
      "new": false,
      "side": "h",
      "team": "Nashville Predators",
      "goals": 11,
      "assists": 18,
-     "gp": 26,
+     "gp": 27,
      "pid": 8476887,
      "l10": {
       "n": 10,
@@ -1273,61 +1241,40 @@
       "a": 3
      },
      "p_goal": 31,
-     "p_point": 54,
+     "p_point": 53,
      "p_assist": 32
     },
     {
      "name": "Ryan O'Reilly",
      "pos": "Centre",
-     "cur": "9 buts, 15 passes en 26",
+     "cur": "9 buts, 16 passes en 27",
      "new": false,
      "side": "h",
      "team": "Nashville Predators",
      "goals": 9,
-     "assists": 15,
-     "gp": 26,
+     "assists": 16,
+     "gp": 27,
      "pid": 8475158,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 5
+      "a": 6
      },
      "p_goal": 22,
-     "p_point": 51,
+     "p_point": 52,
      "p_assist": 38
-    },
-    {
-     "name": "Ross Colton",
-     "pos": "Centre",
-     "cur": "7 buts, 3 passes en 26",
-     "new": true,
-     "side": "h",
-     "team": "Nashville Predators",
-     "goals": 7,
-     "assists": 3,
-     "gp": 26,
-     "pid": 8479525,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 17,
-     "p_point": 27,
-     "p_assist": 10
     },
     {
      "name": "Nils Hoglander",
      "pos": "Ailier",
-     "cur": "6 buts, 6 passes en 26",
+     "cur": "6 buts, 6 passes en 27",
      "new": true,
      "side": "h",
      "team": "Nashville Predators",
      "goals": 6,
      "assists": 6,
-     "gp": 26,
+     "gp": 27,
      "pid": 8481535,
      "l10": {
       "n": 10,
@@ -1336,23 +1283,44 @@
       "a": 4
      },
      "p_goal": 16,
-     "p_point": 34,
+     "p_point": 33,
      "p_assist": 20
+    },
+    {
+     "name": "Ross Colton",
+     "pos": "Centre",
+     "cur": "7 buts, 3 passes en 27",
+     "new": true,
+     "side": "h",
+     "team": "Nashville Predators",
+     "goals": 7,
+     "assists": 3,
+     "gp": 27,
+     "pid": 8479525,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 16,
+     "p_point": 26,
+     "p_assist": 10
     },
     {
      "name": "Jonathan Marchessault",
      "pos": "Ailier",
-     "cur": "4 buts, 4 passes en 19",
+     "cur": "4 buts, 4 passes en 20",
      "new": false,
      "side": "h",
      "team": "Nashville Predators",
      "goals": 4,
      "assists": 4,
-     "gp": 19,
+     "gp": 20,
      "pid": 8476539,
      "l10": {
       "n": 10,
-      "gp": 5,
+      "gp": 6,
       "g": 2,
       "a": 1
      },
@@ -1365,34 +1333,34 @@
     {
      "name": "Tim Stützle",
      "pos": "Centre",
-     "cur": "15 buts, 18 passes en 28",
+     "cur": "16 buts, 18 passes en 29",
      "new": false,
      "side": "a",
      "team": "Ottawa Senators",
-     "goals": 15,
+     "goals": 16,
      "assists": 18,
-     "gp": 28,
+     "gp": 29,
      "pid": 8482116,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 6,
+      "g": 7,
       "a": 4
      },
      "p_goal": 33,
-     "p_point": 60,
-     "p_assist": 41
+     "p_point": 61,
+     "p_assist": 40
     },
     {
      "name": "Drake Batherson",
      "pos": "Ailier",
-     "cur": "12 buts, 10 passes en 28",
+     "cur": "12 buts, 10 passes en 29",
      "new": false,
      "side": "a",
      "team": "Ottawa Senators",
      "goals": 12,
      "assists": 10,
-     "gp": 28,
+     "gp": 29,
      "pid": 8480208,
      "l10": {
       "n": 10,
@@ -1401,97 +1369,97 @@
       "a": 1
      },
      "p_goal": 29,
-     "p_point": 52,
+     "p_point": 51,
      "p_assist": 31
     },
     {
      "name": "Shane Pinto",
      "pos": "Centre",
-     "cur": "11 buts, 8 passes en 28",
+     "cur": "11 buts, 10 passes en 29",
      "new": false,
      "side": "a",
      "team": "Ottawa Senators",
      "goals": 11,
-     "assists": 8,
-     "gp": 28,
+     "assists": 10,
+     "gp": 29,
      "pid": 8481596,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 4,
-      "a": 1
+      "a": 3
      },
-     "p_goal": 26,
-     "p_point": 43,
-     "p_assist": 23
+     "p_goal": 25,
+     "p_point": 45,
+     "p_assist": 25
     },
     {
      "name": "Dylan Cozens",
      "pos": "Centre",
-     "cur": "7 buts, 11 passes en 28",
+     "cur": "7 buts, 12 passes en 29",
      "new": false,
      "side": "a",
      "team": "Ottawa Senators",
      "goals": 7,
-     "assists": 11,
-     "gp": 28,
+     "assists": 12,
+     "gp": 29,
      "pid": 8481528,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 3,
-      "a": 5
+      "a": 6
      },
      "p_goal": 24,
      "p_point": 47,
-     "p_assist": 29
+     "p_assist": 30
     },
     {
      "name": "Michael Amadio",
      "pos": "Ailier",
-     "cur": "10 buts, 8 passes en 28",
+     "cur": "10 buts, 8 passes en 29",
      "new": false,
      "side": "a",
      "team": "Ottawa Senators",
      "goals": 10,
      "assists": 8,
-     "gp": 28,
+     "gp": 29,
      "pid": 8478020,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 4,
-      "a": 4
+      "a": 3
      },
      "p_goal": 19,
      "p_point": 37,
-     "p_assist": 22
+     "p_assist": 21
     },
     {
-     "name": "Claude Giroux",
+     "name": "Philip Tomasino",
      "pos": "Ailier",
-     "cur": "6 buts, 9 passes en 28",
-     "new": false,
+     "cur": "4 buts, 4 passes en 14",
+     "new": true,
      "side": "a",
      "team": "Ottawa Senators",
-     "goals": 6,
-     "assists": 9,
-     "gp": 28,
-     "pid": 8473512,
+     "goals": 4,
+     "assists": 4,
+     "gp": 14,
+     "pid": 8481577,
      "l10": {
       "n": 10,
-      "gp": 10,
+      "gp": 9,
       "g": 3,
       "a": 1
      },
-     "p_goal": 16,
-     "p_point": 40,
-     "p_assist": 28
+     "p_goal": 18,
+     "p_point": 35,
+     "p_assist": 18
     }
    ],
    "ctx": [
-    "Nashville Predators : 82 buts marqués et 78 encaissés en 26 matchs.",
-    "Ottawa Senators : 92 buts marqués et 81 encaissés en 28 matchs.",
+    "Nashville Predators : 84 buts marqués et 81 encaissés en 27 matchs.",
+    "Ottawa Senators : 95 buts marqués et 83 encaissés en 29 matchs.",
     "Aucune des deux équipes n'a joué hier.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
@@ -1546,14 +1514,14 @@
     "player": {
      "market": "point",
      "label": "Tim Stützle : au moins 1 point",
-     "p": 0.6,
-     "prob": 60,
-     "fair": 1.67,
+     "p": 0.61,
+     "prob": 61,
+     "fair": 1.64,
      "stars": 3,
      "player": "Tim Stützle",
      "pid": 8482116,
      "team": "Ottawa Senators",
-     "why": "15 buts et 18 passes en 28 matchs · 10 derniers matchs : 6 buts, 4 passes · Ottawa Senators favori (58 %) · 3,2 buts attendus pour Ottawa Senators"
+     "why": "16 buts et 18 passes en 29 matchs · 10 derniers matchs : 7 buts, 4 passes · Ottawa Senators favori (58 %) · 3,2 buts attendus pour Ottawa Senators"
     },
     "scorer": {
      "market": "goal",
@@ -1565,7 +1533,7 @@
      "player": "Tim Stützle",
      "pid": 8482116,
      "team": "Ottawa Senators",
-     "why": "15 buts et 18 passes en 28 matchs · 10 derniers matchs : 6 buts, 4 passes · Ottawa Senators favori (58 %) · 3,2 buts attendus pour Ottawa Senators"
+     "why": "16 buts et 18 passes en 29 matchs · 10 derniers matchs : 7 buts, 4 passes · Ottawa Senators favori (58 %) · 3,2 buts attendus pour Ottawa Senators"
     }
    },
    "second": {
@@ -2002,8 +1970,8 @@
    "goalie_h": {
     "name": "Arturs Silovs",
     "starts": 16,
-    "shots": 413,
-    "saves": 361,
+    "shots": 412,
+    "saves": 360,
     "sv": "87,4 % d'arrêts",
     "note": ""
    },
@@ -2285,7 +2253,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6295,
+     "p": 0.6298,
      "prob": 63,
      "fair": 1.59,
      "stars": 3,
@@ -2294,7 +2262,7 @@
     "winner": {
      "market": "win_h",
      "label": "Victoire Pittsburgh Penguins",
-     "p": 0.5164,
+     "p": 0.5162,
      "prob": 52,
      "fair": 1.94,
      "stars": 2
@@ -2302,7 +2270,7 @@
     "fun": {
      "market": "wh_o55",
      "label": "Pittsburgh Penguins gagne et plus de 5,5 buts",
-     "p": 0.3259,
+     "p": 0.3258,
      "prob": 33,
      "fair": 3.07,
      "stars": 1
@@ -2311,7 +2279,7 @@
      {
       "market": "h2",
       "label": "Pittsburgh Penguins gagne par 2 buts d'écart ou plus",
-      "p": 0.3214,
+      "p": 0.3212,
       "prob": 32,
       "fair": 3.11,
       "stars": 1
@@ -3537,13 +3505,13 @@
  ],
  "bilan": {
   "foot": {
-   "n": 437,
+   "n": 439,
    "fav_rate": 61,
    "fav_expected": 53,
    "brier": 0.543,
    "brier_naive": 0.667,
    "vs_mkt": {
-    "n": 253,
+    "n": 255,
     "model": 0.557,
     "mkt": 0.557
    },
@@ -3556,13 +3524,13 @@
     },
     {
      "range": "40-50 %",
-     "n": 153,
+     "n": 154,
      "announced": 45,
      "actual": 52
     },
     {
      "range": "50-60 %",
-     "n": 99,
+     "n": 100,
      "announced": 55,
      "actual": 65
     },
@@ -3625,20 +3593,20 @@
    ]
   },
   "picks": {
-   "n": 2518,
+   "n": 2524,
    "rate": 55,
    "expected": 52,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2518,
-     "ok": 1374,
+     "n": 2524,
+     "ok": 1377,
      "rate": 55,
      "expected": 52
     },
     "foot": {
-     "n": 1481,
-     "ok": 795,
+     "n": 1487,
+     "ok": 798,
      "rate": 54,
      "expected": 51
     },
@@ -3651,14 +3619,14 @@
    },
    "fun": {
     "all": {
-     "n": 1009,
-     "ok": 282,
+     "n": 1013,
+     "ok": 283,
      "rate": 28,
      "expected": 28
     },
     "foot": {
-     "n": 722,
-     "ok": 162,
+     "n": 726,
+     "ok": 163,
      "rate": 22,
      "expected": 24
     },
@@ -3673,16 +3641,16 @@
     {
      "date": "2026-11-30",
      "all": {
-      "n": 4,
-      "ok": 4,
-      "rate": 100,
-      "expected": 55
+      "n": 10,
+      "ok": 7,
+      "rate": 70,
+      "expected": 56
      },
      "foot": {
-      "n": 4,
-      "ok": 4,
-      "rate": 100,
-      "expected": 55
+      "n": 10,
+      "ok": 7,
+      "rate": 70,
+      "expected": 56
      },
      "nhl": {
       "n": 0,
@@ -3690,16 +3658,16 @@
      },
      "fun": {
       "all": {
-       "n": 2,
-       "ok": 2,
-       "rate": 100,
-       "expected": 23
+       "n": 6,
+       "ok": 3,
+       "rate": 50,
+       "expected": 24
       },
       "foot": {
-       "n": 2,
-       "ok": 2,
-       "rate": 100,
-       "expected": 23
+       "n": 6,
+       "ok": 3,
+       "rate": 50,
+       "expected": 24
       },
       "nhl": {
        "n": 0,
@@ -5429,16 +5397,16 @@
     {
      "sport": "foot",
      "league": "Serie A",
-     "n": 254,
-     "ok": 147,
+     "n": 257,
+     "ok": 149,
      "rate": 58,
      "expected": 51
     },
     {
      "sport": "foot",
      "league": "LaLiga",
-     "n": 216,
-     "ok": 112,
+     "n": 219,
+     "ok": 113,
      "rate": 52,
      "expected": 52
     },
@@ -5494,13 +5462,13 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1073,
+     "n": 1076,
      "announced": 34,
      "actual": 35
     },
     {
      "stars": 2,
-     "n": 452,
+     "n": 453,
      "announced": 55,
      "actual": 55
     },
@@ -5512,7 +5480,7 @@
     },
     {
      "stars": 4,
-     "n": 295,
+     "n": 297,
      "announced": 74,
      "actual": 77
     },
@@ -5600,6 +5568,136 @@
      "prob": 71,
      "stars": 4,
      "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882792",
+     "score": "0-0",
+     "match": "Espanyol – Getafe",
+     "label": "Espanyol ou nul",
+     "prob": 79,
+     "stars": 4,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882792",
+     "score": "0-0",
+     "match": "Espanyol – Getafe",
+     "label": "Victoire Espanyol",
+     "prob": 49,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882792",
+     "score": "0-0",
+     "match": "Espanyol – Getafe",
+     "label": "Roberto Fernández marque",
+     "prob": 42,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882792",
+     "score": "0-0",
+     "match": "Espanyol – Getafe",
+     "label": "Espanyol gagne sans encaisser de but",
+     "prob": 36,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882792",
+     "score": "0-0",
+     "match": "Espanyol – Getafe",
+     "label": "Score exact 1-0",
+     "prob": 18,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875019",
+     "score": "0-1",
+     "match": "Cagliari – Milan",
+     "label": "Nul ou Milan",
+     "prob": 79,
+     "stars": 4,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875019",
+     "score": "0-1",
+     "match": "Cagliari – Milan",
+     "label": "Victoire Milan",
+     "prob": 56,
+     "stars": 2,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875019",
+     "score": "0-1",
+     "match": "Cagliari – Milan",
+     "label": "Milan gagne et plus de 2,5 buts",
+     "prob": 36,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875019",
+     "score": "0-1",
+     "match": "Cagliari – Milan",
+     "label": "Score exact 0-1",
+     "prob": 11,
+     "stars": 1,
+     "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875019",
+     "score": "0-1",
+     "match": "Cagliari – Milan",
+     "label": "Christian Pulisic marque",
+     "prob": 28,
+     "stars": 1,
+     "ok": false,
      "fun": false
     },
     {
@@ -35460,19 +35558,12 @@
  },
  "second": {
   "foot": {
-   "ok": 1,
+   "ok": 0,
    "elo": {
     "esp.1": 872,
     "ita.1": 881
    },
-   "elo_fetch": {
-    "esp.1": {
-     "2026": 138
-    },
-    "ita.1": {
-     "2026": 129
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
