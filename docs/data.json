@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:25+01:00",
+ "generated": "2026-11-30T17:50+01:00",
  "date": "2026-11-30",
  "nhl_date": "2026-11-30",
  "foot": [
@@ -17,24 +17,24 @@
    "form_a": "VNVND",
    "rank_h": 14,
    "rank_a": 12,
-   "pH": 31,
-   "pD": 21,
-   "pA": 48,
+   "pH": 29,
+   "pD": 22,
+   "pA": 50,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.71,
-   "xgA": 2.14,
+   "xgH": 1.45,
+   "xgA": 1.96,
    "scores": [
-    "1-2",
     "1-1",
-    "2-2"
+    "1-2",
+    "2-1"
    ],
    "scorep": [
-    8,
-    8,
+    9,
+    9,
     7
    ],
-   "over25": 74,
-   "btts": 72,
+   "over25": 66,
+   "btts": 66,
    "squad_h": [
     {
      "name": "Lassana Coulibaly",
@@ -50,51 +50,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 23,
-     "p_dec": 35,
+     "p_goal": 20,
+     "p_dec": 30,
      "pid": "223947",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Konan N’Dri",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Lecce",
-     "goals": 1,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 21,
-     "p_dec": 24,
-     "pid": "286582",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Tiago Gabriel",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Lecce",
-     "goals": 2,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 17,
-     "p_dec": 28,
-     "pid": "379865",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Amar Ahmed",
@@ -110,11 +71,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 18,
+     "p_goal": 13,
+     "p_dec": 16,
      "pid": "330550",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Joel Monteiro",
@@ -130,15 +92,16 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 17,
+     "p_goal": 13,
+     "p_dec": 14,
      "pid": "307893",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Youssef Maleh",
-     "pos": "Milieu",
+     "name": "Jamil Siebert",
+     "pos": "Défenseur",
      "side": "h",
      "team": "Lecce",
      "goals": 1,
@@ -150,11 +113,54 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 19,
-     "pid": "241405",
+     "p_goal": 10,
+     "p_dec": 12,
+     "pid": "307391",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Kialonda Gaspar",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Lecce",
+     "goals": 1,
+     "assists": 0,
+     "apps": 7,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 10,
+     "p_dec": 11,
+     "pid": "318604",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Konan N’Dri",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Lecce",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "286582",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -172,11 +178,12 @@
       "g": 6,
       "a": 2
      },
-     "p_goal": 48,
-     "p_dec": 58,
+     "p_goal": 45,
+     "p_dec": 55,
      "pid": "258158",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Charles De Ketelaere",
@@ -192,31 +199,12 @@
       "g": 3,
       "a": 3
      },
-     "p_goal": 29,
-     "p_dec": 48,
+     "p_goal": 27,
+     "p_dec": 45,
      "pid": "296319",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Éderson",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Atalanta",
-     "goals": 2,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 19,
-     "p_dec": 23,
-     "pid": "278210",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Eljif Elmas",
@@ -232,11 +220,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 18,
-     "p_dec": 27,
+     "p_goal": 16,
+     "p_dec": 25,
      "pid": "237435",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Franck Kessié",
@@ -252,91 +241,117 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 19,
+     "p_goal": 16,
+     "p_dec": 18,
      "pid": "194711",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Gianluca Scamacca",
-     "pos": "Attaquant",
+     "name": "Nicola Zalewski",
+     "pos": "Milieu",
      "side": "a",
      "team": "Atalanta",
      "goals": 1,
-     "assists": 0,
-     "apps": 8,
+     "assists": 5,
+     "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 6,
+      "gp": 8,
       "g": 1,
+      "a": 4
+     },
+     "p_goal": 9,
+     "p_dec": 39,
+     "pid": "288488",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Éderson",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Atalanta",
+     "goals": 2,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
-     "pid": "233140",
+     "p_goal": 5,
+     "p_dec": 7,
+     "pid": "278210",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Lecce : 14e, 10 points, 12 buts marqués et 25 encaissés en 12 matchs.",
     "Atalanta : 12e, 15 points, 21 buts marqués et 24 encaissés en 12 matchs.",
     "Lecce : 10 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat.",
-    "Atalanta : 18 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat."
+    "Atalanta : 18 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
+    "Lecce : attaque revue à la baisse (−15 %) d'après la compo officielle (Tiago Gabriel ne commence pas).",
+    "Atalanta : attaque revue à la baisse (−8 %) d'après la compo officielle.",
+    "Compositions officielles prises en compte : Tiago Gabriel (absent), Konan N’Dri (remplaçant), Éderson (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Atalanta est favori sans écraser le match (48 %).",
+   "reading": "Atalanta est favori sans écraser le match (50 %).",
    "stakes": "Match de milieu de tableau : enjeu modéré au classement.",
    "picks": {
     "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.7393,
-     "prob": 74,
-     "fair": 1.35,
+     "market": "N2",
+     "label": "Nul ou Atalanta",
+     "p": 0.7147,
+     "prob": 71,
+     "fair": 1.4,
      "stars": 4,
      "why": "10 derniers matchs : Lecce 10 marqués / 21 encaissés · Atalanta 18 / 23"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Atalanta",
-     "p": 0.4793,
-     "prob": 48,
-     "fair": 2.09,
+     "p": 0.4957,
+     "prob": 50,
+     "fair": 2.02,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0832,
-     "prob": 8,
-     "fair": 12.02,
+     "p": 0.0921,
+     "prob": 9,
+     "fair": 10.86,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "wa_o25",
      "label": "Atalanta gagne et plus de 2,5 buts",
-     "p": 0.3853,
-     "prob": 39,
-     "fair": 2.6,
+     "p": 0.3673,
+     "prob": 37,
+     "fair": 2.72,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_btts",
-      "label": "Atalanta gagne et les deux équipes marquent",
-      "p": 0.3203,
-      "prob": 32,
-      "fair": 3.12,
+      "market": "htft_a",
+      "label": "Atalanta mène à la mi-temps et gagne le match",
+      "p": 0.3116,
+      "prob": 31,
+      "fair": 3.21,
       "stars": 1
      },
      {
       "market": "scw",
       "label": "Nikola Krstovic marque et Atalanta gagne",
-      "p": 0.3053,
-      "prob": 31,
-      "fair": 3.28,
+      "p": 0.3008,
+      "prob": 30,
+      "fair": 3.32,
       "stars": 1,
       "player": "Nikola Krstovic",
       "team": "Atalanta",
@@ -346,23 +361,24 @@
     "player": {
      "market": "scorer",
      "label": "Nikola Krstovic marque",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
+     "p": 0.45,
+     "prob": 45,
+     "fair": 2.22,
      "stars": 1,
      "player": "Nikola Krstovic",
      "team": "Atalanta",
+     "lineup": "start",
      "pid": "258158",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "7 buts et 2 passes en 12 matchs · 10 derniers matchs : 6 buts, 2 passes · Atalanta favori (48 %) · 2,1 buts attendus pour Atalanta"
+     "why": "7 buts et 2 passes en 12 matchs · 10 derniers matchs : 6 buts, 2 passes · titulaire · Atalanta favori (50 %) · 2,0 buts attendus pour Atalanta"
     },
     "decisive": {
      "market": "dec",
      "label": "Nikola Krstovic buteur ou passeur",
-     "p": 0.58,
-     "prob": 58,
-     "fair": 1.72,
+     "p": 0.55,
+     "prob": 55,
+     "fair": 1.82,
      "stars": 2,
      "player": "Nikola Krstovic",
      "team": "Atalanta",
@@ -371,10 +387,11 @@
       7,
       2
      ],
+     "lineup": "start",
      "pid": "258158",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "7 buts et 2 passes en 12 matchs · 10 derniers matchs : 6 buts, 2 passes · Atalanta favori (48 %) · 2,1 buts attendus pour Atalanta"
+     "why": "7 buts et 2 passes en 12 matchs · 10 derniers matchs : 6 buts, 2 passes · titulaire · Atalanta favori (50 %) · 2,0 buts attendus pour Atalanta"
     }
    },
    "second": {
