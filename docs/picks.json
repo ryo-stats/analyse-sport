@@ -84785,7 +84785,7 @@
    "main",
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "nhl-2026020428|point|Kirill Kaprizov": {
   "match": "nhl-2026020428",
@@ -84809,7 +84809,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "nhl-2026020428|goal|Kirill Kaprizov": {
   "match": "nhl-2026020428",
@@ -84833,7 +84833,7 @@
   "kinds": [
    "scorer"
   ],
-  "result": null
+  "result": false
  },
  "nhl-2026020428|a3|": {
   "match": "nhl-2026020428",
@@ -84857,7 +84857,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "nhl-2026020429|win_h|": {
   "match": "nhl-2026020429",
@@ -84882,7 +84882,7 @@
    "main",
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "nhl-2026020429|point|David Pastrnak": {
   "match": "nhl-2026020429",
@@ -84906,7 +84906,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "nhl-2026020429|goal|Morgan Geekie": {
   "match": "nhl-2026020429",
@@ -84930,7 +84930,7 @@
   "kinds": [
    "scorer"
   ],
-  "result": null
+  "result": true
  },
  "nhl-2026020429|wh_o65|": {
   "match": "nhl-2026020429",
@@ -84954,7 +84954,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875031|2|": {
   "match": "foot-401875031",
@@ -85467,5 +85467,1076 @@
    "fun"
   ],
   "result": true
+ },
+ "foot-401875095|o25|": {
+  "match": "foot-401875095",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "market": "o25",
+  "label": "Plus de 2,5 buts",
+  "p": 0.7393,
+  "stars": 4,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
+  ],
+  "result": null
+ },
+ "foot-401875095|2|": {
+  "match": "foot-401875095",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "market": "2",
+  "label": "Victoire Atalanta",
+  "p": 0.4793,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "winner"
+  ],
+  "result": null
+ },
+ "foot-401875095|scorer|Nikola Krstovic": {
+  "match": "foot-401875095",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "market": "scorer",
+  "label": "Nikola Krstovic marque",
+  "p": 0.48,
+  "stars": 1,
+  "player": "Nikola Krstovic",
+  "pid_player": "258158",
+  "value": null,
+  "stats_league": "ita.1",
+  "season": 2026,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "foot-401875095|dec|Nikola Krstovic": {
+  "match": "foot-401875095",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "market": "dec",
+  "label": "Nikola Krstovic buteur ou passeur",
+  "p": 0.58,
+  "stars": 2,
+  "player": "Nikola Krstovic",
+  "pid_player": "258158",
+  "value": null,
+  "stats_league": "ita.1",
+  "season": 2026,
+  "base": [
+   12,
+   7,
+   2
+  ],
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "decisive"
+  ],
+  "result": null
+ },
+ "foot-401875095|wa_o25|": {
+  "match": "foot-401875095",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "market": "wa_o25",
+  "label": "Atalanta gagne et plus de 2,5 buts",
+  "p": 0.3853,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401875095|exact|": {
+  "match": "foot-401875095",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Lecce",
+  "away": "Atalanta",
+  "market": "exact",
+  "label": "Score exact 1-2",
+  "p": 0.0832,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": "1-2",
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "score"
+  ],
+  "result": null
+ },
+ "foot-401875019|N2|": {
+  "match": "foot-401875019",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "market": "N2",
+  "label": "Nul ou Milan",
+  "p": 0.7953,
+  "stars": 4,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
+  ],
+  "result": null
+ },
+ "foot-401875019|2|": {
+  "match": "foot-401875019",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "market": "2",
+  "label": "Victoire Milan",
+  "p": 0.5796,
+  "stars": 2,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "winner"
+  ],
+  "result": null
+ },
+ "foot-401875019|scorer|Alphadjo Cissè": {
+  "match": "foot-401875019",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "market": "scorer",
+  "label": "Alphadjo Cissè marque",
+  "p": 0.32,
+  "stars": 1,
+  "player": "Alphadjo Cissè",
+  "pid_player": "359754",
+  "value": null,
+  "stats_league": "ita.1",
+  "season": 2026,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "foot-401875019|dec|Alphadjo Cissè": {
+  "match": "foot-401875019",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "market": "dec",
+  "label": "Alphadjo Cissè buteur ou passeur",
+  "p": 0.34,
+  "stars": 1,
+  "player": "Alphadjo Cissè",
+  "pid_player": "359754",
+  "value": null,
+  "stats_league": "ita.1",
+  "season": 2026,
+  "base": [
+   10,
+   6,
+   0
+  ],
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "decisive"
+  ],
+  "result": null
+ },
+ "foot-401875019|wa_o25|": {
+  "match": "foot-401875019",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "market": "wa_o25",
+  "label": "Milan gagne et plus de 2,5 buts",
+  "p": 0.3968,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401875019|exact|": {
+  "match": "foot-401875019",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-11-30",
+  "home": "Cagliari",
+  "away": "Milan",
+  "market": "exact",
+  "label": "Score exact 1-2",
+  "p": 0.0992,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": "1-2",
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "score"
+  ],
+  "result": null
+ },
+ "foot-401882792|1N|": {
+  "match": "foot-401882792",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-30",
+  "home": "Espanyol",
+  "away": "Getafe",
+  "market": "1N",
+  "label": "Espanyol ou nul",
+  "p": 0.8039,
+  "stars": 5,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
+  ],
+  "result": null
+ },
+ "foot-401882792|1|": {
+  "match": "foot-401882792",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-30",
+  "home": "Espanyol",
+  "away": "Getafe",
+  "market": "1",
+  "label": "Victoire Espanyol",
+  "p": 0.5226,
+  "stars": 2,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "winner"
+  ],
+  "result": null
+ },
+ "foot-401882792|scorer|Roberto Fernández": {
+  "match": "foot-401882792",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-30",
+  "home": "Espanyol",
+  "away": "Getafe",
+  "market": "scorer",
+  "label": "Roberto Fernández marque",
+  "p": 0.45,
+  "stars": 1,
+  "player": "Roberto Fernández",
+  "pid_player": "318773",
+  "value": null,
+  "stats_league": "esp.1",
+  "season": 2026,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "foot-401882792|dec|Roberto Fernández": {
+  "match": "foot-401882792",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-30",
+  "home": "Espanyol",
+  "away": "Getafe",
+  "market": "dec",
+  "label": "Roberto Fernández buteur ou passeur",
+  "p": 0.47,
+  "stars": 1,
+  "player": "Roberto Fernández",
+  "pid_player": "318773",
+  "value": null,
+  "stats_league": "esp.1",
+  "season": 2026,
+  "base": [
+   13,
+   7,
+   0
+  ],
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "decisive"
+  ],
+  "result": null
+ },
+ "foot-401882792|wh_nil|": {
+  "match": "foot-401882792",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-30",
+  "home": "Espanyol",
+  "away": "Getafe",
+  "market": "wh_nil",
+  "label": "Espanyol gagne sans encaisser de but",
+  "p": 0.3645,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401882792|exact|": {
+  "match": "foot-401882792",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-11-30",
+  "home": "Espanyol",
+  "away": "Getafe",
+  "market": "exact",
+  "label": "Score exact 1-0",
+  "p": 0.1715,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": "1-0",
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "score"
+  ],
+  "result": null
+ },
+ "nhl-2026020430|win_a|": {
+  "match": "nhl-2026020430",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-11-30",
+  "home": "Nashville Predators",
+  "away": "Ottawa Senators",
+  "market": "win_a",
+  "label": "Victoire Ottawa Senators",
+  "p": 0.5842,
+  "stars": 2,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main",
+   "winner"
+  ],
+  "result": null
+ },
+ "nhl-2026020430|point|Tim Stützle": {
+  "match": "nhl-2026020430",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-11-30",
+  "home": "Nashville Predators",
+  "away": "Ottawa Senators",
+  "market": "point",
+  "label": "Tim Stützle : au moins 1 point",
+  "p": 0.6,
+  "stars": 3,
+  "player": "Tim Stützle",
+  "pid_player": 8482116,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "nhl-2026020430|goal|Tim Stützle": {
+  "match": "nhl-2026020430",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-11-30",
+  "home": "Nashville Predators",
+  "away": "Ottawa Senators",
+  "market": "goal",
+  "label": "Tim Stützle marque",
+  "p": 0.33,
+  "stars": 1,
+  "player": "Tim Stützle",
+  "pid_player": 8482116,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "scorer"
+  ],
+  "result": null
+ },
+ "nhl-2026020430|o65|": {
+  "match": "nhl-2026020430",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-11-30",
+  "home": "Nashville Predators",
+  "away": "Ottawa Senators",
+  "market": "o65",
+  "label": "Plus de 6,5 buts",
+  "p": 0.4168,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "nhl-2026020431|win_a|": {
+  "match": "nhl-2026020431",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "New York Rangers",
+  "away": "Carolina Hurricanes",
+  "market": "win_a",
+  "label": "Victoire Carolina Hurricanes",
+  "p": 0.6509,
+  "stars": 3,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main",
+   "winner"
+  ],
+  "result": null
+ },
+ "nhl-2026020431|point|Sebastian Aho": {
+  "match": "nhl-2026020431",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "New York Rangers",
+  "away": "Carolina Hurricanes",
+  "market": "point",
+  "label": "Sebastian Aho : au moins 1 point",
+  "p": 0.63,
+  "stars": 3,
+  "player": "Sebastian Aho",
+  "pid_player": 8478427,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "nhl-2026020431|goal|Andrei Svechnikov": {
+  "match": "nhl-2026020431",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "New York Rangers",
+  "away": "Carolina Hurricanes",
+  "market": "goal",
+  "label": "Andrei Svechnikov marque",
+  "p": 0.32,
+  "stars": 1,
+  "player": "Andrei Svechnikov",
+  "pid_player": 8480830,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "scorer"
+  ],
+  "result": null
+ },
+ "nhl-2026020431|wa_o55|": {
+  "match": "nhl-2026020431",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "New York Rangers",
+  "away": "Carolina Hurricanes",
+  "market": "wa_o55",
+  "label": "Carolina Hurricanes gagne et plus de 5,5 buts",
+  "p": 0.401,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "nhl-2026020432|o55|": {
+  "match": "nhl-2026020432",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Pittsburgh Penguins",
+  "away": "Columbus Blue Jackets",
+  "market": "o55",
+  "label": "Plus de 5,5 buts",
+  "p": 0.6295,
+  "stars": 3,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
+  ],
+  "result": null
+ },
+ "nhl-2026020432|win_h|": {
+  "match": "nhl-2026020432",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Pittsburgh Penguins",
+  "away": "Columbus Blue Jackets",
+  "market": "win_h",
+  "label": "Victoire Pittsburgh Penguins",
+  "p": 0.5164,
+  "stars": 2,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "winner"
+  ],
+  "result": null
+ },
+ "nhl-2026020432|point|Evgeni Malkin": {
+  "match": "nhl-2026020432",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Pittsburgh Penguins",
+  "away": "Columbus Blue Jackets",
+  "market": "point",
+  "label": "Evgeni Malkin : au moins 1 point",
+  "p": 0.6,
+  "stars": 3,
+  "player": "Evgeni Malkin",
+  "pid_player": 8471215,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "nhl-2026020432|goal|Sidney Crosby": {
+  "match": "nhl-2026020432",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Pittsburgh Penguins",
+  "away": "Columbus Blue Jackets",
+  "market": "goal",
+  "label": "Sidney Crosby marque",
+  "p": 0.26,
+  "stars": 1,
+  "player": "Sidney Crosby",
+  "pid_player": 8471675,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "scorer"
+  ],
+  "result": null
+ },
+ "nhl-2026020432|wh_o55|": {
+  "match": "nhl-2026020432",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Pittsburgh Penguins",
+  "away": "Columbus Blue Jackets",
+  "market": "wh_o55",
+  "label": "Pittsburgh Penguins gagne et plus de 5,5 buts",
+  "p": 0.3259,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "nhl-2026020433|win_a|": {
+  "match": "nhl-2026020433",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Toronto Maple Leafs",
+  "away": "Philadelphia Flyers",
+  "market": "win_a",
+  "label": "Victoire Philadelphia Flyers",
+  "p": 0.5337,
+  "stars": 2,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "winner"
+  ],
+  "result": null
+ },
+ "nhl-2026020433|point|Travis Konecny": {
+  "match": "nhl-2026020433",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Toronto Maple Leafs",
+  "away": "Philadelphia Flyers",
+  "market": "point",
+  "label": "Travis Konecny : au moins 1 point",
+  "p": 0.58,
+  "stars": 2,
+  "player": "Travis Konecny",
+  "pid_player": 8478439,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "nhl-2026020433|goal|Travis Konecny": {
+  "match": "nhl-2026020433",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Toronto Maple Leafs",
+  "away": "Philadelphia Flyers",
+  "market": "goal",
+  "label": "Travis Konecny marque",
+  "p": 0.28,
+  "stars": 1,
+  "player": "Travis Konecny",
+  "pid_player": 8478439,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "scorer"
+  ],
+  "result": null
+ },
+ "nhl-2026020433|a2|": {
+  "match": "nhl-2026020433",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Toronto Maple Leafs",
+  "away": "Philadelphia Flyers",
+  "market": "a2",
+  "label": "Philadelphia Flyers gagne par 2 buts d'écart ou plus",
+  "p": 0.3355,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "nhl-2026020434|win_h|": {
+  "match": "nhl-2026020434",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Winnipeg Jets",
+  "away": "Chicago Blackhawks",
+  "market": "win_h",
+  "label": "Victoire Winnipeg Jets",
+  "p": 0.6485,
+  "stars": 3,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main",
+   "winner"
+  ],
+  "result": null
+ },
+ "nhl-2026020434|point|Mark Scheifele": {
+  "match": "nhl-2026020434",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Winnipeg Jets",
+  "away": "Chicago Blackhawks",
+  "market": "point",
+  "label": "Mark Scheifele : au moins 1 point",
+  "p": 0.76,
+  "stars": 4,
+  "player": "Mark Scheifele",
+  "pid_player": 8476460,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "nhl-2026020434|goal|Kyle Connor": {
+  "match": "nhl-2026020434",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Winnipeg Jets",
+  "away": "Chicago Blackhawks",
+  "market": "goal",
+  "label": "Kyle Connor marque",
+  "p": 0.47,
+  "stars": 1,
+  "player": "Kyle Connor",
+  "pid_player": 8478398,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "scorer"
+  ],
+  "result": null
+ },
+ "nhl-2026020434|wh_o55|": {
+  "match": "nhl-2026020434",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Winnipeg Jets",
+  "away": "Chicago Blackhawks",
+  "market": "wh_o55",
+  "label": "Winnipeg Jets gagne et plus de 5,5 buts",
+  "p": 0.3841,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "nhl-2026020435|o55|": {
+  "match": "nhl-2026020435",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Utah Mammoth",
+  "away": "Montréal Canadiens",
+  "market": "o55",
+  "label": "Plus de 5,5 buts",
+  "p": 0.6555,
+  "stars": 3,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
+  ],
+  "result": null
+ },
+ "nhl-2026020435|win_h|": {
+  "match": "nhl-2026020435",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Utah Mammoth",
+  "away": "Montréal Canadiens",
+  "market": "win_h",
+  "label": "Victoire Utah Mammoth",
+  "p": 0.5675,
+  "stars": 2,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "winner"
+  ],
+  "result": null
+ },
+ "nhl-2026020435|point|Clayton Keller": {
+  "match": "nhl-2026020435",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Utah Mammoth",
+  "away": "Montréal Canadiens",
+  "market": "point",
+  "label": "Clayton Keller : au moins 1 point",
+  "p": 0.64,
+  "stars": 3,
+  "player": "Clayton Keller",
+  "pid_player": 8479343,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "nhl-2026020435|goal|Logan Cooley": {
+  "match": "nhl-2026020435",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Utah Mammoth",
+  "away": "Montréal Canadiens",
+  "market": "goal",
+  "label": "Logan Cooley marque",
+  "p": 0.37,
+  "stars": 1,
+  "player": "Logan Cooley",
+  "pid_player": 8483431,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "scorer"
+  ],
+  "result": null
+ },
+ "nhl-2026020435|wh_o55|": {
+  "match": "nhl-2026020435",
+  "sport": "nhl",
+  "league": "NHL",
+  "date": "2026-12-01",
+  "home": "Utah Mammoth",
+  "away": "Montréal Canadiens",
+  "market": "wh_o55",
+  "label": "Utah Mammoth gagne et plus de 5,5 buts",
+  "p": 0.376,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
  }
 }
