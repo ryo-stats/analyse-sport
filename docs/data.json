@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T00:43+01:00",
+ "generated": "2026-12-01T01:08+01:00",
  "date": "2026-12-01",
  "nhl_date": "2026-11-30",
  "foot": [
@@ -783,8 +783,8 @@
    "league": "NHL",
    "kickoff": "2026-12-01T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "New York Rangers",
    "away": "Carolina Hurricanes",
    "rec_h": "14-11-1 · 4e Metropolitan · 1 victoire de suite",
@@ -1120,7 +1120,7 @@
      {
       "market": "wa_o65",
       "label": "Carolina Hurricanes gagne et plus de 6,5 buts",
-      "p": 0.3205,
+      "p": 0.3206,
       "prob": 32,
       "fair": 3.12,
       "stars": 1
@@ -1128,7 +1128,7 @@
      {
       "market": "a3",
       "label": "Carolina Hurricanes gagne par 3 buts d'écart ou plus",
-      "p": 0.2827,
+      "p": 0.2828,
       "prob": 28,
       "fair": 3.54,
       "stars": 1
@@ -1174,8 +1174,8 @@
    "league": "NHL",
    "kickoff": "2026-12-01T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Pittsburgh Penguins",
    "away": "Columbus Blue Jackets",
    "rec_h": "9-15-2 · 7e Metropolitan · 2 victoires de suite",
@@ -1475,7 +1475,6 @@
     "Pittsburgh Penguins : 79 buts marqués et 92 encaissés en 26 matchs.",
     "Columbus Blue Jackets : 58 buts marqués et 76 encaissés en 24 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Pittsburgh Penguins : Arturs Silovs (87,4 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 5 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
@@ -1511,7 +1510,7 @@
      {
       "market": "h2",
       "label": "Pittsburgh Penguins gagne par 2 buts d'écart ou plus",
-      "p": 0.3212,
+      "p": 0.3211,
       "prob": 32,
       "fair": 3.11,
       "stars": 1
@@ -1519,7 +1518,7 @@
      {
       "market": "wh_o65",
       "label": "Pittsburgh Penguins gagne et plus de 6,5 buts",
-      "p": 0.2696,
+      "p": 0.2697,
       "prob": 27,
       "fair": 3.71,
       "stars": 1
@@ -1565,7 +1564,7 @@
    "league": "NHL",
    "kickoff": "2026-12-01T00:30:00+00:00",
    "time": "01:30",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Toronto Maple Leafs",
    "away": "Philadelphia Flyers",
@@ -1958,7 +1957,7 @@
    "league": "NHL",
    "kickoff": "2026-12-01T00:30:00+00:00",
    "time": "01:30",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Winnipeg Jets",
    "away": "Chicago Blackhawks",
@@ -34798,7 +34797,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 5,
+   "ok": 3,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 92980 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
