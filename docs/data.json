@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T07:27+01:00",
+ "generated": "2026-12-01T12:30+01:00",
  "date": "2026-12-01",
  "nhl_date": "2026-12-01",
  "foot": [
@@ -3983,19 +3983,19 @@
    ]
   },
   "picks": {
-   "n": 2544,
+   "n": 2546,
    "rate": 55,
    "expected": 52,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2544,
+     "n": 2546,
      "ok": 1388,
      "rate": 55,
      "expected": 52
     },
     "foot": {
-     "n": 1487,
+     "n": 1489,
      "ok": 798,
      "rate": 54,
      "expected": 51
@@ -4068,16 +4068,16 @@
     {
      "date": "2026-11-30",
      "all": {
-      "n": 13,
+      "n": 15,
       "ok": 10,
-      "rate": 77,
-      "expected": 54
+      "rate": 67,
+      "expected": 52
      },
      "foot": {
-      "n": 10,
+      "n": 12,
       "ok": 7,
-      "rate": 70,
-      "expected": 56
+      "rate": 58,
+      "expected": 53
      },
      "nhl": {
       "n": 3,
@@ -5828,7 +5828,7 @@
     {
      "sport": "foot",
      "league": "Serie A",
-     "n": 257,
+     "n": 258,
      "ok": 149,
      "rate": 58,
      "expected": 51
@@ -5836,9 +5836,9 @@
     {
      "sport": "foot",
      "league": "LaLiga",
-     "n": 219,
+     "n": 220,
      "ok": 113,
-     "rate": 52,
+     "rate": 51,
      "expected": 52
     },
     {
@@ -5893,7 +5893,7 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1082,
+     "n": 1084,
      "announced": 34,
      "actual": 35
     },
@@ -6385,6 +6385,19 @@
      "mid": "foot-401882792",
      "score": "0-0",
      "match": "Espanyol – Getafe",
+     "label": "Roberto Fernández buteur ou passeur",
+     "prob": 44,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882792",
+     "score": "0-0",
+     "match": "Espanyol – Getafe",
      "label": "Espanyol gagne sans encaisser de but",
      "prob": 36,
      "stars": 1,
@@ -6465,6 +6478,19 @@
      "match": "Cagliari – Milan",
      "label": "Christian Pulisic marque",
      "prob": 28,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-11-30",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875019",
+     "score": "0-1",
+     "match": "Cagliari – Milan",
+     "label": "Christian Pulisic buteur ou passeur",
+     "prob": 34,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -34745,11 +34771,7 @@
    "elo": {
     "eng.1": 862
    },
-   "elo_fetch": {
-    "eng.1": {
-     "2026": 120
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
