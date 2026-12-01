@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:59+01:00",
+ "generated": "2026-12-01T20:24+01:00",
  "date": "2026-12-01",
  "nhl_date": "2026-12-01",
  "foot": [
@@ -17,24 +17,24 @@
    "form_a": "NDDNN",
    "rank_h": 16,
    "rank_a": 15,
-   "pH": 48,
-   "pD": 21,
-   "pA": 31,
+   "pH": 46,
+   "pD": 23,
+   "pA": 30,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.05,
-   "xgA": 1.62,
+   "xgH": 1.76,
+   "xgA": 1.38,
    "scores": [
-    "2-1",
     "1-1",
-    "2-2"
+    "2-1",
+    "1-0"
    ],
    "scorep": [
+    11,
     9,
-    8,
-    7
+    8
    ],
-   "over25": 71,
-   "btts": 70,
+   "over25": 61,
+   "btts": 62,
    "squad_h": [
     {
      "name": "Jack Rudoni",
@@ -50,31 +50,12 @@
       "g": 3,
       "a": 2
      },
-     "p_goal": 34,
-     "p_dec": 53,
+     "p_goal": 30,
+     "p_dec": 47,
      "pid": "286967",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Taiwo Awoniyi",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Coventry",
-     "goals": 2,
-     "assists": 0,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 26,
-     "p_dec": 29,
-     "pid": "194686",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Tatsuhiro Sakamoto",
@@ -90,31 +71,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 24,
-     "p_dec": 27,
+     "p_goal": 21,
+     "p_dec": 24,
      "pid": "302002",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Sidiki Cherif",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Coventry",
-     "goals": 1,
-     "assists": 0,
-     "apps": 8,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 15,
-     "p_dec": 17,
-     "pid": "366817",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Yann Gboho",
@@ -130,31 +92,75 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 15,
+     "p_goal": 12,
+     "p_dec": 13,
      "pid": "277383",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Jay Da Silva",
+     "name": "Stephen Mfuni",
      "pos": "Défenseur",
      "side": "h",
      "team": "Coventry",
      "goals": 1,
-     "assists": 1,
-     "apps": 11,
+     "assists": 0,
+     "apps": 7,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 7,
       "g": 1,
-      "a": 1
+      "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 25,
-     "pid": "206172",
+     "p_goal": 11,
+     "p_dec": 12,
+     "pid": "374220",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Brandon Thomas-Asante",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Coventry",
+     "goals": 0,
+     "assists": 2,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 2
+     },
+     "p_goal": 5,
+     "p_dec": 26,
+     "pid": "240495",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Sidiki Cherif",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Coventry",
+     "goals": 1,
+     "assists": 0,
+     "apps": 8,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 5,
+     "pid": "366817",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -172,11 +178,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 23,
-     "p_dec": 32,
+     "p_goal": 20,
+     "p_dec": 28,
      "pid": "322654",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Leif Davis",
@@ -192,11 +199,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 20,
-     "p_dec": 28,
+     "p_goal": 17,
+     "p_dec": 24,
      "pid": "283086",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Julio Enciso",
@@ -212,11 +220,54 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 18,
-     "p_dec": 34,
+     "p_goal": 15,
+     "p_dec": 30,
      "pid": "20975",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Abdoul Ouattara",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Ipswich",
+     "goals": 1,
+     "assists": 2,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 2
+     },
+     "p_goal": 8,
+     "p_dec": 21,
+     "pid": "336794",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Dara O'Shea",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Ipswich",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 9,
+     "pid": "243440",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Zian Flemming",
@@ -232,135 +283,100 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 18,
+     "p_goal": 5,
+     "p_dec": 5,
      "pid": "261598",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Jack Clarke",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Ipswich",
-     "goals": 2,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 13,
-     "p_dec": 22,
-     "pid": "269343",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Daizen Maeda",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Ipswich",
-     "goals": 1,
-     "assists": 0,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 12,
-     "p_dec": 14,
-     "pid": "286347",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Coventry : 16e, 12 points, 13 buts marqués et 24 encaissés en 12 matchs.",
     "Ipswich : 15e, 12 points, 17 buts marqués et 24 encaissés en 12 matchs.",
     "Coventry : 13 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat.",
-    "Ipswich : 13 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat."
+    "Ipswich : 13 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
+    "Coventry : attaque revue à la baisse (−14 %) d'après la compo officielle (Taiwo Awoniyi ne commence pas).",
+    "Ipswich : attaque revue à la baisse (−14 %) d'après la compo officielle (Zian Flemming, Jack Clarke ne commencent pas).",
+    "Compositions officielles prises en compte : Taiwo Awoniyi (absent), Zian Flemming (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Coventry est favori sans écraser le match (48 %).",
+   "reading": "Coventry est favori sans écraser le match (46 %).",
    "stakes": "Coventry (16e) lutte pour le maintien, 3 points d'avance sur la zone rouge. Ipswich (15e) lutte pour le maintien, 3 points d'avance sur la zone rouge. Adversaires directs au classement : même nombre de points.",
    "picks": {
     "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.708,
-     "prob": 71,
-     "fair": 1.41,
-     "stars": 4,
+     "market": "1N",
+     "label": "Coventry ou nul",
+     "p": 0.6963,
+     "prob": 70,
+     "fair": 1.44,
+     "stars": 3,
      "why": "10 derniers matchs : Coventry 13 marqués / 20 encaissés · Ipswich 13 / 18"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Coventry",
-     "p": 0.4795,
-     "prob": 48,
-     "fair": 2.09,
+     "p": 0.4637,
+     "prob": 46,
+     "fair": 2.16,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0869,
+     "p": 0.0924,
      "prob": 9,
-     "fair": 11.51,
+     "fair": 10.82,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Coventry gagne et plus de 2,5 buts",
-     "p": 0.3732,
-     "prob": 37,
-     "fair": 2.68,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3838,
+     "prob": 38,
+     "fair": 2.61,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_btts",
-      "label": "Coventry gagne et les deux équipes marquent",
-      "p": 0.3065,
-      "prob": 31,
-      "fair": 3.26,
+      "market": "wh_o25",
+      "label": "Coventry gagne et plus de 2,5 buts",
+      "p": 0.3208,
+      "prob": 32,
+      "fair": 3.12,
       "stars": 1
      },
      {
       "market": "htft_h",
       "label": "Coventry mène à la mi-temps et gagne le match",
-      "p": 0.302,
-      "prob": 30,
-      "fair": 3.31,
+      "p": 0.2856,
+      "prob": 29,
+      "fair": 3.5,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Jack Rudoni marque",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Jack Rudoni",
      "team": "Coventry",
+     "lineup": "start",
      "pid": "286967",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "3 buts et 2 passes en 12 matchs · 10 derniers matchs : 3 buts, 2 passes · Coventry favori (48 %) · 2,0 buts attendus pour Coventry"
+     "why": "3 buts et 2 passes en 12 matchs · 10 derniers matchs : 3 buts, 2 passes · titulaire · Coventry favori (46 %) · 1,8 buts attendus pour Coventry"
     },
     "decisive": {
      "market": "dec",
      "label": "Jack Rudoni buteur ou passeur",
-     "p": 0.53,
-     "prob": 53,
-     "fair": 1.89,
-     "stars": 2,
+     "p": 0.47,
+     "prob": 47,
+     "fair": 2.13,
+     "stars": 1,
      "player": "Jack Rudoni",
      "team": "Coventry",
      "base": [
@@ -368,10 +384,11 @@
       3,
       2
      ],
+     "lineup": "start",
      "pid": "286967",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "3 buts et 2 passes en 12 matchs · 10 derniers matchs : 3 buts, 2 passes · Coventry favori (48 %) · 2,0 buts attendus pour Coventry"
+     "why": "3 buts et 2 passes en 12 matchs · 10 derniers matchs : 3 buts, 2 passes · titulaire · Coventry favori (46 %) · 1,8 buts attendus pour Coventry"
     }
    },
    "second": {
@@ -34771,7 +34788,11 @@
    "elo": {
     "eng.1": 862
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 120
+    }
+   },
    "status": "ok"
   },
   "nhl": {
