@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T12:26+01:00",
+ "generated": "2026-12-02T14:34+01:00",
  "date": "2026-12-02",
  "nhl_date": "2026-12-02",
  "foot": [
@@ -4173,7 +4173,7 @@
      {
       "market": "wa_o55",
       "label": "Tampa Bay Lightning gagne et plus de 5,5 buts",
-      "p": 0.3602,
+      "p": 0.3601,
       "prob": 36,
       "fair": 2.78,
       "stars": 1
@@ -4214,7 +4214,7 @@
     "held": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6239,
+     "p": 0.6238,
      "prob": 62,
      "fair": 1.6,
      "stars": 3,
@@ -4550,7 +4550,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6136,
+     "p": 0.6135,
      "prob": 61,
      "fair": 1.63,
      "stars": 3,
@@ -4941,7 +4941,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6448,
+     "p": 0.6447,
      "prob": 64,
      "fair": 1.55,
      "stars": 3,
@@ -4950,7 +4950,7 @@
     "winner": {
      "market": "win_h",
      "label": "Victoire Utah Mammoth",
-     "p": 0.5857,
+     "p": 0.5856,
      "prob": 59,
      "fair": 1.71,
      "stars": 2
@@ -4967,7 +4967,7 @@
      {
       "market": "wh_o55",
       "label": "Utah Mammoth gagne et plus de 5,5 buts",
-      "p": 0.3831,
+      "p": 0.383,
       "prob": 38,
       "fair": 2.61,
       "stars": 1
@@ -36092,14 +36092,21 @@
     "eng.1": 863,
     "esp.1": 873
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 121
+    },
+    "esp.1": {
+     "2026": 139
+    }
+   },
    "status": "ok"
   },
   "nhl": {
    "ok": 3,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93148 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93189 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
