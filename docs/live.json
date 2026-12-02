@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:09+01:00",
+ "generated": "2026-12-02T20:34+01:00",
  "date": "2026-12-02",
  "matches": [
   {
@@ -99,7 +99,7 @@
    "time": "20:30",
    "home": "Chelsea",
    "away": "C Palace",
-   "state": "pre",
+   "state": "in",
    "xgH": 3.12,
    "xgA": 1.39,
    "pH": 72,
@@ -190,7 +190,7 @@
    "time": "20:30",
    "home": "Hull",
    "away": "Nottm Forest",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.32,
    "xgA": 1.01,
    "pH": 44,
@@ -218,7 +218,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Hull gagne sans encaisser de but",
-     "p": 0.2655,
+     "p": 0.2654,
      "prob": 27,
      "fair": 3.77,
      "stars": 1
@@ -269,7 +269,7 @@
    "time": "20:30",
    "home": "Liverpool",
    "away": "Sunderland",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.92,
    "xgA": 0.43,
    "pH": 74,
@@ -357,7 +357,7 @@
    "time": "20:30",
    "home": "Man City",
    "away": "Leeds",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.41,
    "xgA": 1.03,
    "pH": 46,
@@ -394,7 +394,7 @@
     "fun": {
      "market": "scw",
      "label": "Erling Haaland marque et Man City gagne",
-     "p": 0.29,
+     "p": 0.2901,
      "prob": 29,
      "fair": 3.45,
      "stars": 1,
@@ -449,79 +449,81 @@
    "home": "Bournemouth",
    "away": "Brighton",
    "state": "pre",
-   "xgH": 1.48,
-   "xgA": 1.43,
-   "pH": 39,
-   "pD": 25,
-   "pA": 37,
+   "xgH": 1.18,
+   "xgA": 1.27,
+   "pH": 34,
+   "pD": 27,
+   "pA": 39,
    "edate": "20261202",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Bournemouth ou nul",
-     "p": 0.6341,
-     "prob": 63,
-     "fair": 1.58,
+     "market": "N2",
+     "label": "Nul ou Brighton",
+     "p": 0.658,
+     "prob": 66,
+     "fair": 1.52,
      "stars": 3,
      "why": "10 derniers matchs : Bournemouth 18 marqués / 12 encaissés · Brighton 19 / 6"
     },
     "winner": {
-     "market": "1",
-     "label": "Victoire Bournemouth",
-     "p": 0.3867,
+     "market": "2",
+     "label": "Victoire Brighton",
+     "p": 0.3853,
      "prob": 39,
-     "fair": 2.59,
+     "fair": 2.6,
      "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0852,
-     "prob": 9,
-     "fair": 11.73,
+     "label": "Score exact 0-1",
+     "p": 0.1094,
+     "prob": 11,
+     "fair": 9.14,
      "stars": 1,
-     "value": "2-1"
+     "value": "0-1"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Bournemouth gagne et plus de 2,5 buts",
-     "p": 0.2465,
-     "prob": 25,
-     "fair": 4.06,
+     "market": "htft_a",
+     "label": "Brighton mène à la mi-temps et gagne le match",
+     "p": 0.2245,
+     "prob": 22,
+     "fair": 4.45,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Evanilson marque",
-     "p": 0.38,
-     "prob": 38,
-     "fair": 2.63,
+     "label": "Pascal Gross marque",
+     "p": 0.18,
+     "prob": 18,
+     "fair": 5.56,
      "stars": 1,
-     "player": "Evanilson",
-     "team": "Bournemouth",
-     "pid": "102368",
+     "player": "Pascal Gross",
+     "team": "Brighton",
+     "lineup": "start",
+     "pid": "132659",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 5 passes en 12 matchs · 10 derniers matchs : 6 buts, 3 passes · Bournemouth annoncé gagnant (39 %) · 1,5 but attendu pour Bournemouth"
+     "why": "4 buts et 4 passes en 12 matchs · 10 derniers matchs : 3 buts, 4 passes · titulaire · Brighton annoncé gagnant (39 %) · 1,3 but attendu pour Brighton"
     },
     "decisive": {
      "market": "dec",
-     "label": "Evanilson buteur ou passeur",
-     "p": 0.55,
-     "prob": 55,
-     "fair": 1.82,
-     "stars": 2,
-     "player": "Evanilson",
-     "team": "Bournemouth",
+     "label": "Pascal Gross buteur ou passeur",
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
+     "stars": 1,
+     "player": "Pascal Gross",
+     "team": "Brighton",
      "base": [
       12,
-      6,
-      5
+      4,
+      4
      ],
-     "pid": "102368",
+     "lineup": "start",
+     "pid": "132659",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 5 passes en 12 matchs · 10 derniers matchs : 6 buts, 3 passes · Bournemouth annoncé gagnant (39 %) · 1,5 but attendu pour Bournemouth"
+     "why": "4 buts et 4 passes en 12 matchs · 10 derniers matchs : 3 buts, 4 passes · titulaire · Brighton annoncé gagnant (39 %) · 1,3 but attendu pour Brighton"
     }
    }
   },
@@ -535,26 +537,26 @@
    "home": "Aston Villa",
    "away": "Everton",
    "state": "pre",
-   "xgH": 1.77,
-   "xgA": 1.06,
+   "xgH": 1.69,
+   "xgA": 0.99,
    "pH": 54,
-   "pD": 23,
-   "pA": 23,
+   "pD": 24,
+   "pA": 22,
    "edate": "20261202",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Aston Villa ou nul",
-     "p": 0.7729,
-     "prob": 77,
-     "fair": 1.29,
+     "p": 0.7797,
+     "prob": 78,
+     "fair": 1.28,
      "stars": 4,
      "why": "10 derniers matchs : Aston Villa 16 marqués / 14 encaissés · Everton 10 / 14"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Aston Villa",
-     "p": 0.5387,
+     "p": 0.5385,
      "prob": 54,
      "fair": 1.86,
      "stars": 2
@@ -562,40 +564,41 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1043,
-     "prob": 10,
-     "fair": 9.59,
+     "p": 0.1162,
+     "prob": 12,
+     "fair": 8.61,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Aston Villa gagne et plus de 2,5 buts",
-     "p": 0.3423,
-     "prob": 34,
-     "fair": 2.92,
+     "market": "htft_h",
+     "label": "Aston Villa mène à la mi-temps et gagne le match",
+     "p": 0.3343,
+     "prob": 33,
+     "fair": 2.99,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Nicolas Jackson marque",
-     "p": 0.45,
-     "prob": 45,
-     "fair": 2.22,
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
      "stars": 1,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 11 matchs · 10 derniers matchs : 6 buts, 1 passe · Aston Villa favori (54 %) · 1,8 buts attendus pour Aston Villa"
+     "why": "6 buts et 1 passe en 11 matchs · 10 derniers matchs : 6 buts, 1 passe · titulaire · Aston Villa favori (54 %) · 1,7 buts attendus pour Aston Villa"
     },
     "decisive": {
      "market": "dec",
      "label": "Nicolas Jackson buteur ou passeur",
-     "p": 0.51,
-     "prob": 51,
-     "fair": 1.96,
+     "p": 0.5,
+     "prob": 50,
+     "fair": 2.0,
      "stars": 2,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
@@ -604,10 +607,11 @@
       6,
       1
      ],
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 11 matchs · 10 derniers matchs : 6 buts, 1 passe · Aston Villa favori (54 %) · 1,8 buts attendus pour Aston Villa"
+     "why": "6 buts et 1 passe en 11 matchs · 10 derniers matchs : 6 buts, 1 passe · titulaire · Aston Villa favori (54 %) · 1,7 buts attendus pour Aston Villa"
     }
    }
   },
@@ -621,58 +625,59 @@
    "home": "Brentford",
    "away": "Arsenal",
    "state": "pre",
-   "xgH": 1.38,
-   "xgA": 1.24,
-   "pH": 40,
-   "pD": 26,
-   "pA": 34,
+   "xgH": 1.24,
+   "xgA": 0.98,
+   "pH": 42,
+   "pD": 29,
+   "pA": 29,
    "edate": "20261202",
    "picks": {
     "winner": {
      "market": "1",
      "label": "Victoire Brentford",
-     "p": 0.4016,
-     "prob": 40,
-     "fair": 2.49,
+     "p": 0.421,
+     "prob": 42,
+     "fair": 2.38,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1001,
-     "prob": 10,
-     "fair": 9.99,
+     "p": 0.1341,
+     "prob": 13,
+     "fair": 7.46,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.2694,
+     "market": "wh_nil",
+     "label": "Brentford gagne sans encaisser de but",
+     "p": 0.2657,
      "prob": 27,
-     "fair": 3.71,
+     "fair": 3.76,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Keane Lewis-Potter marque",
-     "p": 0.21,
-     "prob": 21,
-     "fair": 4.76,
+     "p": 0.19,
+     "prob": 19,
+     "fair": 5.26,
      "stars": 1,
      "player": "Keane Lewis-Potter",
      "team": "Brentford",
+     "lineup": "start",
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford annoncé gagnant (40 %) · 1,4 but attendu pour Brentford"
+     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Brentford annoncé gagnant (42 %) · 1,2 but attendu pour Brentford"
     },
     "decisive": {
      "market": "dec",
      "label": "Keane Lewis-Potter buteur ou passeur",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
+     "p": 0.23,
+     "prob": 23,
+     "fair": 4.35,
      "stars": 1,
      "player": "Keane Lewis-Potter",
      "team": "Brentford",
@@ -681,10 +686,11 @@
       4,
       1
      ],
+     "lineup": "start",
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford annoncé gagnant (40 %) · 1,4 but attendu pour Brentford"
+     "why": "4 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Brentford annoncé gagnant (42 %) · 1,2 but attendu pour Brentford"
     }
    }
   },
@@ -698,26 +704,26 @@
    "home": "Newcastle",
    "away": "Man Utd",
    "state": "pre",
-   "xgH": 2.1,
-   "xgA": 1.38,
+   "xgH": 1.91,
+   "xgA": 1.19,
    "pH": 54,
-   "pD": 21,
-   "pA": 25,
+   "pD": 22,
+   "pA": 24,
    "edate": "20261202",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Newcastle ou nul",
-     "p": 0.7503,
-     "prob": 75,
-     "fair": 1.33,
+     "p": 0.7643,
+     "prob": 76,
+     "fair": 1.31,
      "stars": 4,
      "why": "10 derniers matchs : Newcastle 12 marqués / 16 encaissés · Man Utd 9 / 23"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Newcastle",
-     "p": 0.5402,
+     "p": 0.5418,
      "prob": 54,
      "fair": 1.85,
      "stars": 2
@@ -725,40 +731,41 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0939,
-     "prob": 9,
-     "fair": 10.65,
+     "p": 0.0978,
+     "prob": 10,
+     "fair": 10.23,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Newcastle gagne et plus de 2,5 buts",
-     "p": 0.4069,
-     "prob": 41,
-     "fair": 2.46,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3758,
+     "prob": 38,
+     "fair": 2.66,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Harvey Barnes marque",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
+     "p": 0.37,
+     "prob": 37,
+     "fair": 2.7,
      "stars": 1,
      "player": "Harvey Barnes",
      "team": "Newcastle",
+     "lineup": "start",
      "pid": "243386",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 2 passes en 12 matchs · 10 derniers matchs : 4 buts, 2 passes · Newcastle favori (54 %) · 2,1 buts attendus pour Newcastle"
+     "why": "4 buts et 2 passes en 12 matchs · 10 derniers matchs : 4 buts, 2 passes · titulaire · Newcastle favori (54 %) · 1,9 buts attendus pour Newcastle"
     },
     "decisive": {
      "market": "dec",
      "label": "Harvey Barnes buteur ou passeur",
-     "p": 0.56,
-     "prob": 56,
-     "fair": 1.79,
+     "p": 0.52,
+     "prob": 52,
+     "fair": 1.92,
      "stars": 2,
      "player": "Harvey Barnes",
      "team": "Newcastle",
@@ -767,10 +774,11 @@
       4,
       2
      ],
+     "lineup": "start",
      "pid": "243386",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 2 passes en 12 matchs · 10 derniers matchs : 4 buts, 2 passes · Newcastle favori (54 %) · 2,1 buts attendus pour Newcastle"
+     "why": "4 buts et 2 passes en 12 matchs · 10 derniers matchs : 4 buts, 2 passes · titulaire · Newcastle favori (54 %) · 1,9 buts attendus pour Newcastle"
     }
    }
   },
@@ -784,45 +792,45 @@
    "home": "Barcelona",
    "away": "Atlético",
    "state": "pre",
-   "xgH": 2.57,
-   "xgA": 1.6,
-   "pH": 59,
-   "pD": 18,
-   "pA": 23,
+   "xgH": 2.27,
+   "xgA": 1.44,
+   "pH": 56,
+   "pD": 20,
+   "pA": 24,
    "edate": "20261202",
    "picks": {
     "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.7859,
-     "prob": 79,
-     "fair": 1.27,
+     "market": "1N",
+     "label": "Barcelona ou nul",
+     "p": 0.7613,
+     "prob": 76,
+     "fair": 1.31,
      "stars": 4,
      "why": "10 derniers matchs : Barcelona 39 marqués / 14 encaissés · Atlético 22 / 6"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Barcelona",
-     "p": 0.5855,
-     "prob": 59,
-     "fair": 1.71,
+     "p": 0.5622,
+     "prob": 56,
+     "fair": 1.78,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0816,
-     "prob": 8,
-     "fair": 12.26,
+     "p": 0.0907,
+     "prob": 9,
+     "fair": 11.02,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "scw",
      "label": "Raphinha marque et Barcelona gagne",
-     "p": 0.4024,
-     "prob": 40,
-     "fair": 2.48,
+     "p": 0.3706,
+     "prob": 37,
+     "fair": 2.7,
      "stars": 1,
      "player": "Raphinha",
      "team": "Barcelona",
@@ -831,24 +839,25 @@
     "player": {
      "market": "scorer",
      "label": "Raphinha marque",
-     "p": 0.56,
-     "prob": 56,
-     "fair": 1.79,
+     "p": 0.52,
+     "prob": 52,
+     "fair": 1.92,
      "stars": 2,
      "player": "Raphinha",
      "team": "Barcelona",
+     "lineup": "start",
      "pid": "231050",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "18 buts et 3 passes en 13 matchs · 10 derniers matchs : 12 buts, 2 passes (joué 9 sur 10) · Barcelona favori (59 %) · 2,6 buts attendus pour Barcelona"
+     "why": "18 buts et 3 passes en 13 matchs · 10 derniers matchs : 12 buts, 2 passes (joué 9 sur 10) · titulaire · Barcelona favori (56 %) · 2,3 buts attendus pour Barcelona"
     },
     "decisive": {
      "market": "dec",
      "label": "Raphinha buteur ou passeur",
-     "p": 0.62,
-     "prob": 62,
-     "fair": 1.61,
-     "stars": 3,
+     "p": 0.58,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
      "player": "Raphinha",
      "team": "Barcelona",
      "base": [
@@ -856,10 +865,11 @@
       18,
       3
      ],
+     "lineup": "start",
      "pid": "231050",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "18 buts et 3 passes en 13 matchs · 10 derniers matchs : 12 buts, 2 passes (joué 9 sur 10) · Barcelona favori (59 %) · 2,6 buts attendus pour Barcelona"
+     "why": "18 buts et 3 passes en 13 matchs · 10 derniers matchs : 12 buts, 2 passes (joué 9 sur 10) · titulaire · Barcelona favori (56 %) · 2,3 buts attendus pour Barcelona"
     }
    }
   },
@@ -1072,20 +1082,20 @@
   "nhl": 3,
   "top": [
    {
-    "label": "Liverpool ou nul",
-    "prob": 93,
-    "time": "20:30",
-    "match": "Liverpool – Sunderland"
+    "label": "Aston Villa ou nul",
+    "prob": 78,
+    "time": "21:15",
+    "match": "Aston Villa – Everton"
    },
    {
-    "label": "Chelsea ou nul",
-    "prob": 86,
-    "time": "20:30",
-    "match": "Chelsea – C Palace"
+    "label": "Newcastle ou nul",
+    "prob": 76,
+    "time": "21:15",
+    "match": "Newcastle – Man Utd"
    },
    {
-    "label": "Plus de 2,5 buts",
-    "prob": 79,
+    "label": "Barcelona ou nul",
+    "prob": 76,
     "time": "21:30",
     "match": "Barcelona – Atlético"
    }
