@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T20:48+01:00",
+ "generated": "2026-12-03T23:54+01:00",
  "date": "2026-12-03",
  "matches": [
   {
@@ -11,7 +11,7 @@
    "time": "21:00",
    "home": "Spurs",
    "away": "Fulham",
-   "state": "pre",
+   "state": "post",
    "xgH": 1.04,
    "xgA": 0.68,
    "pH": 43,
@@ -39,7 +39,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1867,
+     "p": 0.1866,
      "prob": 19,
      "fair": 5.36,
      "stars": 1,
@@ -48,45 +48,43 @@
     "fun": {
      "market": "wh_nil",
      "label": "Spurs gagne sans encaisser de but",
-     "p": 0.3278,
+     "p": 0.3277,
      "prob": 33,
      "fair": 3.05,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Jan Paul van Hecke marque",
-     "p": 0.12,
-     "prob": 12,
-     "fair": 8.33,
+     "label": "James Maddison marque",
+     "p": 0.17,
+     "prob": 17,
+     "fair": 5.88,
      "stars": 1,
-     "player": "Jan Paul van Hecke",
+     "player": "James Maddison",
      "team": "Spurs",
-     "lineup": "start",
-     "pid": "282583",
+     "pid": "194450",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "2 buts et 0 passe en 12 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
+     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
     },
     "decisive": {
      "market": "dec",
-     "label": "Jan Paul van Hecke buteur ou passeur",
-     "p": 0.13,
-     "prob": 13,
-     "fair": 7.69,
+     "label": "James Maddison buteur ou passeur",
+     "p": 0.18,
+     "prob": 18,
+     "fair": 5.56,
      "stars": 1,
-     "player": "Jan Paul van Hecke",
+     "player": "James Maddison",
      "team": "Spurs",
      "base": [
-      12,
-      2,
+      8,
+      3,
       0
      ],
-     "lineup": "start",
-     "pid": "282583",
+     "pid": "194450",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "2 buts et 0 passe en 12 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
+     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
     }
    }
   },
@@ -929,8 +927,8 @@
  "summary": {
   "date": "2026-12-03",
   "yesterday": {
-   "n": 112,
-   "ok": 54
+   "n": 117,
+   "ok": 55
   },
   "foot": 1,
   "nhl": 12,
@@ -942,16 +940,16 @@
     "match": "Edmonton Oilers – Washington Capitals"
    },
    {
-    "label": "Spurs ou nul",
-    "prob": 76,
-    "time": "21:00",
-    "match": "Spurs – Fulham"
-   },
-   {
     "label": "Victoire Carolina Hurricanes",
     "prob": 75,
     "time": "01:00",
     "match": "Carolina Hurricanes – Columbus Blue Jackets"
+   },
+   {
+    "label": "Adam Fox : au moins 1 point",
+    "prob": 68,
+    "time": "01:00",
+    "match": "New York Rangers – San Jose Sharks"
    }
   ]
  }
