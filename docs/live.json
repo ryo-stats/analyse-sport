@@ -1,90 +1,348 @@
 {
- "generated": "2026-12-03T23:54+01:00",
- "date": "2026-12-03",
+ "generated": "2026-12-04T00:19+01:00",
+ "date": "2026-12-04",
  "matches": [
   {
-   "id": "foot-401878749",
+   "id": "foot-401884718",
    "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-03T20:00:00+00:00",
-   "time": "21:00",
-   "home": "Spurs",
-   "away": "Fulham",
-   "state": "post",
-   "xgH": 1.04,
-   "xgA": 0.68,
-   "pH": 43,
-   "pD": 33,
-   "pA": 24,
-   "edate": "20261203",
+   "league": "Bundesliga",
+   "code": "ger.1",
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "time": "20:30",
+   "home": "Bayern",
+   "away": "Paderborn",
+   "state": "pre",
+   "xgH": 2.78,
+   "xgA": 0.81,
+   "pH": 78,
+   "pD": 13,
+   "pA": 8,
+   "edate": "20261204",
    "picks": {
     "main": {
      "market": "1N",
-     "label": "Spurs ou nul",
-     "p": 0.7647,
-     "prob": 76,
-     "fair": 1.31,
-     "stars": 4,
-     "why": "10 derniers matchs : Spurs 14 marqués / 6 encaissés · Fulham 10 / 11"
+     "label": "Bayern ou nul",
+     "p": 0.918,
+     "prob": 92,
+     "fair": 1.09,
+     "stars": 5,
+     "why": "10 derniers matchs : Bayern 25 marqués / 9 encaissés · Paderborn 16 / 16"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Spurs",
-     "p": 0.4341,
-     "prob": 43,
-     "fair": 2.3,
+     "label": "Victoire Bayern",
+     "p": 0.7833,
+     "prob": 78,
+     "fair": 1.28,
+     "stars": 4
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-0",
+     "p": 0.1065,
+     "prob": 11,
+     "fair": 9.39,
+     "stars": 1,
+     "value": "2-0"
+    },
+    "fun": {
+     "market": "wh_nil",
+     "label": "Bayern gagne sans encaisser de but",
+     "p": 0.4171,
+     "prob": 42,
+     "fair": 2.4,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Michael Olise marque",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
+     "stars": 1,
+     "player": "Michael Olise",
+     "team": "Bayern",
+     "pid": "286831",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · Bayern favori (78 %) · 2,8 buts attendus pour Bayern"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Michael Olise buteur ou passeur",
+     "p": 0.57,
+     "prob": 57,
+     "fair": 1.75,
+     "stars": 2,
+     "player": "Michael Olise",
+     "team": "Bayern",
+     "base": [
+      10,
+      6,
+      3
+     ],
+     "pid": "286831",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · Bayern favori (78 %) · 2,8 buts attendus pour Bayern"
+    }
+   }
+  },
+  {
+   "id": "foot-401876378",
+   "sport": "foot",
+   "league": "Ligue 1",
+   "code": "fra.1",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "time": "20:45",
+   "home": "Toulouse",
+   "away": "PSG",
+   "state": "pre",
+   "xgH": 1.26,
+   "xgA": 1.96,
+   "pH": 24,
+   "pD": 22,
+   "pA": 54,
+   "edate": "20261204",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou PSG",
+     "p": 0.7563,
+     "prob": 76,
+     "fair": 1.32,
+     "stars": 4,
+     "why": "10 derniers matchs : Toulouse 17 marqués / 13 encaissés · PSG 23 / 8"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire PSG",
+     "p": 0.5369,
+     "prob": 54,
+     "fair": 1.86,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.0968,
+     "prob": 10,
+     "fair": 10.33,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Ferran Torres marque",
+     "p": 0.27,
+     "prob": 27,
+     "fair": 3.7,
+     "stars": 1,
+     "player": "Ferran Torres",
+     "team": "PSG",
+     "pid": "265869",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 1 passe · PSG favori (54 %) · 2,0 buts attendus pour PSG"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Ferran Torres buteur ou passeur",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
+     "stars": 1,
+     "player": "Ferran Torres",
+     "team": "PSG",
+     "base": [
+      12,
+      5,
+      1
+     ],
+     "pid": "265869",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 1 passe · PSG favori (54 %) · 2,0 buts attendus pour PSG"
+    }
+   }
+  },
+  {
+   "id": "foot-401874984",
+   "sport": "foot",
+   "league": "Serie A",
+   "code": "ita.1",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "time": "20:45",
+   "home": "Bologna",
+   "away": "AS Roma",
+   "state": "pre",
+   "xgH": 1.22,
+   "xgA": 2.01,
+   "pH": 23,
+   "pD": 21,
+   "pA": 56,
+   "edate": "20261204",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou AS Roma",
+     "p": 0.7719,
+     "prob": 77,
+     "fair": 1.3,
+     "stars": 4,
+     "why": "10 derniers matchs : Bologna 15 marqués / 11 encaissés · AS Roma 30 / 10"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire AS Roma",
+     "p": 0.557,
+     "prob": 56,
+     "fair": 1.8,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.0975,
+     "prob": 10,
+     "fair": 10.26,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4041,
+     "prob": 40,
+     "fair": 2.47,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Donyell Malen marque",
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
+     "stars": 1,
+     "player": "Donyell Malen",
+     "team": "AS Roma",
+     "pid": "259481",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "13 buts et 3 passes en 12 matchs · 10 derniers matchs : 8 buts, 3 passes (joué 9 sur 10) · AS Roma favori (56 %) · 2,0 buts attendus pour AS Roma"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Donyell Malen buteur ou passeur",
+     "p": 0.53,
+     "prob": 53,
+     "fair": 1.89,
+     "stars": 2,
+     "player": "Donyell Malen",
+     "team": "AS Roma",
+     "base": [
+      12,
+      13,
+      3
+     ],
+     "pid": "259481",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "why": "13 buts et 3 passes en 12 matchs · 10 derniers matchs : 8 buts, 3 passes (joué 9 sur 10) · AS Roma favori (56 %) · 2,0 buts attendus pour AS Roma"
+    }
+   }
+  },
+  {
+   "id": "foot-401882786",
+   "sport": "foot",
+   "league": "LaLiga",
+   "code": "esp.1",
+   "kickoff": "2026-12-04T20:00:00+00:00",
+   "time": "21:00",
+   "home": "Alavés",
+   "away": "Espanyol",
+   "state": "pre",
+   "xgH": 1.23,
+   "xgA": 0.88,
+   "pH": 44,
+   "pD": 29,
+   "pA": 27,
+   "edate": "20261204",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Alavés ou nul",
+     "p": 0.7344,
+     "prob": 73,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Alavés 10 marqués / 16 encaissés · Espanyol 8 / 9"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Alavés",
+     "p": 0.4423,
+     "prob": 44,
+     "fair": 2.26,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1866,
-     "prob": 19,
-     "fair": 5.36,
+     "p": 0.1484,
+     "prob": 15,
+     "fair": 6.74,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
-     "label": "Spurs gagne sans encaisser de but",
-     "p": 0.3277,
-     "prob": 33,
-     "fair": 3.05,
+     "label": "Alavés gagne sans encaisser de but",
+     "p": 0.2924,
+     "prob": 29,
+     "fair": 3.42,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "James Maddison marque",
-     "p": 0.17,
-     "prob": 17,
-     "fair": 5.88,
+     "label": "Lucas Boyé marque",
+     "p": 0.26,
+     "prob": 26,
+     "fair": 3.85,
      "stars": 1,
-     "player": "James Maddison",
-     "team": "Spurs",
-     "pid": "194450",
-     "stats_league": "eng.1",
+     "player": "Lucas Boyé",
+     "team": "Alavés",
+     "pid": "207236",
+     "stats_league": "esp.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
+     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Alavés annoncé gagnant (44 %) · 1,2 but attendu pour Alavés"
     },
     "decisive": {
      "market": "dec",
-     "label": "James Maddison buteur ou passeur",
-     "p": 0.18,
-     "prob": 18,
-     "fair": 5.56,
+     "label": "Lucas Boyé buteur ou passeur",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1,
-     "player": "James Maddison",
-     "team": "Spurs",
+     "player": "Lucas Boyé",
+     "team": "Alavés",
      "base": [
-      8,
-      3,
-      0
+      12,
+      6,
+      1
      ],
-     "pid": "194450",
-     "stats_league": "eng.1",
+     "pid": "207236",
+     "stats_league": "esp.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
+     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Alavés annoncé gagnant (44 %) · 1,2 but attendu pour Alavés"
     }
    }
   },
@@ -925,14 +1183,20 @@
   }
  ],
  "summary": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "yesterday": {
-   "n": 117,
-   "ok": 55
+   "n": 19,
+   "ok": 5
   },
-  "foot": 1,
+  "foot": 4,
   "nhl": 12,
   "top": [
+   {
+    "label": "Bayern ou nul",
+    "prob": 92,
+    "time": "20:30",
+    "match": "Bayern – Paderborn"
+   },
    {
     "label": "Connor McDavid : au moins 1 point",
     "prob": 78,
@@ -940,16 +1204,10 @@
     "match": "Edmonton Oilers – Washington Capitals"
    },
    {
-    "label": "Victoire Carolina Hurricanes",
-    "prob": 75,
-    "time": "01:00",
-    "match": "Carolina Hurricanes – Columbus Blue Jackets"
-   },
-   {
-    "label": "Adam Fox : au moins 1 point",
-    "prob": 68,
-    "time": "01:00",
-    "match": "New York Rangers – San Jose Sharks"
+    "label": "Nul ou AS Roma",
+    "prob": 77,
+    "time": "20:45",
+    "match": "Bologna – AS Roma"
    }
   ]
  }

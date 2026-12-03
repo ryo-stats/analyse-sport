@@ -1,46 +1,828 @@
 {
- "generated": "2026-12-03T23:54+01:00",
- "date": "2026-12-03",
+ "generated": "2026-12-04T00:19+01:00",
+ "date": "2026-12-04",
  "nhl_date": "2026-12-03",
  "foot": [
   {
-   "id": "foot-401878749",
+   "id": "foot-401884718",
    "sport": "foot",
-   "league": "Premier League",
-   "kickoff": "2026-12-03T20:00:00+00:00",
-   "time": "21:00",
-   "state": "post",
-   "score": "1-1",
-   "home": "Spurs",
-   "away": "Fulham",
-   "form_h": "NVVDV",
-   "form_a": "NDNNN",
-   "rank_h": 8,
-   "rank_a": 16,
-   "pH": 43,
-   "pD": 33,
-   "pA": 24,
+   "league": "Bundesliga",
+   "kickoff": "2026-12-04T19:30:00+00:00",
+   "time": "20:30",
+   "state": "pre",
+   "score": null,
+   "home": "Bayern",
+   "away": "Paderborn",
+   "form_h": "VNDNV",
+   "form_a": "NDNND",
+   "rank_h": 2,
+   "rank_a": 11,
+   "pH": 78,
+   "pD": 13,
+   "pA": 8,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.04,
-   "xgA": 0.68,
+   "xgH": 2.78,
+   "xgA": 0.81,
    "scores": [
-    "1-0",
-    "0-0",
-    "1-1"
+    "2-0",
+    "3-0",
+    "2-1"
    ],
    "scorep": [
-    19,
-    18,
-    13
+    11,
+    10,
+    9
    ],
-   "over25": 25,
-   "btts": 32,
+   "over25": 70,
+   "btts": 52,
    "squad_h": [
     {
-     "name": "James Maddison",
+     "name": "Michael Olise",
      "pos": "Milieu",
      "side": "h",
-     "team": "Spurs",
+     "team": "Bayern",
+     "goals": 6,
+     "assists": 3,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 5,
+      "a": 3
+     },
+     "p_goal": 40,
+     "p_dec": 57,
+     "pid": "286831",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Harry Kane",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Bayern",
+     "goals": 4,
+     "assists": 8,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 4,
+      "a": 8
+     },
+     "p_goal": 34,
+     "p_dec": 69,
+     "pid": "142200",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Luis Díaz",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Bayern",
+     "goals": 4,
+     "assists": 1,
+     "apps": 7,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 3,
+      "a": 1
+     },
+     "p_goal": 30,
+     "p_dec": 37,
+     "pid": "257390",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Dayot Upamecano",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Bayern",
+     "goals": 3,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 21,
+     "p_dec": 22,
+     "pid": "222793",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Lennart Karl",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Bayern",
+     "goals": 2,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 18,
+     "p_dec": 20,
+     "pid": "402841",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Nathaniel Brown",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Bayern",
+     "goals": 2,
+     "assists": 2,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 17,
+     "p_dec": 31,
+     "pid": "120829",
+     "stats_league": "ger.1",
+     "season": 2026
+    }
+   ],
+   "squad_a": [
+    {
+     "name": "Stefano Marino",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Paderborn",
+     "goals": 5,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 0
+     },
+     "p_goal": 20,
+     "p_dec": 22,
+     "pid": "332543",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Steffen Tigges",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Paderborn",
+     "goals": 3,
+     "assists": 2,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 3,
+      "a": 2
+     },
+     "p_goal": 13,
+     "p_dec": 20,
+     "pid": "231764",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Gabriel Vidovic",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Paderborn",
+     "goals": 1,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 7,
+     "p_dec": 12,
+     "pid": "323936",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Marvin Pieringer",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Paderborn",
+     "goals": 1,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 7,
+     "pid": "312389",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Raphael Obermair",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Paderborn",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 8,
+     "pid": "251639",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Santiago Castaneda",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Paderborn",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 8,
+     "pid": "338837",
+     "stats_league": "ger.1",
+     "season": 2026
+    }
+   ],
+   "ctx": [
+    "Bayern : 2e, 23 points, 30 buts marqués et 10 encaissés en 11 matchs.",
+    "Paderborn : 11e, 13 points, 16 buts marqués et 16 encaissés en 11 matchs.",
+    "Bayern : 25 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
+    "Paderborn : 16 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
+   ],
+   "reading": "Bayern est nettement favori (78 %).",
+   "stakes": "Bayern (2e) défend une place qualificative pour la Ligue des champions.",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Bayern ou nul",
+     "p": 0.918,
+     "prob": 92,
+     "fair": 1.09,
+     "stars": 5,
+     "why": "10 derniers matchs : Bayern 25 marqués / 9 encaissés · Paderborn 16 / 16"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Bayern",
+     "p": 0.7833,
+     "prob": 78,
+     "fair": 1.28,
+     "stars": 4
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 2-0",
+     "p": 0.1065,
+     "prob": 11,
+     "fair": 9.39,
+     "stars": 1,
+     "value": "2-0"
+    },
+    "fun": {
+     "market": "wh_nil",
+     "label": "Bayern gagne sans encaisser de but",
+     "p": 0.4171,
+     "prob": 42,
+     "fair": 2.4,
+     "stars": 1
+    },
+    "fun_alt": [
+     {
+      "market": "h3",
+      "label": "Bayern gagne avec 3 buts d'écart ou plus",
+      "p": 0.3683,
+      "prob": 37,
+      "fair": 2.72,
+      "stars": 1
+     },
+     {
+      "market": "wh_btts",
+      "label": "Bayern gagne et les deux équipes marquent",
+      "p": 0.3663,
+      "prob": 37,
+      "fair": 2.73,
+      "stars": 1
+     }
+    ],
+    "player": {
+     "market": "scorer",
+     "label": "Michael Olise marque",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
+     "stars": 1,
+     "player": "Michael Olise",
+     "team": "Bayern",
+     "pid": "286831",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · Bayern favori (78 %) · 2,8 buts attendus pour Bayern"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Michael Olise buteur ou passeur",
+     "p": 0.57,
+     "prob": 57,
+     "fair": 1.75,
+     "stars": 2,
+     "player": "Michael Olise",
+     "team": "Bayern",
+     "base": [
+      10,
+      6,
+      3
+     ],
+     "pid": "286831",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · Bayern favori (78 %) · 2,8 buts attendus pour Bayern"
+    }
+   },
+   "second": {
+    "src": "marché des paris",
+    "agree": true
+   },
+   "country": "Allemagne",
+   "code": "ger.1",
+   "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/10.png",
+   "logo_h": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+   "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
+  },
+  {
+   "id": "foot-401876378",
+   "sport": "foot",
+   "league": "Ligue 1",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "time": "20:45",
+   "state": "pre",
+   "score": null,
+   "home": "Toulouse",
+   "away": "PSG",
+   "form_h": "VNVDN",
+   "form_a": "VNVVV",
+   "rank_h": 10,
+   "rank_a": 1,
+   "pH": 24,
+   "pD": 22,
+   "pA": 54,
+   "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
+   "xgH": 1.26,
+   "xgA": 1.96,
+   "scores": [
+    "1-1",
+    "1-2",
+    "0-1"
+   ],
+   "scorep": [
+    10,
+    10,
+    8
+   ],
+   "over25": 62,
+   "btts": 61,
+   "squad_h": [
+    {
+     "name": "Casper Tengstedt",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Toulouse",
+     "goals": 6,
+     "assists": 2,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 6,
+      "a": 2
+     },
+     "p_goal": 31,
+     "p_dec": 40,
+     "pid": "306664",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Thomas Jørgensen",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Toulouse",
+     "goals": 4,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 4,
+      "a": 1
+     },
+     "p_goal": 22,
+     "p_dec": 29,
+     "pid": "362777",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Jacen Russell-Rowe",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Toulouse",
+     "goals": 3,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 16,
+     "p_dec": 18,
+     "pid": "297121",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Sion Oppong",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Toulouse",
+     "goals": 2,
+     "assists": 1,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 12,
+     "p_dec": 18,
+     "pid": "399428",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Santiago Hidalgo",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Toulouse",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "338873",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Aron Donnum",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Toulouse",
+     "goals": 1,
+     "assists": 1,
+     "apps": 6,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 6,
+     "p_dec": 12,
+     "pid": "252740",
+     "stats_league": "fra.1",
+     "season": 2026
+    }
+   ],
+   "squad_a": [
+    {
+     "name": "Ferran Torres",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "PSG",
+     "goals": 5,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
+      "a": 1
+     },
+     "p_goal": 27,
+     "p_dec": 33,
+     "pid": "265869",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Senny Mayulu",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "PSG",
+     "goals": 4,
+     "assists": 2,
+     "apps": 6,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 4,
+      "a": 2
+     },
+     "p_goal": 24,
+     "p_dec": 35,
+     "pid": "379088",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Achraf Hakimi",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "PSG",
+     "goals": 3,
+     "assists": 3,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 3,
+      "a": 3
+     },
+     "p_goal": 19,
+     "p_dec": 34,
+     "pid": "240233",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Marquinhos",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "PSG",
+     "goals": 3,
+     "assists": 0,
+     "apps": 7,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 16,
+     "p_dec": 16,
+     "pid": "159047",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Mika Godts",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "PSG",
+     "goals": 2,
+     "assists": 3,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 15,
+     "p_dec": 29,
+     "pid": "353363",
+     "stats_league": "fra.1",
+     "season": 2026
+    },
+    {
+     "name": "Désiré Doué",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "PSG",
+     "goals": 2,
+     "assists": 1,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 15,
+     "p_dec": 22,
+     "pid": "336388",
+     "stats_league": "fra.1",
+     "season": 2026
+    }
+   ],
+   "ctx": [
+    "Toulouse : 10e, 17 points, 19 buts marqués et 17 encaissés en 12 matchs.",
+    "PSG : 1er, 29 points, 27 buts marqués et 12 encaissés en 12 matchs.",
+    "Toulouse : 17 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat.",
+    "PSG : 23 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat."
+   ],
+   "reading": "PSG est favori sans écraser le match (54 %).",
+   "stakes": "PSG est leader (29 points).",
+   "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou PSG",
+     "p": 0.7563,
+     "prob": 76,
+     "fair": 1.32,
+     "stars": 4,
+     "why": "10 derniers matchs : Toulouse 17 marqués / 13 encaissés · PSG 23 / 8"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire PSG",
+     "p": 0.5369,
+     "prob": 54,
+     "fair": 1.86,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.0968,
+     "prob": 10,
+     "fair": 10.33,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
+     "stars": 1
+    },
+    "fun_alt": [
+     {
+      "market": "wa_o25",
+      "label": "PSG gagne et plus de 2,5 buts",
+      "p": 0.381,
+      "prob": 38,
+      "fair": 2.62,
+      "stars": 1
+     },
+     {
+      "market": "htft_a",
+      "label": "PSG mène à la mi-temps et gagne le match",
+      "p": 0.3401,
+      "prob": 34,
+      "fair": 2.94,
+      "stars": 1
+     }
+    ],
+    "player": {
+     "market": "scorer",
+     "label": "Ferran Torres marque",
+     "p": 0.27,
+     "prob": 27,
+     "fair": 3.7,
+     "stars": 1,
+     "player": "Ferran Torres",
+     "team": "PSG",
+     "pid": "265869",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 1 passe · PSG favori (54 %) · 2,0 buts attendus pour PSG"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Ferran Torres buteur ou passeur",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
+     "stars": 1,
+     "player": "Ferran Torres",
+     "team": "PSG",
+     "base": [
+      12,
+      5,
+      1
+     ],
+     "pid": "265869",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 1 passe · PSG favori (54 %) · 2,0 buts attendus pour PSG"
+    }
+   },
+   "second": {
+    "src": "marché des paris",
+    "agree": true
+   },
+   "country": "France",
+   "code": "fra.1",
+   "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
+   "logo_h": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+   "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+  },
+  {
+   "id": "foot-401874984",
+   "sport": "foot",
+   "league": "Serie A",
+   "kickoff": "2026-12-04T19:45:00+00:00",
+   "time": "20:45",
+   "state": "pre",
+   "score": null,
+   "home": "Bologna",
+   "away": "AS Roma",
+   "form_h": "NNVVV",
+   "form_a": "VNVVD",
+   "rank_h": 9,
+   "rank_a": 2,
+   "pH": 23,
+   "pD": 21,
+   "pA": 56,
+   "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
+   "xgH": 1.22,
+   "xgA": 2.01,
+   "scores": [
+    "1-2",
+    "1-1",
+    "0-2"
+   ],
+   "scorep": [
+    10,
+    10,
+    8
+   ],
+   "over25": 63,
+   "btts": 61,
+   "squad_h": [
+    {
+     "name": "Federico Bernardeschi",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Bologna",
+     "goals": 3,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
+      "a": 0
+     },
+     "p_goal": 21,
+     "p_dec": 23,
+     "pid": "180956",
+     "stats_league": "ita.1",
+     "season": 2026
+    },
+    {
+     "name": "Samuel Mbangula",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Bologna",
      "goals": 3,
      "assists": 0,
      "apps": 8,
@@ -50,37 +832,17 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 18,
-     "pid": "194450",
-     "stats_league": "eng.1",
+     "p_goal": 19,
+     "p_dec": 19,
+     "pid": "355997",
+     "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Dominic Solanke",
-     "pos": "Attaquant",
+     "name": "Tommaso Pobega",
+     "pos": "Milieu",
      "side": "h",
-     "team": "Spurs",
-     "goals": 2,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 14,
-     "p_dec": 20,
-     "pid": "194115",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Jan Paul van Hecke",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Spurs",
+     "team": "Bologna",
      "goals": 2,
      "assists": 0,
      "apps": 12,
@@ -90,299 +852,680 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 13,
-     "pid": "282583",
-     "stats_league": "eng.1",
+     "p_goal": 13,
+     "p_dec": 16,
+     "pid": "276654",
+     "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Omar Marmoush",
+     "name": "Riccardo Orsolini",
      "pos": "Attaquant",
      "side": "h",
-     "team": "Spurs",
-     "goals": 1,
+     "team": "Bologna",
+     "goals": 2,
      "assists": 0,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 9,
-     "p_dec": 14,
-     "pid": "303745",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Mathys Tel",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Spurs",
-     "goals": 1,
-     "assists": 0,
-     "apps": 8,
+     "apps": 7,
      "l10": {
       "n": 10,
       "gp": 5,
-      "g": 1,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 8,
-     "p_dec": 9,
-     "pid": "325042",
-     "stats_league": "eng.1",
+     "p_goal": 13,
+     "p_dec": 14,
+     "pid": "234426",
+     "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Archie Gray",
-     "pos": "Milieu",
+     "name": "Nadir Zortea",
+     "pos": "Défenseur",
      "side": "h",
-     "team": "Spurs",
+     "team": "Bologna",
      "goals": 1,
-     "assists": 0,
+     "assists": 1,
      "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 10,
+      "gp": 9,
       "g": 1,
-      "a": 0
+      "a": 1
      },
      "p_goal": 7,
-     "p_dec": 10,
-     "pid": "328050",
-     "stats_league": "eng.1",
+     "p_dec": 13,
+     "pid": "291560",
+     "stats_league": "ita.1",
      "season": 2026
-    }
-   ],
-   "squad_a": [
+    },
     {
-     "name": "Rodrigo Muniz",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Fulham",
-     "goals": 3,
+     "name": "Arthur Theate",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Bologna",
+     "goals": 1,
      "assists": 0,
      "apps": 10,
      "l10": {
       "n": 10,
       "gp": 9,
-      "g": 4,
-      "a": 0
-     },
-     "p_goal": 18,
-     "p_dec": 19,
-     "pid": "301525",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Alex Iwobi",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Fulham",
-     "goals": 1,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
       "g": 1,
       "a": 0
      },
-     "p_goal": 9,
-     "p_dec": 12,
-     "pid": "175063",
-     "stats_league": "eng.1",
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "304222",
+     "stats_league": "ita.1",
      "season": 2026
-    },
+    }
+   ],
+   "squad_a": [
     {
-     "name": "Josh King",
-     "pos": "Milieu",
+     "name": "Donyell Malen",
+     "pos": "Attaquant",
      "side": "a",
-     "team": "Fulham",
-     "goals": 2,
-     "assists": 1,
+     "team": "AS Roma",
+     "goals": 13,
+     "assists": 3,
      "apps": 12,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 1
+      "gp": 9,
+      "g": 8,
+      "a": 3
      },
-     "p_goal": 7,
-     "p_dec": 15,
-     "pid": "409541",
-     "stats_league": "eng.1",
+     "p_goal": 44,
+     "p_dec": 53,
+     "pid": "259481",
+     "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Oscar Bobb",
+     "name": "Matìas Soulè",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "AS Roma",
+     "goals": 5,
+     "assists": 3,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
+      "a": 2
+     },
+     "p_goal": 22,
+     "p_dec": 33,
+     "pid": "323974",
+     "stats_league": "ita.1",
+     "season": 2026
+    },
+    {
+     "name": "Rodrigo Mora",
      "pos": "Milieu",
      "side": "a",
-     "team": "Fulham",
-     "goals": 1,
+     "team": "AS Roma",
+     "goals": 5,
      "assists": 1,
      "apps": 11,
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 1,
+      "g": 4,
       "a": 1
      },
-     "p_goal": 7,
-     "p_dec": 14,
-     "pid": "307111",
-     "stats_league": "eng.1",
+     "p_goal": 22,
+     "p_dec": 27,
+     "pid": "387204",
+     "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Gonzalo García",
-     "pos": "Attaquant",
+     "name": "Niccolò Pisilli",
+     "pos": "Milieu",
      "side": "a",
-     "team": "Fulham",
-     "goals": 1,
+     "team": "AS Roma",
+     "goals": 3,
      "assists": 0,
      "apps": 12,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 0,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 9,
-     "pid": "87297",
-     "stats_league": "eng.1",
+     "p_goal": 13,
+     "p_dec": 14,
+     "pid": "360235",
+     "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Ryan Sessegnon",
+     "name": "Santiago Castro",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "AS Roma",
+     "goals": 2,
+     "assists": 2,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 11,
+     "p_dec": 21,
+     "pid": "250284",
+     "stats_league": "ita.1",
+     "season": 2026
+    },
+    {
+     "name": "Manu Koné",
      "pos": "Milieu",
      "side": "a",
-     "team": "Fulham",
-     "goals": 1,
-     "assists": 0,
-     "apps": 8,
+     "team": "AS Roma",
+     "goals": 2,
+     "assists": 1,
+     "apps": 9,
      "l10": {
       "n": 10,
       "gp": 6,
-      "g": 1,
-      "a": 0
+      "g": 2,
+      "a": 1
      },
-     "p_goal": 6,
-     "p_dec": 7,
-     "pid": "241328",
-     "stats_league": "eng.1",
+     "p_goal": 11,
+     "p_dec": 17,
+     "pid": "285226",
+     "stats_league": "ita.1",
      "season": 2026
     }
    ],
    "ctx": [
-    "Spurs : 8e, 19 points, 15 buts marqués et 12 encaissés en 13 matchs.",
-    "Fulham : 16e, 12 points, 13 buts marqués et 16 encaissés en 13 matchs.",
-    "Spurs : 15 buts marqués et 7 encaissés sur ses 10 derniers matchs de championnat.",
-    "Fulham : 9 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat."
+    "Bologna : 9e, 19 points, 17 buts marqués et 15 encaissés en 13 matchs.",
+    "AS Roma : 2e, 33 points, 40 buts marqués et 11 encaissés en 13 matchs.",
+    "Bologna : 15 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
+    "AS Roma : 30 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat."
    ],
-   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (33 %).",
-   "stakes": "Fulham (16e) lutte pour le maintien, 3 points d'avance sur la zone rouge.",
+   "reading": "AS Roma est favori sans écraser le match (56 %).",
+   "stakes": "AS Roma (2e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Spurs ou nul",
-     "p": 0.7647,
-     "prob": 76,
-     "fair": 1.31,
+     "market": "N2",
+     "label": "Nul ou AS Roma",
+     "p": 0.7719,
+     "prob": 77,
+     "fair": 1.3,
      "stars": 4,
-     "why": "10 derniers matchs : Spurs 14 marqués / 6 encaissés · Fulham 10 / 11"
+     "why": "10 derniers matchs : Bologna 15 marqués / 11 encaissés · AS Roma 30 / 10"
     },
     "winner": {
-     "market": "1",
-     "label": "Victoire Spurs",
-     "p": 0.4341,
-     "prob": 43,
-     "fair": 2.3,
-     "stars": 1
+     "market": "2",
+     "label": "Victoire AS Roma",
+     "p": 0.557,
+     "prob": 56,
+     "fair": 1.8,
+     "stars": 2
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1866,
-     "prob": 19,
-     "fair": 5.36,
+     "label": "Score exact 1-2",
+     "p": 0.0975,
+     "prob": 10,
+     "fair": 10.26,
      "stars": 1,
-     "value": "1-0"
+     "value": "1-2"
     },
     "fun": {
-     "market": "wh_nil",
-     "label": "Spurs gagne sans encaisser de but",
-     "p": 0.3277,
-     "prob": 33,
-     "fair": 3.05,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4041,
+     "prob": 40,
+     "fair": 2.47,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_by1",
-      "label": "Spurs gagne d'un seul but",
-      "p": 0.2604,
-      "prob": 26,
-      "fair": 3.84,
+      "market": "wa_o25",
+      "label": "AS Roma gagne et plus de 2,5 buts",
+      "p": 0.3974,
+      "prob": 40,
+      "fair": 2.52,
       "stars": 1
      },
      {
-      "market": "htft_h",
-      "label": "Spurs mène à la mi-temps et gagne le match",
-      "p": 0.2466,
-      "prob": 25,
-      "fair": 4.05,
+      "market": "htft_a",
+      "label": "AS Roma mène à la mi-temps et gagne le match",
+      "p": 0.3556,
+      "prob": 36,
+      "fair": 2.81,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "James Maddison marque",
-     "p": 0.17,
-     "prob": 17,
-     "fair": 5.88,
+     "label": "Donyell Malen marque",
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
      "stars": 1,
-     "player": "James Maddison",
-     "team": "Spurs",
-     "pid": "194450",
-     "stats_league": "eng.1",
+     "player": "Donyell Malen",
+     "team": "AS Roma",
+     "pid": "259481",
+     "stats_league": "ita.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
+     "why": "13 buts et 3 passes en 12 matchs · 10 derniers matchs : 8 buts, 3 passes (joué 9 sur 10) · AS Roma favori (56 %) · 2,0 buts attendus pour AS Roma"
     },
     "decisive": {
      "market": "dec",
-     "label": "James Maddison buteur ou passeur",
-     "p": 0.18,
-     "prob": 18,
-     "fair": 5.56,
-     "stars": 1,
-     "player": "James Maddison",
-     "team": "Spurs",
+     "label": "Donyell Malen buteur ou passeur",
+     "p": 0.53,
+     "prob": 53,
+     "fair": 1.89,
+     "stars": 2,
+     "player": "Donyell Malen",
+     "team": "AS Roma",
      "base": [
-      8,
-      3,
-      0
+      12,
+      13,
+      3
      ],
-     "pid": "194450",
-     "stats_league": "eng.1",
+     "pid": "259481",
+     "stats_league": "ita.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
+     "why": "13 buts et 3 passes en 12 matchs · 10 derniers matchs : 8 buts, 3 passes (joué 9 sur 10) · AS Roma favori (56 %) · 2,0 buts attendus pour AS Roma"
     }
    },
    "second": {
     "src": "marché des paris",
     "agree": true
    },
-   "country": "Angleterre",
-   "code": "eng.1",
-   "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
-   "logo_h": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+   "country": "Italie",
+   "code": "ita.1",
+   "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
+   "logo_h": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+   "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+  },
+  {
+   "id": "foot-401882786",
+   "sport": "foot",
+   "league": "LaLiga",
+   "kickoff": "2026-12-04T20:00:00+00:00",
+   "time": "21:00",
+   "state": "pre",
+   "score": null,
+   "home": "Alavés",
+   "away": "Espanyol",
+   "form_h": "VVVVN",
+   "form_a": "NVNVD",
+   "rank_h": 9,
+   "rank_a": 11,
+   "pH": 44,
+   "pD": 29,
+   "pA": 27,
+   "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
+   "xgH": 1.23,
+   "xgA": 0.88,
+   "scores": [
+    "1-0",
+    "1-1",
+    "0-0"
+   ],
+   "scorep": [
+    15,
+    13,
+    12
+   ],
+   "over25": 35,
+   "btts": 42,
+   "squad_h": [
+    {
+     "name": "Lucas Boyé",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Alavés",
+     "goals": 6,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 26,
+     "p_dec": 33,
+     "pid": "207236",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Mariano Díaz",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Alavés",
+     "goals": 4,
+     "assists": 5,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 2
+     },
+     "p_goal": 17,
+     "p_dec": 35,
+     "pid": "198832",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Ángel Pérez",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Alavés",
+     "goals": 2,
+     "assists": 4,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 13,
+     "p_dec": 26,
+     "pid": "374621",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Toni Martínez",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Alavés",
+     "goals": 1,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 10,
+     "p_dec": 11,
+     "pid": "181757",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Denis Suárez",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Alavés",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 9,
+     "pid": "163068",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Ville Koski",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Alavés",
+     "goals": 1,
+     "assists": 0,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "149306",
+     "stats_league": "esp.1",
+     "season": 2026
+    }
+   ],
+   "squad_a": [
+    {
+     "name": "Roberto Fernández",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Espanyol",
+     "goals": 7,
+     "assists": 0,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 4,
+      "a": 0
+     },
+     "p_goal": 33,
+     "p_dec": 35,
+     "pid": "318773",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Bryan Zaragoza",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Espanyol",
+     "goals": 1,
+     "assists": 1,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 8,
+     "p_dec": 15,
+     "pid": "311571",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Edu Expósito",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Espanyol",
+     "goals": 1,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 11,
+     "pid": "255272",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Leandro Cabrera",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Espanyol",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "133259",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Tyrhys Dolan",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Espanyol",
+     "goals": 1,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 6,
+     "p_dec": 13,
+     "pid": "306520",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Marcos Fernández",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Espanyol",
+     "goals": 1,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 4,
+     "p_dec": 11,
+     "pid": "354621",
+     "stats_league": "esp.1",
+     "season": 2026
+    }
+   ],
+   "ctx": [
+    "Alavés : 9e, 19 points, 20 buts marqués et 19 encaissés en 14 matchs.",
+    "Espanyol : 11e, 16 points, 14 buts marqués et 14 encaissés en 14 matchs.",
+    "Alavés : 10 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Espanyol : 8 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat."
+   ],
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (29 %).",
+   "stakes": "Match de milieu de tableau : enjeu modéré au classement. Adversaires directs au classement : 3 points d'écart.",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Alavés ou nul",
+     "p": 0.7344,
+     "prob": 73,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Alavés 10 marqués / 16 encaissés · Espanyol 8 / 9"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Alavés",
+     "p": 0.4423,
+     "prob": 44,
+     "fair": 2.26,
+     "stars": 1
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-0",
+     "p": 0.1484,
+     "prob": 15,
+     "fair": 6.74,
+     "stars": 1,
+     "value": "1-0"
+    },
+    "fun": {
+     "market": "wh_nil",
+     "label": "Alavés gagne sans encaisser de but",
+     "p": 0.2924,
+     "prob": 29,
+     "fair": 3.42,
+     "stars": 1
+    },
+    "fun_alt": [
+     {
+      "market": "htft_h",
+      "label": "Alavés mène à la mi-temps et gagne le match",
+      "p": 0.2582,
+      "prob": 26,
+      "fair": 3.87,
+      "stars": 1
+     },
+     {
+      "market": "wh_by1",
+      "label": "Alavés gagne d'un seul but",
+      "p": 0.2453,
+      "prob": 25,
+      "fair": 4.08,
+      "stars": 1
+     }
+    ],
+    "player": {
+     "market": "scorer",
+     "label": "Lucas Boyé marque",
+     "p": 0.26,
+     "prob": 26,
+     "fair": 3.85,
+     "stars": 1,
+     "player": "Lucas Boyé",
+     "team": "Alavés",
+     "pid": "207236",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Alavés annoncé gagnant (44 %) · 1,2 but attendu pour Alavés"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Lucas Boyé buteur ou passeur",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
+     "stars": 1,
+     "player": "Lucas Boyé",
+     "team": "Alavés",
+     "base": [
+      12,
+      6,
+      1
+     ],
+     "pid": "207236",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Alavés annoncé gagnant (44 %) · 1,2 but attendu pour Alavés"
+    }
+   },
+   "second": {
+    "src": "marché des paris",
+    "agree": true
+   },
+   "country": "Espagne",
+   "code": "esp.1",
+   "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/15.png",
+   "logo_h": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+   "logo_a": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
   }
  ],
  "nhl": [
@@ -36284,16 +37427,32 @@
  },
  "notes": [],
  "form": {
-  "foot": 2,
+  "foot": 8,
   "nhl": 24
  },
  "second": {
   "foot": {
-   "ok": 0,
+   "ok": 4,
    "elo": {
-    "eng.1": 871
+    "fra.1": 705,
+    "esp.1": 875,
+    "ita.1": 882,
+    "ger.1": 685
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 108
+    },
+    "esp.1": {
+     "2026": 141
+    },
+    "ita.1": {
+     "2026": 130
+    },
+    "ger.1": {
+     "2026": 99
+    }
+   },
    "status": "ok"
   },
   "nhl": {
