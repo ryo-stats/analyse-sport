@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T19:58+01:00",
+ "generated": "2026-12-03T20:23+01:00",
  "date": "2026-12-03",
  "nhl_date": "2026-12-03",
  "foot": [
@@ -17,65 +17,25 @@
    "form_a": "DNNND",
    "rank_h": 11,
    "rank_a": 17,
-   "pH": 49,
-   "pD": 29,
-   "pA": 22,
+   "pH": 43,
+   "pD": 33,
+   "pA": 24,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.31,
-   "xgA": 0.77,
+   "xgH": 1.04,
+   "xgA": 0.68,
    "scores": [
     "1-0",
-    "1-1",
-    "0-0"
+    "0-0",
+    "1-1"
    ],
    "scorep": [
-    16,
-    13,
+    19,
+    18,
     13
    ],
-   "over25": 34,
-   "btts": 39,
+   "over25": 25,
+   "btts": 32,
    "squad_h": [
-    {
-     "name": "James Maddison",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Spurs",
-     "goals": 3,
-     "assists": 0,
-     "apps": 8,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 21,
-     "p_dec": 22,
-     "pid": "194450",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Dominic Solanke",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Spurs",
-     "goals": 2,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 18,
-     "p_dec": 26,
-     "pid": "194115",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
     {
      "name": "Jan Paul van Hecke",
      "pos": "Défenseur",
@@ -90,11 +50,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 16,
+     "p_goal": 12,
+     "p_dec": 13,
      "pid": "282583",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Omar Marmoush",
@@ -110,31 +71,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 14,
+     "p_goal": 9,
+     "p_dec": 11,
      "pid": "303745",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Mathys Tel",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Spurs",
-     "goals": 1,
-     "assists": 0,
-     "apps": 8,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 12,
-     "pid": "325042",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Archie Gray",
@@ -150,11 +92,75 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 9,
-     "p_dec": 13,
+     "p_goal": 7,
+     "p_dec": 10,
      "pid": "328050",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Conor Gallagher",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Spurs",
+     "goals": 1,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "266696",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Luca Williams-Barnett",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Spurs",
+     "goals": 1,
+     "assists": 0,
+     "apps": 4,
+     "l10": {
+      "n": 10,
+      "gp": 4,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "395939",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Dominic Solanke",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Spurs",
+     "goals": 2,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 4,
+     "p_dec": 7,
+     "pid": "194115",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -172,11 +178,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 18,
+     "p_goal": 15,
+     "p_dec": 16,
      "pid": "301525",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Josh King",
@@ -192,11 +199,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 18,
+     "p_goal": 9,
+     "p_dec": 16,
      "pid": "409541",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Alex Iwobi",
@@ -212,51 +220,33 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 13,
+     "p_goal": 9,
+     "p_dec": 11,
      "pid": "175063",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Oscar Bobb",
+     "name": "Ryan Sessegnon",
      "pos": "Milieu",
      "side": "a",
      "team": "Fulham",
      "goals": 1,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 7,
-     "p_dec": 15,
-     "pid": "307111",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Gonzalo García",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Fulham",
-     "goals": 1,
      "assists": 0,
-     "apps": 12,
+     "apps": 8,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 0,
+      "gp": 6,
+      "g": 1,
       "a": 0
      },
-     "p_goal": 7,
-     "p_dec": 9,
-     "pid": "87297",
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "241328",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "César Palacios",
@@ -272,106 +262,133 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 7,
+     "p_goal": 2,
+     "p_dec": 2,
      "pid": "12172",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Gonzalo García",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Fulham",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 2,
+     "pid": "87297",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Spurs : 11e, 18 points, 14 buts marqués et 11 encaissés en 12 matchs.",
     "Fulham : 17e, 11 points, 12 buts marqués et 15 encaissés en 12 matchs.",
     "Spurs : 14 buts marqués et 6 encaissés sur ses 10 derniers matchs de championnat.",
-    "Fulham : 10 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
+    "Fulham : 10 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
+    "Spurs : attaque revue à la baisse (−21 %) d'après la compo officielle (James Maddison, Dominic Solanke ne commencent pas).",
+    "Fulham : attaque revue à la baisse (−12 %) d'après la compo officielle (César Palacios, Oscar Bobb, Gonzalo García ne commencent pas).",
+    "Compositions officielles prises en compte : James Maddison (absent) ne commence pas le match."
    ],
-   "reading": "Spurs est favori sans écraser le match (49 %).",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (33 %).",
    "stakes": "Fulham (17e) lutte pour le maintien, 2 points d'avance sur la zone rouge.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Spurs ou nul",
-     "p": 0.7803,
-     "prob": 78,
-     "fair": 1.28,
+     "p": 0.7647,
+     "prob": 76,
+     "fair": 1.31,
      "stars": 4,
      "why": "10 derniers matchs : Spurs 14 marqués / 6 encaissés · Fulham 10 / 11"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Spurs",
-     "p": 0.4936,
-     "prob": 49,
-     "fair": 2.03,
+     "p": 0.4341,
+     "prob": 43,
+     "fair": 2.3,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1637,
-     "prob": 16,
-     "fair": 6.11,
+     "p": 0.1867,
+     "prob": 19,
+     "fair": 5.36,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Spurs gagne sans encaisser de but",
-     "p": 0.3379,
-     "prob": 34,
-     "fair": 2.96,
+     "p": 0.3278,
+     "prob": 33,
+     "fair": 3.05,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "htft_h",
-      "label": "Spurs mène à la mi-temps et gagne le match",
-      "p": 0.2926,
-      "prob": 29,
-      "fair": 3.42,
+      "market": "wh_by1",
+      "label": "Spurs gagne d'un seul but",
+      "p": 0.2604,
+      "prob": 26,
+      "fair": 3.84,
       "stars": 1
      },
      {
-      "market": "wh_by1",
-      "label": "Spurs gagne d'un seul but",
-      "p": 0.2613,
-      "prob": 26,
-      "fair": 3.83,
+      "market": "htft_h",
+      "label": "Spurs mène à la mi-temps et gagne le match",
+      "p": 0.2466,
+      "prob": 25,
+      "fair": 4.05,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "James Maddison marque",
-     "p": 0.21,
-     "prob": 21,
-     "fair": 4.76,
+     "label": "Jan Paul van Hecke marque",
+     "p": 0.12,
+     "prob": 12,
+     "fair": 8.33,
      "stars": 1,
-     "player": "James Maddison",
+     "player": "Jan Paul van Hecke",
      "team": "Spurs",
-     "pid": "194450",
+     "lineup": "start",
+     "pid": "282583",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs favori (49 %) · 1,3 but attendu pour Spurs"
+     "why": "2 buts et 0 passe en 12 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
     },
     "decisive": {
      "market": "dec",
-     "label": "James Maddison buteur ou passeur",
-     "p": 0.22,
-     "prob": 22,
-     "fair": 4.55,
+     "label": "Jan Paul van Hecke buteur ou passeur",
+     "p": 0.13,
+     "prob": 13,
+     "fair": 7.69,
      "stars": 1,
-     "player": "James Maddison",
+     "player": "Jan Paul van Hecke",
      "team": "Spurs",
      "base": [
-      8,
-      3,
+      12,
+      2,
       0
      ],
-     "pid": "194450",
+     "lineup": "start",
+     "pid": "282583",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 7 sur 10) · Spurs favori (49 %) · 1,3 but attendu pour Spurs"
+     "why": "2 buts et 0 passe en 12 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Spurs annoncé gagnant (43 %) · 1,0 but attendu pour Spurs"
     }
    },
    "second": {
@@ -36224,7 +36241,11 @@
    "elo": {
     "eng.1": 871
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 129
+    }
+   },
    "status": "ok"
   },
   "nhl": {
