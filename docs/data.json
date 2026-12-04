@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:06+01:00",
+ "generated": "2026-12-04T20:31+01:00",
  "date": "2026-12-04",
  "nhl_date": "2026-12-04",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-04T19:30:00+00:00",
    "time": "20:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Bayern",
    "away": "Paderborn",
    "form_h": "VNDNV",
@@ -296,8 +296,6 @@
     "Paderborn : 11e, 13 points, 16 buts marqués et 16 encaissés en 11 matchs.",
     "Bayern : 25 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
     "Paderborn : 16 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Bayern : attaque revue à la baisse (−25 %) d'après la compo officielle (Dayot Upamecano, Harry Kane, Luis Díaz ne commencent pas).",
-    "Paderborn : attaque revue à la baisse (−20 %) d'après la compo officielle (Steffen Tigges ne commence pas).",
     "Compositions officielles prises en compte : Dayot Upamecano (absent), Harry Kane (absent), Luis Díaz (remplaçant) ne commencent pas le match."
    ],
    "reading": "Bayern est nettement favori (71 %).",
@@ -341,7 +339,7 @@
      {
       "market": "scw",
       "label": "Michael Olise marque et Bayern gagne",
-      "p": 0.2821,
+      "p": 0.2822,
       "prob": 28,
       "fair": 3.54,
       "stars": 1,
@@ -352,9 +350,9 @@
      {
       "market": "wh_btts",
       "label": "Bayern gagne et les deux équipes marquent",
-      "p": 0.2509,
+      "p": 0.251,
       "prob": 25,
-      "fair": 3.99,
+      "fair": 3.98,
       "stars": 1
      }
     ],
@@ -33722,14 +33720,27 @@
  },
  "second": {
   "foot": {
-   "ok": 4,
+   "ok": 3,
    "elo": {
     "fra.1": 705,
     "esp.1": 875,
     "ita.1": 882,
     "ger.1": 685
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 108
+    },
+    "esp.1": {
+     "2026": 141
+    },
+    "ita.1": {
+     "2026": 130
+    },
+    "ger.1": {
+     "2026": 99
+    }
+   },
    "status": "ok"
   },
   "nhl": {
