@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:30+01:00",
+ "generated": "2026-12-04T14:23+01:00",
  "date": "2026-12-04",
  "nhl_date": "2026-12-04",
  "foot": [
@@ -1700,7 +1700,7 @@
       "a": 2
      },
      "p_goal": 20,
-     "p_point": 34,
+     "p_point": 35,
      "p_assist": 17
     }
    ],
@@ -1846,16 +1846,16 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.5859,
+     "p": 0.5866,
      "prob": 59,
-     "fair": 1.71,
+     "fair": 1.7,
      "stars": 2,
      "why": "10 derniers matchs : New York Islanders 6 victoires · San Jose Sharks 4"
     },
     "winner": {
      "market": "win_h",
      "label": "Victoire New York Islanders",
-     "p": 0.55,
+     "p": 0.5501,
      "prob": 55,
      "fair": 1.82,
      "stars": 2
@@ -1863,7 +1863,7 @@
     "fun": {
      "market": "h2",
      "label": "New York Islanders gagne par 2 buts d'écart ou plus",
-     "p": 0.3479,
+     "p": 0.348,
      "prob": 35,
      "fair": 2.87,
      "stars": 1
@@ -1872,7 +1872,7 @@
      {
       "market": "wh_o55",
       "label": "New York Islanders gagne et plus de 5,5 buts",
-      "p": 0.3257,
+      "p": 0.3261,
       "prob": 33,
       "fair": 3.07,
       "stars": 1
@@ -1880,9 +1880,9 @@
      {
       "market": "wh_o65",
       "label": "New York Islanders gagne et plus de 6,5 buts",
-      "p": 0.2632,
+      "p": 0.2636,
       "prob": 26,
-      "fair": 3.8,
+      "fair": 3.79,
       "stars": 1
      }
     ],
@@ -1896,7 +1896,7 @@
      "player": "Mathew Barzal",
      "pid": 8478445,
      "team": "New York Islanders",
-     "why": "2 buts et 4 passes en 10 matchs · New York Islanders favori (55 %) · 3,2 buts attendus pour New York Islanders"
+     "why": "2 buts et 4 passes en 10 matchs · New York Islanders favori (55 %) · 3,3 buts attendus pour New York Islanders"
     },
     "scorer": {
      "market": "goal",
@@ -1908,7 +1908,7 @@
      "player": "Bo Horvat",
      "pid": 8477500,
      "team": "New York Islanders",
-     "why": "9 buts et 14 passes en 28 matchs · 10 derniers matchs : 1 but, 4 passes · New York Islanders favori (55 %) · 3,2 buts attendus pour New York Islanders"
+     "why": "9 buts et 14 passes en 28 matchs · 10 derniers matchs : 1 but, 4 passes · New York Islanders favori (55 %) · 3,3 buts attendus pour New York Islanders"
     }
    },
    "second": {
@@ -2255,24 +2255,24 @@
     "fun": {
      "market": "o65",
      "label": "Plus de 6,5 buts",
-     "p": 0.3691,
+     "p": 0.3697,
      "prob": 37,
-     "fair": 2.71,
+     "fair": 2.7,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wh_o55",
       "label": "St. Louis Blues gagne et plus de 5,5 buts",
-      "p": 0.3216,
+      "p": 0.3221,
       "prob": 32,
-      "fair": 3.11,
+      "fair": 3.1,
       "stars": 1
      },
      {
       "market": "h3",
       "label": "St. Louis Blues gagne par 3 buts d'écart ou plus",
-      "p": 0.2519,
+      "p": 0.252,
       "prob": 25,
       "fair": 3.97,
       "stars": 1
@@ -2331,7 +2331,7 @@
    "pA": 56,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
    "xgH": 2.75,
-   "xgA": 3.66,
+   "xgA": 3.67,
    "total": 6.4,
    "scores": [
     "2-3",
@@ -2442,7 +2442,7 @@
      },
      "p_goal": 17,
      "p_point": 35,
-     "p_assist": 20
+     "p_assist": 21
     },
     {
      "name": "Liam Ohgren",
@@ -2527,8 +2527,29 @@
       "a": 4
      },
      "p_goal": 27,
-     "p_point": 51,
+     "p_point": 52,
      "p_assist": 33
+    },
+    {
+     "name": "Jiri Kulich",
+     "pos": "Centre",
+     "cur": "6 buts, 5 passes en 20",
+     "new": false,
+     "side": "a",
+     "team": "Buffalo Sabres",
+     "goals": 6,
+     "assists": 5,
+     "gp": 20,
+     "pid": 8483468,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 3
+     },
+     "p_goal": 25,
+     "p_point": 42,
+     "p_assist": 22
     },
     {
      "name": "Jason Zucker",
@@ -2548,29 +2569,8 @@
       "a": 3
      },
      "p_goal": 24,
-     "p_point": 44,
+     "p_point": 45,
      "p_assist": 26
-    },
-    {
-     "name": "Jiri Kulich",
-     "pos": "Centre",
-     "cur": "6 buts, 5 passes en 20",
-     "new": false,
-     "side": "a",
-     "team": "Buffalo Sabres",
-     "goals": 6,
-     "assists": 5,
-     "gp": 20,
-     "pid": 8483468,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 3
-     },
-     "p_goal": 24,
-     "p_point": 42,
-     "p_assist": 22
     },
     {
      "name": "Josh Norris",
@@ -2629,7 +2629,7 @@
     "main": {
      "market": "win_a",
      "label": "Victoire Buffalo Sabres",
-     "p": 0.635,
+     "p": 0.6351,
      "prob": 64,
      "fair": 1.57,
      "stars": 3,
@@ -2638,7 +2638,7 @@
     "winner": {
      "market": "win_a",
      "label": "Victoire Buffalo Sabres",
-     "p": 0.635,
+     "p": 0.6351,
      "prob": 64,
      "fair": 1.57,
      "stars": 3,
@@ -2647,16 +2647,16 @@
     "fun": {
      "market": "wa_o55",
      "label": "Buffalo Sabres gagne et plus de 5,5 buts",
-     "p": 0.4022,
+     "p": 0.4026,
      "prob": 40,
-     "fair": 2.49,
+     "fair": 2.48,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wa_o65",
       "label": "Buffalo Sabres gagne et plus de 6,5 buts",
-      "p": 0.3253,
+      "p": 0.3258,
       "prob": 33,
       "fair": 3.07,
       "stars": 1
@@ -2664,7 +2664,7 @@
      {
       "market": "a3",
       "label": "Buffalo Sabres gagne par 3 buts d'écart ou plus",
-      "p": 0.2717,
+      "p": 0.2718,
       "prob": 27,
       "fair": 3.68,
       "stars": 1
@@ -2720,15 +2720,15 @@
    "winA": 41,
    "pH": 51,
    "pD": 16,
-   "pA": 34,
+   "pA": 33,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
    "xgH": 3.57,
-   "xgA": 3.01,
+   "xgA": 2.99,
    "total": 6.6,
    "scores": [
     "3-2",
-    "4-3",
-    "4-2"
+    "4-2",
+    "4-3"
    ],
    "scorep": [
     5,
@@ -2919,7 +2919,7 @@
       "a": 6
      },
      "p_goal": 22,
-     "p_point": 48,
+     "p_point": 47,
      "p_assist": 32
     },
     {
@@ -2941,7 +2941,7 @@
      },
      "p_goal": 19,
      "p_point": 46,
-     "p_assist": 33
+     "p_assist": 32
     },
     {
      "name": "Mackie Samoskevich",
@@ -2960,9 +2960,9 @@
       "g": 1,
       "a": 5
      },
-     "p_goal": 18,
+     "p_goal": 17,
      "p_point": 44,
-     "p_assist": 31
+     "p_assist": 30
     },
     {
      "name": "Brandon Montour",
@@ -3003,7 +3003,7 @@
       "a": 1
      },
      "p_goal": 14,
-     "p_point": 43,
+     "p_point": 42,
      "p_assist": 32
     }
    ],
@@ -3021,41 +3021,41 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6431,
+     "p": 0.6397,
      "prob": 64,
-     "fair": 1.55,
+     "fair": 1.56,
      "stars": 3,
      "why": "10 derniers matchs : Anaheim Ducks 2 victoires · Seattle Kraken 4"
     },
     "winner": {
      "market": "win_h",
      "label": "Victoire Anaheim Ducks",
-     "p": 0.5872,
+     "p": 0.5917,
      "prob": 59,
-     "fair": 1.7,
+     "fair": 1.69,
      "stars": 2
     },
     "fun": {
      "market": "h2",
      "label": "Anaheim Ducks gagne par 2 buts d'écart ou plus",
-     "p": 0.3891,
+     "p": 0.3932,
      "prob": 39,
-     "fair": 2.57,
+     "fair": 2.54,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wh_o55",
       "label": "Anaheim Ducks gagne et plus de 5,5 buts",
-      "p": 0.3832,
+      "p": 0.3844,
       "prob": 38,
-      "fair": 2.61,
+      "fair": 2.6,
       "stars": 1
      },
      {
       "market": "wh_o65",
       "label": "Anaheim Ducks gagne et plus de 6,5 buts",
-      "p": 0.3165,
+      "p": 0.3168,
       "prob": 32,
       "fair": 3.16,
       "stars": 1
@@ -33658,14 +33658,27 @@
     "ita.1": 882,
     "ger.1": 685
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 108
+    },
+    "esp.1": {
+     "2026": 141
+    },
+    "ita.1": {
+     "2026": 130
+    },
+    "ger.1": {
+     "2026": 99
+    }
+   },
    "status": "ok"
   },
   "nhl": {
    "ok": 4,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93328 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93362 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
