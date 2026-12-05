@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T14:55+01:00",
+ "generated": "2026-12-05T15:20+01:00",
  "date": "2026-12-05",
  "matches": [
   {
@@ -190,7 +190,7 @@
    "time": "15:00",
    "home": "Monza",
    "away": "Como",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.96,
    "xgA": 2.06,
    "pH": 17,
@@ -218,7 +218,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 0-2",
-     "p": 0.1034,
+     "p": 0.1033,
      "prob": 10,
      "fair": 9.68,
      "stars": 1,
@@ -227,7 +227,7 @@
     "fun": {
      "market": "htft_a",
      "label": "Como mène à la mi-temps et gagne le match",
-     "p": 0.4084,
+     "p": 0.4083,
      "prob": 41,
      "fair": 2.45,
      "stars": 1
@@ -723,44 +723,44 @@
    "away": "Hull",
    "state": "pre",
    "xgH": 1.8,
-   "xgA": 0.96,
-   "pH": 57,
-   "pD": 23,
-   "pA": 20,
+   "xgA": 0.72,
+   "pH": 63,
+   "pD": 22,
+   "pA": 14,
    "edate": "20261205",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Bournemouth ou nul",
-     "p": 0.8025,
-     "prob": 80,
-     "fair": 1.25,
+     "p": 0.8567,
+     "prob": 86,
+     "fair": 1.17,
      "stars": 5,
      "why": "10 derniers matchs : Bournemouth 16 marqués / 10 encaissés · Hull 14 / 14"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Bournemouth",
-     "p": 0.5726,
-     "prob": 57,
-     "fair": 1.75,
-     "stars": 2
+     "p": 0.6331,
+     "prob": 63,
+     "fair": 1.58,
+     "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1144,
-     "prob": 11,
-     "fair": 8.74,
+     "p": 0.1453,
+     "prob": 15,
+     "fair": 6.88,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Bournemouth mène à la mi-temps et gagne le match",
-     "p": 0.361,
-     "prob": 36,
-     "fair": 2.77,
+     "market": "wh_nil",
+     "label": "Bournemouth gagne sans encaisser de but",
+     "p": 0.4078,
+     "prob": 41,
+     "fair": 2.45,
      "stars": 1
     },
     "player": {
@@ -772,10 +772,11 @@
      "stars": 1,
      "player": "Evanilson",
      "team": "Bournemouth",
+     "lineup": "start",
      "pid": "102368",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 5 passes en 13 matchs · 10 derniers matchs : 6 buts, 3 passes · Bournemouth favori (57 %) · 1,8 buts attendus pour Bournemouth"
+     "why": "6 buts et 5 passes en 13 matchs · 10 derniers matchs : 6 buts, 3 passes · titulaire · Bournemouth favori (63 %) · 1,8 buts attendus pour Bournemouth"
     },
     "decisive": {
      "market": "dec",
@@ -791,10 +792,11 @@
       6,
       5
      ],
+     "lineup": "start",
      "pid": "102368",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 5 passes en 13 matchs · 10 derniers matchs : 6 buts, 3 passes · Bournemouth favori (57 %) · 1,8 buts attendus pour Bournemouth"
+     "why": "6 buts et 5 passes en 13 matchs · 10 derniers matchs : 6 buts, 3 passes · titulaire · Bournemouth favori (63 %) · 1,8 buts attendus pour Bournemouth"
     }
    }
   },
@@ -808,67 +810,68 @@
    "home": "Aston Villa",
    "away": "C Palace",
    "state": "pre",
-   "xgH": 2.9,
-   "xgA": 1.28,
-   "pH": 70,
-   "pD": 15,
-   "pA": 14,
+   "xgH": 2.61,
+   "xgA": 1.0,
+   "pH": 72,
+   "pD": 16,
+   "pA": 12,
    "edate": "20261205",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Aston Villa ou nul",
-     "p": 0.858,
-     "prob": 86,
-     "fair": 1.17,
+     "p": 0.8785,
+     "prob": 88,
+     "fair": 1.14,
      "stars": 5,
      "why": "10 derniers matchs : Aston Villa 18 marqués / 15 encaissés · C Palace 11 / 24"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Aston Villa",
-     "p": 0.705,
-     "prob": 70,
-     "fair": 1.42,
+     "p": 0.7193,
+     "prob": 72,
+     "fair": 1.39,
      "stars": 4
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0824,
-     "prob": 8,
-     "fair": 12.14,
+     "label": "Score exact 2-0",
+     "p": 0.0921,
+     "prob": 9,
+     "fair": 10.86,
      "stars": 1,
-     "value": "2-1"
+     "value": "2-0"
     },
     "fun": {
-     "market": "h3",
-     "label": "Aston Villa gagne avec 3 buts d'écart ou plus",
-     "p": 0.3168,
-     "prob": 32,
-     "fair": 3.16,
+     "market": "wh_btts",
+     "label": "Aston Villa gagne et les deux équipes marquent",
+     "p": 0.3782,
+     "prob": 38,
+     "fair": 2.64,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Nicolas Jackson marque",
-     "p": 0.59,
-     "prob": 59,
-     "fair": 1.69,
+     "p": 0.55,
+     "prob": 55,
+     "fair": 1.82,
      "stars": 2,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 6 buts, 1 passe · Aston Villa favori (70 %) · 2,9 buts attendus pour Aston Villa"
+     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 6 buts, 1 passe · titulaire · Aston Villa favori (72 %) · 2,6 buts attendus pour Aston Villa"
     },
     "decisive": {
      "market": "dec",
      "label": "Nicolas Jackson buteur ou passeur",
-     "p": 0.66,
-     "prob": 66,
-     "fair": 1.52,
+     "p": 0.62,
+     "prob": 62,
+     "fair": 1.61,
      "stars": 3,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
@@ -877,10 +880,11 @@
       6,
       1
      ],
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 6 buts, 1 passe · Aston Villa favori (70 %) · 2,9 buts attendus pour Aston Villa"
+     "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 6 buts, 1 passe · titulaire · Aston Villa favori (72 %) · 2,6 buts attendus pour Aston Villa"
     }
    }
   },
@@ -894,67 +898,68 @@
    "home": "Leeds",
    "away": "Ipswich",
    "state": "pre",
-   "xgH": 2.1,
-   "xgA": 0.88,
+   "xgH": 2.01,
+   "xgA": 0.77,
    "pH": 66,
    "pD": 20,
-   "pA": 15,
+   "pA": 13,
    "edate": "20261205",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Leeds ou nul",
-     "p": 0.8532,
-     "prob": 85,
-     "fair": 1.17,
+     "p": 0.8659,
+     "prob": 87,
+     "fair": 1.15,
      "stars": 5,
      "why": "10 derniers matchs : Leeds 14 marqués / 9 encaissés · Ipswich 13 / 18"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Leeds",
-     "p": 0.6553,
+     "p": 0.6635,
      "prob": 66,
-     "fair": 1.53,
+     "fair": 1.51,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.1121,
-     "prob": 11,
-     "fair": 8.92,
+     "p": 0.1252,
+     "prob": 13,
+     "fair": 7.99,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "h2",
      "label": "Leeds gagne avec 2 buts d'écart ou plus",
-     "p": 0.4146,
+     "p": 0.4139,
      "prob": 41,
-     "fair": 2.41,
+     "fair": 2.42,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Dominic Calvert-Lewin marque",
-     "p": 0.45,
-     "prob": 45,
-     "fair": 2.22,
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
      "stars": 1,
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds",
+     "lineup": "start",
      "pid": "197717",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 2 passes en 13 matchs · 10 derniers matchs : 4 buts, 2 passes · Leeds favori (66 %) · 2,1 buts attendus pour Leeds"
+     "why": "5 buts et 2 passes en 13 matchs · 10 derniers matchs : 4 buts, 2 passes · titulaire · Leeds favori (66 %) · 2,0 buts attendus pour Leeds"
     },
     "decisive": {
      "market": "dec",
      "label": "Dominic Calvert-Lewin buteur ou passeur",
-     "p": 0.59,
-     "prob": 59,
-     "fair": 1.69,
+     "p": 0.57,
+     "prob": 57,
+     "fair": 1.75,
      "stars": 2,
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds",
@@ -963,10 +968,11 @@
       5,
       2
      ],
+     "lineup": "start",
      "pid": "197717",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 2 passes en 13 matchs · 10 derniers matchs : 4 buts, 2 passes · Leeds favori (66 %) · 2,1 buts attendus pour Leeds"
+     "why": "5 buts et 2 passes en 13 matchs · 10 derniers matchs : 4 buts, 2 passes · titulaire · Leeds favori (66 %) · 2,0 buts attendus pour Leeds"
     }
    }
   },
@@ -980,67 +986,68 @@
    "home": "Man Utd",
    "away": "Coventry",
    "state": "pre",
-   "xgH": 1.87,
-   "xgA": 1.7,
-   "pH": 43,
-   "pD": 22,
-   "pA": 35,
+   "xgH": 1.78,
+   "xgA": 1.49,
+   "pH": 45,
+   "pD": 23,
+   "pA": 32,
    "edate": "20261205",
    "picks": {
     "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.692,
-     "prob": 69,
-     "fair": 1.45,
+     "market": "1N",
+     "label": "Man Utd ou nul",
+     "p": 0.6758,
+     "prob": 68,
+     "fair": 1.48,
      "stars": 3,
      "why": "10 derniers matchs : Man Utd 8 marqués / 23 encaissés · Coventry 15 / 19"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Man Utd",
-     "p": 0.4265,
-     "prob": 43,
-     "fair": 2.34,
+     "p": 0.4469,
+     "prob": 45,
+     "fair": 2.24,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0839,
-     "prob": 8,
-     "fair": 11.92,
+     "p": 0.0897,
+     "prob": 9,
+     "fair": 11.15,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Man Utd gagne et plus de 2,5 buts",
-     "p": 0.3243,
-     "prob": 32,
-     "fair": 3.08,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4132,
+     "prob": 41,
+     "fair": 2.42,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Bryan Mbeumo marque",
-     "p": 0.37,
-     "prob": 37,
-     "fair": 2.7,
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
      "stars": 1,
      "player": "Bryan Mbeumo",
      "team": "Man Utd",
+     "lineup": "start",
      "pid": "271170",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 13 matchs · 10 derniers matchs : 2 buts, 1 passe · Man Utd annoncé gagnant (43 %) · 1,9 buts attendus pour Man Utd"
+     "why": "4 buts et 1 passe en 13 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Man Utd annoncé gagnant (45 %) · 1,8 buts attendus pour Man Utd"
     },
     "decisive": {
      "market": "dec",
      "label": "Bryan Mbeumo buteur ou passeur",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
+     "p": 0.46,
+     "prob": 46,
+     "fair": 2.17,
      "stars": 1,
      "player": "Bryan Mbeumo",
      "team": "Man Utd",
@@ -1049,10 +1056,11 @@
       4,
       1
      ],
+     "lineup": "start",
      "pid": "271170",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 13 matchs · 10 derniers matchs : 2 buts, 1 passe · Man Utd annoncé gagnant (43 %) · 1,9 buts attendus pour Man Utd"
+     "why": "4 buts et 1 passe en 13 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Man Utd annoncé gagnant (45 %) · 1,8 buts attendus pour Man Utd"
     }
    }
   },
@@ -1066,79 +1074,81 @@
    "home": "Rayo",
    "away": "Levante",
    "state": "pre",
-   "xgH": 1.93,
-   "xgA": 1.27,
-   "pH": 53,
-   "pD": 22,
-   "pA": 25,
+   "xgH": 1.51,
+   "xgA": 1.22,
+   "pH": 44,
+   "pD": 25,
+   "pA": 31,
    "edate": "20261205",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Rayo ou nul",
-     "p": 0.7508,
-     "prob": 75,
-     "fair": 1.33,
-     "stars": 4,
+     "p": 0.6938,
+     "prob": 69,
+     "fair": 1.44,
+     "stars": 3,
      "why": "10 derniers matchs : Rayo 12 marqués / 14 encaissés · Levante 13 / 20"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Rayo",
-     "p": 0.5297,
-     "prob": 53,
-     "fair": 1.89,
-     "stars": 2
+     "p": 0.4404,
+     "prob": 44,
+     "fair": 2.27,
+     "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0965,
+     "label": "Score exact 1-0",
+     "p": 0.0987,
      "prob": 10,
-     "fair": 10.36,
+     "fair": 10.13,
      "stars": 1,
-     "value": "2-1"
+     "value": "1-0"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.3978,
-     "prob": 40,
-     "fair": 2.51,
+     "p": 0.2923,
+     "prob": 29,
+     "fair": 3.42,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Sergio Camello marque",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
+     "label": "Jorge de Frutos marque",
+     "p": 0.26,
+     "prob": 26,
+     "fair": 3.85,
      "stars": 1,
-     "player": "Sergio Camello",
+     "player": "Jorge de Frutos",
      "team": "Rayo",
-     "pid": "276652",
+     "lineup": "start",
+     "pid": "260740",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 2 passes en 14 matchs · 10 derniers matchs : 4 buts, 2 passes · Rayo favori (53 %) · 1,9 buts attendus pour Rayo"
+     "why": "3 buts et 2 passes en 12 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 8 sur 10) · titulaire · Rayo annoncé gagnant (44 %) · 1,5 buts attendus pour Rayo"
     },
     "decisive": {
      "market": "dec",
-     "label": "Sergio Camello buteur ou passeur",
-     "p": 0.6,
-     "prob": 60,
-     "fair": 1.67,
-     "stars": 3,
-     "player": "Sergio Camello",
+     "label": "Jorge de Frutos buteur ou passeur",
+     "p": 0.37,
+     "prob": 37,
+     "fair": 2.7,
+     "stars": 1,
+     "player": "Jorge de Frutos",
      "team": "Rayo",
      "base": [
-      14,
-      7,
+      12,
+      3,
       2
      ],
-     "pid": "276652",
+     "lineup": "start",
+     "pid": "260740",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 2 passes en 14 matchs · 10 derniers matchs : 4 buts, 2 passes · Rayo favori (53 %) · 1,9 buts attendus pour Rayo"
+     "why": "3 buts et 2 passes en 12 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 8 sur 10) · titulaire · Rayo annoncé gagnant (44 %) · 1,5 buts attendus pour Rayo"
     }
    }
   },
