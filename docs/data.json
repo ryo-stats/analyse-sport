@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T16:10+01:00",
+ "generated": "2026-12-05T16:35+01:00",
  "date": "2026-12-05",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -775,7 +775,7 @@
    "kickoff": "2026-12-05T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "1-0",
+   "score": "2-0",
    "home": "Monza",
    "away": "Como",
    "form_h": "DVDDD",
@@ -3163,7 +3163,7 @@
    "kickoff": "2026-12-05T15:00:00+00:00",
    "time": "16:00",
    "state": "in",
-   "score": "0-0",
+   "score": "0-1",
    "home": "Bournemouth",
    "away": "Hull",
    "form_h": "NVVVV",
@@ -3559,7 +3559,7 @@
    "kickoff": "2026-12-05T15:00:00+00:00",
    "time": "16:00",
    "state": "in",
-   "score": "0-0",
+   "score": "0-1",
    "home": "Aston Villa",
    "away": "C Palace",
    "form_h": "VNDNN",
@@ -4746,8 +4746,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-05T15:15:00+00:00",
    "time": "16:15",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Rayo",
    "away": "Levante",
    "form_h": "DVDDV",
@@ -5033,8 +5033,6 @@
     "Levante : 18e, 12 points, 18 buts marqués et 25 encaissés en 14 matchs.",
     "Rayo : 12 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
     "Levante : 13 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat.",
-    "Rayo : attaque revue à la baisse (−22 %) d'après la compo officielle (Sergio Camello ne commence pas).",
-    "Levante : attaque revue à la baisse (−4 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Sergio Camello (absent) ne commence pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -5069,7 +5067,7 @@
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.2922,
+     "p": 0.2921,
      "prob": 29,
      "fair": 3.42,
      "stars": 1
@@ -5078,7 +5076,7 @@
      {
       "market": "wh_o25",
       "label": "Rayo gagne et plus de 2,5 buts",
-      "p": 0.2672,
+      "p": 0.2671,
       "prob": 27,
       "fair": 3.74,
       "stars": 1
@@ -5086,7 +5084,7 @@
      {
       "market": "htft_h",
       "label": "Rayo mène à la mi-temps et gagne le match",
-      "p": 0.2648,
+      "p": 0.2649,
       "prob": 26,
       "fair": 3.78,
       "stars": 1
@@ -5152,24 +5150,24 @@
    "form_a": "DNDDN",
    "rank_h": 5,
    "rank_a": 16,
-   "pH": 66,
-   "pD": 20,
-   "pA": 13,
+   "pH": 65,
+   "pD": 23,
+   "pA": 12,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.98,
-   "xgA": 0.75,
+   "xgH": 1.7,
+   "xgA": 0.58,
    "scores": [
     "1-0",
     "2-0",
-    "1-1"
+    "0-0"
    ],
    "scorep": [
-    13,
-    13,
+    17,
+    15,
     10
    ],
-   "over25": 51,
-   "btts": 45,
+   "over25": 40,
+   "btts": 36,
    "squad_h": [
     {
      "name": "Ayase Ueda",
@@ -5185,31 +5183,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 32,
-     "p_dec": 33,
+     "p_goal": 28,
+     "p_dec": 29,
      "pid": "274277",
      "stats_league": "fra.1",
-     "season": 2026
-    },
-    {
-     "name": "Olivier Giroud",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Lille",
-     "goals": 3,
-     "assists": 2,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 28,
-     "p_dec": 38,
-     "pid": "88965",
-     "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Ethan Mbappé",
@@ -5225,11 +5204,75 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 23,
-     "p_dec": 26,
+     "p_goal": 20,
+     "p_dec": 23,
      "pid": "355971",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Nathan Ngoy",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Lille",
+     "goals": 1,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 11,
+     "p_dec": 20,
+     "pid": "318577",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Olivier Giroud",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Lille",
+     "goals": 3,
+     "assists": 2,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 11,
+     "pid": "88965",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Hákon Haraldsson",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Lille",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 13,
+     "pid": "318779",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dilane Bakwa",
@@ -5245,51 +5288,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 20,
-     "p_dec": 30,
+     "p_goal": 5,
+     "p_dec": 9,
      "pid": "297157",
      "stats_league": "fra.1",
-     "season": 2026
-    },
-    {
-     "name": "Tiago Santos",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Lille",
-     "goals": 2,
-     "assists": 0,
-     "apps": 6,
-     "l10": {
-      "n": 10,
-      "gp": 4,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 17,
-     "p_dec": 17,
-     "pid": "346844",
-     "stats_league": "fra.1",
-     "season": 2026
-    },
-    {
-     "name": "Soriba Diaoune",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Lille",
-     "goals": 1,
-     "assists": 2,
-     "apps": 6,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 2
-     },
-     "p_goal": 14,
-     "p_dec": 34,
-     "pid": "400352",
-     "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -5307,51 +5311,12 @@
       "g": 6,
       "a": 0
      },
-     "p_goal": 28,
-     "p_dec": 29,
+     "p_goal": 22,
+     "p_dec": 23,
      "pid": "293347",
      "stats_league": "fra.1",
-     "season": 2026
-    },
-    {
-     "name": "Danny Namaso",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Auxerre",
-     "goals": 3,
-     "assists": 2,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 14,
-     "p_dec": 23,
-     "pid": "243748",
-     "stats_league": "fra.1",
-     "season": 2026
-    },
-    {
-     "name": "Romain Faivre",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Auxerre",
-     "goals": 2,
-     "assists": 3,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 10,
-     "p_dec": 22,
-     "pid": "268591",
-     "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Remy Labeau Lascary",
@@ -5367,18 +5332,40 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 4,
-     "p_dec": 5,
+     "p_goal": 3,
+     "p_dec": 4,
      "pid": "349185",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Lamine Sy",
-     "pos": "Défenseur",
+     "name": "Naouirou Ahamada",
+     "pos": "Milieu",
      "side": "a",
      "team": "Auxerre",
-     "goals": 1,
+     "goals": 0,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 1,
+     "p_dec": 3,
+     "pid": "297775",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Arthur Piedfort",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Auxerre",
+     "goals": 0,
      "assists": 0,
      "apps": 11,
      "l10": {
@@ -5387,71 +5374,97 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 3,
-     "p_dec": 3,
-     "pid": "335320",
+     "p_goal": 1,
+     "p_dec": 2,
+     "pid": "359360",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Kévin Danois",
-     "pos": "Milieu",
+     "name": "Marvin Senaya",
+     "pos": "Défenseur",
      "side": "a",
      "team": "Auxerre",
      "goals": 0,
      "assists": 1,
-     "apps": 12,
+     "apps": 4,
      "l10": {
       "n": 10,
-      "gp": 10,
+      "gp": 4,
       "g": 0,
       "a": 1
      },
-     "p_goal": 1,
-     "p_dec": 8,
-     "pid": "323722",
+     "p_goal": 0,
+     "p_dec": 4,
+     "pid": "309638",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Rayan Mandengue",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Auxerre",
+     "goals": 0,
+     "assists": 1,
+     "apps": 8,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 0,
+     "p_dec": 2,
+     "pid": "379070",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Lille : 5e, 21 points, 15 buts marqués et 10 encaissés en 12 matchs.",
     "Auxerre : 16e, 11 points, 14 buts marqués et 27 encaissés en 12 matchs.",
     "Lille : 11 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
-    "Auxerre : 11 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat."
+    "Auxerre : 11 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
+    "Lille : attaque revue à la baisse (−14 %) d'après la compo officielle (Olivier Giroud, Dilane Bakwa ne commencent pas).",
+    "Auxerre : attaque revue à la baisse (−23 %) d'après la compo officielle (Romain Faivre, Danny Namaso ne commencent pas).",
+    "Compositions officielles prises en compte : Olivier Giroud (remplaçant), Dilane Bakwa (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Lille est nettement favori (66 %).",
+   "reading": "Lille est nettement favori (65 %).",
    "stakes": "Lille (5e) est dans la course à l'Europe. Auxerre (16e) est en zone de relégation : match vital.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Lille ou nul",
-     "p": 0.8675,
-     "prob": 87,
-     "fair": 1.15,
+     "p": 0.8788,
+     "prob": 88,
+     "fair": 1.14,
      "stars": 5,
      "why": "10 derniers matchs : Lille 11 marqués / 8 encaissés · Auxerre 11 / 19"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Lille",
-     "p": 0.6627,
-     "prob": 66,
-     "fair": 1.51,
+     "p": 0.6481,
+     "prob": 65,
+     "fair": 1.54,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1297,
-     "prob": 13,
-     "fair": 7.71,
+     "p": 0.1747,
+     "prob": 17,
+     "fair": 5.72,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "h2",
-     "label": "Lille gagne avec 2 buts d'écart ou plus",
+     "market": "htft_h",
+     "label": "Lille mène à la mi-temps et gagne le match",
      "p": 0.4105,
      "prob": 41,
      "fair": 2.44,
@@ -5459,42 +5472,43 @@
     },
     "fun_alt": [
      {
-      "market": "wh_nil",
-      "label": "Lille gagne sans encaisser de but",
-      "p": 0.4078,
-      "prob": 41,
-      "fair": 2.45,
+      "market": "h2",
+      "label": "Lille gagne avec 2 buts d'écart ou plus",
+      "p": 0.3728,
+      "prob": 37,
+      "fair": 2.68,
       "stars": 1
      },
      {
       "market": "wh_o25",
       "label": "Lille gagne et plus de 2,5 buts",
-      "p": 0.4049,
-      "prob": 40,
-      "fair": 2.47,
+      "p": 0.3248,
+      "prob": 32,
+      "fair": 3.08,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Ayase Ueda marque",
-     "p": 0.32,
-     "prob": 32,
-     "fair": 3.12,
+     "p": 0.28,
+     "prob": 28,
+     "fair": 3.57,
      "stars": 1,
      "player": "Ayase Ueda",
      "team": "Lille",
+     "lineup": "start",
      "pid": "274277",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 6 matchs · Lille favori (66 %) · 2,0 buts attendus pour Lille"
+     "why": "3 buts et 0 passe en 6 matchs · titulaire · Lille favori (65 %) · 1,7 buts attendus pour Lille"
     },
     "decisive": {
      "market": "dec",
      "label": "Ayase Ueda buteur ou passeur",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "p": 0.29,
+     "prob": 29,
+     "fair": 3.45,
      "stars": 1,
      "player": "Ayase Ueda",
      "team": "Lille",
@@ -5503,10 +5517,11 @@
       3,
       0
      ],
+     "lineup": "start",
      "pid": "274277",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "3 buts et 0 passe en 6 matchs · Lille favori (66 %) · 2,0 buts attendus pour Lille"
+     "why": "3 buts et 0 passe en 6 matchs · titulaire · Lille favori (65 %) · 1,7 buts attendus pour Lille"
     }
    },
    "second": {
@@ -44187,7 +44202,7 @@
  },
  "second": {
   "foot": {
-   "ok": 13,
+   "ok": 12,
    "elo": {
     "fra.1": 706,
     "eng.1": 872,

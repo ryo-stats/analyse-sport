@@ -93410,7 +93410,7 @@
   "away": "Auxerre",
   "market": "1N",
   "label": "Lille ou nul",
-  "p": 0.8675,
+  "p": 0.8788,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -93434,7 +93434,7 @@
   "away": "Auxerre",
   "market": "1",
   "label": "Victoire Lille",
-  "p": 0.6627,
+  "p": 0.6481,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -93458,7 +93458,7 @@
   "away": "Auxerre",
   "market": "scorer",
   "label": "Ayase Ueda marque",
-  "p": 0.32,
+  "p": 0.28,
   "stars": 1,
   "player": "Ayase Ueda",
   "pid_player": "274277",
@@ -93482,7 +93482,7 @@
   "away": "Auxerre",
   "market": "dec",
   "label": "Ayase Ueda buteur ou passeur",
-  "p": 0.33,
+  "p": 0.29,
   "stars": 1,
   "player": "Ayase Ueda",
   "pid_player": "274277",
@@ -93501,30 +93501,6 @@
   ],
   "result": null
  },
- "foot-401876384|h2|": {
-  "match": "foot-401876384",
-  "sport": "foot",
-  "league": "Ligue 1",
-  "date": "2026-12-05",
-  "home": "Lille",
-  "away": "Auxerre",
-  "market": "h2",
-  "label": "Lille gagne avec 2 buts d'écart ou plus",
-  "p": 0.4105,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401876384|exact|": {
   "match": "foot-401876384",
   "sport": "foot",
@@ -93534,7 +93510,7 @@
   "away": "Auxerre",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.1297,
+  "p": 0.1747,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -96847,6 +96823,30 @@
   "group": "safe",
   "kinds": [
    "decisive"
+  ],
+  "result": null
+ },
+ "foot-401876384|htft_h|": {
+  "match": "foot-401876384",
+  "sport": "foot",
+  "league": "Ligue 1",
+  "date": "2026-12-05",
+  "home": "Lille",
+  "away": "Auxerre",
+  "market": "htft_h",
+  "label": "Lille mène à la mi-temps et gagne le match",
+  "p": 0.4105,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
   ],
   "result": null
  }
