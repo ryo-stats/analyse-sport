@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:18+01:00",
+ "generated": "2026-12-05T13:43+01:00",
  "date": "2026-12-05",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-05T12:30:00+00:00",
    "time": "13:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Chelsea",
    "away": "Liverpool",
    "form_h": "NDDDV",
@@ -296,8 +296,6 @@
     "Liverpool : 3e, 25 points, 21 buts marqués et 12 encaissés en 13 matchs.",
     "Chelsea : 16 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
     "Liverpool : 15 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
-    "Chelsea : attaque revue à la baisse (−4 %) d'après la compo officielle.",
-    "Liverpool : attaque revue à la baisse (−4 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : João Pedro (absent), Emmanuel Emegha (remplaçant) ne commencent pas le match."
    ],
    "reading": "Liverpool est favori sans écraser le match (45 %).",
@@ -332,7 +330,7 @@
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.373,
+     "p": 0.3729,
      "prob": 37,
      "fair": 2.68,
      "stars": 1
@@ -349,7 +347,7 @@
      {
       "market": "htft_a",
       "label": "Liverpool mène à la mi-temps et gagne le match",
-      "p": 0.2761,
+      "p": 0.276,
       "prob": 28,
       "fair": 3.62,
       "stars": 1
@@ -43918,7 +43916,7 @@
  },
  "second": {
   "foot": {
-   "ok": 25,
+   "ok": 24,
    "elo": {
     "fra.1": 706,
     "eng.1": 872,
@@ -43926,7 +43924,23 @@
     "ita.1": 883,
     "ger.1": 686
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 109
+    },
+    "eng.1": {
+     "2026": 130
+    },
+    "esp.1": {
+     "2026": 142
+    },
+    "ita.1": {
+     "2026": 131
+    },
+    "ger.1": {
+     "2026": 100
+    }
+   },
    "status": "ok"
   },
   "nhl": {
