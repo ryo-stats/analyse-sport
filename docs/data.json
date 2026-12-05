@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:20+01:00",
+ "generated": "2026-12-05T15:45+01:00",
  "date": "2026-12-05",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -9,13 +9,13 @@
    "league": "Premier League",
    "kickoff": "2026-12-05T12:30:00+00:00",
    "time": "13:30",
-   "state": "in",
+   "state": "post",
    "score": "3-0",
    "home": "Chelsea",
    "away": "Liverpool",
-   "form_h": "NDDDV",
-   "form_a": "VNVVV",
-   "rank_h": 9,
+   "form_h": "VVDDD",
+   "form_a": "DVNVV",
+   "rank_h": 6,
    "rank_a": 3,
    "pH": 31,
    "pD": 24,
@@ -37,6 +37,26 @@
    "btts": 61,
    "squad_h": [
     {
+     "name": "João Pedro",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Chelsea",
+     "goals": 5,
+     "assists": 3,
+     "apps": 6,
+     "l10": {
+      "n": 10,
+      "gp": 2,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 20,
+     "p_dec": 27,
+     "pid": "284960",
+     "stats_league": "eng.1",
+     "season": 2026
+    },
+    {
      "name": "Morgan Rogers",
      "pos": "Milieu",
      "side": "h",
@@ -47,15 +67,34 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 3,
+      "g": 2,
       "a": 1
      },
-     "p_goal": 22,
-     "p_dec": 31,
+     "p_goal": 19,
+     "p_dec": 29,
      "pid": "265653",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Emmanuel Emegha",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Chelsea",
+     "goals": 3,
+     "assists": 0,
+     "apps": 4,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 4,
+      "a": 0
+     },
+     "p_goal": 19,
+     "p_dec": 19,
+     "pid": "304871",
+     "stats_league": "eng.1",
+     "season": 2026
     },
     {
      "name": "Pedro Neto",
@@ -69,14 +108,13 @@
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 2
+      "a": 3
      },
      "p_goal": 17,
-     "p_dec": 28,
+     "p_dec": 29,
      "pid": "256115",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Cole Palmer",
@@ -90,77 +128,33 @@
       "n": 10,
       "gp": 10,
       "g": 1,
-      "a": 2
+      "a": 1
      },
-     "p_goal": 13,
-     "p_dec": 27,
+     "p_goal": 12,
+     "p_dec": 25,
      "pid": "296395",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Levi Colwill",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Chelsea",
-     "goals": 1,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 6,
-     "p_dec": 7,
-     "pid": "296410",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Emmanuel Emegha",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Chelsea",
-     "goals": 3,
-     "assists": 0,
-     "apps": 4,
-     "l10": {
-      "n": 10,
-      "gp": 4,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 5,
-     "p_dec": 5,
-     "pid": "304871",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "bench"
-    },
-    {
-     "name": "Romeo Lavia",
+     "name": "Jordan Henderson",
      "pos": "Milieu",
      "side": "h",
      "team": "Chelsea",
-     "goals": 1,
+     "goals": 2,
      "assists": 1,
-     "apps": 11,
+     "apps": 8,
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 0,
+      "g": 2,
       "a": 1
      },
-     "p_goal": 4,
-     "p_dec": 11,
-     "pid": "308217",
+     "p_goal": 12,
+     "p_dec": 18,
+     "pid": "127262",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -182,8 +176,7 @@
      "p_dec": 42,
      "pid": "235662",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Florian Wirtz",
@@ -203,8 +196,7 @@
      "p_dec": 49,
      "pid": "303748",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Víctor Muñoz",
@@ -224,8 +216,7 @@
      "p_dec": 29,
      "pid": "397545",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Dominik Szoboszlai",
@@ -245,8 +236,7 @@
      "p_dec": 29,
      "pid": "257206",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Bradley Barcola",
@@ -266,40 +256,37 @@
      "p_dec": 38,
      "pid": "328238",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Alexis Mac Allister",
-     "pos": "Milieu",
+     "name": "Rio Ngumoha",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Liverpool",
      "goals": 1,
-     "assists": 0,
-     "apps": 13,
+     "assists": 1,
+     "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 10,
+      "gp": 9,
       "g": 1,
-      "a": 0
+      "a": 1
      },
      "p_goal": 10,
-     "p_dec": 14,
-     "pid": "249299",
+     "p_dec": 18,
+     "pid": "379588",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Chelsea : 9e, 19 points, 24 buts marqués et 24 encaissés en 13 matchs.",
-    "Liverpool : 3e, 25 points, 21 buts marqués et 12 encaissés en 13 matchs.",
-    "Chelsea : 16 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Liverpool : 15 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : João Pedro (absent), Emmanuel Emegha (remplaçant) ne commencent pas le match."
+    "Chelsea : 6e, 22 points, 27 buts marqués et 24 encaissés en 14 matchs.",
+    "Liverpool : 3e, 25 points, 21 buts marqués et 15 encaissés en 14 matchs.",
+    "Chelsea : 17 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
+    "Liverpool : 15 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Liverpool est favori sans écraser le match (45 %).",
-   "stakes": "Liverpool (3e) défend une place qualificative pour la Ligue des champions.",
+   "stakes": "Chelsea (6e) est dans la course à l'Europe. Liverpool (3e) défend une place qualificative pour la Ligue des champions. Adversaires directs au classement : 3 points d'écart.",
    "picks": {
     "main": {
      "market": "N2",
@@ -362,11 +349,10 @@
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
-     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool favori (45 %) · 1,7 buts attendus pour Liverpool"
+     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Liverpool favori (45 %) · 1,7 buts attendus pour Liverpool"
     },
     "decisive": {
      "market": "dec",
@@ -382,11 +368,10 @@
       7,
       0
      ],
-     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool favori (45 %) · 1,7 buts attendus pour Liverpool"
+     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Liverpool favori (45 %) · 1,7 buts attendus pour Liverpool"
     }
    },
    "second": {
@@ -805,7 +790,7 @@
    "kickoff": "2026-12-05T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "0-0",
+   "score": "1-0",
    "home": "Monza",
    "away": "Como",
    "form_h": "DVDDD",
@@ -1203,8 +1188,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-05T14:30:00+00:00",
    "time": "15:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Union Berlin",
    "away": "Hamburg",
    "form_h": "NDDND",
@@ -1216,7 +1201,7 @@
    "pA": 30,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
    "xgH": 1.28,
-   "xgA": 1.05,
+   "xgA": 1.04,
    "scores": [
     "1-1",
     "1-0",
@@ -1436,7 +1421,7 @@
       "a": 0
      },
      "p_goal": 3,
-     "p_dec": 4,
+     "p_dec": 3,
      "pid": "284835",
      "stats_league": "ger.1",
      "season": 2026,
@@ -1490,8 +1475,6 @@
     "Hamburg : 14e, 13 points, 10 buts marqués et 24 encaissés en 11 matchs.",
     "Union Berlin : 6 buts marqués et 25 encaissés sur ses 10 derniers matchs de championnat.",
     "Hamburg : 10 buts marqués et 22 encaissés sur ses 10 derniers matchs de championnat.",
-    "Union Berlin : attaque revue à la baisse (−12 %) d'après la compo officielle (Tim Skarke, Livan Burcu ne commencent pas).",
-    "Hamburg : attaque revue à la baisse (−25 %) d'après la compo officielle (Miro Muheim, Shafiq Nandja, Nicolás Capaldo, Yussuf Poulsen, Terem Moffi ne commencent pas).",
     "Compositions officielles prises en compte : Tim Skarke (remplaçant), Miro Muheim (absent), Yussuf Poulsen (absent), Terem Moffi (remplaçant) ne commencent pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -1519,23 +1502,23 @@
      "label": "Score exact 1-0",
      "p": 0.1251,
      "prob": 13,
-     "fair": 8.0,
+     "fair": 7.99,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Union Berlin gagne sans encaisser de but",
-     "p": 0.2541,
+     "p": 0.2542,
      "prob": 25,
-     "fair": 3.94,
+     "fair": 3.93,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_h",
       "label": "Union Berlin mène à la mi-temps et gagne le match",
-      "p": 0.2451,
+      "p": 0.2453,
       "prob": 25,
       "fair": 4.08,
       "stars": 1
@@ -1601,8 +1584,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-05T14:30:00+00:00",
    "time": "15:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-1",
    "home": "Leverkusen",
    "away": "Gladbach",
    "form_h": "DVVVV",
@@ -1888,8 +1871,6 @@
     "Gladbach : 18e, 5 points, 15 buts marqués et 29 encaissés en 11 matchs.",
     "Leverkusen : 24 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
     "Gladbach : 15 buts marqués et 26 encaissés sur ses 10 derniers matchs de championnat.",
-    "Leverkusen : attaque revue à la baisse (−21 %) d'après la compo officielle (Ezequiel Fernández, Patrik Schick ne commencent pas).",
-    "Gladbach : attaque revue à la baisse (−10 %) d'après la compo officielle (Hugo Bolin ne commence pas).",
     "Compositions officielles prises en compte : Ezequiel Fernández (remplaçant), Patrik Schick (remplaçant) ne commencent pas le match."
    ],
    "reading": "Leverkusen est nettement favori (70 %).",
@@ -1924,7 +1905,7 @@
     "fun": {
      "market": "h3",
      "label": "Leverkusen gagne avec 3 buts d'écart ou plus",
-     "p": 0.3076,
+     "p": 0.3075,
      "prob": 31,
      "fair": 3.25,
      "stars": 1
@@ -1933,7 +1914,7 @@
      {
       "market": "wh_nil",
       "label": "Leverkusen gagne sans encaisser de but",
-      "p": 0.2558,
+      "p": 0.2557,
       "prob": 26,
       "fair": 3.91,
       "stars": 1
@@ -1941,7 +1922,7 @@
      {
       "market": "scw",
       "label": "Ibrahim Maza marque et Leverkusen gagne",
-      "p": 0.2343,
+      "p": 0.2342,
       "prob": 23,
       "fair": 4.27,
       "stars": 1,
@@ -2002,8 +1983,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-05T14:30:00+00:00",
    "time": "15:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Augsburg",
    "away": "Cologne",
    "form_h": "VVVDD",
@@ -2289,7 +2270,6 @@
     "Cologne : 10e, 13 points, 16 buts marqués et 15 encaissés en 11 matchs.",
     "Augsburg : 24 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat.",
     "Cologne : 13 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat.",
-    "Augsburg : attaque revue à la baisse (−12 %) d'après la compo officielle (Michael Gregoritsch ne commence pas).",
     "Compositions officielles prises en compte : Michael Gregoritsch (remplaçant) ne commence pas le match."
    ],
    "reading": "Augsburg est favori sans écraser le match (50 %).",
@@ -2298,7 +2278,7 @@
     "main": {
      "market": "1N",
      "label": "Augsburg ou nul",
-     "p": 0.7165,
+     "p": 0.7164,
      "prob": 72,
      "fair": 1.4,
      "stars": 4,
@@ -2333,7 +2313,7 @@
      {
       "market": "htft_h",
       "label": "Augsburg mène à la mi-temps et gagne le match",
-      "p": 0.3182,
+      "p": 0.3183,
       "prob": 32,
       "fair": 3.14,
       "stars": 1
@@ -2399,8 +2379,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-05T14:30:00+00:00",
    "time": "15:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "1-1",
    "home": "RB Leipzig",
    "away": "Mainz",
    "form_h": "VNVVV",
@@ -2590,7 +2570,7 @@
       "a": 3
      },
      "p_goal": 24,
-     "p_dec": 38,
+     "p_dec": 39,
      "pid": "241297",
      "stats_league": "ger.1",
      "season": 2026,
@@ -2686,8 +2666,6 @@
     "Mainz : 12e, 13 points, 21 buts marqués et 23 encaissés en 11 matchs.",
     "RB Leipzig : 31 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Mainz : 21 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
-    "RB Leipzig : attaque revue à la baisse (−15 %) d'après la compo officielle (Antonio Nusa ne commence pas).",
-    "Mainz : attaque revue à la baisse (−10 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Ridle Baku (remplaçant), Christoph Baumgartner (remplaçant), Antonio Nusa (remplaçant), Ezechiel Banzuzi (remplaçant), Sheraldo Becker (remplaçant) ne commencent pas le match."
    ],
    "reading": "RB Leipzig est nettement favori (68 %).",
@@ -2696,7 +2674,7 @@
     "main": {
      "market": "o25",
      "label": "Plus de 2,5 buts",
-     "p": 0.8686,
+     "p": 0.8687,
      "prob": 87,
      "fair": 1.15,
      "stars": 5,
@@ -2715,14 +2693,14 @@
      "label": "Score exact 3-1",
      "p": 0.0697,
      "prob": 7,
-     "fair": 14.34,
+     "fair": 14.35,
      "stars": 1,
      "value": "3-1"
     },
     "fun": {
      "market": "scw",
      "label": "Christopher Nkunku marque et RB Leipzig gagne",
-     "p": 0.354,
+     "p": 0.3541,
      "prob": 35,
      "fair": 2.82,
      "stars": 1,
@@ -2734,7 +2712,7 @@
      {
       "market": "h3",
       "label": "RB Leipzig gagne avec 3 buts d'écart ou plus",
-      "p": 0.3264,
+      "p": 0.3265,
       "prob": 33,
       "fair": 3.06,
       "stars": 1
@@ -2800,8 +2778,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-05T14:30:00+00:00",
    "time": "15:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Freiburg",
    "away": "Hoffenheim",
    "form_h": "VNVVV",
@@ -2813,7 +2791,7 @@
    "pA": 15,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
    "xgH": 2.27,
-   "xgA": 1.01,
+   "xgA": 1.0,
    "scores": [
     "2-1",
     "2-0",
@@ -3087,8 +3065,6 @@
     "Hoffenheim : 15e, 12 points, 16 buts marqués et 22 encaissés en 11 matchs.",
     "Freiburg : 19 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
     "Hoffenheim : 14 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
-    "Freiburg : attaque revue à la baisse (−6 %) d'après la compo officielle.",
-    "Hoffenheim : attaque revue à la baisse (−15 %) d'après la compo officielle (Bambasé Conté, Tim Lemperle ne commencent pas).",
     "Compositions officielles prises en compte : Derry Scherhant (absent) ne commence pas le match."
    ],
    "reading": "Freiburg est nettement favori (66 %).",
@@ -3514,7 +3490,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1453,
+     "p": 0.1454,
      "prob": 15,
      "fair": 6.88,
      "stars": 1,
@@ -3523,7 +3499,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Bournemouth gagne sans encaisser de but",
-     "p": 0.4078,
+     "p": 0.4079,
      "prob": 41,
      "fair": 2.45,
      "stars": 1
@@ -3532,7 +3508,7 @@
      {
       "market": "htft_h",
       "label": "Bournemouth mène à la mi-temps et gagne le match",
-      "p": 0.4038,
+      "p": 0.4037,
       "prob": 40,
       "fair": 2.48,
       "stars": 1
@@ -3540,7 +3516,7 @@
      {
       "market": "h2",
       "label": "Bournemouth gagne avec 2 buts d'écart ou plus",
-      "p": 0.3717,
+      "p": 0.3716,
       "prob": 37,
       "fair": 2.69,
       "stars": 1
@@ -3904,7 +3880,7 @@
     "winner": {
      "market": "1",
      "label": "Victoire Aston Villa",
-     "p": 0.7193,
+     "p": 0.7192,
      "prob": 72,
      "fair": 1.39,
      "stars": 4
@@ -3912,25 +3888,25 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.0921,
+     "p": 0.0922,
      "prob": 9,
-     "fair": 10.86,
+     "fair": 10.85,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "wh_btts",
      "label": "Aston Villa gagne et les deux équipes marquent",
-     "p": 0.3782,
+     "p": 0.378,
      "prob": 38,
-     "fair": 2.64,
+     "fair": 2.65,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wh_nil",
       "label": "Aston Villa gagne sans encaisser de but",
-      "p": 0.3412,
+      "p": 0.3413,
       "prob": 34,
       "fair": 2.93,
       "stars": 1
@@ -3938,7 +3914,7 @@
      {
       "market": "h3",
       "label": "Aston Villa gagne avec 3 buts d'écart ou plus",
-      "p": 0.3032,
+      "p": 0.303,
       "prob": 30,
       "fair": 3.3,
       "stars": 1
@@ -4002,7 +3978,7 @@
    "away": "Ipswich",
    "form_h": "DVVVD",
    "form_a": "DNDDN",
-   "rank_h": 7,
+   "rank_h": 8,
    "rank_a": 17,
    "pH": 66,
    "pD": 20,
@@ -4279,7 +4255,7 @@
     }
    ],
    "ctx": [
-    "Leeds : 7e, 20 points, 17 buts marqués et 11 encaissés en 13 matchs.",
+    "Leeds : 8e, 20 points, 17 buts marqués et 11 encaissés en 13 matchs.",
     "Ipswich : 17e, 12 points, 17 buts marqués et 26 encaissés en 13 matchs.",
     "Leeds : 14 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
     "Ipswich : 13 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
@@ -4289,7 +4265,7 @@
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Leeds est nettement favori (66 %).",
-   "stakes": "Leeds (7e) est dans la course à l'Europe. Ipswich (17e) lutte pour le maintien, 3 points d'avance sur la zone rouge.",
+   "stakes": "Ipswich (17e) lutte pour le maintien, 3 points d'avance sur la zone rouge.",
    "picks": {
     "main": {
      "market": "1N",
@@ -4303,7 +4279,7 @@
     "winner": {
      "market": "1",
      "label": "Victoire Leeds",
-     "p": 0.6635,
+     "p": 0.6634,
      "prob": 66,
      "fair": 1.51,
      "stars": 3
@@ -4311,16 +4287,16 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.1252,
+     "p": 0.1253,
      "prob": 13,
-     "fair": 7.99,
+     "fair": 7.98,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "h2",
      "label": "Leeds gagne avec 2 buts d'écart ou plus",
-     "p": 0.4139,
+     "p": 0.4138,
      "prob": 41,
      "fair": 2.42,
      "stars": 1
@@ -4329,7 +4305,7 @@
      {
       "market": "wh_o25",
       "label": "Leeds gagne et plus de 2,5 buts",
-      "p": 0.4136,
+      "p": 0.4134,
       "prob": 41,
       "fair": 2.42,
       "stars": 1
@@ -4337,7 +4313,7 @@
      {
       "market": "wh_nil",
       "label": "Leeds gagne sans encaisser de but",
-      "p": 0.4006,
+      "p": 0.4007,
       "prob": 40,
       "fair": 2.5,
       "stars": 1
@@ -4712,14 +4688,14 @@
      "label": "Score exact 2-1",
      "p": 0.0897,
      "prob": 9,
-     "fair": 11.15,
+     "fair": 11.14,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.4132,
+     "p": 0.4129,
      "prob": 41,
      "fair": 2.42,
      "stars": 1
@@ -4728,9 +4704,9 @@
      {
       "market": "wh_o25",
       "label": "Man Utd gagne et plus de 2,5 buts",
-      "p": 0.319,
+      "p": 0.3189,
       "prob": 32,
-      "fair": 3.13,
+      "fair": 3.14,
       "stars": 1
      },
      {
@@ -6236,7 +6212,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Brighton",
-     "p": 0.7551,
+     "p": 0.755,
      "prob": 76,
      "fair": 1.32,
      "stars": 4,
@@ -6245,7 +6221,7 @@
     "winner": {
      "market": "2",
      "label": "Victoire Brighton",
-     "p": 0.5019,
+     "p": 0.5018,
      "prob": 50,
      "fair": 1.99,
      "stars": 2
@@ -6271,7 +6247,7 @@
      {
       "market": "wa_o25",
       "label": "Brighton gagne et plus de 2,5 buts",
-      "p": 0.2901,
+      "p": 0.29,
       "prob": 29,
       "fair": 3.45,
       "stars": 1
@@ -6279,7 +6255,7 @@
      {
       "market": "wa_nil",
       "label": "Brighton gagne sans encaisser de but",
-      "p": 0.2873,
+      "p": 0.2874,
       "prob": 29,
       "fair": 3.48,
       "stars": 1
@@ -9024,7 +9000,7 @@
    "away": "Man City",
    "form_h": "NVVDV",
    "form_a": "VNNND",
-   "rank_h": 6,
+   "rank_h": 7,
    "rank_a": 2,
    "pH": 45,
    "pD": 22,
@@ -9289,13 +9265,13 @@
     }
    ],
    "ctx": [
-    "Brentford : 6e, 21 points, 25 buts marqués et 12 encaissés en 13 matchs.",
+    "Brentford : 7e, 21 points, 25 buts marqués et 12 encaissés en 13 matchs.",
     "Man City : 2e, 26 points, 26 buts marqués et 16 encaissés en 13 matchs.",
     "Brentford : 20 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Man City : 19 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Brentford est favori sans écraser le match (45 %).",
-   "stakes": "Brentford (6e) est dans la course à l'Europe. Man City (2e) défend une place qualificative pour la Ligue des champions.",
+   "stakes": "Brentford (7e) est dans la course à l'Europe. Man City (2e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "winner": {
      "market": "1",
@@ -9310,14 +9286,14 @@
      "label": "Score exact 2-1",
      "p": 0.0878,
      "prob": 9,
-     "fair": 11.39,
+     "fair": 11.38,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Brentford gagne et plus de 2,5 buts",
-     "p": 0.3367,
+     "p": 0.3366,
      "prob": 34,
      "fair": 2.97,
      "stars": 1
@@ -9326,7 +9302,7 @@
      {
       "market": "htft_h",
       "label": "Brentford mène à la mi-temps et gagne le match",
-      "p": 0.28,
+      "p": 0.2799,
       "prob": 28,
       "fair": 3.57,
       "stars": 1
@@ -9334,7 +9310,7 @@
      {
       "market": "wh_btts",
       "label": "Brentford gagne et les deux équipes marquent",
-      "p": 0.2766,
+      "p": 0.2765,
       "prob": 28,
       "fair": 3.62,
       "stars": 1
@@ -14443,15 +14419,15 @@
  ],
  "bilan": {
   "foot": {
-   "n": 455,
+   "n": 456,
    "fav_rate": 61,
    "fav_expected": 53,
-   "brier": 0.54,
+   "brier": 0.541,
    "brier_naive": 0.667,
    "vs_mkt": {
-    "n": 271,
-    "model": 0.551,
-    "mkt": 0.552
+    "n": 272,
+    "model": 0.552,
+    "mkt": 0.553
    },
    "bins": [
     {
@@ -14462,7 +14438,7 @@
     },
     {
      "range": "40-50 %",
-     "n": 162,
+     "n": 163,
      "announced": 45,
      "actual": 51
     },
@@ -14531,19 +14507,19 @@
    ]
   },
   "picks": {
-   "n": 2705,
+   "n": 2708,
    "rate": 55,
    "expected": 52,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2705,
+     "n": 2708,
      "ok": 1477,
      "rate": 55,
      "expected": 52
     },
     "foot": {
-     "n": 1551,
+     "n": 1554,
      "ok": 836,
      "rate": 54,
      "expected": 51
@@ -14557,13 +14533,13 @@
    },
    "fun": {
     "all": {
-     "n": 1079,
+     "n": 1081,
      "ok": 302,
      "rate": 28,
      "expected": 28
     },
     "foot": {
-     "n": 758,
+     "n": 760,
      "ok": 168,
      "rate": 22,
      "expected": 24
@@ -14579,14 +14555,16 @@
     {
      "date": "2026-12-05",
      "all": {
-      "n": 14,
+      "n": 17,
       "ok": 8,
-      "rate": 57,
+      "rate": 47,
       "expected": 54
      },
      "foot": {
-      "n": 0,
-      "ok": 0
+      "n": 3,
+      "ok": 0,
+      "rate": 0,
+      "expected": 51
      },
      "nhl": {
       "n": 14,
@@ -14596,14 +14574,16 @@
      },
      "fun": {
       "all": {
-       "n": 4,
+       "n": 6,
        "ok": 2,
-       "rate": 50,
-       "expected": 38
+       "rate": 33,
+       "expected": 33
       },
       "foot": {
-       "n": 0,
-       "ok": 0
+       "n": 2,
+       "ok": 0,
+       "rate": 0,
+       "expected": 23
       },
       "nhl": {
        "n": 4,
@@ -16548,7 +16528,7 @@
     {
      "sport": "foot",
      "league": "Premier League",
-     "n": 250,
+     "n": 253,
      "ok": 126,
      "rate": 50,
      "expected": 50
@@ -16605,7 +16585,7 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1143,
+     "n": 1145,
      "announced": 34,
      "actual": 35
     },
@@ -16617,7 +16597,7 @@
     },
     {
      "stars": 3,
-     "n": 594,
+     "n": 595,
      "announced": 64,
      "actual": 71
     },
@@ -16800,6 +16780,71 @@
      "match": "New York Islanders – San Jose Sharks",
      "label": "New York Islanders gagne par 2 buts d'écart ou plus",
      "prob": 35,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879213",
+     "score": "3-0",
+     "match": "Chelsea – Liverpool",
+     "label": "Nul ou Liverpool",
+     "prob": 69,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879213",
+     "score": "3-0",
+     "match": "Chelsea – Liverpool",
+     "label": "Victoire Liverpool",
+     "prob": 45,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879213",
+     "score": "3-0",
+     "match": "Chelsea – Liverpool",
+     "label": "Alexander Isak marque",
+     "prob": 40,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879213",
+     "score": "3-0",
+     "match": "Chelsea – Liverpool",
+     "label": "Plus de 3,5 buts",
+     "prob": 37,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879213",
+     "score": "3-0",
+     "match": "Chelsea – Liverpool",
+     "label": "Score exact 1-2",
+     "prob": 9,
      "stars": 1,
      "ok": false,
      "fun": true
@@ -44101,7 +44146,7 @@
  },
  "second": {
   "foot": {
-   "ok": 22,
+   "ok": 17,
    "elo": {
     "fra.1": 706,
     "eng.1": 872,
