@@ -92154,7 +92154,7 @@
   "away": "Como",
   "market": "N2",
   "label": "Nul ou Como",
-  "p": 0.8435,
+  "p": 0.8325,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -92178,7 +92178,7 @@
   "away": "Como",
   "market": "2",
   "label": "Victoire Como",
-  "p": 0.6527,
+  "p": 0.6277,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -92202,7 +92202,7 @@
   "away": "Como",
   "market": "scorer",
   "label": "Tasos Douvikas marque",
-  "p": 0.47,
+  "p": 0.45,
   "stars": 1,
   "player": "Tasos Douvikas",
   "pid_player": "262071",
@@ -92226,8 +92226,8 @@
   "away": "Como",
   "market": "dec",
   "label": "Tasos Douvikas buteur ou passeur",
-  "p": 0.5,
-  "stars": 2,
+  "p": 0.47,
+  "stars": 1,
   "player": "Tasos Douvikas",
   "pid_player": "262071",
   "value": null,
@@ -92245,30 +92245,6 @@
   ],
   "result": null
  },
- "foot-401874975|o35|": {
-  "match": "foot-401874975",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-05",
-  "home": "Monza",
-  "away": "Como",
-  "market": "o35",
-  "label": "Plus de 3,5 buts",
-  "p": 0.4042,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401874975|exact|": {
   "match": "foot-401874975",
   "sport": "foot",
@@ -92278,7 +92254,7 @@
   "away": "Como",
   "market": "exact",
   "label": "Score exact 0-2",
-  "p": 0.0985,
+  "p": 0.1034,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -96847,6 +96823,30 @@
   "group": "safe",
   "kinds": [
    "main"
+  ],
+  "result": null
+ },
+ "foot-401874975|htft_a|": {
+  "match": "foot-401874975",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-05",
+  "home": "Monza",
+  "away": "Como",
+  "market": "htft_a",
+  "label": "Como mène à la mi-temps et gagne le match",
+  "p": 0.4084,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
   ],
   "result": null
  }
