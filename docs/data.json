@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:28+01:00",
+ "generated": "2026-12-05T12:53+01:00",
  "date": "2026-12-05",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -17,45 +17,25 @@
    "form_a": "VNVVV",
    "rank_h": 9,
    "rank_a": 3,
-   "pH": 32,
-   "pD": 23,
-   "pA": 46,
+   "pH": 31,
+   "pD": 24,
+   "pA": 45,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.45,
-   "xgA": 1.78,
+   "xgH": 1.39,
+   "xgA": 1.7,
    "scores": [
     "1-1",
     "1-2",
-    "2-1"
+    "0-1"
    ],
    "scorep": [
-    10,
+    11,
     9,
-    7
+    8
    ],
-   "over25": 63,
-   "btts": 64,
+   "over25": 60,
+   "btts": 61,
    "squad_h": [
-    {
-     "name": "João Pedro",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Chelsea",
-     "goals": 5,
-     "assists": 3,
-     "apps": 6,
-     "l10": {
-      "n": 10,
-      "gp": 3,
-      "g": 3,
-      "a": 1
-     },
-     "p_goal": 23,
-     "p_dec": 33,
-     "pid": "284960",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
     {
      "name": "Morgan Rogers",
      "pos": "Milieu",
@@ -70,11 +50,12 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 23,
-     "p_dec": 32,
+     "p_goal": 22,
+     "p_dec": 31,
      "pid": "265653",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Pedro Neto",
@@ -90,31 +71,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 18,
-     "p_dec": 29,
+     "p_goal": 17,
+     "p_dec": 28,
      "pid": "256115",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Emmanuel Emegha",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Chelsea",
-     "goals": 3,
-     "assists": 0,
-     "apps": 4,
-     "l10": {
-      "n": 10,
-      "gp": 4,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 17,
-     "p_dec": 18,
-     "pid": "304871",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Cole Palmer",
@@ -131,30 +93,74 @@
       "a": 2
      },
      "p_goal": 13,
-     "p_dec": 28,
+     "p_dec": 27,
      "pid": "296395",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Jordan Henderson",
+     "name": "Levi Colwill",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Chelsea",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 7,
+     "pid": "296410",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Emmanuel Emegha",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Chelsea",
+     "goals": 3,
+     "assists": 0,
+     "apps": 4,
+     "l10": {
+      "n": 10,
+      "gp": 4,
+      "g": 3,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 5,
+     "pid": "304871",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Romeo Lavia",
      "pos": "Milieu",
      "side": "h",
      "team": "Chelsea",
-     "goals": 2,
+     "goals": 1,
      "assists": 1,
-     "apps": 8,
+     "apps": 11,
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 2,
+      "g": 0,
       "a": 1
      },
-     "p_goal": 12,
-     "p_dec": 19,
-     "pid": "127262",
+     "p_goal": 4,
+     "p_dec": 11,
+     "pid": "308217",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -172,11 +178,12 @@
       "g": 4,
       "a": 0
      },
-     "p_goal": 41,
-     "p_dec": 43,
+     "p_goal": 40,
+     "p_dec": 42,
      "pid": "235662",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Florian Wirtz",
@@ -192,11 +199,12 @@
       "g": 3,
       "a": 4
      },
-     "p_goal": 24,
-     "p_dec": 51,
+     "p_goal": 23,
+     "p_dec": 49,
      "pid": "303748",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Víctor Muñoz",
@@ -212,11 +220,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 22,
-     "p_dec": 30,
+     "p_goal": 21,
+     "p_dec": 29,
      "pid": "397545",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dominik Szoboszlai",
@@ -232,11 +241,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 21,
-     "p_dec": 30,
+     "p_goal": 20,
+     "p_dec": 29,
      "pid": "257206",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Bradley Barcola",
@@ -253,46 +263,51 @@
       "a": 4
      },
      "p_goal": 12,
-     "p_dec": 39,
+     "p_dec": 38,
      "pid": "328238",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Rio Ngumoha",
-     "pos": "Attaquant",
+     "name": "Alexis Mac Allister",
+     "pos": "Milieu",
      "side": "a",
      "team": "Liverpool",
      "goals": 1,
-     "assists": 1,
-     "apps": 11,
+     "assists": 0,
+     "apps": 13,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 10,
       "g": 1,
-      "a": 1
+      "a": 0
      },
      "p_goal": 10,
-     "p_dec": 19,
-     "pid": "379588",
+     "p_dec": 14,
+     "pid": "249299",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Chelsea : 9e, 19 points, 24 buts marqués et 24 encaissés en 13 matchs.",
     "Liverpool : 3e, 25 points, 21 buts marqués et 12 encaissés en 13 matchs.",
     "Chelsea : 16 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Liverpool : 15 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat."
+    "Liverpool : 15 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
+    "Chelsea : attaque revue à la baisse (−4 %) d'après la compo officielle.",
+    "Liverpool : attaque revue à la baisse (−4 %) d'après la compo officielle.",
+    "Compositions officielles prises en compte : João Pedro (absent), Emmanuel Emegha (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Liverpool est favori sans écraser le match (46 %).",
+   "reading": "Liverpool est favori sans écraser le match (45 %).",
    "stakes": "Liverpool (3e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Liverpool",
-     "p": 0.685,
-     "prob": 68,
+     "p": 0.6867,
+     "prob": 69,
      "fair": 1.46,
      "stars": 3,
      "why": "10 derniers matchs : Chelsea 16 marqués / 17 encaissés · Liverpool 15 / 8"
@@ -300,66 +315,67 @@
     "winner": {
      "market": "2",
      "label": "Victoire Liverpool",
-     "p": 0.4551,
-     "prob": 46,
-     "fair": 2.2,
+     "p": 0.4509,
+     "prob": 45,
+     "fair": 2.22,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0909,
+     "p": 0.0916,
      "prob": 9,
-     "fair": 11.0,
+     "fair": 10.92,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.404,
-     "prob": 40,
-     "fair": 2.48,
+     "p": 0.373,
+     "prob": 37,
+     "fair": 2.68,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wa_o25",
       "label": "Liverpool gagne et plus de 2,5 buts",
-      "p": 0.322,
-      "prob": 32,
-      "fair": 3.11,
+      "p": 0.3073,
+      "prob": 31,
+      "fair": 3.25,
       "stars": 1
      },
      {
       "market": "htft_a",
       "label": "Liverpool mène à la mi-temps et gagne le match",
-      "p": 0.2804,
+      "p": 0.2761,
       "prob": 28,
-      "fair": 3.57,
+      "fair": 3.62,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Alexander Isak marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
+     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Liverpool favori (46 %) · 1,8 buts attendus pour Liverpool"
+     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool favori (45 %) · 1,7 buts attendus pour Liverpool"
     },
     "decisive": {
      "market": "dec",
      "label": "Alexander Isak buteur ou passeur",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
+     "p": 0.42,
+     "prob": 42,
+     "fair": 2.38,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
@@ -368,10 +384,11 @@
       7,
       0
      ],
+     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Liverpool favori (46 %) · 1,8 buts attendus pour Liverpool"
+     "why": "7 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool favori (45 %) · 1,7 buts attendus pour Liverpool"
     }
    },
    "second": {
@@ -9879,7 +9896,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6127,
+     "p": 0.6128,
      "prob": 61,
      "fair": 1.63,
      "stars": 3,
@@ -10687,7 +10704,7 @@
      {
       "market": "wh_o55",
       "label": "Nashville Predators gagne et plus de 5,5 buts",
-      "p": 0.3245,
+      "p": 0.3246,
       "prob": 32,
       "fair": 3.08,
       "stars": 1
@@ -11078,7 +11095,7 @@
      {
       "market": "wa_o65",
       "label": "New Jersey Devils gagne et plus de 6,5 buts",
-      "p": 0.3368,
+      "p": 0.3369,
       "prob": 34,
       "fair": 2.97,
       "stars": 1
@@ -11853,7 +11870,7 @@
      "market": "o65",
      "label": "Plus de 6,5 buts",
      "p": 0.415,
-     "prob": 41,
+     "prob": 42,
      "fair": 2.41,
      "stars": 1
     },
@@ -12260,7 +12277,7 @@
      {
       "market": "wa_o65",
       "label": "Colorado Avalanche gagne et plus de 6,5 buts",
-      "p": 0.2934,
+      "p": 0.2935,
       "prob": 29,
       "fair": 3.41,
       "stars": 1
@@ -12982,7 +12999,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6138,
+     "p": 0.6139,
      "prob": 61,
      "fair": 1.63,
      "stars": 3,
@@ -12999,7 +13016,7 @@
     "fun": {
      "market": "h2",
      "label": "Vegas Golden Knights gagne par 2 buts d'écart ou plus",
-     "p": 0.4105,
+     "p": 0.4106,
      "prob": 41,
      "fair": 2.44,
      "stars": 1
@@ -13008,7 +13025,7 @@
      {
       "market": "wh_o55",
       "label": "Vegas Golden Knights gagne et plus de 5,5 buts",
-      "p": 0.383,
+      "p": 0.3831,
       "prob": 38,
       "fair": 2.61,
       "stars": 1
@@ -13765,7 +13782,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.5732,
+     "p": 0.5733,
      "prob": 57,
      "fair": 1.74,
      "stars": 2,
@@ -13791,7 +13808,7 @@
      {
       "market": "wa_o55",
       "label": "Utah Mammoth gagne et plus de 5,5 buts",
-      "p": 0.2985,
+      "p": 0.2986,
       "prob": 30,
       "fair": 3.35,
       "stars": 1
@@ -13853,12 +13870,12 @@
    "rec_a": "17-9-2 · 4e Central · 1 défaite de suite",
    "winH": 24,
    "winA": 76,
-   "pH": 17,
+   "pH": 18,
    "pD": 13,
    "pA": 70,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.24,
-   "xgA": 4.08,
+   "xgH": 2.25,
+   "xgA": 4.04,
    "total": 6.3,
    "scores": [
     "2-4",
@@ -13968,8 +13985,8 @@
       "a": 5
      },
      "p_goal": 16,
-     "p_point": 36,
-     "p_assist": 23
+     "p_point": 37,
+     "p_assist": 24
     },
     {
      "name": "Linus Karlsson",
@@ -14032,8 +14049,8 @@
       "g": 6,
       "a": 9
      },
-     "p_goal": 46,
-     "p_point": 75,
+     "p_goal": 45,
+     "p_point": 74,
      "p_assist": 53
     },
     {
@@ -14054,7 +14071,7 @@
       "a": 3
      },
      "p_goal": 45,
-     "p_point": 70,
+     "p_point": 69,
      "p_assist": 44
     },
     {
@@ -14074,7 +14091,7 @@
       "g": 4,
       "a": 9
      },
-     "p_goal": 35,
+     "p_goal": 34,
      "p_point": 74,
      "p_assist": 60
     },
@@ -14096,8 +14113,8 @@
       "a": 5
      },
      "p_goal": 26,
-     "p_point": 60,
-     "p_assist": 45
+     "p_point": 59,
+     "p_assist": 44
     },
     {
      "name": "Jamie Benn",
@@ -14138,7 +14155,7 @@
       "a": 4
      },
      "p_goal": 19,
-     "p_point": 45,
+     "p_point": 44,
      "p_assist": 31
     }
    ],
@@ -14156,62 +14173,62 @@
     "main": {
      "market": "win_a",
      "label": "Victoire Dallas Stars",
-     "p": 0.7626,
+     "p": 0.7575,
      "prob": 76,
-     "fair": 1.31,
+     "fair": 1.32,
      "stars": 4,
      "why": "10 derniers matchs : Vancouver Canucks 3 victoires · Dallas Stars 7"
     },
     "winner": {
      "market": "win_a",
      "label": "Victoire Dallas Stars",
-     "p": 0.7626,
+     "p": 0.7575,
      "prob": 76,
-     "fair": 1.31,
+     "fair": 1.32,
      "stars": 4,
      "why": "10 derniers matchs : Vancouver Canucks 3 victoires · Dallas Stars 7"
     },
     "fun": {
      "market": "a3",
      "label": "Dallas Stars gagne par 3 buts d'écart ou plus",
-     "p": 0.3999,
-     "prob": 40,
-     "fair": 2.5,
+     "p": 0.3931,
+     "prob": 39,
+     "fair": 2.54,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wa_o65",
       "label": "Dallas Stars gagne et plus de 6,5 buts",
-      "p": 0.3746,
+      "p": 0.3698,
       "prob": 37,
-      "fair": 2.67,
+      "fair": 2.7,
       "stars": 1
      }
     ],
     "player": {
      "market": "point",
      "label": "Jason Robertson : au moins 1 point",
-     "p": 0.75,
-     "prob": 75,
-     "fair": 1.33,
+     "p": 0.74,
+     "prob": 74,
+     "fair": 1.35,
      "stars": 4,
      "player": "Jason Robertson",
      "pid": 8480027,
      "team": "Dallas Stars",
-     "why": "15 buts et 20 passes en 28 matchs · 10 derniers matchs : 6 buts, 9 passes · Dallas Stars favori (76 %) · 4,1 buts attendus pour Dallas Stars"
+     "why": "15 buts et 20 passes en 28 matchs · 10 derniers matchs : 6 buts, 9 passes · Dallas Stars favori (76 %) · 4,0 buts attendus pour Dallas Stars"
     },
     "scorer": {
      "market": "goal",
      "label": "Jason Robertson marque",
-     "p": 0.46,
-     "prob": 46,
-     "fair": 2.17,
+     "p": 0.45,
+     "prob": 45,
+     "fair": 2.22,
      "stars": 1,
      "player": "Jason Robertson",
      "pid": 8480027,
      "team": "Dallas Stars",
-     "why": "15 buts et 20 passes en 28 matchs · 10 derniers matchs : 6 buts, 9 passes · Dallas Stars favori (76 %) · 4,1 buts attendus pour Dallas Stars"
+     "why": "15 buts et 20 passes en 28 matchs · 10 derniers matchs : 6 buts, 9 passes · Dallas Stars favori (76 %) · 4,0 buts attendus pour Dallas Stars"
     }
    },
    "second": {
@@ -43899,7 +43916,7 @@
    "ok": 12,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93393 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93416 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
