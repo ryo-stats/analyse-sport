@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:20+01:00",
+ "generated": "2026-12-05T20:45+01:00",
  "date": "2026-12-05",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -396,7 +396,7 @@
    "away": "Deportivo",
    "form_h": "DDVVV",
    "form_a": "VVDDN",
-   "rank_h": 8,
+   "rank_h": 9,
    "rank_a": 11,
    "pH": 49,
    "pD": 22,
@@ -661,7 +661,7 @@
     }
    ],
    "ctx": [
-    "Racing : 8e, 20 points, 24 buts marqués et 35 encaissés en 15 matchs.",
+    "Racing : 9e, 20 points, 24 buts marqués et 35 encaissés en 15 matchs.",
     "Deportivo : 11e, 18 points, 19 buts marqués et 23 encaissés en 15 matchs.",
     "Racing : 15 buts marqués et 26 encaissés sur ses 10 derniers matchs de championnat.",
     "Deportivo : 10 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat."
@@ -1929,7 +1929,7 @@
    "away": "Cologne",
    "form_h": "VVVVD",
    "form_a": "DDVND",
-   "rank_h": 7,
+   "rank_h": 8,
    "rank_a": 12,
    "pH": 50,
    "pD": 21,
@@ -2194,13 +2194,13 @@
     }
    ],
    "ctx": [
-    "Augsburg : 7e, 18 points, 29 buts marqués et 21 encaissés en 12 matchs.",
+    "Augsburg : 8e, 18 points, 29 buts marqués et 21 encaissés en 12 matchs.",
     "Cologne : 12e, 13 points, 16 buts marqués et 17 encaissés en 12 matchs.",
     "Augsburg : 22 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat.",
     "Cologne : 12 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Augsburg est favori sans écraser le match (50 %).",
-   "stakes": "Augsburg (7e) est dans la course à l'Europe.",
+   "stakes": "Match de milieu de tableau : enjeu modéré au classement.",
    "picks": {
     "main": {
      "market": "1N",
@@ -2311,7 +2311,7 @@
    "form_h": "DVNVV",
    "form_a": "VVDDD",
    "rank_h": 5,
-   "rank_a": 8,
+   "rank_a": 9,
    "pH": 68,
    "pD": 15,
    "pA": 17,
@@ -2576,7 +2576,7 @@
    ],
    "ctx": [
     "RB Leipzig : 5e, 22 points, 35 buts marqués et 19 encaissés en 12 matchs.",
-    "Mainz : 8e, 16 points, 24 buts marqués et 24 encaissés en 12 matchs.",
+    "Mainz : 9e, 16 points, 24 buts marqués et 24 encaissés en 12 matchs.",
     "RB Leipzig : 31 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Mainz : 19 buts marqués et 24 encaissés sur ses 10 derniers matchs de championnat."
    ],
@@ -5742,12 +5742,12 @@
    "league": "Premier League",
    "kickoff": "2026-12-05T17:30:00+00:00",
    "time": "18:30",
-   "state": "in",
+   "state": "post",
    "score": "0-0",
    "home": "Nottm Forest",
    "away": "Brighton",
-   "form_h": "NVDVD",
-   "form_a": "NDVDV",
+   "form_h": "NNVDV",
+   "form_a": "NNDVD",
    "rank_h": 15,
    "rank_a": 4,
    "pH": 25,
@@ -5770,6 +5770,26 @@
    "btts": 43,
    "squad_h": [
     {
+     "name": "Liam Delap",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Nottm Forest",
+     "goals": 3,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 17,
+     "p_dec": 19,
+     "pid": "307114",
+     "stats_league": "eng.1",
+     "season": 2026
+    },
+    {
      "name": "Morgan Gibbs-White",
      "pos": "Milieu",
      "side": "h",
@@ -5781,35 +5801,13 @@
       "n": 10,
       "gp": 9,
       "g": 2,
-      "a": 3
+      "a": 2
      },
-     "p_goal": 14,
+     "p_goal": 15,
      "p_dec": 32,
      "pid": "243396",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Igor Jesus",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Nottm Forest",
-     "goals": 2,
-     "assists": 0,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 12,
-     "p_dec": 13,
-     "pid": "287869",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Dan Ndoye",
@@ -5826,11 +5824,30 @@
       "a": 0
      },
      "p_goal": 11,
-     "p_dec": 12,
+     "p_dec": 13,
      "pid": "275842",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Igor Jesus",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Nottm Forest",
+     "goals": 2,
+     "assists": 0,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 10,
+     "p_dec": 11,
+     "pid": "287869",
+     "stats_league": "eng.1",
+     "season": 2026
     },
     {
      "name": "Neco Williams",
@@ -5847,11 +5864,10 @@
       "a": 0
      },
      "p_goal": 6,
-     "p_dec": 7,
+     "p_dec": 8,
      "pid": "291638",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Jair Cunha",
@@ -5863,7 +5879,7 @@
      "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 8,
+      "gp": 9,
       "g": 1,
       "a": 0
      },
@@ -5871,29 +5887,7 @@
      "p_dec": 7,
      "pid": "338876",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Ryan Yates",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Nottm Forest",
-     "goals": 1,
-     "assists": 0,
-     "apps": 5,
-     "l10": {
-      "n": 10,
-      "gp": 5,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 6,
-     "p_dec": 7,
-     "pid": "241253",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -5908,15 +5902,34 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 3,
-      "a": 4
+      "g": 2,
+      "a": 2
      },
-     "p_goal": 19,
-     "p_dec": 37,
+     "p_goal": 18,
+     "p_dec": 35,
      "pid": "132659",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Charalambos Kostoulas",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Brighton",
+     "goals": 3,
+     "assists": 2,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 17,
+     "p_dec": 29,
+     "pid": "387655",
+     "stats_league": "eng.1",
+     "season": 2026
     },
     {
      "name": "Yasin Ayari",
@@ -5929,15 +5942,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 3,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 19,
+     "p_goal": 15,
+     "p_dec": 18,
      "pid": "304242",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Diego Gómez",
@@ -5953,12 +5965,31 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 12,
-     "p_dec": 22,
+     "p_goal": 13,
+     "p_dec": 24,
      "pid": "192278",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Jack Hinshelwood",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Brighton",
+     "goals": 3,
+     "assists": 0,
+     "apps": 7,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 12,
+     "p_dec": 13,
+     "pid": "328011",
+     "stats_league": "eng.1",
+     "season": 2026
     },
     {
      "name": "Maxim De Cuyper",
@@ -5972,67 +6003,23 @@
       "n": 10,
       "gp": 10,
       "g": 1,
-      "a": 2
+      "a": 1
      },
-     "p_goal": 8,
+     "p_goal": 9,
      "p_dec": 21,
      "pid": "301327",
      "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Chema Andrés",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Brighton",
-     "goals": 1,
-     "assists": 1,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 6,
-     "p_dec": 13,
-     "pid": "387489",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Charalambos Kostoulas",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Brighton",
-     "goals": 3,
-     "assists": 2,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 6,
-     "p_dec": 9,
-     "pid": "387655",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Nottm Forest : 15e, 13 points, 13 buts marqués et 18 encaissés en 13 matchs.",
-    "Brighton : 4e, 23 points, 26 buts marqués et 10 encaissés en 13 matchs.",
-    "Nottm Forest : 11 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
-    "Brighton : 18 buts marqués et 5 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : Liam Delap (absent), Charalambos Kostoulas (remplaçant) ne commencent pas le match."
+    "Nottm Forest : 15e, 14 points, 13 buts marqués et 18 encaissés en 14 matchs.",
+    "Brighton : 4e, 24 points, 26 buts marqués et 10 encaissés en 14 matchs.",
+    "Nottm Forest : 9 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
+    "Brighton : 13 buts marqués et 5 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Brighton est favori sans écraser le match (46 %).",
-   "stakes": "Nottm Forest (15e) lutte pour le maintien, 2 points d'avance sur la zone rouge. Brighton (4e) défend une place qualificative pour la Ligue des champions.",
+   "stakes": "Nottm Forest (15e) lutte pour le maintien, 3 points d'avance sur la zone rouge. Brighton (4e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "main": {
      "market": "N2",
@@ -6089,24 +6076,23 @@
     "player": {
      "market": "scorer",
      "label": "Pascal Gross marque",
-     "p": 0.19,
-     "prob": 19,
-     "fair": 5.26,
+     "p": 0.18,
+     "prob": 18,
+     "fair": 5.56,
      "stars": 1,
      "player": "Pascal Gross",
      "team": "Brighton",
-     "lineup": "start",
      "pid": "132659",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 4 passes en 13 matchs · 10 derniers matchs : 3 buts, 4 passes · titulaire · Brighton favori (46 %) · 1,3 but attendu pour Brighton"
+     "why": "4 buts et 4 passes en 13 matchs · 10 derniers matchs : 2 buts, 2 passes · Brighton favori (46 %) · 1,3 but attendu pour Brighton"
     },
     "decisive": {
      "market": "dec",
      "label": "Pascal Gross buteur ou passeur",
-     "p": 0.37,
-     "prob": 37,
-     "fair": 2.7,
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
      "stars": 1,
      "player": "Pascal Gross",
      "team": "Brighton",
@@ -6115,11 +6101,10 @@
       4,
       4
      ],
-     "lineup": "start",
      "pid": "132659",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 4 passes en 13 matchs · 10 derniers matchs : 3 buts, 4 passes · titulaire · Brighton favori (46 %) · 1,3 but attendu pour Brighton"
+     "why": "4 buts et 4 passes en 13 matchs · 10 derniers matchs : 2 buts, 2 passes · Brighton favori (46 %) · 1,3 but attendu pour Brighton"
     }
    },
    "second": {
@@ -6138,13 +6123,13 @@
    "league": "LaLiga",
    "kickoff": "2026-12-05T17:30:00+00:00",
    "time": "18:30",
-   "state": "in",
+   "state": "post",
    "score": "3-1",
    "home": "Villarreal",
    "away": "Real Sociedad",
-   "form_h": "VVVDV",
-   "form_a": "DDDDV",
-   "rank_h": 10,
+   "form_h": "VVVVD",
+   "form_a": "DDDDD",
+   "rank_h": 7,
    "rank_a": 6,
    "pH": 65,
    "pD": 18,
@@ -6176,15 +6161,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 4,
+      "g": 5,
       "a": 0
      },
-     "p_goal": 43,
-     "p_dec": 48,
+     "p_goal": 45,
+     "p_dec": 49,
      "pid": "300002",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Pape Gueye",
@@ -6198,14 +6182,13 @@
       "n": 10,
       "gp": 9,
       "g": 2,
-      "a": 0
+      "a": 1
      },
-     "p_goal": 26,
-     "p_dec": 30,
+     "p_goal": 25,
+     "p_dec": 33,
      "pid": "255889",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Tajon Buchanan",
@@ -6221,12 +6204,11 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 25,
-     "p_dec": 27,
+     "p_goal": 24,
+     "p_dec": 26,
      "pid": "284769",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Alberto Moleiro",
@@ -6240,56 +6222,53 @@
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 4
+      "a": 5
      },
-     "p_goal": 22,
+     "p_goal": 21,
      "p_dec": 55,
      "pid": "307390",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Tani Oluwaseyi",
+     "name": "Ayoze Pérez",
      "pos": "Attaquant",
      "side": "h",
      "team": "Villarreal",
      "goals": 1,
-     "assists": 0,
-     "apps": 9,
+     "assists": 3,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 0
+      "gp": 10,
+      "g": 2,
+      "a": 2
      },
-     "p_goal": 13,
-     "p_dec": 15,
-     "pid": "294039",
+     "p_goal": 19,
+     "p_dec": 39,
+     "pid": "192133",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Alex Freeman",
+     "name": "Carlos Romero",
      "pos": "Défenseur",
      "side": "h",
      "team": "Villarreal",
      "goals": 1,
      "assists": 0,
-     "apps": 13,
+     "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 1,
+      "gp": 7,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
-     "pid": "248276",
+     "p_goal": 15,
+     "p_dec": 16,
+     "pid": "271904",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -6304,15 +6283,34 @@
      "l10": {
       "n": 10,
       "gp": 9,
+      "g": 4,
+      "a": 0
+     },
+     "p_goal": 19,
+     "p_dec": 21,
+     "pid": "306263",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Orri Óskarsson",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Real Sociedad",
+     "goals": 4,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 8,
       "g": 3,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 19,
-     "pid": "306263",
+     "p_goal": 16,
+     "p_dec": 17,
+     "pid": "341367",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Mikel Oyarzabal",
@@ -6326,14 +6324,13 @@
       "n": 10,
       "gp": 9,
       "g": 3,
-      "a": 2
+      "a": 3
      },
      "p_goal": 15,
-     "p_dec": 27,
+     "p_dec": 28,
      "pid": "229018",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Gonçalo Guedes",
@@ -6353,82 +6350,57 @@
      "p_dec": 19,
      "pid": "213141",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Jon Martín",
-     "pos": "Défenseur",
+     "name": "Ander Barrenetxea",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Real Sociedad",
-     "goals": 1,
-     "assists": 1,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 5,
-     "p_dec": 9,
-     "pid": "366885",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Beñat Turrientes",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Real Sociedad",
-     "goals": 1,
-     "assists": 0,
-     "apps": 10,
+     "goals": 2,
+     "assists": 2,
+     "apps": 11,
      "l10": {
       "n": 10,
       "gp": 6,
       "g": 1,
-      "a": 0
+      "a": 2
      },
-     "p_goal": 5,
-     "p_dec": 6,
-     "pid": "297371",
+     "p_goal": 8,
+     "p_dec": 16,
+     "pid": "283941",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Orri Óskarsson",
-     "pos": "Attaquant",
+     "name": "Carlos Soler",
+     "pos": "Milieu",
      "side": "a",
      "team": "Real Sociedad",
-     "goals": 4,
-     "assists": 0,
-     "apps": 12,
+     "goals": 1,
+     "assists": 3,
+     "apps": 14,
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 3,
-      "a": 0
+      "g": 1,
+      "a": 2
      },
      "p_goal": 5,
-     "p_dec": 5,
-     "pid": "341367",
+     "p_dec": 17,
+     "pid": "235072",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Villarreal : 10e, 18 points, 21 buts marqués et 19 encaissés en 14 matchs.",
-    "Real Sociedad : 6e, 22 points, 25 buts marqués et 31 encaissés en 15 matchs.",
-    "Villarreal : 15 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
-    "Real Sociedad : 19 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : Gerard Moreno (remplaçant), Ayoze Pérez (remplaçant), Orri Óskarsson (remplaçant) ne commencent pas le match."
+    "Villarreal : 7e, 21 points, 24 buts marqués et 20 encaissés en 15 matchs.",
+    "Real Sociedad : 6e, 22 points, 26 buts marqués et 34 encaissés en 16 matchs.",
+    "Villarreal : 17 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
+    "Real Sociedad : 20 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Villarreal est nettement favori (65 %).",
-   "stakes": "Real Sociedad (6e) est dans la course à l'Europe.",
+   "stakes": "Villarreal (7e) est dans la course à l'Europe. Real Sociedad (6e) est dans la course à l'Europe. Adversaires directs au classement : 1 point d'écart.",
    "picks": {
     "main": {
      "market": "1N",
@@ -6457,24 +6429,24 @@
      "value": "2-1"
     },
     "fun": {
-     "market": "wh_btts",
-     "label": "Villarreal gagne et les deux équipes marquent",
-     "p": 0.3582,
+     "market": "scw",
+     "label": "Georges Mikautadze marque et Villarreal gagne",
+     "p": 0.3599,
      "prob": 36,
-     "fair": 2.79,
-     "stars": 1
+     "fair": 2.78,
+     "stars": 1,
+     "player": "Georges Mikautadze",
+     "team": "Villarreal",
+     "side": "h"
     },
     "fun_alt": [
      {
-      "market": "scw",
-      "label": "Georges Mikautadze marque et Villarreal gagne",
-      "p": 0.3447,
-      "prob": 34,
-      "fair": 2.9,
-      "stars": 1,
-      "player": "Georges Mikautadze",
-      "team": "Villarreal",
-      "side": "h"
+      "market": "wh_btts",
+      "label": "Villarreal gagne et les deux équipes marquent",
+      "p": 0.3582,
+      "prob": 36,
+      "fair": 2.79,
+      "stars": 1
      },
      {
       "market": "wh_nil",
@@ -6488,24 +6460,23 @@
     "player": {
      "market": "scorer",
      "label": "Georges Mikautadze marque",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
+     "p": 0.45,
+     "prob": 45,
+     "fair": 2.22,
      "stars": 1,
      "player": "Georges Mikautadze",
      "team": "Villarreal",
-     "lineup": "start",
      "pid": "300002",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Villarreal favori (65 %) · 2,4 buts attendus pour Villarreal"
+     "why": "5 buts et 1 passe en 14 matchs · 10 derniers matchs : 5 buts, 0 passe · Villarreal favori (65 %) · 2,4 buts attendus pour Villarreal"
     },
     "decisive": {
      "market": "dec",
      "label": "Georges Mikautadze buteur ou passeur",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
+     "p": 0.49,
+     "prob": 49,
+     "fair": 2.04,
      "stars": 1,
      "player": "Georges Mikautadze",
      "team": "Villarreal",
@@ -6514,11 +6485,10 @@
       5,
       1
      ],
-     "lineup": "start",
      "pid": "300002",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Villarreal favori (65 %) · 2,4 buts attendus pour Villarreal"
+     "why": "5 buts et 1 passe en 14 matchs · 10 derniers matchs : 5 buts, 0 passe · Villarreal favori (65 %) · 2,4 buts attendus pour Villarreal"
     }
    },
    "second": {
@@ -6537,13 +6507,13 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-05T17:30:00+00:00",
    "time": "18:30",
-   "state": "in",
+   "state": "post",
    "score": "2-1",
    "home": "Frankfurt",
    "away": "Bremen",
-   "form_h": "NNVNV",
-   "form_a": "NVDVD",
-   "rank_h": 9,
+   "form_h": "VVNVN",
+   "form_a": "DNVDV",
+   "rank_h": 7,
    "rank_a": 6,
    "pH": 43,
    "pD": 21,
@@ -6575,15 +6545,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 6,
+      "g": 5,
       "a": 2
      },
-     "p_goal": 51,
-     "p_dec": 62,
+     "p_goal": 48,
+     "p_dec": 60,
      "pid": "274887",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Younes Ebnoutalib",
@@ -6603,8 +6572,7 @@
      "p_dec": 55,
      "pid": "359793",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Can Uzun",
@@ -6624,8 +6592,7 @@
      "p_dec": 31,
      "pid": "355369",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Ansgar Knauff",
@@ -6637,7 +6604,7 @@
      "apps": 8,
      "l10": {
       "n": 10,
-      "gp": 8,
+      "gp": 9,
       "g": 1,
       "a": 1
      },
@@ -6645,8 +6612,7 @@
      "p_dec": 24,
      "pid": "305555",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Raphael Onyedika",
@@ -6666,8 +6632,7 @@
      "p_dec": 19,
      "pid": "320882",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Farès Chaïbi",
@@ -6680,15 +6645,14 @@
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 0,
+      "g": 1,
       "a": 1
      },
-     "p_goal": 2,
-     "p_dec": 16,
+     "p_goal": 7,
+     "p_dec": 20,
      "pid": "337306",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -6703,15 +6667,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 11,
+      "g": 10,
       "a": 1
      },
-     "p_goal": 56,
+     "p_goal": 55,
      "p_dec": 60,
      "pid": "170257",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Eren Dinkci",
@@ -6724,15 +6687,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 4,
+      "g": 3,
       "a": 1
      },
-     "p_goal": 27,
-     "p_dec": 34,
+     "p_goal": 26,
+     "p_dec": 32,
      "pid": "312112",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Ludovit Reis",
@@ -6749,11 +6711,50 @@
       "a": 1
      },
      "p_goal": 15,
-     "p_dec": 24,
+     "p_dec": 25,
      "pid": "261363",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Marco Grüll",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Bremen",
+     "goals": 2,
+     "assists": 6,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 4
+     },
+     "p_goal": 14,
+     "p_dec": 42,
+     "pid": "305853",
+     "stats_league": "ger.1",
+     "season": 2026
+    },
+    {
+     "name": "Justin Njinmah",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Bremen",
+     "goals": 2,
+     "assists": 0,
+     "apps": 3,
+     "l10": {
+      "n": 10,
+      "gp": 2,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 14,
+     "p_dec": 15,
+     "pid": "340639",
+     "stats_league": "ger.1",
+     "season": 2026
     },
     {
      "name": "Marco Friedl",
@@ -6769,65 +6770,21 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 7,
+     "p_goal": 8,
      "p_dec": 9,
      "pid": "232477",
      "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Mitchell Weiser",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Bremen",
-     "goals": 1,
-     "assists": 0,
-     "apps": 7,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 7,
-     "p_dec": 7,
-     "pid": "159139",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Marco Grüll",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Bremen",
-     "goals": 2,
-     "assists": 6,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 2,
-      "a": 5
-     },
-     "p_goal": 5,
-     "p_dec": 16,
-     "pid": "305853",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Frankfurt : 9e, 16 points, 18 buts marqués et 22 encaissés en 11 matchs.",
-    "Bremen : 6e, 19 points, 24 buts marqués et 18 encaissés en 11 matchs.",
-    "Frankfurt : 15 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
-    "Bremen : 23 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : Marco Grüll (remplaçant) ne commence pas le match."
+    "Frankfurt : 7e, 19 points, 20 buts marqués et 23 encaissés en 12 matchs.",
+    "Bremen : 6e, 19 points, 25 buts marqués et 20 encaissés en 12 matchs.",
+    "Frankfurt : 16 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Bremen : 21 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
-   "stakes": "Bremen (6e) est dans la course à l'Europe. Adversaires directs au classement : 3 points d'écart.",
+   "stakes": "Frankfurt (7e) est dans la course à l'Europe. Bremen (6e) est dans la course à l'Europe. Adversaires directs au classement : même nombre de points.",
    "picks": {
     "main": {
      "market": "o25",
@@ -6875,9 +6832,9 @@
      {
       "market": "scw",
       "label": "Jonathan Burkardt marque et Frankfurt gagne",
-      "p": 0.2942,
-      "prob": 29,
-      "fair": 3.4,
+      "p": 0.2791,
+      "prob": 28,
+      "fair": 3.58,
       "stars": 1,
       "player": "Jonathan Burkardt",
       "team": "Frankfurt",
@@ -6887,24 +6844,23 @@
     "player": {
      "market": "scorer",
      "label": "Jonathan Burkardt marque",
-     "p": 0.51,
-     "prob": 51,
-     "fair": 1.96,
-     "stars": 2,
+     "p": 0.48,
+     "prob": 48,
+     "fair": 2.08,
+     "stars": 1,
      "player": "Jonathan Burkardt",
      "team": "Frankfurt",
-     "lineup": "start",
      "pid": "274887",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 2 passes en 11 matchs · 10 derniers matchs : 6 buts, 2 passes · titulaire · Frankfurt annoncé gagnant (43 %) · 2,0 buts attendus pour Frankfurt"
+     "why": "6 buts et 2 passes en 11 matchs · 10 derniers matchs : 5 buts, 2 passes · Frankfurt annoncé gagnant (43 %) · 2,0 buts attendus pour Frankfurt"
     },
     "decisive": {
      "market": "dec",
      "label": "Jonathan Burkardt buteur ou passeur",
-     "p": 0.62,
-     "prob": 62,
-     "fair": 1.61,
+     "p": 0.6,
+     "prob": 60,
+     "fair": 1.67,
      "stars": 3,
      "player": "Jonathan Burkardt",
      "team": "Frankfurt",
@@ -6913,11 +6869,10 @@
       6,
       2
      ],
-     "lineup": "start",
      "pid": "274887",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 2 passes en 11 matchs · 10 derniers matchs : 6 buts, 2 passes · titulaire · Frankfurt annoncé gagnant (43 %) · 2,0 buts attendus pour Frankfurt"
+     "why": "6 buts et 2 passes en 11 matchs · 10 derniers matchs : 5 buts, 2 passes · Frankfurt annoncé gagnant (43 %) · 2,0 buts attendus pour Frankfurt"
     }
    },
    "second": {
@@ -7318,10 +7273,7 @@
      "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Monaco favori (67 %) · 2,0 buts attendus pour Monaco"
     }
    },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
+   "second": null,
    "country": "France",
    "code": "fra.1",
    "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
@@ -7716,10 +7668,7 @@
      "why": "6 buts et 1 passe en 7 matchs · 10 derniers matchs : 6 buts, 0 passe (joué 5 sur 10) · titulaire · Lens favori (77 %) · 2,7 buts attendus pour Lens"
     }
    },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
+   "second": null,
    "country": "France",
    "code": "fra.1",
    "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
@@ -7732,8 +7681,8 @@
    "league": "Ligue 1",
    "kickoff": "2026-12-05T19:45:00+00:00",
    "time": "20:45",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Paris FC",
    "away": "Le Mans",
    "form_h": "DVVVD",
@@ -8019,7 +7968,6 @@
     "Le Mans : 13e, 14 points, 17 buts marqués et 22 encaissés en 12 matchs.",
     "Paris FC : 18 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
     "Le Mans : 13 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Le Mans : attaque revue à la baisse (−5 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Adil Bourabaa (absent) ne commence pas le match."
    ],
    "reading": "Paris FC est nettement favori (67 %).",
@@ -8047,14 +7995,14 @@
      "label": "Score exact 2-0",
      "p": 0.0985,
      "prob": 10,
-     "fair": 10.15,
+     "fair": 10.16,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Paris FC gagne sans encaisser de but",
-     "p": 0.3353,
+     "p": 0.3351,
      "prob": 34,
      "fair": 2.98,
      "stars": 1
@@ -8071,7 +8019,7 @@
      {
       "market": "h3",
       "label": "Paris FC gagne avec 3 buts d'écart ou plus",
-      "p": 0.2439,
+      "p": 0.2438,
       "prob": 24,
       "fair": 4.1,
       "stars": 1
@@ -8511,10 +8459,7 @@
      "why": "4 buts et 4 passes en 12 matchs · 10 derniers matchs : 2 buts, 4 passes · titulaire · Strasbourg annoncé gagnant (43 %) · 1,3 but attendu pour Strasbourg"
     }
    },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
+   "second": null,
    "country": "France",
    "code": "fra.1",
    "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/9.png",
@@ -8909,10 +8854,7 @@
      "why": "3 buts et 0 passe en 10 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 8 sur 10) · titulaire · Napoli favori (65 %) · 1,8 buts attendus pour Napoli"
     }
    },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
+   "second": null,
    "country": "Italie",
    "code": "ita.1",
    "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
@@ -8937,7 +8879,7 @@
    "pD": 24,
    "pA": 33,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.65,
+   "xgH": 1.66,
    "xgA": 1.4,
    "scores": [
     "1-1",
@@ -9009,7 +8951,7 @@
       "a": 3
      },
      "p_goal": 15,
-     "p_dec": 31,
+     "p_dec": 32,
      "pid": "315530",
      "stats_league": "eng.1",
      "season": 2026,
@@ -9222,7 +9164,7 @@
     "winner": {
      "market": "1",
      "label": "Victoire Brentford",
-     "p": 0.4364,
+     "p": 0.4369,
      "prob": 44,
      "fair": 2.29,
      "stars": 1
@@ -9239,26 +9181,26 @@
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.3647,
-     "prob": 36,
-     "fair": 2.74,
+     "p": 0.3678,
+     "prob": 37,
+     "fair": 2.72,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wh_o25",
       "label": "Brentford gagne et plus de 2,5 buts",
-      "p": 0.2937,
-      "prob": 29,
-      "fair": 3.4,
+      "p": 0.2952,
+      "prob": 30,
+      "fair": 3.39,
       "stars": 1
      },
      {
       "market": "htft_h",
       "label": "Brentford mène à la mi-temps et gagne le match",
-      "p": 0.2655,
+      "p": 0.266,
       "prob": 27,
-      "fair": 3.77,
+      "fair": 3.76,
       "stars": 1
      }
     ],
@@ -9300,7 +9242,7 @@
     "held": {
      "market": "1N",
      "label": "Brentford ou nul",
-     "p": 0.6749,
+     "p": 0.6748,
      "prob": 67,
      "fair": 1.48,
      "stars": 3,
@@ -9337,7 +9279,7 @@
    "pD": 18,
    "pA": 11,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.2,
+   "xgH": 2.19,
    "xgA": 0.71,
    "scores": [
     "2-0",
@@ -9349,7 +9291,7 @@
     12,
     10
    ],
-   "over25": 56,
+   "over25": 55,
    "btts": 45,
    "squad_h": [
     {
@@ -9586,22 +9528,22 @@
      "lineup": "bench"
     },
     {
-     "name": "Williot Swedberg",
+     "name": "Iago Aspas",
      "pos": "Attaquant",
      "side": "a",
      "team": "Celta Vigo",
-     "goals": 0,
-     "assists": 2,
-     "apps": 13,
+     "goals": 1,
+     "assists": 1,
+     "apps": 12,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 8,
       "g": 0,
-      "a": 2
+      "a": 1
      },
      "p_goal": 1,
-     "p_dec": 4,
-     "pid": "322652",
+     "p_dec": 3,
+     "pid": "92800",
      "stats_league": "esp.1",
      "season": 2026,
      "lineup": "bench"
@@ -9632,7 +9574,7 @@
     "winner": {
      "market": "1",
      "label": "Victoire Barcelona",
-     "p": 0.714,
+     "p": 0.7137,
      "prob": 71,
      "fair": 1.4,
      "stars": 4
@@ -9640,35 +9582,35 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.1317,
+     "p": 0.1319,
      "prob": 13,
-     "fair": 7.59,
+     "fair": 7.58,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.3322,
+     "p": 0.3313,
      "prob": 33,
-     "fair": 3.01,
+     "fair": 3.02,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "wh_btts",
       "label": "Barcelona gagne et les deux équipes marquent",
-      "p": 0.2776,
+      "p": 0.277,
       "prob": 28,
-      "fair": 3.6,
+      "fair": 3.61,
       "stars": 1
      },
      {
       "market": "h3",
       "label": "Barcelona gagne avec 3 buts d'écart ou plus",
-      "p": 0.2574,
+      "p": 0.2569,
       "prob": 26,
-      "fair": 3.88,
+      "fair": 3.89,
       "stars": 1
      }
     ],
@@ -9727,7 +9669,7 @@
    "kickoff": "2026-12-05T18:00:00+00:00",
    "time": "19:00",
    "state": "LIVE",
-   "score": "3-1",
+   "score": "4-1",
    "home": "Boston Bruins",
    "away": "Detroit Red Wings",
    "rec_h": "16-10-1 · 4e Atlantic · 1 défaite de suite",
@@ -10117,7 +10059,7 @@
    "kickoff": "2026-12-05T18:00:00+00:00",
    "time": "19:00",
    "state": "LIVE",
-   "score": "1-2",
+   "score": "2-2",
    "home": "Montréal Canadiens",
    "away": "Florida Panthers",
    "rec_h": "14-10-5 · 5e Atlantic · 1 défaite de suite",
@@ -10897,7 +10839,7 @@
    "league": "NHL",
    "kickoff": "2026-12-05T20:00:00+00:00",
    "time": "21:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Pittsburgh Penguins",
    "away": "New Jersey Devils",
@@ -14382,13 +14324,13 @@
  ],
  "bilan": {
   "foot": {
-   "n": 470,
+   "n": 473,
    "fav_rate": 60,
    "fav_expected": 53,
    "brier": 0.548,
    "brier_naive": 0.667,
    "vs_mkt": {
-    "n": 286,
+    "n": 289,
     "model": 0.563,
     "mkt": 0.562
    },
@@ -14401,7 +14343,7 @@
     },
     {
      "range": "40-50 %",
-     "n": 167,
+     "n": 169,
      "announced": 45,
      "actual": 51
     },
@@ -14413,7 +14355,7 @@
     },
     {
      "range": "60-70 %",
-     "n": 87,
+     "n": 88,
      "announced": 65,
      "actual": 70
     },
@@ -14470,20 +14412,20 @@
    ]
   },
   "picks": {
-   "n": 2754,
-   "rate": 54,
-   "expected": 52,
+   "n": 2764,
+   "rate": 55,
+   "expected": 53,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2754,
-     "ok": 1500,
-     "rate": 54,
-     "expected": 52
+     "n": 2764,
+     "ok": 1507,
+     "rate": 55,
+     "expected": 53
     },
     "foot": {
-     "n": 1600,
-     "ok": 859,
+     "n": 1610,
+     "ok": 866,
      "rate": 54,
      "expected": 51
     },
@@ -14496,15 +14438,15 @@
    },
    "fun": {
     "all": {
-     "n": 1109,
-     "ok": 303,
+     "n": 1115,
+     "ok": 306,
      "rate": 27,
      "expected": 28
     },
     "foot": {
-     "n": 788,
-     "ok": 169,
-     "rate": 21,
+     "n": 794,
+     "ok": 172,
+     "rate": 22,
      "expected": 24
     },
     "nhl": {
@@ -14518,15 +14460,15 @@
     {
      "date": "2026-12-05",
      "all": {
-      "n": 63,
-      "ok": 31,
-      "rate": 49,
-      "expected": 57
+      "n": 73,
+      "ok": 38,
+      "rate": 52,
+      "expected": 56
      },
      "foot": {
-      "n": 49,
-      "ok": 23,
-      "rate": 47,
+      "n": 59,
+      "ok": 30,
+      "rate": 51,
       "expected": 57
      },
      "nhl": {
@@ -14537,16 +14479,16 @@
      },
      "fun": {
       "all": {
-       "n": 34,
-       "ok": 3,
-       "rate": 9,
+       "n": 40,
+       "ok": 6,
+       "rate": 15,
        "expected": 25
       },
       "foot": {
-       "n": 30,
-       "ok": 1,
-       "rate": 3,
-       "expected": 24
+       "n": 36,
+       "ok": 4,
+       "rate": 11,
+       "expected": 23
       },
       "nhl": {
        "n": 4,
@@ -16482,6 +16424,14 @@
    "leagues": [
     {
      "sport": "foot",
+     "league": "Premier League",
+     "n": 269,
+     "ok": 134,
+     "rate": 50,
+     "expected": 50
+    },
+    {
+     "sport": "foot",
      "league": "Serie A",
      "n": 269,
      "ok": 152,
@@ -16490,17 +16440,9 @@
     },
     {
      "sport": "foot",
-     "league": "Premier League",
-     "n": 266,
-     "ok": 133,
-     "rate": 50,
-     "expected": 50
-    },
-    {
-     "sport": "foot",
      "league": "LaLiga",
-     "n": 239,
-     "ok": 126,
+     "n": 243,
+     "ok": 130,
      "rate": 53,
      "expected": 52
     },
@@ -16523,9 +16465,9 @@
     {
      "sport": "foot",
      "league": "Bundesliga",
-     "n": 205,
-     "ok": 124,
-     "rate": 60,
+     "n": 208,
+     "ok": 126,
+     "rate": 61,
      "expected": 53
     },
     {
@@ -16548,36 +16490,114 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1163,
+     "n": 1168,
      "announced": 35,
      "actual": 35
     },
     {
      "stars": 2,
-     "n": 499,
+     "n": 500,
      "announced": 55,
      "actual": 55
     },
     {
      "stars": 3,
-     "n": 606,
+     "n": 607,
      "announced": 64,
      "actual": 70
     },
     {
      "stars": 4,
-     "n": 323,
+     "n": 325,
      "announced": 74,
      "actual": 77
     },
     {
      "stars": 5,
-     "n": 163,
+     "n": 164,
      "announced": 86,
      "actual": 86
     }
    ],
    "details": [
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882777",
+     "score": "3-1",
+     "match": "Villarreal – Real Sociedad",
+     "label": "Villarreal ou nul",
+     "prob": 83,
+     "stars": 5,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882777",
+     "score": "3-1",
+     "match": "Villarreal – Real Sociedad",
+     "label": "Victoire Villarreal",
+     "prob": 65,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882777",
+     "score": "3-1",
+     "match": "Villarreal – Real Sociedad",
+     "label": "Georges Mikautadze marque",
+     "prob": 43,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882777",
+     "score": "3-1",
+     "match": "Villarreal – Real Sociedad",
+     "label": "Georges Mikautadze buteur ou passeur",
+     "prob": 48,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882777",
+     "score": "3-1",
+     "match": "Villarreal – Real Sociedad",
+     "label": "Villarreal gagne et les deux équipes marquent",
+     "prob": 36,
+     "stars": 1,
+     "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882777",
+     "score": "3-1",
+     "match": "Villarreal – Real Sociedad",
+     "label": "Score exact 2-1",
+     "prob": 10,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
     {
      "date": "2026-12-05",
      "sport": "nhl",
@@ -16951,6 +16971,71 @@
      "match": "RB Leipzig – Mainz",
      "label": "Score exact 3-1",
      "prob": 7,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401878747",
+     "score": "0-0",
+     "match": "Nottm Forest – Brighton",
+     "label": "Nul ou Brighton",
+     "prob": 75,
+     "stars": 4,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401878747",
+     "score": "0-0",
+     "match": "Nottm Forest – Brighton",
+     "label": "Victoire Brighton",
+     "prob": 46,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401878747",
+     "score": "0-0",
+     "match": "Nottm Forest – Brighton",
+     "label": "Pascal Gross marque",
+     "prob": 19,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401878747",
+     "score": "0-0",
+     "match": "Nottm Forest – Brighton",
+     "label": "Score exact 0-1",
+     "prob": 14,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401878747",
+     "score": "0-0",
+     "match": "Nottm Forest – Brighton",
+     "label": "Brighton gagne sans encaisser de but",
+     "prob": 30,
      "stars": 1,
      "ok": false,
      "fun": true
@@ -17512,6 +17597,71 @@
      "prob": 41,
      "stars": 1,
      "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884714",
+     "score": "2-1",
+     "match": "Frankfurt – Bremen",
+     "label": "Plus de 2,5 buts",
+     "prob": 75,
+     "stars": 4,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884714",
+     "score": "2-1",
+     "match": "Frankfurt – Bremen",
+     "label": "Victoire Frankfurt",
+     "prob": 43,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884714",
+     "score": "2-1",
+     "match": "Frankfurt – Bremen",
+     "label": "Jonathan Burkardt marque",
+     "prob": 51,
+     "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884714",
+     "score": "2-1",
+     "match": "Frankfurt – Bremen",
+     "label": "Frankfurt gagne et plus de 2,5 buts",
+     "prob": 35,
+     "stars": 1,
+     "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-05",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884714",
+     "score": "2-1",
+     "match": "Frankfurt – Bremen",
+     "label": "Score exact 2-1",
+     "prob": 8,
+     "stars": 1,
+     "ok": true,
      "fun": true
     },
     {
@@ -45071,7 +45221,7 @@
  },
  "second": {
   "foot": {
-   "ok": 7,
+   "ok": 6,
    "elo": {
     "fra.1": 707,
     "eng.1": 877,
