@@ -97712,7 +97712,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884711|2|": {
   "match": "foot-401884711",
@@ -97736,7 +97736,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884711|scorer|Felix Nmecha": {
   "match": "foot-401884711",
@@ -97760,7 +97760,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884711|dec|Felix Nmecha": {
   "match": "foot-401884711",
@@ -97812,7 +97812,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884711|exact|": {
   "match": "foot-401884711",
@@ -97836,7 +97836,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": true
  },
  "foot-401882785|N2|": {
   "match": "foot-401882785",
@@ -98215,7 +98215,7 @@
   "away": "Stuttgart",
   "market": "2",
   "label": "Victoire Stuttgart",
-  "p": 0.4905,
+  "p": 0.491,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -98315,7 +98315,7 @@
   "away": "Udinese",
   "market": "1N",
   "label": "Juventus ou nul",
-  "p": 0.8642,
+  "p": 0.8364,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -98339,7 +98339,7 @@
   "away": "Udinese",
   "market": "1",
   "label": "Victoire Juventus",
-  "p": 0.6805,
+  "p": 0.6169,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -98354,82 +98354,6 @@
   ],
   "result": null
  },
- "foot-401875006|scorer|Randal Kolo Muani": {
-  "match": "foot-401875006",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-06",
-  "home": "Juventus",
-  "away": "Udinese",
-  "market": "scorer",
-  "label": "Randal Kolo Muani marque",
-  "p": 0.26,
-  "stars": 1,
-  "player": "Randal Kolo Muani",
-  "pid_player": "252971",
-  "value": null,
-  "stats_league": "ita.1",
-  "season": 2026,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "player"
-  ],
-  "result": null
- },
- "foot-401875006|dec|Randal Kolo Muani": {
-  "match": "foot-401875006",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-06",
-  "home": "Juventus",
-  "away": "Udinese",
-  "market": "dec",
-  "label": "Randal Kolo Muani buteur ou passeur",
-  "p": 0.43,
-  "stars": 1,
-  "player": "Randal Kolo Muani",
-  "pid_player": "252971",
-  "value": null,
-  "stats_league": "ita.1",
-  "season": 2026,
-  "base": [
-   13,
-   2,
-   2
-  ],
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "decisive"
-  ],
-  "result": null
- },
- "foot-401875006|o35|": {
-  "match": "foot-401875006",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-06",
-  "home": "Juventus",
-  "away": "Udinese",
-  "market": "o35",
-  "label": "Plus de 3,5 buts",
-  "p": 0.3903,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401875006|exact|": {
   "match": "foot-401875006",
   "sport": "foot",
@@ -98438,12 +98362,12 @@
   "home": "Juventus",
   "away": "Udinese",
   "market": "exact",
-  "label": "Score exact 2-0",
-  "p": 0.1079,
+  "label": "Score exact 1-0",
+  "p": 0.1234,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "2-0",
+  "value": "1-0",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -99877,7 +99801,83 @@
   "away": "Stuttgart",
   "market": "o35",
   "label": "Plus de 3,5 buts",
-  "p": 0.3244,
+  "p": 0.3267,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401875006|scorer|Nick Woltemade": {
+  "match": "foot-401875006",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-06",
+  "home": "Juventus",
+  "away": "Udinese",
+  "market": "scorer",
+  "label": "Nick Woltemade marque",
+  "p": 0.19,
+  "stars": 1,
+  "player": "Nick Woltemade",
+  "pid_player": "298349",
+  "value": null,
+  "stats_league": "ita.1",
+  "season": 2026,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "foot-401875006|dec|Nick Woltemade": {
+  "match": "foot-401875006",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-06",
+  "home": "Juventus",
+  "away": "Udinese",
+  "market": "dec",
+  "label": "Nick Woltemade buteur ou passeur",
+  "p": 0.28,
+  "stars": 1,
+  "player": "Nick Woltemade",
+  "pid_player": "298349",
+  "value": null,
+  "stats_league": "ita.1",
+  "season": 2026,
+  "base": [
+   11,
+   2,
+   1
+  ],
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "decisive"
+  ],
+  "result": null
+ },
+ "foot-401875006|htft_h|": {
+  "match": "foot-401875006",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-06",
+  "home": "Juventus",
+  "away": "Udinese",
+  "market": "htft_h",
+  "label": "Juventus mène à la mi-temps et gagne le match",
+  "p": 0.3948,
   "stars": 1,
   "player": null,
   "pid_player": null,
