@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:46+01:00",
+ "generated": "2026-12-06T23:54+01:00",
  "date": "2026-12-06",
  "nhl_date": "2026-12-06",
  "foot": [
@@ -4980,11 +4980,11 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 7,
+      "g": 5,
       "a": 4
      },
-     "p_goal": 50,
-     "p_dec": 65,
+     "p_goal": 47,
+     "p_dec": 63,
      "pid": "259743",
      "stats_league": "fra.1",
      "season": 2026
@@ -5003,7 +5003,7 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 31,
+     "p_goal": 32,
      "p_dec": 39,
      "pid": "289114",
      "stats_league": "fra.1",
@@ -5021,10 +5021,10 @@
       "n": 10,
       "gp": 10,
       "g": 3,
-      "a": 2
+      "a": 1
      },
      "p_goal": 23,
-     "p_dec": 37,
+     "p_dec": 35,
      "pid": "238917",
      "stats_league": "fra.1",
      "season": 2026
@@ -5044,7 +5044,7 @@
       "a": 0
      },
      "p_goal": 23,
-     "p_dec": 26,
+     "p_dec": 27,
      "pid": "277525",
      "stats_league": "fra.1",
      "season": 2026
@@ -5215,7 +5215,7 @@
    "ctx": [
     "Marseille : 2e, 24 points, 27 buts marqués et 17 encaissés en 13 matchs.",
     "Nice : 8e, 20 points, 21 buts marqués et 17 encaissés en 13 matchs.",
-    "Marseille : 22 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
+    "Marseille : 21 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
     "Nice : 20 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Marseille est favori sans écraser le match (54 %).",
@@ -5257,45 +5257,42 @@
     },
     "fun_alt": [
      {
-      "market": "scw",
-      "label": "Amine Gouiri marque et Marseille gagne",
-      "p": 0.3489,
-      "prob": 35,
-      "fair": 2.87,
-      "stars": 1,
-      "player": "Amine Gouiri",
-      "team": "Marseille",
-      "side": "h"
-     },
-     {
       "market": "wh_btts",
       "label": "Marseille gagne et les deux équipes marquent",
       "p": 0.3406,
       "prob": 34,
       "fair": 2.94,
       "stars": 1
+     },
+     {
+      "market": "h2",
+      "label": "Marseille gagne avec 2 buts d'écart ou plus",
+      "p": 0.3325,
+      "prob": 33,
+      "fair": 3.01,
+      "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Amine Gouiri marque",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
+     "p": 0.47,
+     "prob": 47,
+     "fair": 2.13,
+     "stars": 1,
      "player": "Amine Gouiri",
      "team": "Marseille",
      "pid": "259743",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "9 buts et 4 passes en 12 matchs · 10 derniers matchs : 7 buts, 4 passes · Marseille favori (54 %) · 2,2 buts attendus pour Marseille"
+     "why": "9 buts et 4 passes en 12 matchs · 10 derniers matchs : 5 buts, 4 passes · Marseille favori (54 %) · 2,2 buts attendus pour Marseille"
     },
     "decisive": {
      "market": "dec",
      "label": "Amine Gouiri buteur ou passeur",
-     "p": 0.65,
-     "prob": 65,
-     "fair": 1.54,
+     "p": 0.63,
+     "prob": 63,
+     "fair": 1.59,
      "stars": 3,
      "player": "Amine Gouiri",
      "team": "Marseille",
@@ -5307,7 +5304,7 @@
      "pid": "259743",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "9 buts et 4 passes en 12 matchs · 10 derniers matchs : 7 buts, 4 passes · Marseille favori (54 %) · 2,2 buts attendus pour Marseille"
+     "why": "9 buts et 4 passes en 12 matchs · 10 derniers matchs : 5 buts, 4 passes · Marseille favori (54 %) · 2,2 buts attendus pour Marseille"
     }
    },
    "second": {
@@ -5365,10 +5362,10 @@
       "n": 10,
       "gp": 8,
       "g": 5,
-      "a": 5
+      "a": 4
      },
-     "p_goal": 41,
-     "p_dec": 66,
+     "p_goal": 42,
+     "p_dec": 65,
      "pid": "176203",
      "stats_league": "ita.1",
      "season": 2026
@@ -5385,10 +5382,10 @@
       "n": 10,
       "gp": 10,
       "g": 5,
-      "a": 1
+      "a": 0
      },
-     "p_goal": 38,
-     "p_dec": 46,
+     "p_goal": 39,
+     "p_dec": 44,
      "pid": "225607",
      "stats_league": "ita.1",
      "season": 2026
@@ -5408,7 +5405,7 @@
       "a": 0
      },
      "p_goal": 38,
-     "p_dec": 39,
+     "p_dec": 40,
      "pid": "359754",
      "stats_league": "ita.1",
      "season": 2026
@@ -5424,11 +5421,11 @@
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 4,
+      "g": 2,
       "a": 4
      },
-     "p_goal": 34,
-     "p_dec": 55,
+     "p_goal": 28,
+     "p_dec": 52,
      "pid": "340678",
      "stats_league": "ita.1",
      "season": 2026
@@ -5447,29 +5444,29 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 26,
+     "p_goal": 27,
      "p_dec": 42,
      "pid": "288896",
      "stats_league": "ita.1",
      "season": 2026
     },
     {
-     "name": "Omari Hutchinson",
-     "pos": "Attaquant",
+     "name": "Ardon Jashari",
+     "pos": "Milieu",
      "side": "h",
      "team": "Milan",
      "goals": 1,
      "assists": 0,
-     "apps": 9,
+     "apps": 11,
      "l10": {
       "n": 10,
       "gp": 9,
-      "g": 1,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
-     "pid": "322771",
+     "p_goal": 14,
+     "p_dec": 16,
+     "pid": "303973",
      "stats_league": "ita.1",
      "season": 2026
     }
@@ -5489,8 +5486,8 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 16,
+     "p_goal": 16,
+     "p_dec": 17,
      "pid": "413818",
      "stats_league": "ita.1",
      "season": 2026
@@ -5505,13 +5502,33 @@
      "apps": 9,
      "l10": {
       "n": 10,
-      "gp": 7,
-      "g": 2,
+      "gp": 6,
+      "g": 1,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 13,
+     "p_goal": 10,
+     "p_dec": 11,
      "pid": "301980",
+     "stats_league": "ita.1",
+     "season": 2026
+    },
+    {
+     "name": "Vincent Sierro",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Parma",
+     "goals": 1,
+     "assists": 1,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 7,
+     "p_dec": 14,
+     "pid": "218857",
      "stats_league": "ita.1",
      "season": 2026
     },
@@ -5530,7 +5547,7 @@
       "a": 1
      },
      "p_goal": 7,
-     "p_dec": 13,
+     "p_dec": 14,
      "pid": "361749",
      "stats_league": "ita.1",
      "season": 2026
@@ -5556,26 +5573,6 @@
      "season": 2026
     },
     {
-     "name": "Vincent Sierro",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Parma",
-     "goals": 1,
-     "assists": 1,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 6,
-     "p_dec": 13,
-     "pid": "218857",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
      "name": "Pontus Almqvist",
      "pos": "Attaquant",
      "side": "a",
@@ -5587,10 +5584,10 @@
       "n": 10,
       "gp": 5,
       "g": 1,
-      "a": 1
+      "a": 0
      },
      "p_goal": 6,
-     "p_dec": 11,
+     "p_dec": 9,
      "pid": "253569",
      "stats_league": "ita.1",
      "season": 2026
@@ -5599,8 +5596,8 @@
    "ctx": [
     "Milan : 4e, 33 points, 30 buts marqués et 14 encaissés en 14 matchs.",
     "Parma : 19e, 8 points, 10 buts marqués et 26 encaissés en 14 matchs.",
-    "Milan : 24 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
-    "Parma : 9 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat."
+    "Milan : 23 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
+    "Parma : 8 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Milan est nettement favori (79 %).",
    "stakes": "Milan (4e) défend une place qualificative pour la Ligue des champions. Parma (19e) est en zone de relégation : match vital.",
@@ -5634,9 +5631,9 @@
     "fun": {
      "market": "scw",
      "label": "Adrien Rabiot marque et Milan gagne",
-     "p": 0.3732,
-     "prob": 37,
-     "fair": 2.68,
+     "p": 0.3821,
+     "prob": 38,
+     "fair": 2.62,
      "stars": 1,
      "player": "Adrien Rabiot",
      "team": "Milan",
@@ -5663,23 +5660,23 @@
     "player": {
      "market": "scorer",
      "label": "Adrien Rabiot marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "p": 0.42,
+     "prob": 42,
+     "fair": 2.38,
      "stars": 1,
      "player": "Adrien Rabiot",
      "team": "Milan",
      "pid": "176203",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 6 passes en 11 matchs · 10 derniers matchs : 5 buts, 5 passes (joué 8 sur 10) · Milan favori (79 %) · 2,7 buts attendus pour Milan"
+     "why": "6 buts et 6 passes en 11 matchs · 10 derniers matchs : 5 buts, 4 passes (joué 8 sur 10) · Milan favori (79 %) · 2,7 buts attendus pour Milan"
     },
     "decisive": {
      "market": "dec",
      "label": "Adrien Rabiot buteur ou passeur",
-     "p": 0.66,
-     "prob": 66,
-     "fair": 1.52,
+     "p": 0.65,
+     "prob": 65,
+     "fair": 1.54,
      "stars": 3,
      "player": "Adrien Rabiot",
      "team": "Milan",
@@ -5691,7 +5688,7 @@
      "pid": "176203",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 6 passes en 11 matchs · 10 derniers matchs : 5 buts, 5 passes (joué 8 sur 10) · Milan favori (79 %) · 2,7 buts attendus pour Milan"
+     "why": "6 buts et 6 passes en 11 matchs · 10 derniers matchs : 5 buts, 4 passes (joué 8 sur 10) · Milan favori (79 %) · 2,7 buts attendus pour Milan"
     }
    },
    "second": {
@@ -5710,12 +5707,12 @@
    "league": "LaLiga",
    "kickoff": "2026-12-06T20:00:00+00:00",
    "time": "21:00",
-   "state": "in",
-   "score": "5-4",
+   "state": "post",
+   "score": "5-6",
    "home": "Atlético",
    "away": "Betis",
-   "form_h": "DVVVD",
-   "form_a": "VDVNV",
+   "form_h": "DDVVV",
+   "form_a": "VVDVN",
    "rank_h": 3,
    "rank_a": 4,
    "pH": 55,
@@ -5738,6 +5735,26 @@
    "btts": 49,
    "squad_h": [
     {
+     "name": "Alejandro Grimaldo",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Atlético",
+     "goals": 6,
+     "assists": 2,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 6,
+      "a": 1
+     },
+     "p_goal": 30,
+     "p_dec": 36,
+     "pid": "166396",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
      "name": "Álex Baena",
      "pos": "Milieu",
      "side": "h",
@@ -5752,11 +5769,30 @@
       "a": 3
      },
      "p_goal": 24,
-     "p_dec": 40,
+     "p_dec": 39,
      "pid": "297373",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Giuliano Simeone",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Atlético",
+     "goals": 4,
+     "assists": 2,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
+      "a": 2
+     },
+     "p_goal": 22,
+     "p_dec": 32,
+     "pid": "323838",
+     "stats_league": "esp.1",
+     "season": 2026
     },
     {
      "name": "Jonathan David",
@@ -5772,33 +5808,31 @@
       "g": 3,
       "a": 2
      },
-     "p_goal": 20,
+     "p_goal": 19,
      "p_dec": 29,
      "pid": "273499",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Giuliano Simeone",
+     "name": "Julián Álvarez",
      "pos": "Attaquant",
      "side": "h",
      "team": "Atlético",
-     "goals": 4,
-     "assists": 2,
-     "apps": 15,
+     "goals": 2,
+     "assists": 5,
+     "apps": 11,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 1
+      "a": 6
      },
-     "p_goal": 20,
-     "p_dec": 28,
-     "pid": "323838",
+     "p_goal": 13,
+     "p_dec": 38,
+     "pid": "277206",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Lee Kang-In",
@@ -5811,57 +5845,14 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 15,
-     "p_dec": 19,
-     "pid": "274197",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Alejandro Grimaldo",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Atlético",
-     "goals": 6,
-     "assists": 2,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 1
-     },
-     "p_goal": 9,
-     "p_dec": 12,
-     "pid": "166396",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "bench"
-    },
-    {
-     "name": "Johnny Cardoso",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Atlético",
-     "goals": 1,
-     "assists": 1,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 7,
       "g": 1,
       "a": 1
      },
-     "p_goal": 6,
-     "p_dec": 13,
-     "pid": "290802",
+     "p_goal": 12,
+     "p_dec": 19,
+     "pid": "274197",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -5876,15 +5867,34 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 3,
+      "g": 5,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 16,
+     "p_goal": 17,
+     "p_dec": 18,
      "pid": "300912",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Isco",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Betis",
+     "goals": 2,
+     "assists": 2,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 3,
+      "a": 2
+     },
+     "p_goal": 10,
+     "p_dec": 19,
+     "pid": "143564",
+     "stats_league": "esp.1",
+     "season": 2026
     },
     {
      "name": "Marc Bartra",
@@ -5900,12 +5910,11 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 11,
+     "p_goal": 10,
+     "p_dec": 10,
      "pid": "145078",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Cucho Hernández",
@@ -5921,41 +5930,39 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 17,
+     "p_goal": 9,
+     "p_dec": 16,
      "pid": "336809",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Isco",
+     "name": "Rodrigo Riquelme",
      "pos": "Milieu",
      "side": "a",
      "team": "Betis",
-     "goals": 2,
-     "assists": 2,
-     "apps": 13,
+     "goals": 3,
+     "assists": 0,
+     "apps": 12,
      "l10": {
       "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 2
+      "gp": 7,
+      "g": 1,
+      "a": 0
      },
-     "p_goal": 9,
-     "p_dec": 18,
-     "pid": "143564",
+     "p_goal": 8,
+     "p_dec": 9,
+     "pid": "70224",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Pablo Fornals",
-     "pos": "Milieu",
+     "name": "Antony",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Betis",
      "goals": 1,
-     "assists": 1,
+     "assists": 0,
      "apps": 13,
      "l10": {
       "n": 10,
@@ -5963,41 +5970,18 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 5,
-     "p_dec": 11,
-     "pid": "227714",
+     "p_goal": 6,
+     "p_dec": 9,
+     "pid": "281558",
      "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Natan",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Betis",
-     "goals": 1,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 5,
-     "p_dec": 5,
-     "pid": "301526",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "ctx": [
-    "Atlético : 3e, 34 points, 30 buts marqués et 14 encaissés en 15 matchs.",
-    "Betis : 4e, 27 points, 21 buts marqués et 17 encaissés en 14 matchs.",
-    "Atlético : 20 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
-    "Betis : 16 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : Alejandro Grimaldo (remplaçant) ne commence pas le match."
+    "Atlético : 3e, 34 points, 35 buts marqués et 20 encaissés en 16 matchs.",
+    "Betis : 4e, 30 points, 27 buts marqués et 22 encaissés en 15 matchs.",
+    "Atlético : 21 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
+    "Betis : 20 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Atlético est favori sans écraser le match (55 %).",
    "stakes": "Choc au sommet : 3e contre 4e.",
@@ -6063,18 +6047,17 @@
      "stars": 1,
      "player": "Álex Baena",
      "team": "Atlético",
-     "lineup": "start",
      "pid": "297373",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 4 passes en 15 matchs · 10 derniers matchs : 3 buts, 3 passes · titulaire · Atlético favori (55 %) · 1,7 buts attendus pour Atlético"
+     "why": "6 buts et 4 passes en 15 matchs · 10 derniers matchs : 3 buts, 3 passes · Atlético favori (55 %) · 1,7 buts attendus pour Atlético"
     },
     "decisive": {
      "market": "dec",
      "label": "Álex Baena buteur ou passeur",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
+     "p": 0.39,
+     "prob": 39,
+     "fair": 2.56,
      "stars": 1,
      "player": "Álex Baena",
      "team": "Atlético",
@@ -6083,11 +6066,10 @@
       6,
       4
      ],
-     "lineup": "start",
      "pid": "297373",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 4 passes en 15 matchs · 10 derniers matchs : 3 buts, 3 passes · titulaire · Atlético favori (55 %) · 1,7 buts attendus pour Atlético"
+     "why": "6 buts et 4 passes en 15 matchs · 10 derniers matchs : 3 buts, 3 passes · Atlético favori (55 %) · 1,7 buts attendus pour Atlético"
     }
    },
    "second": {
@@ -6108,12 +6090,12 @@
    "league": "NHL",
    "kickoff": "2026-12-06T20:00:00+00:00",
    "time": "21:00",
-   "state": "LIVE",
-   "score": "1-2",
+   "state": "FINAL",
+   "score": "3-2",
    "home": "Pittsburgh Penguins",
    "away": "San Jose Sharks",
-   "rec_h": "10-17-2 · 8e Metropolitan · 1 défaite de suite",
-   "rec_a": "13-17-2 · 5e Pacific · 1 victoire de suite",
+   "rec_h": "11-17-2 · 8e Metropolitan · 1 victoire de suite",
+   "rec_a": "13-17-3 · 3e Pacific · 1 défaite en prolongation de suite",
    "winH": 57,
    "winA": 43,
    "pH": 49,
@@ -6134,11 +6116,11 @@
     4
    ],
    "goalie_h": {
-    "name": "Sergei Murashov",
-    "starts": 11,
-    "shots": 327,
-    "saves": 290,
-    "sv": "88,7 % d'arrêts",
+    "name": "Arturs Silovs",
+    "starts": 18,
+    "shots": 467,
+    "saves": 408,
+    "sv": "87,4 % d'arrêts",
     "note": "le titulaire d'hier devrait souffler"
    },
    "goalie_a": {
@@ -6186,32 +6168,11 @@
       "n": 10,
       "gp": 8,
       "g": 4,
-      "a": 5
+      "a": 7
      },
      "p_goal": 29,
-     "p_point": 63,
-     "p_assist": 47
-    },
-    {
-     "name": "Bryan Rust",
-     "pos": "Ailier",
-     "cur": "3 buts, 2 passes en 10",
-     "new": false,
-     "side": "h",
-     "team": "Pittsburgh Penguins",
-     "goals": 3,
-     "assists": 2,
-     "gp": 10,
-     "pid": 8475810,
-     "l10": {
-      "n": 10,
-      "gp": 3,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 29,
-     "p_point": 54,
-     "p_assist": 34
+     "p_point": 64,
+     "p_assist": 48
     },
     {
      "name": "Sidney Crosby",
@@ -6227,12 +6188,33 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 1,
+      "g": 3,
       "a": 5
      },
-     "p_goal": 27,
-     "p_point": 58,
+     "p_goal": 29,
+     "p_point": 59,
      "p_assist": 42
+    },
+    {
+     "name": "Bryan Rust",
+     "pos": "Ailier",
+     "cur": "3 buts, 2 passes en 10",
+     "new": false,
+     "side": "h",
+     "team": "Pittsburgh Penguins",
+     "goals": 3,
+     "assists": 2,
+     "gp": 10,
+     "pid": 8475810,
+     "l10": {
+      "n": 10,
+      "gp": 4,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 29,
+     "p_point": 54,
+     "p_assist": 35
     },
     {
      "name": "Tommy Novak",
@@ -6248,11 +6230,11 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 4,
+      "g": 3,
       "a": 2
      },
-     "p_goal": 22,
-     "p_point": 43,
+     "p_goal": 21,
+     "p_point": 42,
      "p_assist": 26
     },
     {
@@ -6292,7 +6274,7 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 7,
+      "g": 6,
       "a": 8
      },
      "p_goal": 40,
@@ -6314,32 +6296,11 @@
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 4
+      "a": 2
      },
      "p_goal": 26,
-     "p_point": 53,
-     "p_assist": 36
-    },
-    {
-     "name": "Mason Marchment",
-     "pos": "Ailier",
-     "cur": "9 buts, 8 passes en 32",
-     "new": true,
-     "side": "a",
-     "team": "San Jose Sharks",
-     "goals": 9,
-     "assists": 8,
-     "gp": 32,
-     "pid": 8478975,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 4
-     },
-     "p_goal": 23,
-     "p_point": 42,
-     "p_assist": 24
+     "p_point": 52,
+     "p_assist": 35
     },
     {
      "name": "Ivar Stenberg",
@@ -6356,11 +6317,11 @@
       "n": 10,
       "gp": 10,
       "g": 3,
-      "a": 7
+      "a": 6
      },
      "p_goal": 21,
-     "p_point": 49,
-     "p_assist": 34
+     "p_point": 48,
+     "p_assist": 32
     },
     {
      "name": "Tyler Toffoli",
@@ -6384,6 +6345,27 @@
      "p_assist": 30
     },
     {
+     "name": "Adam Gaudette",
+     "pos": "Ailier",
+     "cur": "3 buts, 2 passes en 16",
+     "new": false,
+     "side": "a",
+     "team": "San Jose Sharks",
+     "goals": 3,
+     "assists": 2,
+     "gp": 16,
+     "pid": 8478874,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 20,
+     "p_point": 32,
+     "p_assist": 14
+    },
+    {
      "name": "Alexander Wennberg",
      "pos": "Centre",
      "cur": "3 buts, 6 passes en 20",
@@ -6396,9 +6378,9 @@
      "pid": 8477505,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 10,
       "g": 3,
-      "a": 3
+      "a": 4
      },
      "p_goal": 19,
      "p_point": 47,
@@ -6406,13 +6388,13 @@
     }
    ],
    "ctx": [
-    "Pittsburgh Penguins : 89 buts marqués et 106 encaissés en 29 matchs.",
+    "Pittsburgh Penguins : 92 buts marqués et 108 encaissés en 30 matchs.",
     "Pittsburgh Penguins a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "San Jose Sharks : 86 buts marqués et 125 encaissés en 32 matchs.",
+    "San Jose Sharks : 88 buts marqués et 128 encaissés en 33 matchs.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Pittsburgh Penguins est favori (57 % en comptant la prolongation).",
-   "stakes": "Pittsburgh Penguins est hors des places en séries pour l'instant. San Jose Sharks est hors des places en séries pour l'instant.",
+   "stakes": "Pittsburgh Penguins est hors des places en séries pour l'instant. San Jose Sharks est qualifié pour les séries s'ils commençaient ce soir.",
    "espn_id": "401892871",
    "picks": {
     "main": {
@@ -6461,14 +6443,14 @@
     "player": {
      "market": "point",
      "label": "Evgeni Malkin : au moins 1 point",
-     "p": 0.63,
-     "prob": 63,
-     "fair": 1.59,
+     "p": 0.64,
+     "prob": 64,
+     "fair": 1.56,
      "stars": 3,
      "player": "Evgeni Malkin",
      "pid": 8471215,
      "team": "Pittsburgh Penguins",
-     "why": "10 buts et 16 passes en 25 matchs · 10 derniers matchs : 4 buts, 5 passes (joué 8 sur 10) · Pittsburgh Penguins favori (57 %) · 3,6 buts attendus pour Pittsburgh Penguins"
+     "why": "10 buts et 16 passes en 25 matchs · 10 derniers matchs : 4 buts, 7 passes (joué 8 sur 10) · Pittsburgh Penguins favori (57 %) · 3,6 buts attendus pour Pittsburgh Penguins"
     },
     "scorer": {
      "market": "goal",
@@ -6480,7 +6462,7 @@
      "player": "Evgeni Malkin",
      "pid": 8471215,
      "team": "Pittsburgh Penguins",
-     "why": "10 buts et 16 passes en 25 matchs · 10 derniers matchs : 4 buts, 5 passes (joué 8 sur 10) · Pittsburgh Penguins favori (57 %) · 3,6 buts attendus pour Pittsburgh Penguins"
+     "why": "10 buts et 16 passes en 25 matchs · 10 derniers matchs : 4 buts, 7 passes (joué 8 sur 10) · Pittsburgh Penguins favori (57 %) · 3,6 buts attendus pour Pittsburgh Penguins"
     }
    },
    "second": {
@@ -6498,8 +6480,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T22:00:00+00:00",
    "time": "23:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-2",
    "home": "St. Louis Blues",
    "away": "Nashville Predators",
    "rec_h": "15-11-3 · 6e Central · 1 victoire de suite",
@@ -6799,7 +6781,6 @@
     "St. Louis Blues : 95 buts marqués et 90 encaissés en 29 matchs.",
     "Nashville Predators : 91 buts marqués et 83 encaissés en 29 matchs.",
     "Nashville Predators a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Gardien probable de St. Louis Blues : Joel Hofer (92,0 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 5 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
@@ -6827,7 +6808,7 @@
     "fun": {
      "market": "o65",
      "label": "Plus de 6,5 buts",
-     "p": 0.4124,
+     "p": 0.4125,
      "prob": 41,
      "fair": 2.42,
      "stars": 1
@@ -7200,15 +7181,6 @@
    "stakes": "Match de division (Atlantic) : battre un rival direct compte double au classement. Montréal Canadiens est qualifié pour les séries s'ils commençaient ce soir. Ottawa Senators est qualifié pour les séries s'ils commençaient ce soir.",
    "espn_id": "401892873",
    "picks": {
-    "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.5873,
-     "prob": 59,
-     "fair": 1.7,
-     "stars": 2,
-     "why": "10 derniers matchs : Montréal Canadiens 3 victoires · Ottawa Senators 6"
-    },
     "winner": {
      "market": "win_a",
      "label": "Victoire Ottawa Senators",
@@ -7266,11 +7238,22 @@
      "pid": 8482116,
      "team": "Ottawa Senators",
      "why": "16 buts et 20 passes en 31 matchs · 10 derniers matchs : 5 buts, 6 passes · Ottawa Senators favori (57 %) · 3,3 buts attendus pour Ottawa Senators"
+    },
+    "held": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.5873,
+     "prob": 59,
+     "fair": 1.7,
+     "stars": 2,
+     "why": "10 derniers matchs : Montréal Canadiens 3 victoires · Ottawa Senators 6",
+     "note": "l'analyse et le marché des paris ne désignent pas le même favori"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "l'analyse et le marché des paris ne désignent pas le même favori"
    },
    "logo_h": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
    "logo_a": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
@@ -7678,7 +7661,7 @@
    "score": null,
    "home": "Anaheim Ducks",
    "away": "Winnipeg Jets",
-   "rec_h": "13-15-2 · 4e Pacific · 1 victoire de suite",
+   "rec_h": "13-15-2 · 5e Pacific · 1 victoire de suite",
    "rec_a": "14-12-5 · 7e Central · 1 défaite de suite",
    "winH": 51,
    "winA": 49,
@@ -8069,7 +8052,7 @@
    "score": null,
    "home": "Seattle Kraken",
    "away": "Buffalo Sabres",
-   "rec_h": "13-12-2 · 3e Pacific · 1 défaite de suite",
+   "rec_h": "13-12-2 · 4e Pacific · 1 défaite de suite",
    "rec_a": "13-11-5 · 6e Atlantic · 2 victoires de suite",
    "winH": 44,
    "winA": 56,
@@ -8371,7 +8354,7 @@
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Buffalo Sabres est favori (56 % en comptant la prolongation).",
-   "stakes": "Seattle Kraken est qualifié pour les séries s'ils commençaient ce soir. Buffalo Sabres est hors des places en séries pour l'instant.",
+   "stakes": "Seattle Kraken est hors des places en séries pour l'instant. Buffalo Sabres est hors des places en séries pour l'instant.",
    "espn_id": "401892876",
    "picks": {
     "main": {
@@ -8454,15 +8437,15 @@
  ],
  "bilan": {
   "foot": {
-   "n": 495,
-   "fav_rate": 60,
+   "n": 496,
+   "fav_rate": 59,
    "fav_expected": 53,
-   "brier": 0.554,
+   "brier": 0.555,
    "brier_naive": 0.667,
    "vs_mkt": {
-    "n": 299,
-    "model": 0.56,
-    "mkt": 0.558
+    "n": 300,
+    "model": 0.561,
+    "mkt": 0.56
    },
    "bins": [
     {
@@ -8479,7 +8462,7 @@
     },
     {
      "range": "50-60 %",
-     "n": 107,
+     "n": 108,
      "announced": 55,
      "actual": 66
     },
@@ -8542,20 +8525,20 @@
    ]
   },
   "picks": {
-   "n": 2896,
+   "n": 2900,
    "rate": 54,
    "expected": 53,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2896,
-     "ok": 1565,
+     "n": 2900,
+     "ok": 1567,
      "rate": 54,
      "expected": 53
     },
     "foot": {
-     "n": 1699,
-     "ok": 901,
+     "n": 1703,
+     "ok": 903,
      "rate": 53,
      "expected": 51
     },
@@ -8568,13 +8551,13 @@
    },
    "fun": {
     "all": {
-     "n": 1170,
+     "n": 1172,
      "ok": 318,
      "rate": 27,
      "expected": 28
     },
     "foot": {
-     "n": 838,
+     "n": 840,
      "ok": 180,
      "rate": 21,
      "expected": 24
@@ -8590,16 +8573,16 @@
     {
      "date": "2026-12-06",
      "all": {
-      "n": 73,
-      "ok": 37,
+      "n": 77,
+      "ok": 39,
       "rate": 51,
       "expected": 55
      },
      "foot": {
-      "n": 49,
-      "ok": 27,
+      "n": 53,
+      "ok": 29,
       "rate": 55,
-      "expected": 55
+      "expected": 54
      },
      "nhl": {
       "n": 24,
@@ -8609,15 +8592,15 @@
      },
      "fun": {
       "all": {
-       "n": 36,
+       "n": 38,
        "ok": 7,
-       "rate": 19,
+       "rate": 18,
        "expected": 26
       },
       "foot": {
-       "n": 30,
+       "n": 32,
        "ok": 6,
-       "rate": 20,
+       "rate": 19,
        "expected": 24
       },
       "nhl": {
@@ -10612,8 +10595,8 @@
     {
      "sport": "foot",
      "league": "LaLiga",
-     "n": 258,
-     "ok": 138,
+     "n": 262,
+     "ok": 140,
      "rate": 53,
      "expected": 52
     },
@@ -10661,13 +10644,13 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1224,
+     "n": 1226,
      "announced": 35,
      "actual": 35
     },
     {
      "stars": 2,
-     "n": 521,
+     "n": 522,
      "announced": 55,
      "actual": 55
     },
@@ -10679,9 +10662,9 @@
     },
     {
      "stars": 4,
-     "n": 343,
+     "n": 344,
      "announced": 74,
-     "actual": 77
+     "actual": 76
     },
     {
      "stars": 5,
@@ -12042,6 +12025,84 @@
      "stars": 1,
      "ok": false,
      "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882784",
+     "score": "5-6",
+     "match": "Atlético – Betis",
+     "label": "Atlético ou nul",
+     "prob": 80,
+     "stars": 4,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882784",
+     "score": "5-6",
+     "match": "Atlético – Betis",
+     "label": "Victoire Atlético",
+     "prob": 55,
+     "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882784",
+     "score": "5-6",
+     "match": "Atlético – Betis",
+     "label": "Álex Baena marque",
+     "prob": 24,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882784",
+     "score": "5-6",
+     "match": "Atlético – Betis",
+     "label": "Álex Baena buteur ou passeur",
+     "prob": 40,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882784",
+     "score": "5-6",
+     "match": "Atlético – Betis",
+     "label": "Score exact 1-0",
+     "prob": 12,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882784",
+     "score": "5-6",
+     "match": "Atlético – Betis",
+     "label": "Atlético mène à la mi-temps et gagne le match",
+     "prob": 35,
+     "stars": 1,
+     "ok": false,
+     "fun": true
     },
     {
      "date": "2026-12-06",
@@ -40837,17 +40898,33 @@
   "foot": {
    "ok": 0,
    "elo": {
-    "fra.1": 712,
-    "eng.1": 881,
-    "esp.1": 881,
-    "ita.1": 888,
-    "ger.1": 692
+    "fra.1": 714,
+    "eng.1": 882,
+    "esp.1": 884,
+    "ita.1": 890,
+    "ger.1": 694
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 117
+    },
+    "eng.1": {
+     "2026": 140
+    },
+    "esp.1": {
+     "2026": 150
+    },
+    "ita.1": {
+     "2026": 138
+    },
+    "ger.1": {
+     "2026": 108
+    }
+   },
    "status": "ok"
   },
   "nhl": {
-   "ok": 5,
+   "ok": 4,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93597 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
