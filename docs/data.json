@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:54+01:00",
+ "generated": "2026-12-06T03:36+01:00",
  "date": "2026-12-06",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -8072,8 +8072,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "LIVE",
-   "score": "1-0",
+   "state": "CRIT",
+   "score": "4-0",
    "home": "Ottawa Senators",
    "away": "Tampa Bay Lightning",
    "rec_h": "18-9-3 · 1e Atlantic · 1 défaite de suite",
@@ -8462,8 +8462,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "LIVE",
-   "score": "0-1",
+   "state": "CRIT",
+   "score": "3-3",
    "home": "New York Rangers",
    "away": "Colorado Avalanche",
    "rec_h": "15-12-1 · 4e Metropolitan · 1 victoire de suite",
@@ -8854,7 +8854,7 @@
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
    "state": "LIVE",
-   "score": "1-1",
+   "score": "3-3",
    "home": "Carolina Hurricanes",
    "away": "Toronto Maple Leafs",
    "rec_h": "21-4-3 · 1e Metropolitan · 1 défaite de suite",
@@ -9218,8 +9218,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "LIVE",
-   "score": "0-0",
+   "state": "CRIT",
+   "score": "3-2",
    "home": "Vegas Golden Knights",
    "away": "Winnipeg Jets",
    "rec_h": "17-7-6 · 2e Pacific · 1 victoire de suite",
@@ -9608,8 +9608,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T01:00:00+00:00",
    "time": "02:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "1-1",
    "home": "Minnesota Wild",
    "away": "Philadelphia Flyers",
    "rec_h": "20-5-6 · 1e Central · 2 victoires de suite",
@@ -9909,7 +9909,6 @@
     "Minnesota Wild : 113 buts marqués et 76 encaissés en 31 matchs.",
     "Philadelphia Flyers : 80 buts marqués et 105 encaissés en 31 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Minnesota Wild : Jesper Wallstedt (91,5 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 4 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Minnesota Wild est nettement favori (69 % en comptant la prolongation).",
@@ -9946,7 +9945,7 @@
      {
       "market": "wh_o55",
       "label": "Minnesota Wild gagne et plus de 5,5 buts",
-      "p": 0.3832,
+      "p": 0.3833,
       "prob": 38,
       "fair": 2.61,
       "stars": 1
@@ -9954,7 +9953,7 @@
      {
       "market": "h3",
       "label": "Minnesota Wild gagne par 3 buts d'écart ou plus",
-      "p": 0.3015,
+      "p": 0.3016,
       "prob": 30,
       "fair": 3.32,
       "stars": 1
@@ -10000,7 +9999,7 @@
    "league": "NHL",
    "kickoff": "2026-12-06T03:00:00+00:00",
    "time": "04:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Los Angeles Kings",
    "away": "Utah Mammoth",
@@ -10391,7 +10390,7 @@
    "league": "NHL",
    "kickoff": "2026-12-06T03:00:00+00:00",
    "time": "04:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Vancouver Canucks",
    "away": "Dallas Stars",
@@ -42126,17 +42125,33 @@
   "foot": {
    "ok": 16,
    "elo": {
-    "fra.1": 707,
-    "eng.1": 877,
-    "esp.1": 878,
-    "ita.1": 884,
-    "ger.1": 691
+    "fra.1": 711,
+    "eng.1": 879,
+    "esp.1": 880,
+    "ita.1": 886,
+    "ger.1": 692
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 114
+    },
+    "eng.1": {
+     "2026": 137
+    },
+    "esp.1": {
+     "2026": 146
+    },
+    "ita.1": {
+     "2026": 134
+    },
+    "ger.1": {
+     "2026": 106
+    }
+   },
    "status": "ok"
   },
   "nhl": {
-   "ok": 3,
+   "ok": 2,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93443 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
