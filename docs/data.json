@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T12:30+01:00",
+ "generated": "2026-12-06T12:55+01:00",
  "date": "2026-12-06",
  "nhl_date": "2026-12-06",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Serie A",
    "kickoff": "2026-12-06T11:30:00+00:00",
    "time": "12:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-1",
    "home": "Genoa",
    "away": "Torino",
    "form_h": "DDVDV",
@@ -296,8 +296,6 @@
     "Torino : 13e, 14 points, 16 buts marqués et 20 encaissés en 13 matchs.",
     "Genoa : 12 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat.",
     "Torino : 12 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
-    "Genoa : attaque revue à la baisse (−4 %) d'après la compo officielle.",
-    "Torino : attaque revue à la baisse (−12 %) d'après la compo officielle (Sandro Kulenovic ne commence pas).",
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Genoa est favori sans écraser le match (47 %).",
@@ -323,16 +321,16 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1297,
+     "p": 0.1296,
      "prob": 13,
-     "fair": 7.71,
+     "fair": 7.72,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "scw",
      "label": "Milutin Osmajic marque et Genoa gagne",
-     "p": 0.2927,
+     "p": 0.2926,
      "prob": 29,
      "fair": 3.42,
      "stars": 1,
@@ -344,15 +342,15 @@
      {
       "market": "wh_nil",
       "label": "Genoa gagne sans encaisser de but",
-      "p": 0.287,
+      "p": 0.2869,
       "prob": 29,
-      "fair": 3.48,
+      "fair": 3.49,
       "stars": 1
      },
      {
       "market": "htft_h",
       "label": "Genoa mène à la mi-temps et gagne le match",
-      "p": 0.2841,
+      "p": 0.284,
       "prob": 28,
       "fair": 3.52,
       "stars": 1
@@ -6443,16 +6441,16 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6557,
+     "p": 0.6559,
      "prob": 66,
-     "fair": 1.53,
+     "fair": 1.52,
      "stars": 3,
      "why": "10 derniers matchs : Pittsburgh Penguins 3 victoires · San Jose Sharks 4"
     },
     "winner": {
      "market": "win_h",
      "label": "Victoire Pittsburgh Penguins",
-     "p": 0.5733,
+     "p": 0.5734,
      "prob": 57,
      "fair": 1.74,
      "stars": 2
@@ -6460,7 +6458,7 @@
     "fun": {
      "market": "wh_o55",
      "label": "Pittsburgh Penguins gagne et plus de 5,5 buts",
-     "p": 0.3804,
+     "p": 0.3805,
      "prob": 38,
      "fair": 2.63,
      "stars": 1
@@ -6469,7 +6467,7 @@
      {
       "market": "h2",
       "label": "Pittsburgh Penguins gagne par 2 buts d'écart ou plus",
-      "p": 0.3769,
+      "p": 0.377,
       "prob": 38,
       "fair": 2.65,
       "stars": 1
@@ -6477,7 +6475,7 @@
      {
       "market": "wh_o65",
       "label": "Pittsburgh Penguins gagne et plus de 6,5 buts",
-      "p": 0.3165,
+      "p": 0.3166,
       "prob": 32,
       "fair": 3.16,
       "stars": 1
@@ -6852,16 +6850,16 @@
     "fun": {
      "market": "o65",
      "label": "Plus de 6,5 buts",
-     "p": 0.4122,
+     "p": 0.4124,
      "prob": 41,
-     "fair": 2.43,
+     "fair": 2.42,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "h2",
       "label": "St. Louis Blues gagne par 2 buts d'écart ou plus",
-      "p": 0.3385,
+      "p": 0.3386,
       "prob": 34,
       "fair": 2.95,
       "stars": 1
@@ -6869,9 +6867,9 @@
      {
       "market": "wh_o55",
       "label": "St. Louis Blues gagne et plus de 5,5 buts",
-      "p": 0.2893,
+      "p": 0.2895,
       "prob": 29,
-      "fair": 3.46,
+      "fair": 3.45,
       "stars": 1
      }
     ],
@@ -7245,7 +7243,7 @@
      {
       "market": "wa_o55",
       "label": "Ottawa Senators gagne et plus de 5,5 buts",
-      "p": 0.34,
+      "p": 0.3402,
       "prob": 34,
       "fair": 2.94,
       "stars": 1
@@ -7253,7 +7251,7 @@
      {
       "market": "wa_o65",
       "label": "Ottawa Senators gagne et plus de 6,5 buts",
-      "p": 0.2732,
+      "p": 0.2734,
       "prob": 27,
       "fair": 3.66,
       "stars": 1
@@ -7286,7 +7284,7 @@
     "held": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.5871,
+     "p": 0.5873,
      "prob": 59,
      "fair": 1.7,
      "stars": 2,
@@ -7603,7 +7601,7 @@
       "a": 0
      },
      "p_goal": 19,
-     "p_point": 29,
+     "p_point": 30,
      "p_assist": 12
     }
    ],
@@ -7638,7 +7636,7 @@
     "fun": {
      "market": "wa_o55",
      "label": "Edmonton Oilers gagne et plus de 5,5 buts",
-     "p": 0.3571,
+     "p": 0.3572,
      "prob": 36,
      "fair": 2.8,
      "stars": 1
@@ -7647,7 +7645,7 @@
      {
       "market": "wa_o65",
       "label": "Edmonton Oilers gagne et plus de 6,5 buts",
-      "p": 0.2774,
+      "p": 0.2776,
       "prob": 28,
       "fair": 3.6,
       "stars": 1
@@ -7783,7 +7781,7 @@
      },
      "p_goal": 29,
      "p_point": 56,
-     "p_assist": 37
+     "p_assist": 38
     },
     {
      "name": "Leo Carlsson",
@@ -8012,7 +8010,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6763,
+     "p": 0.6765,
      "prob": 68,
      "fair": 1.48,
      "stars": 3,
@@ -8029,7 +8027,7 @@
     "fun": {
      "market": "wh_o55",
      "label": "Anaheim Ducks gagne et plus de 5,5 buts",
-     "p": 0.3455,
+     "p": 0.3456,
      "prob": 35,
      "fair": 2.89,
      "stars": 1
@@ -8046,9 +8044,9 @@
      {
       "market": "wh_o65",
       "label": "Anaheim Ducks gagne et plus de 6,5 buts",
-      "p": 0.2919,
+      "p": 0.292,
       "prob": 29,
-      "fair": 3.43,
+      "fair": 3.42,
       "stars": 1
      }
     ],
@@ -8404,7 +8402,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6237,
+     "p": 0.6239,
      "prob": 62,
      "fair": 1.6,
      "stars": 3,
@@ -8430,7 +8428,7 @@
      {
       "market": "wa_o55",
       "label": "Buffalo Sabres gagne et plus de 5,5 buts",
-      "p": 0.3548,
+      "p": 0.3549,
       "prob": 35,
       "fair": 2.82,
       "stars": 1
@@ -8438,7 +8436,7 @@
      {
       "market": "wa_o65",
       "label": "Buffalo Sabres gagne et plus de 6,5 buts",
-      "p": 0.2903,
+      "p": 0.2905,
       "prob": 29,
       "fair": 3.44,
       "stars": 1
@@ -39831,7 +39829,7 @@
  },
  "second": {
   "foot": {
-   "ok": 16,
+   "ok": 15,
    "elo": {
     "fra.1": 711,
     "eng.1": 879,
@@ -39846,7 +39844,7 @@
    "ok": 6,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93571 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93597 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
