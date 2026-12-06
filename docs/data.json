@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:33+01:00",
+ "generated": "2026-12-06T21:56+01:00",
  "date": "2026-12-06",
  "nhl_date": "2026-12-06",
  "foot": [
@@ -4619,8 +4619,8 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 23,
-     "p_dec": 37,
+     "p_goal": 24,
+     "p_dec": 39,
      "pid": "284854",
      "stats_league": "esp.1",
      "season": 2026
@@ -4639,8 +4639,8 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 16,
-     "p_dec": 25,
+     "p_goal": 17,
+     "p_dec": 26,
      "pid": "218122",
      "stats_league": "esp.1",
      "season": 2026
@@ -4657,31 +4657,11 @@
       "n": 10,
       "gp": 9,
       "g": 1,
-      "a": 1
-     },
-     "p_goal": 11,
-     "p_dec": 19,
-     "pid": "310259",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Ramón Terrats",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Getafe",
-     "goals": 1,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 14,
-     "pid": "309838",
+     "p_goal": 11,
+     "p_dec": 16,
+     "pid": "310259",
      "stats_league": "esp.1",
      "season": 2026
     },
@@ -4699,9 +4679,29 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 9,
+     "p_goal": 10,
      "p_dec": 13,
      "pid": "228424",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Ramón Terrats",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Getafe",
+     "goals": 1,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 10,
+     "pid": "309838",
      "stats_league": "esp.1",
      "season": 2026
     },
@@ -4851,7 +4851,7 @@
    "ctx": [
     "Getafe : 17e, 13 points, 8 buts marqués et 24 encaissés en 15 matchs.",
     "Valencia : 15e, 16 points, 13 buts marqués et 21 encaissés en 15 matchs.",
-    "Getafe : 6 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Getafe : 5 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
     "Valencia : 12 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (35 %).",
@@ -4895,9 +4895,9 @@
     "player": {
      "market": "scorer",
      "label": "Martín Satriano marque",
-     "p": 0.23,
-     "prob": 23,
-     "fair": 4.35,
+     "p": 0.24,
+     "prob": 24,
+     "fair": 4.17,
      "stars": 1,
      "player": "Martín Satriano",
      "team": "Getafe",
@@ -4909,9 +4909,9 @@
     "decisive": {
      "market": "dec",
      "label": "Martín Satriano buteur ou passeur",
-     "p": 0.37,
-     "prob": 37,
-     "fair": 2.7,
+     "p": 0.39,
+     "prob": 39,
+     "fair": 2.56,
      "stars": 1,
      "player": "Martín Satriano",
      "team": "Getafe",
@@ -4942,8 +4942,8 @@
    "league": "Ligue 1",
    "kickoff": "2026-12-06T19:45:00+00:00",
    "time": "20:45",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Marseille",
    "away": "Nice",
    "form_h": "VVDVV",
@@ -5229,8 +5229,6 @@
     "Nice : 8e, 20 points, 21 buts marqués et 16 encaissés en 12 matchs.",
     "Marseille : 22 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
     "Nice : 21 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat.",
-    "Marseille : attaque revue à la baisse (−5 %) d'après la compo officielle.",
-    "Nice : attaque revue à la baisse (−7 %) d'après la compo officielle (Sofiane Diop ne commence pas).",
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Marseille est favori sans écraser le match (54 %).",
@@ -5239,7 +5237,7 @@
     "main": {
      "market": "1N",
      "label": "Marseille ou nul",
-     "p": 0.7457,
+     "p": 0.7456,
      "prob": 75,
      "fair": 1.34,
      "stars": 4,
@@ -5265,7 +5263,7 @@
     "fun": {
      "market": "htft_h",
      "label": "Marseille mène à la mi-temps et gagne le match",
-     "p": 0.3498,
+     "p": 0.3499,
      "prob": 35,
      "fair": 2.86,
      "stars": 1
@@ -5274,7 +5272,7 @@
      {
       "market": "scw",
       "label": "Amine Gouiri marque et Marseille gagne",
-      "p": 0.3488,
+      "p": 0.3489,
       "prob": 35,
       "fair": 2.87,
       "stars": 1,
@@ -5285,7 +5283,7 @@
      {
       "market": "wh_btts",
       "label": "Marseille gagne et les deux équipes marquent",
-      "p": 0.3405,
+      "p": 0.3406,
       "prob": 34,
       "fair": 2.94,
       "stars": 1
@@ -5343,8 +5341,8 @@
    "league": "Serie A",
    "kickoff": "2026-12-06T19:45:00+00:00",
    "time": "20:45",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Milan",
    "away": "Parma",
    "form_h": "VVVVD",
@@ -5630,8 +5628,6 @@
     "Parma : 19e, 8 points, 10 buts marqués et 25 encaissés en 13 matchs.",
     "Milan : 24 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
     "Parma : 9 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat.",
-    "Milan : attaque revue à la baisse (−12 %) d'après la compo officielle (Alphadjo Cissè ne commence pas).",
-    "Parma : attaque revue à la baisse (−19 %) d'après la compo officielle (Vincent Sierro, Giovanni Fabbian, Pontus Almqvist, José Romero ne commencent pas).",
     "Compositions officielles prises en compte : Alphadjo Cissè (remplaçant) ne commence pas le match."
    ],
    "reading": "Milan est nettement favori (79 %).",
@@ -5678,7 +5674,7 @@
      {
       "market": "h3",
       "label": "Milan gagne avec 3 buts d'écart ou plus",
-      "p": 0.3611,
+      "p": 0.3612,
       "prob": 36,
       "fair": 2.77,
       "stars": 1
@@ -5744,8 +5740,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-06T20:00:00+00:00",
    "time": "21:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "2-1",
    "home": "Atlético",
    "away": "Betis",
    "form_h": "DVVVD",
@@ -6031,8 +6027,6 @@
     "Betis : 4e, 27 points, 21 buts marqués et 17 encaissés en 14 matchs.",
     "Atlético : 20 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
     "Betis : 16 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
-    "Atlético : attaque revue à la baisse (−12 %) d'après la compo officielle (Alejandro Grimaldo ne commence pas).",
-    "Betis : attaque revue à la baisse (−9 %) d'après la compo officielle (Rodrigo Riquelme ne commence pas).",
     "Compositions officielles prises en compte : Alejandro Grimaldo (remplaçant) ne commence pas le match."
    ],
    "reading": "Atlético est favori sans écraser le match (55 %).",
@@ -6041,7 +6035,7 @@
     "main": {
      "market": "1N",
      "label": "Atlético ou nul",
-     "p": 0.7952,
+     "p": 0.7953,
      "prob": 80,
      "fair": 1.26,
      "stars": 4,
@@ -6060,14 +6054,14 @@
      "label": "Score exact 1-0",
      "p": 0.1237,
      "prob": 12,
-     "fair": 8.08,
+     "fair": 8.09,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "htft_h",
      "label": "Atlético mène à la mi-temps et gagne le match",
-     "p": 0.3453,
+     "p": 0.3454,
      "prob": 35,
      "fair": 2.9,
      "stars": 1
@@ -6076,7 +6070,7 @@
      {
       "market": "wh_o25",
       "label": "Atlético gagne et plus de 2,5 buts",
-      "p": 0.3263,
+      "p": 0.3264,
       "prob": 33,
       "fair": 3.06,
       "stars": 1
@@ -6144,8 +6138,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T20:00:00+00:00",
    "time": "21:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "1-1",
    "home": "Pittsburgh Penguins",
    "away": "San Jose Sharks",
    "rec_h": "10-17-2 · 8e Metropolitan · 1 défaite de suite",
@@ -6454,7 +6448,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6559,
+     "p": 0.6557,
      "prob": 66,
      "fair": 1.52,
      "stars": 3,
@@ -6480,7 +6474,7 @@
      {
       "market": "h2",
       "label": "Pittsburgh Penguins gagne par 2 buts d'écart ou plus",
-      "p": 0.377,
+      "p": 0.3769,
       "prob": 38,
       "fair": 2.65,
       "stars": 1
@@ -40741,7 +40735,7 @@
  },
  "second": {
   "foot": {
-   "ok": 3,
+   "ok": 0,
    "elo": {
     "fra.1": 712,
     "eng.1": 881,
@@ -40753,7 +40747,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 6,
+   "ok": 5,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93597 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
