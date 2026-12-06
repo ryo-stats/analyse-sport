@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T01:04+01:00",
+ "generated": "2026-12-06T01:29+01:00",
  "date": "2026-12-06",
  "nhl_date": "2026-12-05",
  "foot": [
@@ -8072,8 +8072,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Ottawa Senators",
    "away": "Tampa Bay Lightning",
    "rec_h": "18-9-3 · 1e Atlantic · 1 défaite de suite",
@@ -8373,7 +8373,6 @@
     "Ottawa Senators : 96 buts marqués et 88 encaissés en 30 matchs.",
     "Tampa Bay Lightning : 91 buts marqués et 79 encaissés en 27 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Ottawa Senators : Linus Ullmark (92,6 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 5 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
@@ -8400,7 +8399,7 @@
     "fun": {
      "market": "o65",
      "label": "Plus de 6,5 buts",
-     "p": 0.4143,
+     "p": 0.4144,
      "prob": 41,
      "fair": 2.41,
      "stars": 1
@@ -8463,8 +8462,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "New York Rangers",
    "away": "Colorado Avalanche",
    "rec_h": "15-12-1 · 4e Metropolitan · 1 victoire de suite",
@@ -8791,7 +8790,7 @@
     "fun": {
      "market": "a2",
      "label": "Colorado Avalanche gagne par 2 buts d'écart ou plus",
-     "p": 0.4107,
+     "p": 0.4108,
      "prob": 41,
      "fair": 2.43,
      "stars": 1
@@ -8800,7 +8799,7 @@
      {
       "market": "wa_o55",
       "label": "Colorado Avalanche gagne et plus de 5,5 buts",
-      "p": 0.3663,
+      "p": 0.3662,
       "prob": 37,
       "fair": 2.73,
       "stars": 1
@@ -8808,7 +8807,7 @@
      {
       "market": "wa_o65",
       "label": "Colorado Avalanche gagne et plus de 6,5 buts",
-      "p": 0.293,
+      "p": 0.2929,
       "prob": 29,
       "fair": 3.41,
       "stars": 1
@@ -8854,8 +8853,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-1",
    "home": "Carolina Hurricanes",
    "away": "Toronto Maple Leafs",
    "rec_h": "21-4-3 · 1e Metropolitan · 1 défaite de suite",
@@ -9155,7 +9154,6 @@
     "Carolina Hurricanes : 113 buts marqués et 61 encaissés en 28 matchs.",
     "Toronto Maple Leafs : 91 buts marqués et 100 encaissés en 30 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Toronto Maple Leafs : Sergei Bobrovsky (88,1 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 4 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Carolina Hurricanes est nettement favori (80 % en comptant la prolongation).",
@@ -9220,8 +9218,8 @@
    "league": "NHL",
    "kickoff": "2026-12-06T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Vegas Golden Knights",
    "away": "Winnipeg Jets",
    "rec_h": "17-7-6 · 2e Pacific · 1 victoire de suite",
@@ -9530,7 +9528,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6132,
+     "p": 0.6131,
      "prob": 61,
      "fair": 1.63,
      "stars": 3,
@@ -9547,7 +9545,7 @@
     "fun": {
      "market": "h2",
      "label": "Vegas Golden Knights gagne par 2 buts d'écart ou plus",
-     "p": 0.4105,
+     "p": 0.4104,
      "prob": 41,
      "fair": 2.44,
      "stars": 1
@@ -9610,7 +9608,7 @@
    "league": "NHL",
    "kickoff": "2026-12-06T01:00:00+00:00",
    "time": "02:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Minnesota Wild",
    "away": "Philadelphia Flyers",
@@ -42138,7 +42136,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 7,
+   "ok": 3,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93443 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
