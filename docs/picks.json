@@ -98328,7 +98328,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875006|1|": {
   "match": "foot-401875006",
@@ -98352,7 +98352,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875006|exact|": {
   "match": "foot-401875006",
@@ -98376,7 +98376,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882782|u25|": {
   "match": "foot-401882782",
@@ -98526,30 +98526,6 @@
   ],
   "result": null
  },
- "foot-401876383|o25|": {
-  "match": "foot-401876383",
-  "sport": "foot",
-  "league": "Ligue 1",
-  "date": "2026-12-06",
-  "home": "Marseille",
-  "away": "Nice",
-  "market": "o25",
-  "label": "Plus de 2,5 buts",
-  "p": 0.753,
-  "stars": 4,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "main"
-  ],
-  "result": null
- },
  "foot-401876383|1|": {
   "match": "foot-401876383",
   "sport": "foot",
@@ -98559,7 +98535,7 @@
   "away": "Nice",
   "market": "1",
   "label": "Victoire Marseille",
-  "p": 0.5444,
+  "p": 0.5427,
   "stars": 2,
   "player": null,
   "pid_player": null,
@@ -98583,7 +98559,7 @@
   "away": "Nice",
   "market": "scorer",
   "label": "Amine Gouiri marque",
-  "p": 0.52,
+  "p": 0.5,
   "stars": 2,
   "player": "Amine Gouiri",
   "pid_player": "259743",
@@ -98607,7 +98583,7 @@
   "away": "Nice",
   "market": "dec",
   "label": "Amine Gouiri buteur ou passeur",
-  "p": 0.67,
+  "p": 0.65,
   "stars": 3,
   "player": "Amine Gouiri",
   "pid_player": "259743",
@@ -98635,7 +98611,7 @@
   "away": "Nice",
   "market": "exact",
   "label": "Score exact 2-1",
-  "p": 0.0853,
+  "p": 0.0901,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -98659,7 +98635,7 @@
   "away": "Parma",
   "market": "1N",
   "label": "Milan ou nul",
-  "p": 0.9239,
+  "p": 0.9255,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -98683,8 +98659,8 @@
   "away": "Parma",
   "market": "1",
   "label": "Victoire Milan",
-  "p": 0.803,
-  "stars": 5,
+  "p": 0.789,
+  "stars": 4,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -98707,7 +98683,7 @@
   "away": "Parma",
   "market": "scorer",
   "label": "Adrien Rabiot marque",
-  "p": 0.45,
+  "p": 0.41,
   "stars": 1,
   "player": "Adrien Rabiot",
   "pid_player": "176203",
@@ -98731,8 +98707,8 @@
   "away": "Parma",
   "market": "dec",
   "label": "Adrien Rabiot buteur ou passeur",
-  "p": 0.71,
-  "stars": 4,
+  "p": 0.66,
+  "stars": 3,
   "player": "Adrien Rabiot",
   "pid_player": "176203",
   "value": null,
@@ -98750,30 +98726,6 @@
   ],
   "result": null
  },
- "foot-401874995|h3|": {
-  "match": "foot-401874995",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-06",
-  "home": "Milan",
-  "away": "Parma",
-  "market": "h3",
-  "label": "Milan gagne avec 3 buts d'écart ou plus",
-  "p": 0.4111,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401874995|exact|": {
   "match": "foot-401874995",
   "sport": "foot",
@@ -98782,12 +98734,12 @@
   "home": "Milan",
   "away": "Parma",
   "market": "exact",
-  "label": "Score exact 3-0",
-  "p": 0.093,
+  "label": "Score exact 2-0",
+  "p": 0.1218,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "3-0",
+  "value": "2-0",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -98807,8 +98759,8 @@
   "away": "Betis",
   "market": "1N",
   "label": "Atlético ou nul",
-  "p": 0.8045,
-  "stars": 5,
+  "p": 0.7952,
+  "stars": 4,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -98831,7 +98783,7 @@
   "away": "Betis",
   "market": "1",
   "label": "Victoire Atlético",
-  "p": 0.5855,
+  "p": 0.5546,
   "stars": 2,
   "player": null,
   "pid_player": null,
@@ -98855,7 +98807,7 @@
   "away": "Betis",
   "market": "scorer",
   "label": "Álex Baena marque",
-  "p": 0.27,
+  "p": 0.24,
   "stars": 1,
   "player": "Álex Baena",
   "pid_player": "297373",
@@ -98879,7 +98831,7 @@
   "away": "Betis",
   "market": "dec",
   "label": "Álex Baena buteur ou passeur",
-  "p": 0.44,
+  "p": 0.4,
   "stars": 1,
   "player": "Álex Baena",
   "pid_player": "297373",
@@ -98898,30 +98850,6 @@
   ],
   "result": null
  },
- "foot-401882784|wh_o25|": {
-  "match": "foot-401882784",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-06",
-  "home": "Atlético",
-  "away": "Betis",
-  "market": "wh_o25",
-  "label": "Atlético gagne et plus de 2,5 buts",
-  "p": 0.3864,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401882784|exact|": {
   "match": "foot-401882784",
   "sport": "foot",
@@ -98931,7 +98859,7 @@
   "away": "Betis",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.1014,
+  "p": 0.1237,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -99814,7 +99742,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875006|dec|Nick Woltemade": {
   "match": "foot-401875006",
@@ -99842,7 +99770,7 @@
   "kinds": [
    "decisive"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875006|htft_h|": {
   "match": "foot-401875006",
@@ -99866,18 +99794,90 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": true
  },
- "foot-401876383|wh_btts|": {
+ "foot-401876383|1N|": {
   "match": "foot-401876383",
   "sport": "foot",
   "league": "Ligue 1",
   "date": "2026-12-06",
   "home": "Marseille",
   "away": "Nice",
-  "market": "wh_btts",
-  "label": "Marseille gagne et les deux équipes marquent",
-  "p": 0.3613,
+  "market": "1N",
+  "label": "Marseille ou nul",
+  "p": 0.7457,
+  "stars": 4,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
+  ],
+  "result": null
+ },
+ "foot-401876383|htft_h|": {
+  "match": "foot-401876383",
+  "sport": "foot",
+  "league": "Ligue 1",
+  "date": "2026-12-06",
+  "home": "Marseille",
+  "away": "Nice",
+  "market": "htft_h",
+  "label": "Marseille mène à la mi-temps et gagne le match",
+  "p": 0.3498,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401874995|scw|Adrien Rabiot": {
+  "match": "foot-401874995",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-06",
+  "home": "Milan",
+  "away": "Parma",
+  "market": "scw",
+  "label": "Adrien Rabiot marque et Milan gagne",
+  "p": 0.3732,
+  "stars": 1,
+  "player": "Adrien Rabiot",
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": "h",
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401882784|htft_h|": {
+  "match": "foot-401882784",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-06",
+  "home": "Atlético",
+  "away": "Betis",
+  "market": "htft_h",
+  "label": "Atlético mène à la mi-temps et gagne le match",
+  "p": 0.3453,
   "stars": 1,
   "player": null,
   "pid_player": null,
