@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T15:00+01:00",
+ "generated": "2026-12-06T15:25+01:00",
  "date": "2026-12-06",
  "matches": [
   {
@@ -188,7 +188,7 @@
    "time": "15:00",
    "home": "Troyes",
    "away": "Lyon",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.88,
    "xgA": 1.55,
    "pH": 21,
@@ -218,14 +218,14 @@
      "label": "Score exact 0-1",
      "p": 0.136,
      "prob": 14,
-     "fair": 7.35,
+     "fair": 7.36,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
      "market": "wa_nil",
      "label": "Lyon gagne sans encaisser de but",
-     "p": 0.3253,
+     "p": 0.3254,
      "prob": 33,
      "fair": 3.07,
      "stars": 1
@@ -276,7 +276,7 @@
    "time": "15:00",
    "home": "Everton",
    "away": "Fulham",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.07,
    "xgA": 0.72,
    "pH": 43,
@@ -306,14 +306,14 @@
      "label": "Score exact 1-0",
      "p": 0.1778,
      "prob": 18,
-     "fair": 5.62,
+     "fair": 5.63,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Everton gagne sans encaisser de but",
-     "p": 0.3183,
+     "p": 0.3182,
      "prob": 32,
      "fair": 3.14,
      "stars": 1
@@ -364,7 +364,7 @@
    "time": "15:00",
    "home": "Newcastle",
    "away": "Sunderland",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.69,
    "xgA": 0.64,
    "pH": 63,
@@ -401,9 +401,9 @@
     "fun": {
      "market": "htft_h",
      "label": "Newcastle mène à la mi-temps et gagne le match",
-     "p": 0.3962,
+     "p": 0.396,
      "prob": 40,
-     "fair": 2.52,
+     "fair": 2.53,
      "stars": 1
     },
     "player": {
@@ -452,7 +452,7 @@
    "time": "15:00",
    "home": "Lazio",
    "away": "Atalanta",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.81,
    "xgA": 1.28,
    "pH": 69,
@@ -463,7 +463,7 @@
     "main": {
      "market": "1N",
      "label": "Lazio ou nul",
-     "p": 0.8498,
+     "p": 0.8497,
      "prob": 85,
      "fair": 1.18,
      "stars": 5,
@@ -632,79 +632,81 @@
    "home": "Athletic",
    "away": "Real Madrid",
    "state": "pre",
-   "xgH": 1.11,
-   "xgA": 1.84,
-   "pH": 23,
-   "pD": 23,
-   "pA": 54,
+   "xgH": 1.07,
+   "xgA": 1.54,
+   "pH": 27,
+   "pD": 25,
+   "pA": 48,
    "edate": "20261206",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Real Madrid",
-     "p": 0.7715,
-     "prob": 77,
-     "fair": 1.3,
+     "p": 0.7349,
+     "prob": 73,
+     "fair": 1.36,
      "stars": 4,
      "why": "10 derniers matchs : Athletic 16 marqués / 10 encaissés · Real Madrid 24 / 9"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Real Madrid",
-     "p": 0.5437,
-     "prob": 54,
-     "fair": 1.84,
-     "stars": 2
+     "p": 0.48,
+     "prob": 48,
+     "fair": 2.08,
+     "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0983,
-     "prob": 10,
-     "fair": 10.17,
+     "label": "Score exact 0-1",
+     "p": 0.113,
+     "prob": 11,
+     "fair": 8.85,
      "stars": 1,
-     "value": "1-2"
+     "value": "0-1"
     },
     "fun": {
-     "market": "wa_o25",
-     "label": "Real Madrid gagne et plus de 2,5 buts",
-     "p": 0.3597,
-     "prob": 36,
-     "fair": 2.78,
+     "market": "htft_a",
+     "label": "Real Madrid mène à la mi-temps et gagne le match",
+     "p": 0.291,
+     "prob": 29,
+     "fair": 3.44,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Kylian Mbappé marque",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
+     "label": "Arda Güler marque",
+     "p": 0.16,
+     "prob": 16,
+     "fair": 6.25,
      "stars": 1,
-     "player": "Kylian Mbappé",
+     "player": "Arda Güler",
      "team": "Real Madrid",
-     "pid": "231388",
+     "lineup": "start",
+     "pid": "310452",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "14 buts et 3 passes en 15 matchs · 10 derniers matchs : 8 buts, 2 passes · Real Madrid favori (54 %) · 1,8 buts attendus pour Real Madrid"
+     "why": "4 buts et 6 passes en 15 matchs · 10 derniers matchs : 3 buts, 4 passes · titulaire · Real Madrid favori (48 %) · 1,5 buts attendus pour Real Madrid"
     },
     "decisive": {
      "market": "dec",
-     "label": "Kylian Mbappé buteur ou passeur",
-     "p": 0.56,
-     "prob": 56,
-     "fair": 1.79,
-     "stars": 2,
-     "player": "Kylian Mbappé",
+     "label": "Arda Güler buteur ou passeur",
+     "p": 0.34,
+     "prob": 34,
+     "fair": 2.94,
+     "stars": 1,
+     "player": "Arda Güler",
      "team": "Real Madrid",
      "base": [
       15,
-      14,
-      3
+      4,
+      6
      ],
-     "pid": "231388",
+     "lineup": "start",
+     "pid": "310452",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "14 buts et 3 passes en 15 matchs · 10 derniers matchs : 8 buts, 2 passes · Real Madrid favori (54 %) · 1,8 buts attendus pour Real Madrid"
+     "why": "4 buts et 6 passes en 15 matchs · 10 derniers matchs : 3 buts, 4 passes · titulaire · Real Madrid favori (48 %) · 1,5 buts attendus pour Real Madrid"
     }
    }
   },
@@ -1556,6 +1558,15 @@
    "espn_id": "401892873",
    "edate": "20261206",
    "picks": {
+    "main": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.5873,
+     "prob": 59,
+     "fair": 1.7,
+     "stars": 2,
+     "why": "10 derniers matchs : Montréal Canadiens 3 victoires · Ottawa Senators 6"
+    },
     "winner": {
      "market": "win_a",
      "label": "Victoire Ottawa Senators",
