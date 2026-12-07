@@ -99914,7 +99914,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875011|1|": {
   "match": "foot-401875011",
@@ -99938,7 +99938,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875011|scorer|Akor Adams": {
   "match": "foot-401875011",
@@ -99962,7 +99962,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875011|dec|Akor Adams": {
   "match": "foot-401875011",
@@ -100014,7 +100014,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875107|1N|": {
   "match": "foot-401875107",
@@ -100025,7 +100025,7 @@
   "away": "Cagliari",
   "market": "1N",
   "label": "Fiorentina ou nul",
-  "p": 0.7327,
+  "p": 0.7289,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -100049,7 +100049,7 @@
   "away": "Cagliari",
   "market": "1",
   "label": "Victoire Fiorentina",
-  "p": 0.4946,
+  "p": 0.4773,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -100073,7 +100073,7 @@
   "away": "Cagliari",
   "market": "scorer",
   "label": "Franco Mastantuono marque",
-  "p": 0.34,
+  "p": 0.32,
   "stars": 1,
   "player": "Franco Mastantuono",
   "pid_player": "376473",
@@ -100097,7 +100097,7 @@
   "away": "Cagliari",
   "market": "dec",
   "label": "Franco Mastantuono buteur ou passeur",
-  "p": 0.37,
+  "p": 0.34,
   "stars": 1,
   "player": "Franco Mastantuono",
   "pid_player": "376473",
@@ -100116,30 +100116,6 @@
   ],
   "result": null
  },
- "foot-401875107|o35|": {
-  "match": "foot-401875107",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-07",
-  "home": "Fiorentina",
-  "away": "Cagliari",
-  "market": "o35",
-  "label": "Plus de 3,5 buts",
-  "p": 0.3337,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401875107|exact|": {
   "match": "foot-401875107",
   "sport": "foot",
@@ -100148,12 +100124,12 @@
   "home": "Fiorentina",
   "away": "Cagliari",
   "market": "exact",
-  "label": "Score exact 2-1",
-  "p": 0.0957,
+  "label": "Score exact 1-0",
+  "p": 0.1072,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "2-1",
+  "value": "1-0",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -100692,7 +100668,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882778|scorer|Felix Correia": {
   "match": "foot-401882778",
@@ -100756,6 +100732,30 @@
   "market": "htft_h",
   "label": "Sevilla mène à la mi-temps et gagne le match",
   "p": 0.4066,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401875107|htft_h|": {
+  "match": "foot-401875107",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-07",
+  "home": "Fiorentina",
+  "away": "Cagliari",
+  "market": "htft_h",
+  "label": "Fiorentina mène à la mi-temps et gagne le match",
+  "p": 0.29,
   "stars": 1,
   "player": null,
   "pid_player": null,
