@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T17:42+01:00",
+ "generated": "2026-12-07T18:07+01:00",
  "date": "2026-12-07",
  "nhl_date": "2026-12-07",
  "foot": [
@@ -17,24 +17,24 @@
    "form_a": "DNDDD",
    "rank_h": 20,
    "rank_a": 17,
-   "pH": 39,
-   "pD": 25,
-   "pA": 35,
+   "pH": 40,
+   "pD": 27,
+   "pA": 33,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.46,
-   "xgA": 1.37,
+   "xgH": 1.34,
+   "xgA": 1.17,
    "scores": [
     "1-1",
-    "2-1",
-    "1-0"
+    "1-0",
+    "0-1"
    ],
    "scorep": [
-    12,
-    9,
-    9
+    13,
+    11,
+    10
    ],
-   "over25": 54,
-   "btts": 57,
+   "over25": 46,
+   "btts": 51,
    "squad_h": [
     {
      "name": "Akor Adams",
@@ -50,11 +50,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 31,
-     "p_dec": 36,
+     "p_goal": 29,
+     "p_dec": 33,
      "pid": "288472",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Antoine Hainaut",
@@ -70,11 +71,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 25,
-     "p_dec": 40,
+     "p_goal": 23,
+     "p_dec": 37,
      "pid": "346916",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Enrique Perez",
@@ -90,11 +92,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 22,
+     "p_goal": 14,
+     "p_dec": 20,
      "pid": "276636",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "John Yeboah",
@@ -110,31 +113,12 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 18,
+     "p_goal": 13,
+     "p_dec": 17,
      "pid": "265926",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Toma Basic",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Venezia",
-     "goals": 1,
-     "assists": 0,
-     "apps": 8,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 14,
-     "p_dec": 17,
-     "pid": "221057",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Matías Moreno",
@@ -151,10 +135,32 @@
       "a": 0
      },
      "p_goal": 8,
-     "p_dec": 13,
+     "p_dec": 12,
      "pid": "186457",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Toma Basic",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Venezia",
+     "goals": 1,
+     "assists": 0,
+     "apps": 8,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 5,
+     "pid": "221057",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -172,51 +178,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 20,
-     "p_dec": 29,
-     "pid": "272719",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Vasilije Adzic",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Sassuolo",
-     "goals": 3,
-     "assists": 1,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 19,
-     "p_dec": 24,
-     "pid": "344917",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Sebastiano Esposito",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Sassuolo",
-     "goals": 2,
-     "assists": 1,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 1
-     },
      "p_goal": 18,
      "p_dec": 26,
-     "pid": "286929",
+     "pid": "272719",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Domenico Berardi",
@@ -232,11 +199,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 18,
+     "p_goal": 13,
+     "p_dec": 16,
      "pid": "173817",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Kristian Thorstvedt",
@@ -252,38 +220,85 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 15,
+     "p_goal": 11,
+     "p_dec": 13,
      "pid": "284212",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Cas Odenthal",
-     "pos": "Défenseur",
+     "name": "Kieron Bowie",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Sassuolo",
-     "goals": 2,
+     "goals": 1,
      "assists": 0,
-     "apps": 4,
+     "apps": 13,
      "l10": {
       "n": 10,
-      "gp": 3,
+      "gp": 10,
       "g": 1,
       "a": 0
      },
-     "p_goal": 12,
+     "p_goal": 10,
      "p_dec": 12,
-     "pid": "291729",
+     "pid": "283375",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Sebastiano Esposito",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Sassuolo",
+     "goals": 2,
+     "assists": 1,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 5,
+     "p_dec": 7,
+     "pid": "286929",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Josh Doig",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Sassuolo",
+     "goals": 1,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 4,
+     "p_dec": 8,
+     "pid": "290418",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Venezia : 20e, 7 points, 8 buts marqués et 25 encaissés en 13 matchs.",
     "Sassuolo : 17e, 9 points, 16 buts marqués et 31 encaissés en 13 matchs.",
     "Venezia : 6 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
-    "Sassuolo : 11 buts marqués et 26 encaissés sur ses 10 derniers matchs de championnat."
+    "Sassuolo : 11 buts marqués et 26 encaissés sur ses 10 derniers matchs de championnat.",
+    "Venezia : attaque revue à la baisse (−9 %) d'après la compo officielle (Richie Sagrado, Toma Basic ne commencent pas).",
+    "Sassuolo : attaque revue à la baisse (−15 %) d'après la compo officielle (Vasilije Adzic, Sebastiano Esposito ne commencent pas).",
+    "Compositions officielles prises en compte : Vasilije Adzic (absent), Sebastiano Esposito (remplaçant) ne commencent pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Venezia (20e) est en zone de relégation : match vital. Sassuolo (17e) lutte pour le maintien, 0 point d'avance sur la zone rouge. Adversaires directs au classement : 2 points d'écart.",
@@ -291,75 +306,76 @@
     "main": {
      "market": "1N",
      "label": "Venezia ou nul",
-     "p": 0.6454,
-     "prob": 65,
-     "fair": 1.55,
+     "p": 0.6729,
+     "prob": 67,
+     "fair": 1.49,
      "stars": 3,
      "why": "10 derniers matchs : Venezia 6 marqués / 18 encaissés · Sassuolo 11 / 26"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Venezia",
-     "p": 0.3948,
-     "prob": 39,
-     "fair": 2.53,
+     "p": 0.4045,
+     "prob": 40,
+     "fair": 2.47,
      "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0862,
-     "prob": 9,
-     "fair": 11.6,
+     "label": "Score exact 1-0",
+     "p": 0.1088,
+     "prob": 11,
+     "fair": 9.19,
      "stars": 1,
-     "value": "2-1"
+     "value": "1-0"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Venezia gagne et plus de 2,5 buts",
-     "p": 0.2464,
-     "prob": 25,
-     "fair": 4.06,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.2441,
+     "prob": 24,
+     "fair": 4.1,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_h",
       "label": "Venezia mène à la mi-temps et gagne le match",
-      "p": 0.2348,
-      "prob": 23,
-      "fair": 4.26,
+      "p": 0.2378,
+      "prob": 24,
+      "fair": 4.2,
       "stars": 1
      },
      {
-      "market": "wh_by1",
-      "label": "Venezia gagne d'un seul but",
-      "p": 0.2061,
-      "prob": 21,
-      "fair": 4.85,
+      "market": "wh_nil",
+      "label": "Venezia gagne sans encaisser de but",
+      "p": 0.2282,
+      "prob": 23,
+      "fair": 4.38,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Akor Adams marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
+     "p": 0.29,
+     "prob": 29,
+     "fair": 3.45,
      "stars": 1,
      "player": "Akor Adams",
      "team": "Venezia",
+     "lineup": "start",
      "pid": "288472",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "2 buts et 0 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe · Venezia annoncé gagnant (39 %) · 1,5 but attendu pour Venezia"
+     "why": "2 buts et 0 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Venezia annoncé gagnant (40 %) · 1,3 but attendu pour Venezia"
     },
     "decisive": {
      "market": "dec",
      "label": "Akor Adams buteur ou passeur",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1,
      "player": "Akor Adams",
      "team": "Venezia",
@@ -368,10 +384,11 @@
       2,
       0
      ],
+     "lineup": "start",
      "pid": "288472",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "2 buts et 0 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe · Venezia annoncé gagnant (39 %) · 1,5 but attendu pour Venezia"
+     "why": "2 buts et 0 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Venezia annoncé gagnant (40 %) · 1,3 but attendu pour Venezia"
     }
    },
    "second": {
