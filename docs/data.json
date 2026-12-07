@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T07:25+01:00",
+ "generated": "2026-12-07T12:24+01:00",
  "date": "2026-12-07",
  "nhl_date": "2026-12-07",
  "foot": [
@@ -2790,20 +2790,20 @@
    ]
   },
   "picks": {
-   "n": 2922,
+   "n": 2933,
    "rate": 54,
    "expected": 53,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 2922,
-     "ok": 1580,
+     "n": 2933,
+     "ok": 1581,
      "rate": 54,
      "expected": 53
     },
     "foot": {
-     "n": 1703,
-     "ok": 903,
+     "n": 1714,
+     "ok": 904,
      "rate": 53,
      "expected": 51
     },
@@ -2875,16 +2875,16 @@
     {
      "date": "2026-12-06",
      "all": {
-      "n": 84,
-      "ok": 43,
-      "rate": 51,
+      "n": 95,
+      "ok": 44,
+      "rate": 46,
       "expected": 54
      },
      "foot": {
-      "n": 53,
-      "ok": 29,
-      "rate": 55,
-      "expected": 54
+      "n": 64,
+      "ok": 30,
+      "rate": 47,
+      "expected": 53
      },
      "nhl": {
       "n": 31,
@@ -4880,24 +4880,24 @@
    "leagues": [
     {
      "sport": "foot",
+     "league": "Serie A",
+     "n": 290,
+     "ok": 161,
+     "rate": 56,
+     "expected": 52
+    },
+    {
+     "sport": "foot",
      "league": "Premier League",
-     "n": 287,
+     "n": 289,
      "ok": 138,
      "rate": 48,
      "expected": 50
     },
     {
      "sport": "foot",
-     "league": "Serie A",
-     "n": 287,
-     "ok": 160,
-     "rate": 56,
-     "expected": 52
-    },
-    {
-     "sport": "foot",
      "league": "LaLiga",
-     "n": 262,
+     "n": 264,
      "ok": 140,
      "rate": 53,
      "expected": 52
@@ -4905,7 +4905,7 @@
     {
      "sport": "foot",
      "league": "Ligue 1",
-     "n": 228,
+     "n": 230,
      "ok": 135,
      "rate": 59,
      "expected": 50
@@ -4913,7 +4913,7 @@
     {
      "sport": "foot",
      "league": "Bundesliga",
-     "n": 220,
+     "n": 222,
      "ok": 128,
      "rate": 58,
      "expected": 53
@@ -4946,19 +4946,19 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1232,
+     "n": 1239,
      "announced": 35,
      "actual": 35
     },
     {
      "stars": 2,
-     "n": 528,
+     "n": 529,
      "announced": 55,
      "actual": 55
     },
     {
      "stars": 3,
-     "n": 643,
+     "n": 646,
      "announced": 64,
      "actual": 70
     },
@@ -5386,6 +5386,19 @@
      "mid": "foot-401876377",
      "score": "1-2",
      "match": "Troyes – Lyon",
+     "label": "Ernest Nuamah buteur ou passeur",
+     "prob": 38,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Ligue 1",
+     "mid": "foot-401876377",
+     "score": "1-2",
+     "match": "Troyes – Lyon",
      "label": "Score exact 0-1",
      "prob": 14,
      "stars": 1,
@@ -5503,6 +5516,19 @@
      "mid": "foot-401879209",
      "score": "1-1",
      "match": "Spurs – Arsenal",
+     "label": "Kai Havertz buteur ou passeur",
+     "prob": 26,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879209",
+     "score": "1-1",
+     "match": "Spurs – Arsenal",
      "label": "Arsenal gagne sans encaisser de but",
      "prob": 35,
      "stars": 1,
@@ -5557,6 +5583,19 @@
      "match": "Schalke – Dortmund",
      "label": "Felix Nmecha marque",
      "prob": 39,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884711",
+     "score": "0-1",
+     "match": "Schalke – Dortmund",
+     "label": "Felix Nmecha buteur ou passeur",
+     "prob": 42,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -5919,6 +5958,19 @@
      "mid": "foot-401878748",
      "score": "0-1",
      "match": "Newcastle – Sunderland",
+     "label": "Harvey Barnes buteur ou passeur",
+     "prob": 53,
+     "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401878748",
+     "score": "0-1",
+     "match": "Newcastle – Sunderland",
      "label": "Newcastle mène à la mi-temps et gagne le match",
      "prob": 40,
      "stars": 1,
@@ -6088,6 +6140,19 @@
      "mid": "foot-401874995",
      "score": "1-0",
      "match": "Milan – Parma",
+     "label": "Adrien Rabiot buteur ou passeur",
+     "prob": 66,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401874995",
+     "score": "1-0",
+     "match": "Milan – Parma",
      "label": "Score exact 2-0",
      "prob": 12,
      "stars": 1,
@@ -6130,6 +6195,19 @@
      "label": "Amine Gouiri marque",
      "prob": 50,
      "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Ligue 1",
+     "mid": "foot-401876383",
+     "score": "1-0",
+     "match": "Marseille – Nice",
+     "label": "Amine Gouiri buteur ou passeur",
+     "prob": 65,
+     "stars": 3,
      "ok": false,
      "fun": false
     },
@@ -6261,6 +6339,19 @@
      "prob": 45,
      "stars": 1,
      "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875029",
+     "score": "2-2",
+     "match": "Lazio – Atalanta",
+     "label": "Tijjani Noslin buteur ou passeur",
+     "prob": 63,
+     "stars": 3,
+     "ok": true,
      "fun": false
     },
     {
@@ -6426,6 +6517,19 @@
      "mid": "foot-401882782",
      "score": "0-3",
      "match": "Getafe – Valencia",
+     "label": "Martín Satriano buteur ou passeur",
+     "prob": 37,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882782",
+     "score": "0-3",
+     "match": "Getafe – Valencia",
      "label": "Getafe gagne sans encaisser de but",
      "prob": 29,
      "stars": 1,
@@ -6480,6 +6584,19 @@
      "match": "Genoa – Torino",
      "label": "Milutin Osmajic marque",
      "prob": 42,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875017",
+     "score": "2-2",
+     "match": "Genoa – Torino",
+     "label": "Milutin Osmajic buteur ou passeur",
+     "prob": 48,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -6623,6 +6740,19 @@
      "match": "Elversberg – Stuttgart",
      "label": "Ermedin Demirovic marque",
      "prob": 37,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884710",
+     "score": "5-2",
+     "match": "Elversberg – Stuttgart",
+     "label": "Ermedin Demirovic buteur ou passeur",
+     "prob": 44,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -6818,6 +6948,19 @@
      "match": "Athletic – Real Madrid",
      "label": "Arda Güler marque",
      "prob": 16,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-06",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882785",
+     "score": "1-1",
+     "match": "Athletic – Real Madrid",
+     "label": "Arda Güler buteur ou passeur",
+     "prob": 35,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -33760,14 +33903,7 @@
     "esp.1": 884,
     "ita.1": 890
    },
-   "elo_fetch": {
-    "esp.1": {
-     "2026": 150
-    },
-    "ita.1": {
-     "2026": 138
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
