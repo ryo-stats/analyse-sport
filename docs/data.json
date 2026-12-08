@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T17:35+01:00",
+ "generated": "2026-12-08T18:00+01:00",
  "date": "2026-12-08",
  "nhl_date": "2026-12-08",
  "foot": [
@@ -17,24 +17,24 @@
    "form_a": "DNDDD",
    "rank_h": 27,
    "rank_a": 32,
-   "pH": 63,
+   "pH": 66,
    "pD": 18,
-   "pA": 19,
+   "pA": 16,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.55,
-   "xgA": 1.39,
+   "xgH": 2.37,
+   "xgA": 1.09,
    "scores": [
     "2-1",
-    "3-1",
+    "2-0",
     "1-1"
    ],
    "scorep": [
+    10,
     9,
-    7,
-    7
+    8
    ],
-   "over25": 75,
-   "btts": 69,
+   "over25": 67,
+   "btts": 60,
    "squad_h": [
     {
      "name": "Peter Christiansen",
@@ -50,11 +50,12 @@
       "g": 11,
       "a": 2
      },
-     "p_goal": 49,
-     "p_dec": 58,
+     "p_goal": 46,
+     "p_dec": 55,
      "pid": "9167",
      "stats_league": "nor.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Henrik Heggheim",
@@ -70,11 +71,12 @@
       "g": 6,
       "a": 1
      },
-     "p_goal": 28,
-     "p_dec": 34,
+     "p_goal": 26,
+     "p_dec": 32,
      "pid": "303977",
      "stats_league": "nor.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Erik Botheim",
@@ -90,31 +92,12 @@
       "g": 6,
       "a": 2
      },
-     "p_goal": 23,
-     "p_dec": 29,
+     "p_goal": 21,
+     "p_dec": 27,
      "pid": "239925",
      "stats_league": "nor.1",
-     "season": 2026
-    },
-    {
-     "name": "Simen Kvia-Egeskog",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Viking FK",
-     "goals": 9,
-     "assists": 3,
-     "apps": 29,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 21,
-     "p_dec": 28,
-     "pid": "320678",
-     "stats_league": "nor.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Zlatko Tripic",
@@ -130,11 +113,12 @@
       "g": 1,
       "a": 8
      },
-     "p_goal": 18,
-     "p_dec": 58,
+     "p_goal": 16,
+     "p_dec": 55,
      "pid": "164279",
      "stats_league": "nor.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Gianni Stensness",
@@ -150,34 +134,36 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 18,
+     "p_goal": 16,
+     "p_dec": 17,
      "pid": "286826",
      "stats_league": "nor.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Kristoffer Haugen",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Viking FK",
+     "goals": 4,
+     "assists": 5,
+     "apps": 20,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 3,
+      "a": 4
+     },
+     "p_goal": 13,
+     "p_dec": 27,
+     "pid": "173356",
+     "stats_league": "nor.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
-    {
-     "name": "Anis Hadj Moussa",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Feyenoord",
-     "goals": 7,
-     "assists": 2,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 6,
-      "a": 1
-     },
-     "p_goal": 27,
-     "p_dec": 32,
-     "pid": "341711",
-     "stats_league": "ned.1",
-     "season": 2026
-    },
     {
      "name": "Nacho Ferri",
      "pos": "Attaquant",
@@ -192,11 +178,12 @@
       "g": 6,
       "a": 2
      },
-     "p_goal": 24,
-     "p_dec": 33,
+     "p_goal": 20,
+     "p_dec": 27,
      "pid": "364582",
      "stats_league": "ned.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Luciano Valente",
@@ -212,11 +199,33 @@
       "g": 3,
       "a": 2
      },
-     "p_goal": 18,
-     "p_dec": 27,
+     "p_goal": 15,
+     "p_dec": 22,
      "pid": "319296",
      "stats_league": "ned.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Givairo Read",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Feyenoord",
+     "goals": 1,
+     "assists": 5,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 5
+     },
+     "p_goal": 4,
+     "p_dec": 19,
+     "pid": "337084",
+     "stats_league": "ned.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Gjivai Zechiël",
@@ -232,11 +241,33 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 13,
-     "p_dec": 24,
+     "p_goal": 3,
+     "p_dec": 6,
      "pid": "365021",
      "stats_league": "ned.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Javi López",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Feyenoord",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 3,
+     "p_dec": 4,
+     "pid": "297354",
+     "stats_league": "ned.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sem Steijn",
@@ -252,31 +283,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 15,
+     "p_goal": 3,
+     "p_dec": 4,
      "pid": "277106",
      "stats_league": "ned.1",
-     "season": 2026
-    },
-    {
-     "name": "Gaoussou Diarra",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Feyenoord",
-     "goals": 2,
-     "assists": 1,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 5,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 9,
-     "p_dec": 12,
-     "pid": "402344",
-     "stats_league": "ned.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
@@ -284,83 +296,81 @@
     "Feyenoord : 32e, 3 points, 4 buts marqués et 12 encaissés en 5 matchs.",
     "Viking FK : 40 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Feyenoord : 26 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
+    "Viking FK : attaque revue à la baisse (−7 %) d'après la compo officielle (Simen Kvia-Egeskog ne commence pas).",
+    "Feyenoord : attaque revue à la baisse (−21 %) d'après la compo officielle (Gjivai Zechiël, Anis Hadj Moussa ne commencent pas).",
+    "Compositions officielles prises en compte : Simen Kvia-Egeskog (remplaçant), Anis Hadj Moussa (absent) ne commencent pas le match.",
     "Joueurs : statistiques de la saison en championnat national (plus de matchs que la Ligue des champions)."
    ],
-   "reading": "Viking FK est nettement favori (63 %).",
+   "reading": "Viking FK est nettement favori (66 %).",
    "stakes": "Viking FK (27e) : zone d'élimination. Feyenoord (32e) : zone d'élimination.",
    "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Viking FK ou nul",
-     "p": 0.8069,
-     "prob": 81,
-     "fair": 1.24,
-     "stars": 5,
-     "why": "10 derniers matchs : Viking FK 40 marqués / 16 encaissés · Feyenoord 26 / 15"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Viking FK",
-     "p": 0.6275,
-     "prob": 63,
-     "fair": 1.59,
+     "p": 0.6582,
+     "prob": 66,
+     "fair": 1.52,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0879,
-     "prob": 9,
-     "fair": 11.37,
+     "p": 0.0961,
+     "prob": 10,
+     "fair": 10.4,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Viking FK mène à la mi-temps et gagne le match",
-     "p": 0.4199,
-     "prob": 42,
-     "fair": 2.38,
-     "stars": 1
+     "market": "scw",
+     "label": "Peter Christiansen marque et Viking FK gagne",
+     "p": 0.3721,
+     "prob": 37,
+     "fair": 2.69,
+     "stars": 1,
+     "player": "Peter Christiansen",
+     "team": "Viking FK",
+     "side": "h"
     },
     "fun_alt": [
      {
-      "market": "h2",
-      "label": "Viking FK gagne avec 2 buts d'écart ou plus",
-      "p": 0.4198,
-      "prob": 42,
-      "fair": 2.38,
+      "market": "wh_btts",
+      "label": "Viking FK gagne et les deux équipes marquent",
+      "p": 0.3539,
+      "prob": 35,
+      "fair": 2.83,
       "stars": 1
      },
      {
-      "market": "wh_btts",
-      "label": "Viking FK gagne et les deux équipes marquent",
-      "p": 0.3969,
-      "prob": 40,
-      "fair": 2.52,
+      "market": "wh_nil",
+      "label": "Viking FK gagne sans encaisser de but",
+      "p": 0.3044,
+      "prob": 30,
+      "fair": 3.29,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Peter Christiansen marque",
-     "p": 0.49,
-     "prob": 49,
-     "fair": 2.04,
+     "p": 0.46,
+     "prob": 46,
+     "fair": 2.17,
      "stars": 1,
      "player": "Peter Christiansen",
      "team": "Viking FK",
+     "lineup": "start",
      "pid": "9167",
      "stats_league": "nor.1",
      "season": 2026,
-     "why": "20 buts et 7 passes en 28 matchs · 10 derniers matchs : 11 buts, 2 passes · Viking FK favori (63 %) · 2,6 buts attendus pour Viking FK"
+     "why": "20 buts et 7 passes en 28 matchs · 10 derniers matchs : 11 buts, 2 passes · titulaire · Viking FK favori (66 %) · 2,4 buts attendus pour Viking FK"
     },
     "decisive": {
      "market": "dec",
      "label": "Peter Christiansen buteur ou passeur",
-     "p": 0.58,
-     "prob": 58,
-     "fair": 1.72,
+     "p": 0.55,
+     "prob": 55,
+     "fair": 1.82,
      "stars": 2,
      "player": "Peter Christiansen",
      "team": "Viking FK",
@@ -369,15 +379,27 @@
       20,
       7
      ],
+     "lineup": "start",
      "pid": "9167",
      "stats_league": "nor.1",
      "season": 2026,
-     "why": "20 buts et 7 passes en 28 matchs · 10 derniers matchs : 11 buts, 2 passes · Viking FK favori (63 %) · 2,6 buts attendus pour Viking FK"
+     "why": "20 buts et 7 passes en 28 matchs · 10 derniers matchs : 11 buts, 2 passes · titulaire · Viking FK favori (66 %) · 2,4 buts attendus pour Viking FK"
+    },
+    "held": {
+     "market": "1N",
+     "label": "Viking FK ou nul",
+     "p": 0.8408,
+     "prob": 84,
+     "fair": 1.19,
+     "stars": 5,
+     "why": "10 derniers matchs : Viking FK 40 marqués / 16 encaissés · Feyenoord 26 / 15",
+     "note": "« Viking FK ou nul » : 84 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "« Viking FK ou nul » : 84 % selon l'analyse, le marché des paris est nettement moins confiant"
    },
    "country": "Europe",
    "code": "uefa.champions",
@@ -399,45 +421,25 @@
    "form_a": "DDDVD",
    "rank_h": 24,
    "rank_a": 33,
-   "pH": 79,
-   "pD": 13,
+   "pH": 76,
+   "pD": 16,
    "pA": 8,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.77,
-   "xgA": 0.76,
+   "xgH": 2.31,
+   "xgA": 0.58,
    "scores": [
     "2-0",
-    "3-0",
-    "2-1"
+    "1-0",
+    "3-0"
    ],
    "scorep": [
-    11,
-    10,
-    9
+    15,
+    13,
+    11
    ],
-   "over25": 69,
-   "btts": 50,
+   "over25": 55,
+   "btts": 40,
    "squad_h": [
-    {
-     "name": "Georges Mikautadze",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Villarreal",
-     "goals": 6,
-     "assists": 1,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 0
-     },
-     "p_goal": 51,
-     "p_dec": 55,
-     "pid": "300002",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
     {
      "name": "Pape Gueye",
      "pos": "Milieu",
@@ -452,11 +454,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 27,
-     "p_dec": 39,
+     "p_goal": 23,
+     "p_dec": 34,
      "pid": "255889",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Tajon Buchanan",
@@ -472,11 +475,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 26,
-     "p_dec": 29,
+     "p_goal": 22,
+     "p_dec": 24,
      "pid": "284769",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Ayoze Pérez",
@@ -492,51 +496,75 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 25,
-     "p_dec": 45,
+     "p_goal": 21,
+     "p_dec": 39,
      "pid": "192133",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Alberto Moleiro",
-     "pos": "Milieu",
+     "name": "Georges Mikautadze",
+     "pos": "Attaquant",
      "side": "h",
      "team": "Villarreal",
-     "goals": 2,
-     "assists": 6,
+     "goals": 6,
+     "assists": 1,
      "apps": 15,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 2,
-      "a": 5
+      "g": 5,
+      "a": 0
      },
-     "p_goal": 23,
-     "p_dec": 61,
-     "pid": "307390",
+     "p_goal": 16,
+     "p_dec": 18,
+     "pid": "300002",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
-     "name": "Carlos Romero",
-     "pos": "Défenseur",
+     "name": "Nicolas Pépé",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Villarreal",
+     "goals": 2,
+     "assists": 1,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 4,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 12,
+     "p_dec": 22,
+     "pid": "210397",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Gerard Moreno",
+     "pos": "Attaquant",
      "side": "h",
      "team": "Villarreal",
      "goals": 2,
      "assists": 0,
-     "apps": 11,
+     "apps": 12,
      "l10": {
       "n": 10,
       "gp": 7,
-      "g": 2,
+      "g": 0,
       "a": 0
      },
-     "p_goal": 21,
-     "p_dec": 22,
-     "pid": "271904",
+     "p_goal": 12,
+     "p_dec": 13,
+     "pid": "156172",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -554,71 +582,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 21,
-     "p_dec": 23,
+     "p_goal": 16,
+     "p_dec": 18,
      "pid": "291791",
      "stats_league": "uefa.champions",
-     "season": 2026
-    },
-    {
-     "name": "Orphé Mbina",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Sabah",
-     "goals": 1,
-     "assists": 1,
-     "apps": 4,
-     "l10": {
-      "n": 5,
-      "gp": 4,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 10,
-     "p_dec": 19,
-     "pid": "308907",
-     "stats_league": "uefa.champions",
-     "season": 2026
-    },
-    {
-     "name": "Kaheem Parris",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Sabah",
-     "goals": 1,
-     "assists": 0,
-     "apps": 4,
-     "l10": {
-      "n": 5,
-      "gp": 4,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 9,
-     "p_dec": 12,
-     "pid": "268529",
-     "stats_league": "uefa.champions",
-     "season": 2026
-    },
-    {
-     "name": "Aden McCarthy",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Sabah",
-     "goals": 1,
-     "assists": 0,
-     "apps": 4,
-     "l10": {
-      "n": 5,
-      "gp": 4,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 9,
-     "p_dec": 10,
-     "pid": "332563",
-     "stats_league": "uefa.champions",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Veljko Simic",
@@ -634,11 +603,12 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 5,
-     "p_dec": 7,
+     "p_goal": 4,
+     "p_dec": 6,
      "pid": "193291",
      "stats_league": "uefa.champions",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Christian Nwachukwu",
@@ -654,11 +624,75 @@
       "g": 0,
       "a": 1
      },
-     "p_goal": 4,
-     "p_dec": 14,
+     "p_goal": 3,
+     "p_dec": 10,
      "pid": "385377",
      "stats_league": "uefa.champions",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Ivan Lepinjica",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Sabah",
+     "goals": 0,
+     "assists": 1,
+     "apps": 5,
+     "l10": {
+      "n": 5,
+      "gp": 5,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 2,
+     "p_dec": 12,
+     "pid": "260848",
+     "stats_league": "uefa.champions",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Umarali Rakhmonaliev",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Sabah",
+     "goals": 0,
+     "assists": 1,
+     "apps": 5,
+     "l10": {
+      "n": 5,
+      "gp": 5,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 2,
+     "p_dec": 12,
+     "pid": "362336",
+     "stats_league": "uefa.champions",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Orphé Mbina",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Sabah",
+     "goals": 1,
+     "assists": 1,
+     "apps": 4,
+     "l10": {
+      "n": 5,
+      "gp": 4,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 2,
+     "p_dec": 5,
+     "pid": "308907",
+     "stats_league": "uefa.champions",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
@@ -667,15 +701,18 @@
     "Villarreal : 17 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Sabah : 5 buts marqués et 14 encaissés sur ses 5 derniers matchs de championnat.",
     "Villarreal a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Villarreal : attaque revue à la baisse (−17 %) d'après la compo officielle (Georges Mikautadze ne commence pas).",
+    "Sabah : attaque revue à la baisse (−24 %) d'après la compo officielle (Aden McCarthy, Kaheem Parris, Orphé Mbina ne commencent pas).",
+    "Compositions officielles prises en compte : Carlos Romero (remplaçant), Alberto Moleiro (remplaçant), Georges Mikautadze (remplaçant) ne commencent pas le match.",
     "Joueurs : statistiques de la saison en championnat national (plus de matchs que la Ligue des champions)."
    ],
-   "reading": "Villarreal est nettement favori (79 %).",
+   "reading": "Villarreal est nettement favori (76 %).",
    "stakes": "Villarreal (24e) : place de barrage. Sabah (33e) : zone d'élimination.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Villarreal ou nul",
-     "p": 0.9238,
+     "p": 0.9236,
      "prob": 92,
      "fair": 1.08,
      "stars": 5,
@@ -684,78 +721,80 @@
     "winner": {
      "market": "1",
      "label": "Victoire Villarreal",
-     "p": 0.7915,
-     "prob": 79,
-     "fair": 1.26,
+     "p": 0.7644,
+     "prob": 76,
+     "fair": 1.31,
      "stars": 4
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.112,
-     "prob": 11,
-     "fair": 8.93,
+     "p": 0.1483,
+     "prob": 15,
+     "fair": 6.74,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
-     "market": "h3",
-     "label": "Villarreal gagne avec 3 buts d'écart ou plus",
-     "p": 0.3742,
-     "prob": 37,
-     "fair": 2.67,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3278,
+     "prob": 33,
+     "fair": 3.05,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_btts",
-      "label": "Villarreal gagne et les deux équipes marquent",
-      "p": 0.3545,
-      "prob": 35,
-      "fair": 2.82,
+      "market": "h3",
+      "label": "Villarreal gagne avec 3 buts d'écart ou plus",
+      "p": 0.3018,
+      "prob": 30,
+      "fair": 3.31,
       "stars": 1
      },
      {
-      "market": "wh_by1",
-      "label": "Villarreal gagne d'un seul but",
-      "p": 0.2023,
-      "prob": 20,
-      "fair": 4.94,
+      "market": "wh_btts",
+      "label": "Villarreal gagne et les deux équipes marquent",
+      "p": 0.2601,
+      "prob": 26,
+      "fair": 3.84,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "Georges Mikautadze marque",
-     "p": 0.51,
-     "prob": 51,
-     "fair": 1.96,
-     "stars": 2,
-     "player": "Georges Mikautadze",
+     "label": "Pape Gueye marque",
+     "p": 0.23,
+     "prob": 23,
+     "fair": 4.35,
+     "stars": 1,
+     "player": "Pape Gueye",
      "team": "Villarreal",
-     "pid": "300002",
+     "lineup": "start",
+     "pid": "255889",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 15 matchs · 10 derniers matchs : 5 buts, 0 passe · Villarreal favori (79 %) · 2,8 buts attendus pour Villarreal"
+     "why": "3 buts et 1 passe en 14 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · titulaire · Villarreal favori (76 %) · 2,3 buts attendus pour Villarreal"
     },
     "decisive": {
      "market": "dec",
-     "label": "Georges Mikautadze buteur ou passeur",
-     "p": 0.55,
-     "prob": 55,
-     "fair": 1.82,
-     "stars": 2,
-     "player": "Georges Mikautadze",
+     "label": "Pape Gueye buteur ou passeur",
+     "p": 0.34,
+     "prob": 34,
+     "fair": 2.94,
+     "stars": 1,
+     "player": "Pape Gueye",
      "team": "Villarreal",
      "base": [
-      15,
-      6,
+      14,
+      3,
       1
      ],
-     "pid": "300002",
+     "lineup": "start",
+     "pid": "255889",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 15 matchs · 10 derniers matchs : 5 buts, 0 passe · Villarreal favori (79 %) · 2,8 buts attendus pour Villarreal"
+     "why": "3 buts et 1 passe en 14 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · titulaire · Villarreal favori (76 %) · 2,3 buts attendus pour Villarreal"
     }
    },
    "second": {
