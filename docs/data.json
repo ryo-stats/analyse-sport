@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:21+01:00",
+ "generated": "2026-12-08T16:27+01:00",
  "date": "2026-12-08",
  "nhl_date": "2026-12-08",
  "foot": [
@@ -289,6 +289,15 @@
    "reading": "Viking FK est nettement favori (63 %).",
    "stakes": "Viking FK (27e) : zone d'élimination. Feyenoord (32e) : zone d'élimination.",
    "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Viking FK ou nul",
+     "p": 0.8069,
+     "prob": 81,
+     "fair": 1.24,
+     "stars": 5,
+     "why": "10 derniers matchs : Viking FK 40 marqués / 16 encaissés · Feyenoord 26 / 15"
+    },
     "winner": {
      "market": "1",
      "label": "Victoire Viking FK",
@@ -364,22 +373,11 @@
      "stats_league": "nor.1",
      "season": 2026,
      "why": "20 buts et 7 passes en 28 matchs · 10 derniers matchs : 11 buts, 2 passes · Viking FK favori (63 %) · 2,6 buts attendus pour Viking FK"
-    },
-    "held": {
-     "market": "1N",
-     "label": "Viking FK ou nul",
-     "p": 0.8069,
-     "prob": 81,
-     "fair": 1.24,
-     "stars": 5,
-     "why": "10 derniers matchs : Viking FK 40 marqués / 16 encaissés · Feyenoord 26 / 15",
-     "note": "« Viking FK ou nul » : 81 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": false,
-    "note": "« Viking FK ou nul » : 81 % selon l'analyse, le marché des paris est nettement moins confiant"
+    "agree": true
    },
    "country": "Europe",
    "code": "uefa.champions",
@@ -36513,44 +36511,7 @@
     "ger.1": 694,
     "bel.1": 741
    },
-   "elo_fetch": {
-    "nor.1": {
-     "2026": 232
-    },
-    "ned.1": {
-     "2026": 134
-    },
-    "esp.1": {
-     "2026": 151
-    },
-    "uefa.champions": {
-     "2026": 90
-    },
-    "gre.1": {
-     "2026": 89
-    },
-    "tur.1": {
-     "2026": 126
-    },
-    "ita.1": {
-     "2026": 140
-    },
-    "por.1": {
-     "2026": 116
-    },
-    "eng.1": {
-     "2026": 140
-    },
-    "fra.1": {
-     "2026": 117
-    },
-    "ger.1": {
-     "2026": 108
-    },
-    "bel.1": {
-     "2026": 117
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
