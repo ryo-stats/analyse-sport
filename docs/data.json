@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:39+01:00",
+ "generated": "2026-12-09T18:04+01:00",
  "date": "2026-12-09",
  "nhl_date": "2026-12-09",
  "foot": [
@@ -18,23 +18,23 @@
    "rank_h": 6,
    "rank_a": 4,
    "pH": 37,
-   "pD": 26,
-   "pA": 37,
+   "pD": 29,
+   "pA": 35,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.35,
-   "xgA": 1.35,
+   "xgH": 1.15,
+   "xgA": 1.1,
    "scores": [
     "1-1",
     "1-0",
     "0-1"
    ],
    "scorep": [
+    13,
     12,
-    9,
-    9
+    12
    ],
-   "over25": 51,
-   "btts": 55,
+   "over25": 39,
+   "btts": 46,
    "squad_h": [
     {
      "name": "Abde Ezzalzouli",
@@ -50,11 +50,12 @@
       "g": 5,
       "a": 0
      },
-     "p_goal": 25,
-     "p_dec": 27,
+     "p_goal": 22,
+     "p_dec": 23,
      "pid": "300912",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Isco",
@@ -70,71 +71,12 @@
       "g": 3,
       "a": 2
      },
-     "p_goal": 15,
-     "p_dec": 25,
+     "p_goal": 13,
+     "p_dec": 22,
      "pid": "143564",
      "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Cucho Hernández",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Betis",
-     "goals": 3,
-     "assists": 2,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 14,
-     "p_dec": 22,
-     "pid": "336809",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Marc Bartra",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Betis",
-     "goals": 3,
-     "assists": 0,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 13,
-     "p_dec": 13,
-     "pid": "145078",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Rodrigo Riquelme",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Betis",
-     "goals": 3,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 12,
-     "pid": "70224",
-     "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Troy Parrott",
@@ -150,34 +92,78 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 9,
-     "p_dec": 14,
+     "p_goal": 8,
+     "p_dec": 12,
      "pid": "279790",
      "stats_league": "esp.1",
-     "season": 2026
-    }
-   ],
-   "squad_a": [
+     "season": 2026,
+     "lineup": "start"
+    },
     {
-     "name": "Tasos Douvikas",
+     "name": "Antony",
      "pos": "Attaquant",
-     "side": "a",
-     "team": "Como",
-     "goals": 7,
-     "assists": 0,
+     "side": "h",
+     "team": "Betis",
+     "goals": 1,
+     "assists": 1,
      "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 5,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 7,
+     "p_dec": 12,
+     "pid": "281558",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Cucho Hernández",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Betis",
+     "goals": 3,
+     "assists": 2,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 4,
+     "p_dec": 6,
+     "pid": "336809",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Marc Bartra",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Betis",
+     "goals": 3,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 2,
       "a": 0
      },
-     "p_goal": 33,
-     "p_dec": 35,
-     "pid": "262071",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
+     "p_goal": 3,
+     "p_dec": 3,
+     "pid": "145078",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "bench"
+    }
+   ],
+   "squad_a": [
     {
      "name": "Nico Paz",
      "pos": "Milieu",
@@ -192,11 +178,12 @@
       "g": 3,
       "a": 3
      },
-     "p_goal": 20,
-     "p_dec": 37,
+     "p_goal": 17,
+     "p_dec": 32,
      "pid": "337970",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Jacobo Ramón",
@@ -212,11 +199,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 16,
+     "p_goal": 12,
+     "p_dec": 13,
      "pid": "380318",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Lucas Da Cunha",
@@ -232,31 +220,33 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 16,
+     "p_goal": 11,
+     "p_dec": 13,
      "pid": "291285",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Martin Baturina",
-     "pos": "Milieu",
+     "name": "Tasos Douvikas",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Como",
-     "goals": 3,
-     "assists": 1,
-     "apps": 13,
+     "goals": 7,
+     "assists": 0,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 9,
-      "g": 1,
+      "gp": 10,
+      "g": 5,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 17,
-     "pid": "311475",
+     "p_goal": 9,
+     "p_dec": 10,
+     "pid": "262071",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Assane Diao",
@@ -272,11 +262,33 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 8,
-     "p_dec": 11,
+     "p_goal": 6,
+     "p_dec": 9,
      "pid": "364742",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Martin Baturina",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Como",
+     "goals": 3,
+     "assists": 1,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 3,
+     "p_dec": 4,
+     "pid": "311475",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
@@ -285,6 +297,9 @@
     "Betis : 20 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Como : 14 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
     "Betis a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Betis : attaque revue à la baisse (−15 %) d'après la compo officielle (Marc Bartra, Rodrigo Riquelme, Cucho Hernández ne commencent pas).",
+    "Como : attaque revue à la baisse (−18 %) d'après la compo officielle (Martin Baturina, Tasos Douvikas ne commencent pas).",
+    "Compositions officielles prises en compte : Tasos Douvikas (remplaçant) ne commence pas le match.",
     "Joueurs : statistiques de la saison en championnat national (plus de matchs que la Ligue des champions)."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -293,75 +308,76 @@
     "main": {
      "market": "1N",
      "label": "Betis ou nul",
-     "p": 0.6296,
-     "prob": 63,
-     "fair": 1.59,
+     "p": 0.6539,
+     "prob": 65,
+     "fair": 1.53,
      "stars": 3,
      "why": "10 derniers matchs : Betis 20 marqués / 16 encaissés · Como 14 / 8"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Betis",
-     "p": 0.3717,
+     "p": 0.3665,
      "prob": 37,
-     "fair": 2.69,
+     "fair": 2.73,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.0905,
-     "prob": 9,
-     "fair": 11.05,
+     "p": 0.1207,
+     "prob": 12,
+     "fair": 8.28,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Betis gagne et plus de 2,5 buts",
-     "p": 0.2198,
-     "prob": 22,
-     "fair": 4.55,
+     "market": "wh_nil",
+     "label": "Betis gagne sans encaisser de but",
+     "p": 0.226,
+     "prob": 23,
+     "fair": 4.43,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "htft_h",
-      "label": "Betis mène à la mi-temps et gagne le match",
-      "p": 0.218,
+      "market": "wh_by1",
+      "label": "Betis gagne d'un seul but",
+      "p": 0.215,
       "prob": 22,
-      "fair": 4.59,
+      "fair": 4.65,
       "stars": 1
      },
      {
-      "market": "wh_by1",
-      "label": "Betis gagne d'un seul but",
-      "p": 0.2028,
-      "prob": 20,
-      "fair": 4.93,
+      "market": "htft_h",
+      "label": "Betis mène à la mi-temps et gagne le match",
+      "p": 0.21,
+      "prob": 21,
+      "fair": 4.76,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Abde Ezzalzouli marque",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
+     "p": 0.22,
+     "prob": 22,
+     "fair": 4.55,
      "stars": 1,
      "player": "Abde Ezzalzouli",
      "team": "Betis",
+     "lineup": "start",
      "pid": "300912",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · Betis annoncé gagnant (37 %) · 1,4 but attendu pour Betis"
+     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · titulaire · Betis annoncé gagnant (37 %) · 1,1 but attendu pour Betis"
     },
     "decisive": {
      "market": "dec",
      "label": "Abde Ezzalzouli buteur ou passeur",
-     "p": 0.27,
-     "prob": 27,
-     "fair": 3.7,
+     "p": 0.23,
+     "prob": 23,
+     "fair": 4.35,
      "stars": 1,
      "player": "Abde Ezzalzouli",
      "team": "Betis",
@@ -370,10 +386,11 @@
       5,
       0
      ],
+     "lineup": "start",
      "pid": "300912",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · Betis annoncé gagnant (37 %) · 1,4 but attendu pour Betis"
+     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · titulaire · Betis annoncé gagnant (37 %) · 1,1 but attendu pour Betis"
     }
    },
    "second": {
@@ -437,27 +454,8 @@
      "p_dec": 22,
      "pid": "310419",
      "stats_league": "uefa.champions",
-     "season": 2026
-    },
-    {
-     "name": "Andraz Sporar",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "S Bratislava",
-     "goals": 0,
-     "assists": 0,
-     "apps": 4,
-     "l10": {
-      "n": 5,
-      "gp": 4,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 8,
-     "p_dec": 12,
-     "pid": "189717",
-     "stats_league": "uefa.champions",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Peter Pokorny",
@@ -477,7 +475,71 @@
      "p_dec": 11,
      "pid": "307484",
      "stats_league": "uefa.champions",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Nino Marcelli",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "S Bratislava",
+     "goals": 0,
+     "assists": 0,
+     "apps": 5,
+     "l10": {
+      "n": 5,
+      "gp": 5,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 7,
+     "pid": "360153",
+     "stats_league": "uefa.champions",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Rahim Ibrahim",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "S Bratislava",
+     "goals": 0,
+     "assists": 0,
+     "apps": 3,
+     "l10": {
+      "n": 5,
+      "gp": 3,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 6,
+     "pid": "386509",
+     "stats_league": "uefa.champions",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Svetozar Markovic",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "S Bratislava",
+     "goals": 0,
+     "assists": 0,
+     "apps": 5,
+     "l10": {
+      "n": 5,
+      "gp": 5,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 4,
+     "pid": "260751",
+     "stats_league": "uefa.champions",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Tigran Barseghyan",
@@ -493,51 +555,12 @@
       "g": 0,
       "a": 1
      },
-     "p_goal": 3,
-     "p_dec": 20,
+     "p_goal": 1,
+     "p_dec": 6,
      "pid": "235045",
      "stats_league": "uefa.champions",
-     "season": 2026
-    },
-    {
-     "name": "Cristian Martínez",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "S Bratislava",
-     "goals": 0,
-     "assists": 0,
-     "apps": 5,
-     "l10": {
-      "n": 5,
-      "gp": 5,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 3,
-     "p_dec": 8,
-     "pid": "176145",
-     "stats_league": "uefa.champions",
-     "season": 2026
-    },
-    {
-     "name": "Alexej Maros",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "S Bratislava",
-     "goals": 0,
-     "assists": 0,
-     "apps": 4,
-     "l10": {
-      "n": 5,
-      "gp": 4,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 3,
-     "p_dec": 4,
-     "pid": "395638",
-     "stats_league": "uefa.champions",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -547,17 +570,19 @@
      "assists": 2,
      "pos": "",
      "apps": 5,
-     "p_goal": 10,
-     "p_dec": 43,
+     "p_goal": 3,
+     "p_dec": 16,
      "side": "a",
-     "team": "Shakhtar"
+     "team": "Shakhtar",
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "S Bratislava : 36e, 0 point, 1 but marqué et 19 encaissés en 5 matchs.",
     "Shakhtar : 28e, 4 points, 4 buts marqués et 5 encaissés en 5 matchs.",
     "S Bratislava : 1 but marqué et 19 encaissés sur ses 5 derniers matchs de championnat.",
-    "Shakhtar : 4 buts marqués et 5 encaissés sur ses 5 derniers matchs de championnat."
+    "Shakhtar : 4 buts marqués et 5 encaissés sur ses 5 derniers matchs de championnat.",
+    "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Shakhtar est nettement favori (65 %).",
    "stakes": "S Bratislava (36e) : zone d'élimination. Shakhtar (28e) : zone d'élimination.",
@@ -617,20 +642,21 @@
     "player": {
      "market": "scorer",
      "label": "Isaque marque",
-     "p": 0.1,
-     "prob": 10,
-     "fair": 10.0,
+     "p": 0.03,
+     "prob": 3,
+     "fair": 33.33,
      "stars": 1,
      "player": "Isaque",
      "team": "Shakhtar",
+     "lineup": "bench",
      "why": "0 but et 2 passes en 5 matchs · Shakhtar favori (65 %) · 1,8 buts attendus pour Shakhtar"
     },
     "decisive": {
      "market": "dec",
      "label": "Isaque buteur ou passeur",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
+     "p": 0.16,
+     "prob": 16,
+     "fair": 6.25,
      "stars": 1,
      "player": "Isaque",
      "team": "Shakhtar",
@@ -639,6 +665,7 @@
       0,
       2
      ],
+     "lineup": "bench",
      "why": "0 but et 2 passes en 5 matchs · Shakhtar favori (65 %) · 1,8 buts attendus pour Shakhtar"
     }
    },
