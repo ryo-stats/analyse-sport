@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:44+01:00",
+ "generated": "2026-12-09T20:09+01:00",
  "date": "2026-12-09",
  "matches": [
   {
@@ -181,7 +181,7 @@
    "time": "20:00",
    "home": "Rayo",
    "away": "Athletic",
-   "state": "post",
+   "state": "in",
    "xgH": 1.41,
    "xgA": 1.19,
    "pH": 42,
@@ -223,10 +223,11 @@
      "stars": 1,
      "player": "Sergio Camello",
      "team": "Rayo",
+     "lineup": "start",
      "pid": "276652",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 2 passes en 14 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Rayo annoncé gagnant (42 %) · 1,4 but attendu pour Rayo"
+     "why": "7 buts et 2 passes en 14 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · titulaire · Rayo annoncé gagnant (42 %) · 1,4 but attendu pour Rayo"
     },
     "decisive": {
      "market": "dec",
@@ -242,10 +243,11 @@
       7,
       2
      ],
+     "lineup": "start",
      "pid": "276652",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 2 passes en 14 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Rayo annoncé gagnant (42 %) · 1,4 but attendu pour Rayo"
+     "why": "7 buts et 2 passes en 14 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · titulaire · Rayo annoncé gagnant (42 %) · 1,4 but attendu pour Rayo"
     }
    }
   },
@@ -259,79 +261,81 @@
    "home": "Arsenal",
    "away": "Real Madrid",
    "state": "pre",
-   "xgH": 1.31,
-   "xgA": 1.26,
-   "pH": 38,
-   "pD": 27,
-   "pA": 35,
+   "xgH": 1.11,
+   "xgA": 1.2,
+   "pH": 34,
+   "pD": 28,
+   "pA": 38,
    "edate": "20261209",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Arsenal ou nul",
-     "p": 0.6455,
-     "prob": 65,
-     "fair": 1.55,
+     "market": "N2",
+     "label": "Nul ou Real Madrid",
+     "p": 0.6618,
+     "prob": 66,
+     "fair": 1.51,
      "stars": 3,
      "why": "10 derniers matchs : Arsenal 13 marqués / 10 encaissés · Real Madrid 22 / 8"
     },
     "winner": {
-     "market": "1",
-     "label": "Victoire Arsenal",
-     "p": 0.3798,
+     "market": "2",
+     "label": "Victoire Real Madrid",
+     "p": 0.3793,
      "prob": 38,
-     "fair": 2.63,
+     "fair": 2.64,
      "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1005,
-     "prob": 10,
-     "fair": 9.95,
+     "label": "Score exact 0-1",
+     "p": 0.1186,
+     "prob": 12,
+     "fair": 8.43,
      "stars": 1,
-     "value": "1-0"
+     "value": "0-1"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Arsenal mène à la mi-temps et gagne le match",
-     "p": 0.2221,
-     "prob": 22,
-     "fair": 4.5,
+     "market": "wa_nil",
+     "label": "Real Madrid gagne sans encaisser de but",
+     "p": 0.229,
+     "prob": 23,
+     "fair": 4.37,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Kai Havertz marque",
-     "p": 0.21,
-     "prob": 21,
-     "fair": 4.76,
+     "label": "Kylian Mbappé marque",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1,
-     "player": "Kai Havertz",
-     "team": "Arsenal",
-     "pid": "231182",
-     "stats_league": "eng.1",
+     "player": "Kylian Mbappé",
+     "team": "Real Madrid",
+     "lineup": "start",
+     "pid": "231388",
+     "stats_league": "esp.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 14 matchs · 10 derniers matchs : 2 buts, 1 passe · Arsenal annoncé gagnant (38 %) · 1,3 but attendu pour Arsenal"
+     "why": "14 buts et 3 passes en 16 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Real Madrid annoncé gagnant (38 %) · 1,2 but attendu pour Real Madrid"
     },
     "decisive": {
      "market": "dec",
-     "label": "Kai Havertz buteur ou passeur",
-     "p": 0.27,
-     "prob": 27,
-     "fair": 3.7,
+     "label": "Kylian Mbappé buteur ou passeur",
+     "p": 0.39,
+     "prob": 39,
+     "fair": 2.56,
      "stars": 1,
-     "player": "Kai Havertz",
-     "team": "Arsenal",
+     "player": "Kylian Mbappé",
+     "team": "Real Madrid",
      "base": [
+      16,
       14,
-      4,
-      1
+      3
      ],
-     "pid": "231182",
-     "stats_league": "eng.1",
+     "lineup": "start",
+     "pid": "231388",
+     "stats_league": "esp.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 14 matchs · 10 derniers matchs : 2 buts, 1 passe · Arsenal annoncé gagnant (38 %) · 1,3 but attendu pour Arsenal"
+     "why": "14 buts et 3 passes en 16 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Real Madrid annoncé gagnant (38 %) · 1,2 but attendu pour Real Madrid"
     }
    }
   },
@@ -345,67 +349,59 @@
    "home": "Dortmund",
    "away": "Inter Milan",
    "state": "pre",
-   "xgH": 1.42,
-   "xgA": 1.37,
-   "pH": 38,
-   "pD": 25,
-   "pA": 36,
+   "xgH": 1.23,
+   "xgA": 1.13,
+   "pH": 39,
+   "pD": 28,
+   "pA": 33,
    "edate": "20261209",
    "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Dortmund ou nul",
-     "p": 0.6369,
-     "prob": 64,
-     "fair": 1.57,
-     "stars": 3,
-     "why": "10 derniers matchs : Dortmund 14 marqués / 7 encaissés · Inter Milan 27 / 15"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Dortmund",
-     "p": 0.3837,
-     "prob": 38,
-     "fair": 2.61,
+     "p": 0.3861,
+     "prob": 39,
+     "fair": 2.59,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.087,
-     "prob": 9,
-     "fair": 11.49,
+     "p": 0.1167,
+     "prob": 12,
+     "fair": 8.57,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Dortmund gagne et plus de 2,5 buts",
-     "p": 0.235,
-     "prob": 24,
-     "fair": 4.26,
+     "market": "wh_nil",
+     "label": "Dortmund gagne sans encaisser de but",
+     "p": 0.2297,
+     "prob": 23,
+     "fair": 4.35,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Felix Nmecha marque",
-     "p": 0.37,
-     "prob": 37,
-     "fair": 2.7,
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1,
      "player": "Felix Nmecha",
      "team": "Dortmund",
+     "lineup": "start",
      "pid": "281122",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · Dortmund annoncé gagnant (38 %) · 1,4 but attendu pour Dortmund"
+     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · titulaire · Dortmund annoncé gagnant (39 %) · 1,2 but attendu pour Dortmund"
     },
     "decisive": {
      "market": "dec",
      "label": "Felix Nmecha buteur ou passeur",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
      "stars": 1,
      "player": "Felix Nmecha",
      "team": "Dortmund",
@@ -414,10 +410,11 @@
       6,
       0
      ],
+     "lineup": "start",
      "pid": "281122",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · Dortmund annoncé gagnant (38 %) · 1,4 but attendu pour Dortmund"
+     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · titulaire · Dortmund annoncé gagnant (39 %) · 1,2 but attendu pour Dortmund"
     }
    }
   },
@@ -431,17 +428,17 @@
    "home": "LASK Linz",
    "away": "Fenerbahce",
    "state": "pre",
-   "xgH": 1.65,
-   "xgA": 1.68,
-   "pH": 38,
-   "pD": 23,
-   "pA": 39,
+   "xgH": 1.35,
+   "xgA": 1.5,
+   "pH": 34,
+   "pD": 25,
+   "pA": 41,
    "edate": "20261209",
    "picks": {
     "main": {
-     "market": "btts_y",
-     "label": "Les deux équipes marquent",
-     "p": 0.6579,
+     "market": "N2",
+     "label": "Nul ou Fenerbahce",
+     "p": 0.6582,
      "prob": 66,
      "fair": 1.52,
      "stars": 3,
@@ -450,48 +447,49 @@
     "winner": {
      "market": "2",
      "label": "Victoire Fenerbahce",
-     "p": 0.3924,
-     "prob": 39,
-     "fair": 2.55,
+     "p": 0.4086,
+     "prob": 41,
+     "fair": 2.45,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0834,
-     "prob": 8,
-     "fair": 11.99,
+     "p": 0.0878,
+     "prob": 9,
+     "fair": 11.39,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
-     "market": "wa_o25",
-     "label": "Fenerbahce gagne et plus de 2,5 buts",
-     "p": 0.2818,
-     "prob": 28,
-     "fair": 3.55,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3187,
+     "prob": 32,
+     "fair": 3.14,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Mason Greenwood marque",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
+     "p": 0.31,
+     "prob": 31,
+     "fair": 3.23,
      "stars": 1,
      "player": "Mason Greenwood",
      "team": "Fenerbahce",
+     "lineup": "start",
      "pid": "276221",
      "stats_league": "tur.1",
      "season": 2026,
-     "why": "9 buts et 4 passes en 13 matchs · 10 derniers matchs : 7 buts, 3 passes (joué 9 sur 10) · Fenerbahce annoncé gagnant (39 %) · 1,7 buts attendus pour Fenerbahce"
+     "why": "9 buts et 4 passes en 13 matchs · 10 derniers matchs : 7 buts, 3 passes (joué 9 sur 10) · titulaire · Fenerbahce annoncé gagnant (41 %) · 1,5 but attendu pour Fenerbahce"
     },
     "decisive": {
      "market": "dec",
      "label": "Mason Greenwood buteur ou passeur",
-     "p": 0.45,
-     "prob": 45,
-     "fair": 2.22,
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
      "stars": 1,
      "player": "Mason Greenwood",
      "team": "Fenerbahce",
@@ -500,10 +498,11 @@
       9,
       4
      ],
+     "lineup": "start",
      "pid": "276221",
      "stats_league": "tur.1",
      "season": 2026,
-     "why": "9 buts et 4 passes en 13 matchs · 10 derniers matchs : 7 buts, 3 passes (joué 9 sur 10) · Fenerbahce annoncé gagnant (39 %) · 1,7 buts attendus pour Fenerbahce"
+     "why": "9 buts et 4 passes en 13 matchs · 10 derniers matchs : 7 buts, 3 passes (joué 9 sur 10) · titulaire · Fenerbahce annoncé gagnant (41 %) · 1,5 but attendu pour Fenerbahce"
     }
    }
   },
@@ -517,70 +516,72 @@
    "home": "Lens",
    "away": "Bodo/Glimt",
    "state": "pre",
-   "xgH": 1.35,
-   "xgA": 1.83,
-   "pH": 28,
-   "pD": 23,
+   "xgH": 1.15,
+   "xgA": 1.66,
+   "pH": 26,
+   "pD": 24,
    "pA": 49,
    "edate": "20261209",
    "picks": {
     "winner": {
      "market": "2",
      "label": "Victoire Bodo/Glimt",
-     "p": 0.4891,
+     "p": 0.4923,
      "prob": 49,
-     "fair": 2.04,
+     "fair": 2.03,
      "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0941,
-     "prob": 9,
-     "fair": 10.63,
+     "label": "Score exact 0-1",
+     "p": 0.0994,
+     "prob": 10,
+     "fair": 10.06,
      "stars": 1,
-     "value": "1-2"
+     "value": "0-1"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.3932,
-     "prob": 39,
-     "fair": 2.54,
+     "p": 0.3119,
+     "prob": 31,
+     "fair": 3.21,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Andreas Helmersen marque",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
+     "label": "Ole Didrik Blomberg marque",
+     "p": 0.26,
+     "prob": 26,
+     "fair": 3.85,
      "stars": 1,
-     "player": "Andreas Helmersen",
+     "player": "Ole Didrik Blomberg",
      "team": "Bodo/Glimt",
-     "pid": "218561",
+     "lineup": "start",
+     "pid": "307798",
      "stats_league": "nor.1",
      "season": 2026,
-     "why": "15 buts et 4 passes en 26 matchs · 10 derniers matchs : 7 buts, 3 passes · Bodo/Glimt favori (49 %) · 1,8 buts attendus pour Bodo/Glimt"
+     "why": "11 buts et 7 passes en 29 matchs · 10 derniers matchs : 6 buts, 2 passes · titulaire · Bodo/Glimt favori (49 %) · 1,7 buts attendus pour Bodo/Glimt"
     },
     "decisive": {
      "market": "dec",
-     "label": "Andreas Helmersen buteur ou passeur",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
+     "label": "Ole Didrik Blomberg buteur ou passeur",
+     "p": 0.37,
+     "prob": 37,
+     "fair": 2.7,
      "stars": 1,
-     "player": "Andreas Helmersen",
+     "player": "Ole Didrik Blomberg",
      "team": "Bodo/Glimt",
      "base": [
-      26,
-      15,
-      4
+      29,
+      11,
+      7
      ],
-     "pid": "218561",
+     "lineup": "start",
+     "pid": "307798",
      "stats_league": "nor.1",
      "season": 2026,
-     "why": "15 buts et 4 passes en 26 matchs · 10 derniers matchs : 7 buts, 3 passes · Bodo/Glimt favori (49 %) · 1,8 buts attendus pour Bodo/Glimt"
+     "why": "11 buts et 7 passes en 29 matchs · 10 derniers matchs : 6 buts, 2 passes · titulaire · Bodo/Glimt favori (49 %) · 1,7 buts attendus pour Bodo/Glimt"
     }
    }
   },
@@ -594,58 +595,59 @@
    "home": "Liverpool",
    "away": "FC Porto",
    "state": "pre",
-   "xgH": 1.37,
-   "xgA": 1.46,
-   "pH": 35,
-   "pD": 25,
+   "xgH": 1.06,
+   "xgA": 1.23,
+   "pH": 32,
+   "pD": 28,
    "pA": 40,
    "edate": "20261209",
    "picks": {
     "winner": {
      "market": "2",
      "label": "Victoire FC Porto",
-     "p": 0.3956,
+     "p": 0.3994,
      "prob": 40,
-     "fair": 2.53,
+     "fair": 2.5,
      "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0863,
-     "prob": 9,
-     "fair": 11.59,
+     "label": "Score exact 0-1",
+     "p": 0.1247,
+     "prob": 12,
+     "fair": 8.02,
      "stars": 1,
-     "value": "1-2"
+     "value": "0-1"
     },
     "fun": {
-     "market": "wa_o25",
-     "label": "FC Porto gagne et plus de 2,5 buts",
-     "p": 0.2468,
-     "prob": 25,
-     "fair": 4.05,
+     "market": "wa_nil",
+     "label": "FC Porto gagne sans encaisser de but",
+     "p": 0.2449,
+     "prob": 24,
+     "fair": 4.08,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Gabri Veiga marque",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
+     "p": 0.21,
+     "prob": 21,
+     "fair": 4.76,
      "stars": 1,
      "player": "Gabri Veiga",
      "team": "FC Porto",
+     "lineup": "start",
      "pid": "307381",
      "stats_league": "por.1",
      "season": 2026,
-     "why": "7 buts et 4 passes en 13 matchs · 10 derniers matchs : 5 buts, 3 passes · FC Porto annoncé gagnant (40 %) · 1,5 but attendu pour FC Porto"
+     "why": "7 buts et 4 passes en 13 matchs · 10 derniers matchs : 5 buts, 3 passes · titulaire · FC Porto annoncé gagnant (40 %) · 1,2 but attendu pour FC Porto"
     },
     "decisive": {
      "market": "dec",
      "label": "Gabri Veiga buteur ou passeur",
-     "p": 0.37,
-     "prob": 37,
-     "fair": 2.7,
+     "p": 0.32,
+     "prob": 32,
+     "fair": 3.12,
      "stars": 1,
      "player": "Gabri Veiga",
      "team": "FC Porto",
@@ -654,10 +656,11 @@
       7,
       4
      ],
+     "lineup": "start",
      "pid": "307381",
      "stats_league": "por.1",
      "season": 2026,
-     "why": "7 buts et 4 passes en 13 matchs · 10 derniers matchs : 5 buts, 3 passes · FC Porto annoncé gagnant (40 %) · 1,5 but attendu pour FC Porto"
+     "why": "7 buts et 4 passes en 13 matchs · 10 derniers matchs : 5 buts, 3 passes · titulaire · FC Porto annoncé gagnant (40 %) · 1,2 but attendu pour FC Porto"
     }
    }
   },
@@ -671,70 +674,72 @@
    "home": "PSV",
    "away": "Atlético",
    "state": "pre",
-   "xgH": 2.15,
-   "xgA": 1.45,
-   "pH": 54,
-   "pD": 21,
-   "pA": 26,
+   "xgH": 1.77,
+   "xgA": 1.31,
+   "pH": 48,
+   "pD": 23,
+   "pA": 28,
    "edate": "20261209",
    "picks": {
     "winner": {
      "market": "1",
      "label": "Victoire PSV",
-     "p": 0.5363,
-     "prob": 54,
-     "fair": 1.86,
-     "stars": 2
+     "p": 0.4828,
+     "prob": 48,
+     "fair": 2.07,
+     "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0916,
+     "p": 0.0943,
      "prob": 9,
-     "fair": 10.91,
+     "fair": 10.6,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "PSV gagne et plus de 2,5 buts",
-     "p": 0.4141,
-     "prob": 41,
-     "fair": 2.42,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3711,
+     "prob": 37,
+     "fair": 2.69,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Sven Mijnans marque",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
+     "label": "Ruben Van Bommel marque",
+     "p": 0.25,
+     "prob": 25,
+     "fair": 4.0,
      "stars": 1,
-     "player": "Sven Mijnans",
+     "player": "Ruben Van Bommel",
      "team": "PSV",
-     "pid": "287279",
+     "lineup": "start",
+     "pid": "340252",
      "stats_league": "ned.1",
      "season": 2026,
-     "why": "10 buts et 4 passes en 13 matchs · 10 derniers matchs : 9 buts, 3 passes (joué 9 sur 10) · PSV favori (54 %) · 2,1 buts attendus pour PSV"
+     "why": "7 buts et 4 passes en 14 matchs · 10 derniers matchs : 5 buts, 2 passes (joué 9 sur 10) · titulaire · PSV favori (48 %) · 1,8 buts attendus pour PSV"
     },
     "decisive": {
      "market": "dec",
-     "label": "Sven Mijnans buteur ou passeur",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
-     "player": "Sven Mijnans",
+     "label": "Ruben Van Bommel buteur ou passeur",
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
+     "stars": 1,
+     "player": "Ruben Van Bommel",
      "team": "PSV",
      "base": [
-      13,
-      10,
+      14,
+      7,
       4
      ],
-     "pid": "287279",
+     "lineup": "start",
+     "pid": "340252",
      "stats_league": "ned.1",
      "season": 2026,
-     "why": "10 buts et 4 passes en 13 matchs · 10 derniers matchs : 9 buts, 3 passes (joué 9 sur 10) · PSV favori (54 %) · 2,1 buts attendus pour PSV"
+     "why": "7 buts et 4 passes en 14 matchs · 10 derniers matchs : 5 buts, 2 passes (joué 9 sur 10) · titulaire · PSV favori (48 %) · 1,8 buts attendus pour PSV"
     }
    }
   },
@@ -748,67 +753,68 @@
    "home": "Stuttgart",
    "away": "Lille",
    "state": "pre",
-   "xgH": 1.17,
-   "xgA": 1.07,
-   "pH": 38,
-   "pD": 29,
-   "pA": 33,
+   "xgH": 0.99,
+   "xgA": 0.9,
+   "pH": 36,
+   "pD": 32,
+   "pA": 32,
    "edate": "20261209",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Stuttgart ou nul",
-     "p": 0.6702,
-     "prob": 67,
-     "fair": 1.49,
-     "stars": 3,
+     "market": "u25",
+     "label": "Moins de 2,5 buts",
+     "p": 0.7053,
+     "prob": 71,
+     "fair": 1.42,
+     "stars": 4,
      "why": "10 derniers matchs : Stuttgart 14 marqués / 16 encaissés · Lille 11 / 9"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Stuttgart",
-     "p": 0.3822,
-     "prob": 38,
-     "fair": 2.62,
+     "p": 0.3647,
+     "prob": 36,
+     "fair": 2.74,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1251,
-     "prob": 13,
-     "fair": 7.99,
+     "p": 0.1492,
+     "prob": 15,
+     "fair": 6.7,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Stuttgart gagne sans encaisser de but",
-     "p": 0.2376,
-     "prob": 24,
-     "fair": 4.21,
+     "p": 0.2551,
+     "prob": 26,
+     "fair": 3.92,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Ermedin Demirovic marque",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
+     "p": 0.22,
+     "prob": 22,
+     "fair": 4.55,
      "stars": 1,
      "player": "Ermedin Demirovic",
      "team": "Stuttgart",
+     "lineup": "start",
      "pid": "269136",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 4 buts, 1 passe · Stuttgart annoncé gagnant (38 %) · 1,2 but attendu pour Stuttgart"
+     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 4 buts, 1 passe · titulaire · Stuttgart annoncé gagnant (36 %) · 1,0 but attendu pour Stuttgart"
     },
     "decisive": {
      "market": "dec",
      "label": "Ermedin Demirovic buteur ou passeur",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
+     "p": 0.27,
+     "prob": 27,
+     "fair": 3.7,
      "stars": 1,
      "player": "Ermedin Demirovic",
      "team": "Stuttgart",
@@ -817,10 +823,11 @@
       5,
       1
      ],
+     "lineup": "start",
      "pid": "269136",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 4 buts, 1 passe · Stuttgart annoncé gagnant (38 %) · 1,2 but attendu pour Stuttgart"
+     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 4 buts, 1 passe · titulaire · Stuttgart annoncé gagnant (36 %) · 1,0 but attendu pour Stuttgart"
     }
    }
   },
@@ -1051,16 +1058,16 @@
     "match": "New Jersey Devils – Detroit Red Wings"
    },
    {
+    "label": "Moins de 2,5 buts",
+    "prob": 71,
+    "time": "21:00",
+    "match": "Stuttgart – Lille"
+   },
+   {
     "label": "Artemi Panarin : au moins 1 point",
     "prob": 70,
     "time": "03:30",
     "match": "Los Angeles Kings – San Jose Sharks"
-   },
-   {
-    "label": "Jason Robertson : au moins 1 point",
-    "prob": 69,
-    "time": "01:30",
-    "match": "Dallas Stars – Toronto Maple Leafs"
    }
   ]
  }
