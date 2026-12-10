@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:32+01:00",
+ "generated": "2026-12-10T17:41+01:00",
  "date": "2026-12-10",
  "nhl_date": "2026-12-10",
  "foot": [
@@ -289,15 +289,6 @@
    "reading": "Anderlecht est favori sans écraser le match (47 %).",
    "stakes": "Anderlecht (11e) : place de barrage. Hoffenheim (15e) : place de barrage.",
    "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Anderlecht ou nul",
-     "p": 0.7482,
-     "prob": 75,
-     "fair": 1.34,
-     "stars": 4,
-     "why": "10 derniers matchs : Anderlecht 14 marqués / 7 encaissés · Hoffenheim 13 / 17"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Anderlecht",
@@ -373,11 +364,22 @@
      "stats_league": "bel.1",
      "season": 2026,
      "why": "3 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 9 sur 10) · Anderlecht favori (47 %) · 1,3 but attendu pour Anderlecht"
+    },
+    "held": {
+     "market": "1N",
+     "label": "Anderlecht ou nul",
+     "p": 0.7482,
+     "prob": 75,
+     "fair": 1.34,
+     "stars": 4,
+     "why": "10 derniers matchs : Anderlecht 14 marqués / 7 encaissés · Hoffenheim 13 / 17",
+     "note": "l'analyse et le marché des paris ne désignent pas le même favori"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "l'analyse et le marché des paris ne désignent pas le même favori"
    },
    "country": "Europe",
    "code": "uefa.europa",
@@ -2201,15 +2203,6 @@
    "reading": "Marseille est favori sans écraser le match (57 %).",
    "stakes": "Marseille (24e) : place de barrage. Celta Vigo (32e) : zone d'élimination.",
    "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Marseille ou nul",
-     "p": 0.801,
-     "prob": 80,
-     "fair": 1.25,
-     "stars": 5,
-     "why": "10 derniers matchs : Marseille 21 marqués / 12 encaissés · Celta Vigo 11 / 13"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Marseille",
@@ -2285,11 +2278,22 @@
      "stats_league": "fra.1",
      "season": 2026,
      "why": "9 buts et 4 passes en 13 matchs · 10 derniers matchs : 5 buts, 4 passes · Marseille favori (57 %) · 1,8 buts attendus pour Marseille"
+    },
+    "held": {
+     "market": "1N",
+     "label": "Marseille ou nul",
+     "p": 0.801,
+     "prob": 80,
+     "fair": 1.25,
+     "stars": 5,
+     "why": "10 derniers matchs : Marseille 21 marqués / 12 encaissés · Celta Vigo 11 / 13",
+     "note": "« Marseille ou nul » : 80 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "« Marseille ou nul » : 80 % selon l'analyse, le marché des paris est nettement moins confiant"
    },
    "country": "Europe",
    "code": "uefa.europa",
