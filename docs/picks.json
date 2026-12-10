@@ -105527,7 +105527,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401915487|2|": {
   "match": "foot-401915487",
@@ -105551,7 +105551,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401915487|scorer|Jota Silva": {
   "match": "foot-401915487",
@@ -105575,7 +105575,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": true
  },
  "foot-401915487|dec|Jota Silva": {
   "match": "foot-401915487",
@@ -105603,7 +105603,7 @@
   "kinds": [
    "decisive"
   ],
-  "result": null
+  "result": true
  },
  "foot-401915487|exact|": {
   "match": "foot-401915487",
@@ -105627,7 +105627,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401915498|2|": {
   "match": "foot-401915498",
@@ -105910,7 +105910,7 @@
   "away": "Sunderland",
   "market": "1",
   "label": "Victoire Milan",
-  "p": 0.6261,
+  "p": 0.6622,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -105934,7 +105934,7 @@
   "away": "Sunderland",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.1428,
+  "p": 0.1636,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -106674,8 +106674,8 @@
   "away": "Torreense",
   "market": "o25",
   "label": "Plus de 2,5 buts",
-  "p": 0.8463,
-  "stars": 5,
+  "p": 0.755,
+  "stars": 4,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -106698,8 +106698,8 @@
   "away": "Torreense",
   "market": "1",
   "label": "Victoire Real Sociedad",
-  "p": 0.6455,
-  "stars": 3,
+  "p": 0.5429,
+  "stars": 2,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -106713,82 +106713,6 @@
   ],
   "result": null
  },
- "foot-401915490|scorer|Luka Sucic": {
-  "match": "foot-401915490",
-  "sport": "foot",
-  "league": "Europa League",
-  "date": "2026-12-10",
-  "home": "Real Sociedad",
-  "away": "Torreense",
-  "market": "scorer",
-  "label": "Luka Sucic marque",
-  "p": 0.44,
-  "stars": 1,
-  "player": "Luka Sucic",
-  "pid_player": "306263",
-  "value": null,
-  "stats_league": "esp.1",
-  "season": 2026,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "player"
-  ],
-  "result": null
- },
- "foot-401915490|dec|Luka Sucic": {
-  "match": "foot-401915490",
-  "sport": "foot",
-  "league": "Europa League",
-  "date": "2026-12-10",
-  "home": "Real Sociedad",
-  "away": "Torreense",
-  "market": "dec",
-  "label": "Luka Sucic buteur ou passeur",
-  "p": 0.48,
-  "stars": 1,
-  "player": "Luka Sucic",
-  "pid_player": "306263",
-  "value": null,
-  "stats_league": "esp.1",
-  "season": 2026,
-  "base": [
-   15,
-   6,
-   0
-  ],
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "decisive"
-  ],
-  "result": null
- },
- "foot-401915490|scw|Luka Sucic": {
-  "match": "foot-401915490",
-  "sport": "foot",
-  "league": "Europa League",
-  "date": "2026-12-10",
-  "home": "Real Sociedad",
-  "away": "Torreense",
-  "market": "scw",
-  "label": "Luka Sucic marque et Real Sociedad gagne",
-  "p": 0.3413,
-  "stars": 1,
-  "player": "Luka Sucic",
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": "h",
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401915490|exact|": {
   "match": "foot-401915490",
   "sport": "foot",
@@ -106797,12 +106721,12 @@
   "home": "Real Sociedad",
   "away": "Torreense",
   "market": "exact",
-  "label": "Score exact 3-1",
-  "p": 0.0701,
+  "label": "Score exact 2-1",
+  "p": 0.0849,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "3-1",
+  "value": "2-1",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -108213,7 +108137,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401915498|a2|": {
   "match": "foot-401915498",
@@ -108288,30 +108212,6 @@
   "group": "safe",
   "kinds": [
    "decisive"
-  ],
-  "result": null
- },
- "foot-401915493|wh_nil|": {
-  "match": "foot-401915493",
-  "sport": "foot",
-  "league": "Europa League",
-  "date": "2026-12-10",
-  "home": "Milan",
-  "away": "Sunderland",
-  "market": "wh_nil",
-  "label": "Milan gagne sans encaisser de but",
-  "p": 0.3989,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
   ],
   "result": null
  },
@@ -108549,6 +108449,106 @@
   "market": "wh_nil",
   "label": "RB Salzburg gagne sans encaisser de but",
   "p": 0.3587,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401915493|h2|": {
+  "match": "foot-401915493",
+  "sport": "foot",
+  "league": "Europa League",
+  "date": "2026-12-10",
+  "home": "Milan",
+  "away": "Sunderland",
+  "market": "h2",
+  "label": "Milan gagne avec 2 buts d'écart ou plus",
+  "p": 0.3931,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401915490|scorer|Mikel Oyarzabal": {
+  "match": "foot-401915490",
+  "sport": "foot",
+  "league": "Europa League",
+  "date": "2026-12-10",
+  "home": "Real Sociedad",
+  "away": "Torreense",
+  "market": "scorer",
+  "label": "Mikel Oyarzabal marque",
+  "p": 0.27,
+  "stars": 1,
+  "player": "Mikel Oyarzabal",
+  "pid_player": "229018",
+  "value": null,
+  "stats_league": "esp.1",
+  "season": 2026,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "foot-401915490|dec|Mikel Oyarzabal": {
+  "match": "foot-401915490",
+  "sport": "foot",
+  "league": "Europa League",
+  "date": "2026-12-10",
+  "home": "Real Sociedad",
+  "away": "Torreense",
+  "market": "dec",
+  "label": "Mikel Oyarzabal buteur ou passeur",
+  "p": 0.5,
+  "stars": 2,
+  "player": "Mikel Oyarzabal",
+  "pid_player": "229018",
+  "value": null,
+  "stats_league": "esp.1",
+  "season": 2026,
+  "base": [
+   15,
+   3,
+   5
+  ],
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "decisive"
+  ],
+  "result": null
+ },
+ "foot-401915490|wh_btts|": {
+  "match": "foot-401915490",
+  "sport": "foot",
+  "league": "Europa League",
+  "date": "2026-12-10",
+  "home": "Real Sociedad",
+  "away": "Torreense",
+  "market": "wh_btts",
+  "label": "Real Sociedad gagne et les deux équipes marquent",
+  "p": 0.3616,
   "stars": 1,
   "player": null,
   "pid_player": null,

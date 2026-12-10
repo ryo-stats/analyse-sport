@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:10+01:00",
+ "generated": "2026-12-10T20:35+01:00",
  "date": "2026-12-10",
  "nhl_date": "2026-12-10",
  "foot": [
@@ -10,7 +10,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "0-4",
+   "score": "1-4",
    "home": "Anderlecht",
    "away": "Hoffenheim",
    "form_h": "VVVNV",
@@ -409,7 +409,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "2-1",
+   "score": "2-3",
    "home": "Ararat-Armenia",
    "away": "NEC",
    "form_h": "NDDDD",
@@ -806,7 +806,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "0-0",
+   "score": "1-0",
    "home": "AZ Alkmaar",
    "away": "Sturm Graz",
    "form_h": "DNVVV",
@@ -1203,7 +1203,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "0-4",
+   "score": "1-5",
    "home": "Hapoel Be'er",
    "away": "Juventus",
    "form_h": "NDDDN",
@@ -1600,7 +1600,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "2-1",
+   "score": "2-2",
    "home": "Jagiellonia ",
    "away": "C Palace",
    "form_h": "NDDVD",
@@ -1999,7 +1999,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "0-0",
+   "score": "1-1",
    "home": "Marseille",
    "away": "Celta Vigo",
    "form_h": "VVVDV",
@@ -2397,12 +2397,12 @@
    "league": "Europa League",
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
-   "state": "in",
+   "state": "post",
    "score": "1-1",
    "home": "NK Celje",
    "away": "Olympiacos",
-   "form_h": "NVNDD",
-   "form_a": "VDVNN",
+   "form_h": "NNVND",
+   "form_a": "NVDVN",
    "rank_h": 28,
    "rank_a": 9,
    "pH": 17,
@@ -2442,8 +2442,27 @@
      "p_dec": 31,
      "pid": "306199",
      "stats_league": "uefa.europa",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Blaz Kramer",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "NK Celje",
+     "goals": 1,
+     "assists": 0,
+     "apps": 5,
+     "l10": {
+      "n": 5,
+      "gp": 5,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 13,
+     "p_dec": 16,
+     "pid": "290216",
+     "stats_league": "uefa.europa",
+     "season": 2026
     },
     {
      "name": "Armandas Kucys",
@@ -2463,8 +2482,7 @@
      "p_dec": 14,
      "pid": "330626",
      "stats_league": "uefa.europa",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Benjamin Verbic",
@@ -2484,8 +2502,7 @@
      "p_dec": 14,
      "pid": "189386",
      "stats_league": "uefa.europa",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Veton Tusha",
@@ -2505,29 +2522,7 @@
      "p_dec": 7,
      "pid": "312664",
      "stats_league": "uefa.europa",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Blaz Kramer",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "NK Celje",
-     "goals": 1,
-     "assists": 0,
-     "apps": 5,
-     "l10": {
-      "n": 5,
-      "gp": 5,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 4,
-     "p_dec": 5,
-     "pid": "290216",
-     "stats_league": "uefa.europa",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     },
     {
      "name": "Milot Avdyli",
@@ -2547,8 +2542,7 @@
      "p_dec": 16,
      "pid": "363569",
      "stats_league": "uefa.europa",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     }
    ],
    "squad_a": [
@@ -2570,71 +2564,47 @@
      "p_dec": 47,
      "pid": "344692",
      "stats_league": "gre.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Manolis Saliakas",
-     "pos": "Défenseur",
+     "name": "Marius Mouandilmadji",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Olympiacos",
-     "goals": 1,
-     "assists": 2,
-     "apps": 7,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 7,
-     "p_dec": 16,
-     "pid": "202696",
-     "stats_league": "gre.1",
-     "season": 2026,
-     "lineup": "start"
-    },
-    {
-     "name": "Panagiotis Retsos",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Olympiacos",
-     "goals": 1,
-     "assists": 0,
-     "apps": 10,
+     "goals": 3,
+     "assists": 1,
+     "apps": 8,
      "l10": {
       "n": 10,
       "gp": 8,
-      "g": 1,
-      "a": 0
+      "g": 3,
+      "a": 1
      },
-     "p_goal": 7,
-     "p_dec": 8,
-     "pid": "233973",
+     "p_goal": 20,
+     "p_dec": 26,
+     "pid": "276831",
      "stats_league": "gre.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
-     "name": "Gelson Martins",
-     "pos": "Milieu",
+     "name": "Leon Bailey",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Olympiacos",
-     "goals": 1,
-     "assists": 0,
-     "apps": 11,
+     "goals": 3,
+     "assists": 1,
+     "apps": 3,
      "l10": {
       "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
+      "gp": 3,
+      "g": 3,
+      "a": 1
      },
-     "p_goal": 7,
-     "p_dec": 8,
-     "pid": "215319",
+     "p_goal": 19,
+     "p_dec": 24,
+     "pid": "224809",
      "stats_league": "gre.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
     },
     {
      "name": "Armando González",
@@ -2650,33 +2620,51 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 4,
-     "p_dec": 4,
+     "p_goal": 14,
+     "p_dec": 14,
      "pid": "376110",
      "stats_league": "gre.1",
-     "season": 2026,
-     "lineup": "bench"
+     "season": 2026
     },
     {
-     "name": "Remo Freuler",
+     "name": "Joel Roca",
      "pos": "Milieu",
      "side": "a",
      "team": "Olympiacos",
-     "goals": 0,
-     "assists": 3,
-     "apps": 11,
+     "goals": 2,
+     "assists": 0,
+     "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 3
+      "gp": 8,
+      "g": 2,
+      "a": 0
      },
-     "p_goal": 1,
-     "p_dec": 22,
-     "pid": "152600",
+     "p_goal": 13,
+     "p_dec": 15,
+     "pid": "333232",
      "stats_league": "gre.1",
-     "season": 2026,
-     "lineup": "start"
+     "season": 2026
+    },
+    {
+     "name": "Chiquinho",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Olympiacos",
+     "goals": 1,
+     "assists": 2,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 2
+     },
+     "p_goal": 8,
+     "p_dec": 21,
+     "pid": "275935",
+     "stats_league": "gre.1",
+     "season": 2026
     }
    ],
    "ctx": [
@@ -2684,7 +2672,6 @@
     "Olympiacos : 9e, 10 points, 6 buts marqués et 5 encaissés en 5 matchs.",
     "NK Celje : 5 buts marqués et 9 encaissés sur ses 5 derniers matchs de championnat.",
     "Olympiacos : 22 buts marqués et 7 encaissés sur ses 10 derniers matchs de championnat.",
-    "Compositions officielles prises en compte : Leon Bailey (absent), Marius Mouandilmadji (absent) ne commencent pas le match.",
     "Joueurs : statistiques de la saison en championnat national (plus de matchs que la Europa League)."
    ],
    "reading": "Olympiacos est nettement favori (61 %).",
@@ -2751,11 +2738,10 @@
      "stars": 1,
      "player": "Jota Silva",
      "team": "Olympiacos",
-     "lineup": "start",
      "pid": "344692",
      "stats_league": "gre.1",
      "season": 2026,
-     "why": "8 buts et 1 passe en 12 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Olympiacos favori (61 %) · 1,8 buts attendus pour Olympiacos"
+     "why": "8 buts et 1 passe en 12 matchs · 10 derniers matchs : 7 buts, 1 passe · Olympiacos favori (61 %) · 1,8 buts attendus pour Olympiacos"
     },
     "decisive": {
      "market": "dec",
@@ -2771,11 +2757,10 @@
       8,
       1
      ],
-     "lineup": "start",
      "pid": "344692",
      "stats_league": "gre.1",
      "season": 2026,
-     "why": "8 buts et 1 passe en 12 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Olympiacos favori (61 %) · 1,8 buts attendus pour Olympiacos"
+     "why": "8 buts et 1 passe en 12 matchs · 10 derniers matchs : 7 buts, 1 passe · Olympiacos favori (61 %) · 1,8 buts attendus pour Olympiacos"
     }
    },
    "second": {
@@ -2795,7 +2780,7 @@
    "kickoff": "2026-12-10T17:45:00+00:00",
    "time": "18:45",
    "state": "in",
-   "score": "2-2",
+   "score": "2-3",
    "home": "Omonia",
    "away": "Celtic",
    "form_h": "NDDVV",
@@ -3598,24 +3583,24 @@
    "form_a": "VDDNN",
    "rank_h": 20,
    "rank_a": 13,
-   "pH": 63,
-   "pD": 23,
-   "pA": 15,
+   "pH": 66,
+   "pD": 22,
+   "pA": 12,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
    "xgH": 1.79,
-   "xgA": 0.74,
+   "xgA": 0.6,
    "scores": [
     "1-0",
     "2-0",
     "1-1"
    ],
    "scorep": [
-    14,
-    13,
-    11
+    16,
+    15,
+    10
    ],
-   "over25": 46,
-   "btts": 43,
+   "over25": 43,
+   "btts": 38,
    "squad_h": [
     {
      "name": "Alphadjo Cissè",
@@ -3746,46 +3731,6 @@
    ],
    "squad_a": [
     {
-     "name": "Brian Brobbey",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Sunderland",
-     "goals": 3,
-     "assists": 0,
-     "apps": 8,
-     "l10": {
-      "n": 10,
-      "gp": 4,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 18,
-     "p_dec": 20,
-     "pid": "282229",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Enzo Le Fée",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Sunderland",
-     "goals": 3,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 15,
-     "p_dec": 22,
-     "pid": "288340",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
      "name": "Wilson Isidor",
      "pos": "Attaquant",
      "side": "a",
@@ -3799,31 +3744,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
+     "p_goal": 9,
+     "p_dec": 10,
      "pid": "265915",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Trai Hume",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Sunderland",
-     "goals": 1,
-     "assists": 1,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 6,
-     "p_dec": 12,
-     "pid": "290207",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Nilson Angulo",
@@ -3839,11 +3765,54 @@
       "g": 0,
       "a": 1
      },
-     "p_goal": 5,
-     "p_dec": 12,
+     "p_goal": 4,
+     "p_dec": 10,
      "pid": "318090",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Trai Hume",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Sunderland",
+     "goals": 1,
+     "assists": 1,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 2,
+     "p_dec": 3,
+     "pid": "290207",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Chemsdine Talbi",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Sunderland",
+     "goals": 0,
+     "assists": 0,
+     "apps": 8,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 2,
+     "pid": "360062",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Noah Sadiki",
@@ -3859,11 +3828,33 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 2,
-     "p_dec": 5,
+     "p_goal": 1,
+     "p_dec": 4,
      "pid": "340240",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Luke O'Nien",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Sunderland",
+     "goals": 0,
+     "assists": 0,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 1,
+     "p_dec": 3,
+     "pid": "191574",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
@@ -3872,61 +3863,53 @@
     "Milan : 23 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Sunderland : 7 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Milan : attaque revue à la baisse (−24 %) d'après la compo officielle (Adrien Rabiot, Christian Pulisic, Diego Moreira ne commencent pas).",
-    "Compositions officielles prises en compte : Adrien Rabiot (absent), Christian Pulisic (remplaçant), Diego Moreira (remplaçant) ne commencent pas le match.",
+    "Sunderland : attaque revue à la baisse (−18 %) d'après la compo officielle (Trai Hume, Enzo Le Fée ne commencent pas).",
+    "Compositions officielles prises en compte : Adrien Rabiot (absent), Christian Pulisic (remplaçant), Diego Moreira (remplaçant), Brian Brobbey (absent) ne commencent pas le match.",
     "Joueurs : statistiques de la saison en championnat national (plus de matchs que la Europa League)."
    ],
-   "reading": "Milan est nettement favori (63 %).",
+   "reading": "Milan est nettement favori (66 %).",
    "stakes": "Milan (20e) : place de barrage. Sunderland (13e) : place de barrage.",
    "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Milan ou nul",
-     "p": 0.8513,
-     "prob": 85,
-     "fair": 1.17,
-     "stars": 5,
-     "why": "10 derniers matchs : Milan 23 marqués / 10 encaissés · Sunderland 7 / 16"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Milan",
-     "p": 0.6261,
-     "prob": 63,
-     "fair": 1.6,
+     "p": 0.6622,
+     "prob": 66,
+     "fair": 1.51,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1428,
-     "prob": 14,
-     "fair": 7.0,
+     "p": 0.1636,
+     "prob": 16,
+     "fair": 6.11,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "wh_nil",
-     "label": "Milan gagne sans encaisser de but",
-     "p": 0.3989,
-     "prob": 40,
-     "fair": 2.51,
+     "market": "h2",
+     "label": "Milan gagne avec 2 buts d'écart ou plus",
+     "p": 0.3931,
+     "prob": 39,
+     "fair": 2.54,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "htft_h",
-      "label": "Milan mène à la mi-temps et gagne le match",
-      "p": 0.3985,
-      "prob": 40,
-      "fair": 2.51,
+      "market": "wh_o25",
+      "label": "Milan gagne et plus de 2,5 buts",
+      "p": 0.3519,
+      "prob": 35,
+      "fair": 2.84,
       "stars": 1
      },
      {
-      "market": "h2",
-      "label": "Milan gagne avec 2 buts d'écart ou plus",
-      "p": 0.3657,
-      "prob": 37,
-      "fair": 2.73,
+      "market": "wh_by1",
+      "label": "Milan gagne d'un seul but",
+      "p": 0.2691,
+      "prob": 27,
+      "fair": 3.72,
       "stars": 1
      }
     ],
@@ -3943,7 +3926,7 @@
      "pid": "359754",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 8 sur 10) · titulaire · Milan favori (63 %) · 1,8 buts attendus pour Milan"
+     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 8 sur 10) · titulaire · Milan favori (66 %) · 1,8 buts attendus pour Milan"
     },
     "decisive": {
      "market": "dec",
@@ -3963,12 +3946,23 @@
      "pid": "359754",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 8 sur 10) · titulaire · Milan favori (63 %) · 1,8 buts attendus pour Milan"
+     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 8 sur 10) · titulaire · Milan favori (66 %) · 1,8 buts attendus pour Milan"
+    },
+    "held": {
+     "market": "1N",
+     "label": "Milan ou nul",
+     "p": 0.8816,
+     "prob": 88,
+     "fair": 1.13,
+     "stars": 5,
+     "why": "10 derniers matchs : Milan 23 marqués / 10 encaissés · Sunderland 7 / 16",
+     "note": "« Milan ou nul » : 88 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "« Milan ou nul » : 88 % selon l'analyse, le marché des paris est nettement moins confiant"
    },
    "country": "Europe",
    "code": "uefa.europa",
@@ -6786,65 +6780,25 @@
    "form_a": "NDVDD",
    "rank_h": 27,
    "rank_a": 23,
-   "pH": 65,
-   "pD": 16,
-   "pA": 19,
+   "pH": 54,
+   "pD": 20,
+   "pA": 26,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 3.01,
-   "xgA": 1.68,
+   "xgH": 2.35,
+   "xgA": 1.61,
    "scores": [
-    "3-1",
     "2-1",
-    "3-2"
+    "1-1",
+    "2-2"
    ],
    "scorep": [
+    8,
     7,
-    7,
-    6
+    7
    ],
-   "over25": 85,
-   "btts": 77,
+   "over25": 76,
+   "btts": 72,
    "squad_h": [
-    {
-     "name": "Luka Sucic",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Real Sociedad",
-     "goals": 6,
-     "assists": 0,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 4,
-      "a": 0
-     },
-     "p_goal": 44,
-     "p_dec": 48,
-     "pid": "306263",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Orri Óskarsson",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Real Sociedad",
-     "goals": 4,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 36,
-     "p_dec": 37,
-     "pid": "341367",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
     {
      "name": "Mikel Oyarzabal",
      "pos": "Attaquant",
@@ -6859,11 +6813,12 @@
       "g": 3,
       "a": 3
      },
-     "p_goal": 34,
-     "p_dec": 59,
+     "p_goal": 27,
+     "p_dec": 50,
      "pid": "229018",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Gonçalo Guedes",
@@ -6879,51 +6834,96 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 32,
-     "p_dec": 42,
+     "p_goal": 26,
+     "p_dec": 34,
      "pid": "213141",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Ander Barrenetxea",
+     "name": "Luka Sucic",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Real Sociedad",
+     "goals": 6,
+     "assists": 0,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 4,
+      "a": 0
+     },
+     "p_goal": 13,
+     "p_dec": 14,
+     "pid": "306263",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Takefusa Kubo",
      "pos": "Attaquant",
      "side": "h",
      "team": "Real Sociedad",
-     "goals": 2,
-     "assists": 2,
-     "apps": 11,
+     "goals": 1,
+     "assists": 1,
+     "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 6,
+      "gp": 5,
       "g": 1,
-      "a": 2
+      "a": 1
      },
-     "p_goal": 19,
-     "p_dec": 37,
-     "pid": "283941",
+     "p_goal": 11,
+     "p_dec": 19,
+     "pid": "256587",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Carlos Soler",
+     "name": "Orri Óskarsson",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Real Sociedad",
+     "goals": 4,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 3,
+      "a": 0
+     },
+     "p_goal": 10,
+     "p_dec": 11,
+     "pid": "341367",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Beñat Turrientes",
      "pos": "Milieu",
      "side": "h",
      "team": "Real Sociedad",
      "goals": 1,
-     "assists": 3,
-     "apps": 14,
+     "assists": 0,
+     "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 8,
+      "gp": 7,
       "g": 1,
-      "a": 2
+      "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 37,
-     "pid": "235072",
+     "p_goal": 9,
+     "p_dec": 11,
+     "pid": "297371",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -6941,11 +6941,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 31,
-     "p_dec": 35,
+     "p_goal": 30,
+     "p_dec": 34,
      "pid": "359742",
      "stats_league": "uefa.europa",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dany Jean",
@@ -6961,31 +6962,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 20,
-     "p_dec": 24,
+     "p_goal": 19,
+     "p_dec": 23,
      "pid": "297183",
      "stats_league": "uefa.europa",
-     "season": 2026
-    },
-    {
-     "name": "Musa Drammeh",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Torreense",
-     "goals": 1,
-     "assists": 0,
-     "apps": 5,
-     "l10": {
-      "n": 5,
-      "gp": 5,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 18,
-     "p_dec": 21,
-     "pid": "331396",
-     "stats_league": "uefa.europa",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Alejandro Alfaro",
@@ -7001,11 +6983,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 24,
+     "p_goal": 16,
+     "p_dec": 23,
      "pid": "347520",
      "stats_league": "uefa.europa",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Javier Vazquez",
@@ -7021,11 +7004,12 @@
       "g": 1,
       "a": 3
      },
-     "p_goal": 15,
-     "p_dec": 45,
+     "p_goal": 14,
+     "p_dec": 44,
      "pid": "266780",
      "stats_league": "uefa.europa",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Volnei Feltes",
@@ -7041,11 +7025,33 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 17,
+     "p_goal": 14,
+     "p_dec": 16,
      "pid": "321364",
      "stats_league": "uefa.europa",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Jorge Aguirre",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Torreense",
+     "goals": 1,
+     "assists": 0,
+     "apps": 1,
+     "l10": {
+      "n": 5,
+      "gp": 1,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 13,
+     "p_dec": 13,
+     "pid": "77266",
+     "stats_league": "uefa.europa",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
@@ -7053,98 +7059,100 @@
     "Torreense : 23e, 6 points, 8 buts marqués et 11 encaissés en 5 matchs.",
     "Real Sociedad : 20 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
     "Torreense : 8 buts marqués et 11 encaissés sur ses 5 derniers matchs de championnat.",
+    "Real Sociedad : attaque revue à la baisse (−22 %) d'après la compo officielle (Luka Sucic, Orri Óskarsson ne commencent pas).",
+    "Torreense : attaque revue à la baisse (−4 %) d'après la compo officielle (Musa Drammeh ne commence pas).",
+    "Compositions officielles prises en compte : Luka Sucic (remplaçant), Ander Barrenetxea (absent), Orri Óskarsson (remplaçant), Musa Drammeh (remplaçant) ne commencent pas le match.",
     "Joueurs : statistiques de la saison en championnat national (plus de matchs que la Europa League)."
    ],
-   "reading": "Real Sociedad est nettement favori (65 %).",
+   "reading": "Real Sociedad est favori sans écraser le match (54 %).",
    "stakes": "Real Sociedad (27e) : zone d'élimination. Torreense (23e) : place de barrage.",
    "picks": {
     "main": {
      "market": "o25",
      "label": "Plus de 2,5 buts",
-     "p": 0.8463,
-     "prob": 85,
-     "fair": 1.18,
-     "stars": 5,
+     "p": 0.755,
+     "prob": 76,
+     "fair": 1.32,
+     "stars": 4,
      "why": "Derniers matchs : Real Sociedad 20 marqués / 23 encaissés · Torreense 8 / 11"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Real Sociedad",
-     "p": 0.6455,
-     "prob": 65,
-     "fair": 1.55,
-     "stars": 3
+     "p": 0.5429,
+     "prob": 54,
+     "fair": 1.84,
+     "stars": 2
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 3-1",
-     "p": 0.0701,
-     "prob": 7,
-     "fair": 14.26,
+     "label": "Score exact 2-1",
+     "p": 0.0849,
+     "prob": 8,
+     "fair": 11.78,
      "stars": 1,
-     "value": "3-1"
+     "value": "2-1"
     },
     "fun": {
-     "market": "scw",
-     "label": "Luka Sucic marque et Real Sociedad gagne",
-     "p": 0.3413,
-     "prob": 34,
-     "fair": 2.93,
-     "stars": 1,
-     "player": "Luka Sucic",
-     "team": "Real Sociedad",
-     "side": "h"
+     "market": "wh_btts",
+     "label": "Real Sociedad gagne et les deux équipes marquent",
+     "p": 0.3616,
+     "prob": 36,
+     "fair": 2.77,
+     "stars": 1
     },
     "fun_alt": [
      {
-      "market": "h3",
-      "label": "Real Sociedad gagne avec 3 buts d'écart ou plus",
-      "p": 0.2821,
-      "prob": 28,
-      "fair": 3.55,
+      "market": "htft_h",
+      "label": "Real Sociedad mène à la mi-temps et gagne le match",
+      "p": 0.3523,
+      "prob": 35,
+      "fair": 2.84,
       "stars": 1
      },
      {
-      "market": "wh_by1",
-      "label": "Real Sociedad gagne d'un seul but",
-      "p": 0.189,
-      "prob": 19,
-      "fair": 5.29,
+      "market": "h2",
+      "label": "Real Sociedad gagne avec 2 buts d'écart ou plus",
+      "p": 0.3393,
+      "prob": 34,
+      "fair": 2.95,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "Luka Sucic marque",
-     "p": 0.44,
-     "prob": 44,
-     "fair": 2.27,
+     "label": "Mikel Oyarzabal marque",
+     "p": 0.27,
+     "prob": 27,
+     "fair": 3.7,
      "stars": 1,
-     "player": "Luka Sucic",
+     "player": "Mikel Oyarzabal",
      "team": "Real Sociedad",
-     "pid": "306263",
+     "lineup": "start",
+     "pid": "229018",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 15 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Real Sociedad favori (65 %) · 3,0 buts attendus pour Real Sociedad"
+     "why": "3 buts et 5 passes en 15 matchs · 10 derniers matchs : 3 buts, 3 passes (joué 9 sur 10) · titulaire · Real Sociedad favori (54 %) · 2,3 buts attendus pour Real Sociedad"
     },
     "decisive": {
      "market": "dec",
-     "label": "Luka Sucic buteur ou passeur",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
-     "stars": 1,
-     "player": "Luka Sucic",
+     "label": "Mikel Oyarzabal buteur ou passeur",
+     "p": 0.5,
+     "prob": 50,
+     "fair": 2.0,
+     "stars": 2,
+     "player": "Mikel Oyarzabal",
      "team": "Real Sociedad",
      "base": [
       15,
-      6,
-      0
+      3,
+      5
      ],
-     "pid": "306263",
+     "lineup": "start",
+     "pid": "229018",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 15 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Real Sociedad favori (65 %) · 3,0 buts attendus pour Real Sociedad"
+     "why": "3 buts et 5 passes en 15 matchs · 10 derniers matchs : 3 buts, 3 passes (joué 9 sur 10) · titulaire · Real Sociedad favori (54 %) · 2,3 buts attendus pour Real Sociedad"
     }
    },
    "second": {
@@ -11471,15 +11479,15 @@
  ],
  "bilan": {
   "foot": {
-   "n": 518,
+   "n": 519,
    "fav_rate": 59,
    "fav_expected": 53,
-   "brier": 0.559,
+   "brier": 0.56,
    "brier_naive": 0.667,
    "vs_mkt": {
-    "n": 322,
-    "model": 0.568,
-    "mkt": 0.567
+    "n": 323,
+    "model": 0.569,
+    "mkt": 0.568
    },
    "bins": [
     {
@@ -11502,9 +11510,9 @@
     },
     {
      "range": "60-70 %",
-     "n": 100,
+     "n": 101,
      "announced": 65,
-     "actual": 69
+     "actual": 68
     },
     {
      "range": "70-80 %",
@@ -11559,20 +11567,20 @@
    ]
   },
   "picks": {
-   "n": 3066,
+   "n": 3070,
    "rate": 54,
    "expected": 53,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 3066,
-     "ok": 1664,
+     "n": 3070,
+     "ok": 1667,
      "rate": 54,
      "expected": 53
     },
     "foot": {
-     "n": 1788,
-     "ok": 945,
+     "n": 1792,
+     "ok": 948,
      "rate": 53,
      "expected": 51
     },
@@ -11585,13 +11593,13 @@
    },
    "fun": {
     "all": {
-     "n": 1239,
+     "n": 1241,
      "ok": 339,
      "rate": 27,
      "expected": 28
     },
     "foot": {
-     "n": 884,
+     "n": 886,
      "ok": 190,
      "rate": 21,
      "expected": 23
@@ -11607,14 +11615,16 @@
     {
      "date": "2026-12-10",
      "all": {
-      "n": 9,
-      "ok": 7,
-      "rate": 78,
+      "n": 13,
+      "ok": 10,
+      "rate": 77,
       "expected": 59
      },
      "foot": {
-      "n": 0,
-      "ok": 0
+      "n": 4,
+      "ok": 3,
+      "rate": 75,
+      "expected": 58
      },
      "nhl": {
       "n": 9,
@@ -11624,14 +11634,16 @@
      },
      "fun": {
       "all": {
-       "n": 3,
+       "n": 5,
        "ok": 2,
-       "rate": 67,
-       "expected": 38
+       "rate": 40,
+       "expected": 33
       },
       "foot": {
-       "n": 0,
-       "ok": 0
+       "n": 2,
+       "ok": 0,
+       "rate": 0,
+       "expected": 26
       },
       "nhl": {
        "n": 3,
@@ -13821,8 +13833,8 @@
     {
      "sport": "foot",
      "league": "Europa League",
-     "n": 209,
-     "ok": 83,
+     "n": 213,
+     "ok": 86,
      "rate": 40,
      "expected": 48
     },
@@ -13838,7 +13850,7 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1301,
+     "n": 1303,
      "announced": 35,
      "actual": 35
     },
@@ -13850,7 +13862,7 @@
     },
     {
      "stars": 3,
-     "n": 687,
+     "n": 688,
      "announced": 64,
      "actual": 70
     },
@@ -13862,7 +13874,7 @@
     },
     {
      "stars": 5,
-     "n": 181,
+     "n": 182,
      "announced": 86,
      "actual": 85
     }
@@ -13918,6 +13930,84 @@
      "prob": 35,
      "stars": 1,
      "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "foot",
+     "league": "Europa League",
+     "mid": "foot-401915487",
+     "score": "1-1",
+     "match": "NK Celje – Olympiacos",
+     "label": "Nul ou Olympiacos",
+     "prob": 83,
+     "stars": 5,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "foot",
+     "league": "Europa League",
+     "mid": "foot-401915487",
+     "score": "1-1",
+     "match": "NK Celje – Olympiacos",
+     "label": "Victoire Olympiacos",
+     "prob": 61,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "foot",
+     "league": "Europa League",
+     "mid": "foot-401915487",
+     "score": "1-1",
+     "match": "NK Celje – Olympiacos",
+     "label": "Jota Silva marque",
+     "prob": 42,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "foot",
+     "league": "Europa League",
+     "mid": "foot-401915487",
+     "score": "1-1",
+     "match": "NK Celje – Olympiacos",
+     "label": "Jota Silva buteur ou passeur",
+     "prob": 47,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "foot",
+     "league": "Europa League",
+     "mid": "foot-401915487",
+     "score": "1-1",
+     "match": "NK Celje – Olympiacos",
+     "label": "Score exact 0-1",
+     "prob": 13,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-10",
+     "sport": "foot",
+     "league": "Europa League",
+     "mid": "foot-401915487",
+     "score": "1-1",
+     "match": "NK Celje – Olympiacos",
+     "label": "Olympiacos mène à la mi-temps et gagne le match",
+     "prob": 38,
+     "stars": 1,
+     "ok": false,
      "fun": true
     },
     {
@@ -42430,7 +42520,50 @@
     "por.1": 720,
     "nor.1": 700
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "bel.1": {
+     "2026": 117
+    },
+    "ger.1": {
+     "2026": 108
+    },
+    "uefa.europa": {
+     "2026": 90
+    },
+    "ned.1": {
+     "2026": 134
+    },
+    "aut.1": {
+     "2026": 90
+    },
+    "ita.1": {
+     "2026": 140
+    },
+    "eng.1": {
+     "2026": 140
+    },
+    "fra.1": {
+     "2026": 117
+    },
+    "esp.1": {
+     "2026": 152
+    },
+    "gre.1": {
+     "2026": 89
+    },
+    "sco.1": {
+     "2026": 101
+    },
+    "tur.1": {
+     "2026": 126
+    },
+    "por.1": {
+     "2026": 116
+    },
+    "nor.1": {
+     "2026": 232
+    }
+   },
    "status": "ok"
   },
   "nhl": {
