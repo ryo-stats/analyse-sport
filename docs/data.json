@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:43+01:00",
+ "generated": "2026-12-10T01:08+01:00",
  "date": "2026-12-10",
  "nhl_date": "2026-12-09",
  "foot": [
@@ -6918,8 +6918,8 @@
    "league": "NHL",
    "kickoff": "2026-12-10T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "New Jersey Devils",
    "away": "Detroit Red Wings",
    "rec_h": "23-8-0 · 2e Metropolitan · 8 victoires de suite",
@@ -7219,7 +7219,6 @@
     "New Jersey Devils : 127 buts marqués et 90 encaissés en 31 matchs.",
     "Detroit Red Wings : 73 buts marqués et 88 encaissés en 29 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Detroit Red Wings : John Gibson (86,2 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 7 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "New Jersey Devils est nettement favori (69 % en comptant la prolongation).",
@@ -7256,15 +7255,15 @@
      {
       "market": "h3",
       "label": "New Jersey Devils gagne par 3 buts d'écart ou plus",
-      "p": 0.3139,
+      "p": 0.314,
       "prob": 31,
-      "fair": 3.19,
+      "fair": 3.18,
       "stars": 1
      },
      {
       "market": "wh_by1",
       "label": "New Jersey Devils gagne d'un seul but (prolongation comprise)",
-      "p": 0.1966,
+      "p": 0.1965,
       "prob": 20,
       "fair": 5.09,
       "stars": 1
@@ -7310,7 +7309,7 @@
    "league": "NHL",
    "kickoff": "2026-12-10T00:30:00+00:00",
    "time": "01:30",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Dallas Stars",
    "away": "Toronto Maple Leafs",
@@ -8179,19 +8178,19 @@
    ]
   },
   "picks": {
-   "n": 3054,
+   "n": 3057,
    "rate": 54,
    "expected": 53,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 3054,
+     "n": 3057,
      "ok": 1657,
      "rate": 54,
      "expected": 53
     },
     "foot": {
-     "n": 1785,
+     "n": 1788,
      "ok": 945,
      "rate": 53,
      "expected": 51
@@ -8268,16 +8267,16 @@
     {
      "date": "2026-12-08",
      "all": {
-      "n": 41,
+      "n": 44,
       "ok": 27,
-      "rate": 66,
-      "expected": 56
+      "rate": 61,
+      "expected": 55
      },
      "foot": {
-      "n": 30,
+      "n": 33,
       "ok": 20,
-      "rate": 67,
-      "expected": 55
+      "rate": 61,
+      "expected": 54
      },
      "nhl": {
       "n": 11,
@@ -10380,7 +10379,7 @@
     {
      "sport": "foot",
      "league": "Ligue des champions",
-     "n": 267,
+     "n": 270,
      "ok": 153,
      "rate": 57,
      "expected": 51
@@ -10421,7 +10420,7 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1296,
+     "n": 1298,
      "announced": 35,
      "actual": 35
     },
@@ -10433,7 +10432,7 @@
     },
     {
      "stars": 3,
-     "n": 682,
+     "n": 683,
      "announced": 64,
      "actual": 70
     },
@@ -12135,6 +12134,19 @@
      "mid": "foot-401915371",
      "score": "1-1",
      "match": "Man Utd – RB Leipzig",
+     "label": "Rômulo buteur ou passeur",
+     "prob": 35,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-08",
+     "sport": "foot",
+     "league": "Ligue des champions",
+     "mid": "foot-401915371",
+     "score": "1-1",
+     "match": "Man Utd – RB Leipzig",
      "label": "RB Leipzig gagne et plus de 2,5 buts",
      "prob": 41,
      "stars": 1,
@@ -12343,6 +12355,19 @@
      "mid": "foot-401915286",
      "score": "1-1",
      "match": "Aston Villa – PSG",
+     "label": "Senny Mayulu buteur ou passeur",
+     "prob": 31,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-08",
+     "sport": "foot",
+     "league": "Ligue des champions",
+     "mid": "foot-401915286",
+     "score": "1-1",
+     "match": "Aston Villa – PSG",
      "label": "Plus de 3,5 buts",
      "prob": 33,
      "stars": 1,
@@ -12385,6 +12410,19 @@
      "label": "Donyell Malen marque",
      "prob": 51,
      "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-08",
+     "sport": "foot",
+     "league": "Ligue des champions",
+     "mid": "foot-401915288",
+     "score": "0-0",
+     "match": "AS Roma – Sporting",
+     "label": "Donyell Malen buteur ou passeur",
+     "prob": 61,
+     "stars": 3,
      "ok": false,
      "fun": false
     },
@@ -38991,7 +39029,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 3,
+   "ok": 2,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93939 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
