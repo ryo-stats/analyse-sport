@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T07:27+01:00",
+ "generated": "2026-12-10T12:32+01:00",
  "date": "2026-12-10",
  "nhl_date": "2026-12-10",
  "foot": [
@@ -289,6 +289,15 @@
    "reading": "Anderlecht est favori sans écraser le match (47 %).",
    "stakes": "Anderlecht (11e) : place de barrage. Hoffenheim (15e) : place de barrage.",
    "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Anderlecht ou nul",
+     "p": 0.7482,
+     "prob": 75,
+     "fair": 1.34,
+     "stars": 4,
+     "why": "10 derniers matchs : Anderlecht 14 marqués / 7 encaissés · Hoffenheim 13 / 17"
+    },
     "winner": {
      "market": "1",
      "label": "Victoire Anderlecht",
@@ -364,22 +373,11 @@
      "stats_league": "bel.1",
      "season": 2026,
      "why": "3 buts et 1 passe en 12 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 9 sur 10) · Anderlecht favori (47 %) · 1,3 but attendu pour Anderlecht"
-    },
-    "held": {
-     "market": "1N",
-     "label": "Anderlecht ou nul",
-     "p": 0.7482,
-     "prob": 75,
-     "fair": 1.34,
-     "stars": 4,
-     "why": "10 derniers matchs : Anderlecht 14 marqués / 7 encaissés · Hoffenheim 13 / 17",
-     "note": "« Anderlecht ou nul » : 75 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": false,
-    "note": "« Anderlecht ou nul » : 75 % selon l'analyse, le marché des paris est nettement moins confiant"
+    "agree": true
    },
    "country": "Europe",
    "code": "uefa.europa",
@@ -2203,6 +2201,15 @@
    "reading": "Marseille est favori sans écraser le match (57 %).",
    "stakes": "Marseille (24e) : place de barrage. Celta Vigo (32e) : zone d'élimination.",
    "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Marseille ou nul",
+     "p": 0.801,
+     "prob": 80,
+     "fair": 1.25,
+     "stars": 5,
+     "why": "10 derniers matchs : Marseille 21 marqués / 12 encaissés · Celta Vigo 11 / 13"
+    },
     "winner": {
      "market": "1",
      "label": "Victoire Marseille",
@@ -2278,22 +2285,11 @@
      "stats_league": "fra.1",
      "season": 2026,
      "why": "9 buts et 4 passes en 13 matchs · 10 derniers matchs : 5 buts, 4 passes · Marseille favori (57 %) · 1,8 buts attendus pour Marseille"
-    },
-    "held": {
-     "market": "1N",
-     "label": "Marseille ou nul",
-     "p": 0.801,
-     "prob": 80,
-     "fair": 1.25,
-     "stars": 5,
-     "why": "10 derniers matchs : Marseille 21 marqués / 12 encaissés · Celta Vigo 11 / 13",
-     "note": "« Marseille ou nul » : 80 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": false,
-    "note": "« Marseille ou nul » : 80 % selon l'analyse, le marché des paris est nettement moins confiant"
+    "agree": true
    },
    "country": "Europe",
    "code": "uefa.europa",
@@ -3738,15 +3734,6 @@
    "reading": "Milan est nettement favori (73 %).",
    "stakes": "Milan (20e) : place de barrage. Sunderland (13e) : place de barrage.",
    "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Milan ou nul",
-     "p": 0.9008,
-     "prob": 90,
-     "fair": 1.11,
-     "stars": 5,
-     "why": "10 derniers matchs : Milan 23 marqués / 10 encaissés · Sunderland 7 / 16"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Milan",
@@ -3825,11 +3812,22 @@
      "stats_league": "ita.1",
      "season": 2026,
      "why": "6 buts et 6 passes en 12 matchs · 10 derniers matchs : 5 buts, 4 passes (joué 8 sur 10) · Milan favori (73 %) · 2,4 buts attendus pour Milan"
+    },
+    "held": {
+     "market": "1N",
+     "label": "Milan ou nul",
+     "p": 0.9008,
+     "prob": 90,
+     "fair": 1.11,
+     "stars": 5,
+     "why": "10 derniers matchs : Milan 23 marqués / 10 encaissés · Sunderland 7 / 16",
+     "note": "« Milan ou nul » : 90 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "« Milan ou nul » : 90 % selon l'analyse, le marché des paris est nettement moins confiant"
    },
    "country": "Europe",
    "code": "uefa.europa",
@@ -42183,50 +42181,7 @@
     "por.1": 720,
     "nor.1": 700
    },
-   "elo_fetch": {
-    "bel.1": {
-     "2026": 117
-    },
-    "ger.1": {
-     "2026": 108
-    },
-    "uefa.europa": {
-     "2026": 90
-    },
-    "ned.1": {
-     "2026": 134
-    },
-    "aut.1": {
-     "2026": 90
-    },
-    "ita.1": {
-     "2026": 140
-    },
-    "eng.1": {
-     "2026": 140
-    },
-    "fra.1": {
-     "2026": 117
-    },
-    "esp.1": {
-     "2026": 152
-    },
-    "gre.1": {
-     "2026": 89
-    },
-    "sco.1": {
-     "2026": 101
-    },
-    "tur.1": {
-     "2026": 126
-    },
-    "por.1": {
-     "2026": 116
-    },
-    "nor.1": {
-     "2026": 232
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
