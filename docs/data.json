@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T12:32+01:00",
+ "generated": "2026-12-10T14:25+01:00",
  "date": "2026-12-10",
  "nhl_date": "2026-12-10",
  "foot": [
@@ -7618,7 +7618,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6863,
+     "p": 0.6864,
      "prob": 69,
      "fair": 1.46,
      "stars": 3,
@@ -8427,7 +8427,7 @@
      {
       "market": "wh_o65",
       "label": "Tampa Bay Lightning gagne et plus de 6,5 buts",
-      "p": 0.3329,
+      "p": 0.333,
       "prob": 33,
       "fair": 3.0,
       "stars": 1
@@ -10003,7 +10003,7 @@
      {
       "market": "wh_o65",
       "label": "Winnipeg Jets gagne et plus de 6,5 buts",
-      "p": 0.2952,
+      "p": 0.2953,
       "prob": 30,
       "fair": 3.39,
       "stars": 1
@@ -10752,7 +10752,7 @@
     "main": {
      "market": "win_a",
      "label": "Victoire Nashville Predators",
-     "p": 0.6986,
+     "p": 0.6987,
      "prob": 70,
      "fair": 1.43,
      "stars": 3,
@@ -10761,7 +10761,7 @@
     "winner": {
      "market": "win_a",
      "label": "Victoire Nashville Predators",
-     "p": 0.6986,
+     "p": 0.6987,
      "prob": 70,
      "fair": 1.43,
      "stars": 3,
@@ -10772,14 +10772,14 @@
      "label": "Nashville Predators gagne et plus de 6,5 buts",
      "p": 0.3565,
      "prob": 36,
-     "fair": 2.81,
+     "fair": 2.8,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "a3",
       "label": "Nashville Predators gagne par 3 buts d'écart ou plus",
-      "p": 0.3316,
+      "p": 0.3317,
       "prob": 33,
       "fair": 3.02,
       "stars": 1
@@ -11145,7 +11145,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6748,
+     "p": 0.6749,
      "prob": 67,
      "fair": 1.48,
      "stars": 3,
@@ -42181,14 +42181,57 @@
     "por.1": 720,
     "nor.1": 700
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "bel.1": {
+     "2026": 117
+    },
+    "ger.1": {
+     "2026": 108
+    },
+    "uefa.europa": {
+     "2026": 90
+    },
+    "ned.1": {
+     "2026": 134
+    },
+    "aut.1": {
+     "2026": 90
+    },
+    "ita.1": {
+     "2026": 140
+    },
+    "eng.1": {
+     "2026": 140
+    },
+    "fra.1": {
+     "2026": 117
+    },
+    "esp.1": {
+     "2026": 152
+    },
+    "gre.1": {
+     "2026": 89
+    },
+    "sco.1": {
+     "2026": 101
+    },
+    "tur.1": {
+     "2026": 126
+    },
+    "por.1": {
+     "2026": 116
+    },
+    "nor.1": {
+     "2026": 232
+    }
+   },
    "status": "ok"
   },
   "nhl": {
    "ok": 11,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93936 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 93927 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
