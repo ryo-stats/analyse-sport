@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T12:30+01:00",
+ "generated": "2026-12-11T14:22+01:00",
  "date": "2026-12-11",
  "nhl_date": "2026-12-11",
  "foot": [
@@ -1547,7 +1547,7 @@
    "pD": 16,
    "pA": 45,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.1,
+   "xgH": 3.11,
    "xgA": 3.29,
    "total": 6.4,
    "scores": [
@@ -1846,7 +1846,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6158,
+     "p": 0.6161,
      "prob": 62,
      "fair": 1.62,
      "stars": 3,
@@ -1863,7 +1863,7 @@
     "fun": {
      "market": "a2",
      "label": "New York Rangers gagne par 2 buts d'écart ou plus",
-     "p": 0.3343,
+     "p": 0.3344,
      "prob": 33,
      "fair": 2.99,
      "stars": 1
@@ -1872,7 +1872,7 @@
      {
       "market": "wa_o55",
       "label": "New York Rangers gagne et plus de 5,5 buts",
-      "p": 0.3257,
+      "p": 0.3259,
       "prob": 33,
       "fair": 3.07,
       "stars": 1
@@ -1880,7 +1880,7 @@
      {
       "market": "wa_o65",
       "label": "New York Rangers gagne et plus de 6,5 buts",
-      "p": 0.2667,
+      "p": 0.2669,
       "prob": 27,
       "fair": 3.75,
       "stars": 1
@@ -1934,7 +1934,7 @@
    "rec_a": "14-17-2 · 6e Pacific · 2 victoires de suite",
    "winH": 61,
    "winA": 39,
-   "pH": 52,
+   "pH": 53,
    "pD": 16,
    "pA": 31,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
@@ -2255,7 +2255,7 @@
     "fun": {
      "market": "h2",
      "label": "Philadelphia Flyers gagne par 2 buts d'écart ou plus",
-     "p": 0.4001,
+     "p": 0.4002,
      "prob": 40,
      "fair": 2.5,
      "stars": 1
@@ -2264,7 +2264,7 @@
      {
       "market": "wh_o55",
       "label": "Philadelphia Flyers gagne et plus de 5,5 buts",
-      "p": 0.3331,
+      "p": 0.3333,
       "prob": 33,
       "fair": 3.0,
       "stars": 1
@@ -2272,9 +2272,9 @@
      {
       "market": "wh_o65",
       "label": "Philadelphia Flyers gagne et plus de 6,5 buts",
-      "p": 0.26,
+      "p": 0.2602,
       "prob": 26,
-      "fair": 3.85,
+      "fair": 3.84,
       "stars": 1
      }
     ],
@@ -2378,8 +2378,8 @@
       "a": 1
      },
      "p_goal": 37,
-     "p_point": 61,
-     "p_assist": 38
+     "p_point": 62,
+     "p_assist": 39
     },
     {
      "name": "Sebastian Aho",
@@ -2628,7 +2628,7 @@
     "main": {
      "market": "win_h",
      "label": "Victoire Carolina Hurricanes",
-     "p": 0.8075,
+     "p": 0.8076,
      "prob": 81,
      "fair": 1.24,
      "stars": 5,
@@ -2637,7 +2637,7 @@
     "winner": {
      "market": "win_h",
      "label": "Victoire Carolina Hurricanes",
-     "p": 0.8075,
+     "p": 0.8076,
      "prob": 81,
      "fair": 1.24,
      "stars": 5,
@@ -3012,7 +3012,7 @@
     "fun": {
      "market": "a2",
      "label": "Los Angeles Kings gagne par 2 buts d'écart ou plus",
-     "p": 0.3939,
+     "p": 0.394,
      "prob": 39,
      "fair": 2.54,
      "stars": 1
@@ -3021,7 +3021,7 @@
      {
       "market": "wa_o55",
       "label": "Los Angeles Kings gagne et plus de 5,5 buts",
-      "p": 0.3527,
+      "p": 0.3529,
       "prob": 35,
       "fair": 2.83,
       "stars": 1
@@ -3029,7 +3029,7 @@
      {
       "market": "wa_o65",
       "label": "Los Angeles Kings gagne et plus de 6,5 buts",
-      "p": 0.2822,
+      "p": 0.2824,
       "prob": 28,
       "fair": 3.54,
       "stars": 1
@@ -35596,14 +35596,27 @@
     "ita.1": 892,
     "ger.1": 694
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 117
+    },
+    "esp.1": {
+     "2026": 152
+    },
+    "ita.1": {
+     "2026": 140
+    },
+    "ger.1": {
+     "2026": 108
+    }
+   },
    "status": "ok"
   },
   "nhl": {
    "ok": 4,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94065 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94084 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
