@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T16:28+01:00",
+ "generated": "2026-12-11T17:51+01:00",
  "date": "2026-12-11",
  "nhl_date": "2026-12-11",
  "foot": [
@@ -1843,15 +1843,6 @@
    "stakes": "Detroit Red Wings est hors des places en séries pour l'instant. New York Rangers est hors des places en séries pour l'instant.",
    "espn_id": "401892905",
    "picks": {
-    "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.6161,
-     "prob": 62,
-     "fair": 1.62,
-     "stars": 3,
-     "why": "10 derniers matchs : Detroit Red Wings 3 victoires · New York Rangers 3"
-    },
     "winner": {
      "market": "win_a",
      "label": "Victoire New York Rangers",
@@ -1909,11 +1900,22 @@
      "pid": 8476468,
      "team": "New York Rangers",
      "why": "9 buts et 18 passes en 31 matchs · 10 derniers matchs : 5 buts, 6 passes · New York Rangers favori (53 %) · 3,3 buts attendus pour New York Rangers"
+    },
+    "held": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6161,
+     "prob": 62,
+     "fair": 1.62,
+     "stars": 3,
+     "why": "10 derniers matchs : Detroit Red Wings 3 victoires · New York Rangers 3",
+     "note": "l'analyse et le marché des paris ne désignent pas le même favori"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "l'analyse et le marché des paris ne désignent pas le même favori"
    },
    "logo_h": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
    "logo_a": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
