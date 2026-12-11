@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:18+01:00",
+ "generated": "2026-12-11T20:33+01:00",
  "date": "2026-12-11",
  "nhl_date": "2026-12-11",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Bundesliga",
    "kickoff": "2026-12-11T19:30:00+00:00",
    "time": "20:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Hamburg",
    "away": "Schalke",
    "form_h": "VNDVD",
@@ -93,7 +93,7 @@
       "a": 0
      },
      "p_goal": 8,
-     "p_dec": 9,
+     "p_dec": 10,
      "pid": "88865",
      "stats_league": "ger.1",
      "season": 2026,
@@ -179,7 +179,7 @@
       "a": 1
      },
      "p_goal": 11,
-     "p_dec": 19,
+     "p_dec": 18,
      "pid": "188057",
      "stats_league": "ger.1",
      "season": 2026,
@@ -296,8 +296,6 @@
     "Schalke : 16e, 7 points, 6 buts marqués et 20 encaissés en 12 matchs.",
     "Hamburg : 12 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
     "Schalke : 6 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Hamburg : attaque revue à la baisse (−25 %) d'après la compo officielle (Miro Muheim, Yussuf Poulsen, Terem Moffi ne commencent pas).",
-    "Schalke : attaque revue à la baisse (−17 %) d'après la compo officielle (Adil Aouchiche, Junior Adamu ne commencent pas).",
     "Compositions officielles prises en compte : Miro Muheim (absent), Terem Moffi (remplaçant) ne commencent pas le match."
    ],
    "reading": "Hamburg est favori sans écraser le match (46 %). Le nul est une issue sérieuse (32 %).",
@@ -332,7 +330,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Hamburg gagne sans encaisser de but",
-     "p": 0.3407,
+     "p": 0.3408,
      "prob": 34,
      "fair": 2.93,
      "stars": 1
@@ -349,7 +347,7 @@
      {
       "market": "htft_h",
       "label": "Hamburg mène à la mi-temps et gagne le match",
-      "p": 0.2643,
+      "p": 0.2644,
       "prob": 26,
       "fair": 3.78,
       "stars": 1
@@ -35659,14 +35657,27 @@
  },
  "second": {
   "foot": {
-   "ok": 4,
+   "ok": 3,
    "elo": {
     "fra.1": 714,
     "esp.1": 886,
     "ita.1": 892,
     "ger.1": 694
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 117
+    },
+    "esp.1": {
+     "2026": 152
+    },
+    "ita.1": {
+     "2026": 140
+    },
+    "ger.1": {
+     "2026": 108
+    }
+   },
    "status": "ok"
   },
   "nhl": {
