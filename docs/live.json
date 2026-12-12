@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:42+01:00",
+ "generated": "2026-12-12T07:26+01:00",
  "date": "2026-12-12",
  "matches": [
   {
@@ -1806,264 +1806,907 @@
    }
   },
   {
-   "id": "nhl-2026020510",
+   "id": "nhl-2026020514",
    "sport": "nhl",
    "league": "NHL",
-   "kickoff": "2026-12-12T00:00:00+00:00",
-   "time": "01:00",
-   "home": "Detroit Red Wings",
-   "away": "New York Rangers",
-   "state": "PRE",
-   "xgH": 3.11,
-   "xgA": 3.29,
-   "pH": 39,
-   "pD": 16,
-   "pA": 45,
-   "winH": 47,
-   "espn_id": "401892905",
-   "edate": "20261211",
+   "kickoff": "2026-12-12T18:00:00+00:00",
+   "time": "19:00",
+   "home": "Boston Bruins",
+   "away": "New Jersey Devils",
+   "state": "FUT",
+   "xgH": 2.68,
+   "xgA": 3.69,
+   "pH": 27,
+   "pD": 15,
+   "pA": 58,
+   "winH": 35,
+   "espn_id": "401892909",
+   "edate": "20261212",
    "picks": {
+    "main": {
+     "market": "win_a",
+     "label": "Victoire New Jersey Devils",
+     "p": 0.6486,
+     "prob": 65,
+     "fair": 1.54,
+     "stars": 3,
+     "why": "10 derniers matchs : Boston Bruins 5 victoires · New Jersey Devils 9"
+    },
     "winner": {
      "market": "win_a",
-     "label": "Victoire New York Rangers",
-     "p": 0.5258,
-     "prob": 53,
-     "fair": 1.9,
-     "stars": 2
+     "label": "Victoire New Jersey Devils",
+     "p": 0.6486,
+     "prob": 65,
+     "fair": 1.54,
+     "stars": 3,
+     "why": "10 derniers matchs : Boston Bruins 5 victoires · New Jersey Devils 9"
     },
     "fun": {
-     "market": "a2",
-     "label": "New York Rangers gagne par 2 buts d'écart ou plus",
-     "p": 0.3344,
-     "prob": 33,
-     "fair": 2.99,
+     "market": "wa_o55",
+     "label": "New Jersey Devils gagne et plus de 5,5 buts",
+     "p": 0.4072,
+     "prob": 41,
+     "fair": 2.46,
      "stars": 1
     },
     "player": {
      "market": "point",
-     "label": "Adam Fox : au moins 1 point",
-     "p": 0.63,
-     "prob": 63,
-     "fair": 1.59,
-     "stars": 3,
-     "player": "Adam Fox",
-     "pid": 8479323,
-     "team": "New York Rangers",
-     "why": "2 buts et 29 passes en 30 matchs · 10 derniers matchs : 0 but, 8 passes (joué 9 sur 10) · New York Rangers favori (53 %) · 3,3 buts attendus pour New York Rangers"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "J.T. Miller marque",
-     "p": 0.26,
-     "prob": 26,
-     "fair": 3.85,
-     "stars": 1,
-     "player": "J.T. Miller",
-     "pid": 8476468,
-     "team": "New York Rangers",
-     "why": "9 buts et 18 passes en 31 matchs · 10 derniers matchs : 5 buts, 6 passes · New York Rangers favori (53 %) · 3,3 buts attendus pour New York Rangers"
-    }
-   }
-  },
-  {
-   "id": "nhl-2026020511",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-12T00:00:00+00:00",
-   "time": "01:00",
-   "home": "Philadelphia Flyers",
-   "away": "Calgary Flames",
-   "state": "PRE",
-   "xgH": 3.27,
-   "xgA": 2.6,
-   "pH": 53,
-   "pD": 16,
-   "pA": 31,
-   "winH": 61,
-   "espn_id": "401892906",
-   "edate": "20261211",
-   "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Philadelphia Flyers",
-     "p": 0.6097,
-     "prob": 61,
-     "fair": 1.64,
-     "stars": 3,
-     "why": "10 derniers matchs : Philadelphia Flyers 4 victoires · Calgary Flames 4"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Philadelphia Flyers",
-     "p": 0.6097,
-     "prob": 61,
-     "fair": 1.64,
-     "stars": 3,
-     "why": "10 derniers matchs : Philadelphia Flyers 4 victoires · Calgary Flames 4"
-    },
-    "fun": {
-     "market": "h2",
-     "label": "Philadelphia Flyers gagne par 2 buts d'écart ou plus",
-     "p": 0.4002,
-     "prob": 40,
-     "fair": 2.5,
-     "stars": 1
-    },
-    "player": {
-     "market": "point",
-     "label": "Travis Konecny : au moins 1 point",
-     "p": 0.6,
-     "prob": 60,
-     "fair": 1.67,
-     "stars": 3,
-     "player": "Travis Konecny",
-     "pid": 8478439,
-     "team": "Philadelphia Flyers",
-     "why": "7 buts et 10 passes en 23 matchs · 10 derniers matchs : 5 buts, 6 passes · Philadelphia Flyers favori (61 %) · 3,3 buts attendus pour Philadelphia Flyers"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Travis Konecny marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
-     "stars": 1,
-     "player": "Travis Konecny",
-     "pid": 8478439,
-     "team": "Philadelphia Flyers",
-     "why": "7 buts et 10 passes en 23 matchs · 10 derniers matchs : 5 buts, 6 passes · Philadelphia Flyers favori (61 %) · 3,3 buts attendus pour Philadelphia Flyers"
-    }
-   }
-  },
-  {
-   "id": "nhl-2026020512",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-12T00:00:00+00:00",
-   "time": "01:00",
-   "home": "Carolina Hurricanes",
-   "away": "New York Islanders",
-   "state": "PRE",
-   "xgH": 4.41,
-   "xgA": 2.19,
-   "pH": 75,
-   "pD": 11,
-   "pA": 14,
-   "winH": 81,
-   "espn_id": "401892907",
-   "edate": "20261211",
-   "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Carolina Hurricanes",
-     "p": 0.8076,
-     "prob": 81,
-     "fair": 1.24,
-     "stars": 5,
-     "why": "10 derniers matchs : Carolina Hurricanes 8 victoires · New York Islanders 4"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Carolina Hurricanes",
-     "p": 0.8076,
-     "prob": 81,
-     "fair": 1.24,
-     "stars": 5,
-     "why": "10 derniers matchs : Carolina Hurricanes 8 victoires · New York Islanders 4"
-    },
-    "player": {
-     "market": "point",
-     "label": "Sebastian Aho : au moins 1 point",
-     "p": 0.7,
-     "prob": 70,
-     "fair": 1.43,
+     "label": "Jack Hughes : au moins 1 point",
+     "p": 0.76,
+     "prob": 76,
+     "fair": 1.32,
      "stars": 4,
-     "player": "Sebastian Aho",
-     "pid": 8478427,
-     "team": "Carolina Hurricanes",
-     "why": "16 buts et 25 passes en 30 matchs · 10 derniers matchs : 4 buts, 9 passes · Carolina Hurricanes favori (81 %) · 4,4 buts attendus pour Carolina Hurricanes"
+     "player": "Jack Hughes",
+     "pid": 8481559,
+     "team": "New Jersey Devils",
+     "why": "15 buts et 31 passes en 32 matchs · 10 derniers matchs : 5 buts, 14 passes · New Jersey Devils favori (65 %) · 3,7 buts attendus pour New Jersey Devils"
     },
     "scorer": {
      "market": "goal",
-     "label": "Andrei Svechnikov marque",
+     "label": "Jack Hughes marque",
      "p": 0.37,
      "prob": 37,
      "fair": 2.7,
      "stars": 1,
-     "player": "Andrei Svechnikov",
-     "pid": 8480830,
-     "team": "Carolina Hurricanes",
-     "why": "14 buts et 11 passes en 28 matchs · 10 derniers matchs : 5 buts, 1 passe (joué 8 sur 10) · Carolina Hurricanes favori (81 %) · 4,4 buts attendus pour Carolina Hurricanes"
+     "player": "Jack Hughes",
+     "pid": 8481559,
+     "team": "New Jersey Devils",
+     "why": "15 buts et 31 passes en 32 matchs · 10 derniers matchs : 5 buts, 14 passes · New Jersey Devils favori (65 %) · 3,7 buts attendus pour New Jersey Devils"
     }
    }
   },
   {
-   "id": "nhl-2026020513",
+   "id": "nhl-2026020515",
    "sport": "nhl",
    "league": "NHL",
-   "kickoff": "2026-12-12T03:00:00+00:00",
-   "time": "04:00",
-   "home": "San Jose Sharks",
-   "away": "Los Angeles Kings",
+   "kickoff": "2026-12-12T18:00:00+00:00",
+   "time": "19:00",
+   "home": "Columbus Blue Jackets",
+   "away": "Montréal Canadiens",
    "state": "FUT",
-   "xgH": 2.79,
-   "xgA": 3.4,
-   "pH": 33,
+   "xgH": 3.02,
+   "xgA": 3.31,
+   "pH": 37,
    "pD": 16,
-   "pA": 52,
-   "winH": 41,
-   "espn_id": "401892908",
-   "edate": "20261211",
+   "pA": 46,
+   "winH": 46,
+   "espn_id": "401892910",
+   "edate": "20261212",
    "picks": {
     "main": {
-     "market": "win_a",
-     "label": "Victoire Los Angeles Kings",
-     "p": 0.5917,
-     "prob": 59,
-     "fair": 1.69,
-     "stars": 2,
-     "why": "10 derniers matchs : San Jose Sharks 3 victoires · Los Angeles Kings 8"
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6044,
+     "prob": 60,
+     "fair": 1.65,
+     "stars": 3,
+     "why": "10 derniers matchs : Columbus Blue Jackets 7 victoires · Montréal Canadiens 1"
     },
     "winner": {
      "market": "win_a",
-     "label": "Victoire Los Angeles Kings",
-     "p": 0.5917,
-     "prob": 59,
-     "fair": 1.69,
-     "stars": 2,
-     "why": "10 derniers matchs : San Jose Sharks 3 victoires · Los Angeles Kings 8"
+     "label": "Victoire Montréal Canadiens",
+     "p": 0.5417,
+     "prob": 54,
+     "fair": 1.85,
+     "stars": 2
     },
     "fun": {
      "market": "a2",
-     "label": "Los Angeles Kings gagne par 2 buts d'écart ou plus",
-     "p": 0.394,
+     "label": "Montréal Canadiens gagne par 2 buts d'écart ou plus",
+     "p": 0.3479,
+     "prob": 35,
+     "fair": 2.87,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Nick Suzuki : au moins 1 point",
+     "p": 0.65,
+     "prob": 65,
+     "fair": 1.54,
+     "stars": 3,
+     "player": "Nick Suzuki",
+     "pid": 8480018,
+     "team": "Montréal Canadiens",
+     "why": "12 buts et 16 passes en 27 matchs · 10 derniers matchs : 3 buts, 5 passes · Montréal Canadiens favori (54 %) · 3,3 buts attendus pour Montréal Canadiens"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Cole Caufield marque",
+     "p": 0.37,
+     "prob": 37,
+     "fair": 2.7,
+     "stars": 1,
+     "player": "Cole Caufield",
+     "pid": 8481540,
+     "team": "Montréal Canadiens",
+     "why": "12 buts et 10 passes en 33 matchs · 10 derniers matchs : 0 but, 2 passes · Montréal Canadiens favori (54 %) · 3,3 buts attendus pour Montréal Canadiens"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020516",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-12T20:30:00+00:00",
+   "time": "21:30",
+   "home": "Tampa Bay Lightning",
+   "away": "Pittsburgh Penguins",
+   "state": "FUT",
+   "xgH": 3.74,
+   "xgA": 2.89,
+   "pH": 55,
+   "pD": 15,
+   "pA": 30,
+   "winH": 63,
+   "espn_id": "401892911",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6499,
+     "prob": 65,
+     "fair": 1.54,
+     "stars": 3,
+     "why": "10 derniers matchs : Tampa Bay Lightning 4 victoires · Pittsburgh Penguins 5"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Tampa Bay Lightning",
+     "p": 0.6301,
+     "prob": 63,
+     "fair": 1.59,
+     "stars": 3
+    },
+    "fun": {
+     "market": "wh_o55",
+     "label": "Tampa Bay Lightning gagne et plus de 5,5 buts",
+     "p": 0.4177,
+     "prob": 42,
+     "fair": 2.39,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Jake Guentzel : au moins 1 point",
+     "p": 0.66,
+     "prob": 66,
+     "fair": 1.52,
+     "stars": 3,
+     "player": "Jake Guentzel",
+     "pid": 8477404,
+     "team": "Tampa Bay Lightning",
+     "why": "15 buts et 19 passes en 30 matchs · 10 derniers matchs : 4 buts, 6 passes · Tampa Bay Lightning favori (63 %) · 3,7 buts attendus pour Tampa Bay Lightning"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Jake Guentzel marque",
+     "p": 0.37,
+     "prob": 37,
+     "fair": 2.7,
+     "stars": 1,
+     "player": "Jake Guentzel",
+     "pid": 8477404,
+     "team": "Tampa Bay Lightning",
+     "why": "15 buts et 19 passes en 30 matchs · 10 derniers matchs : 4 buts, 6 passes · Tampa Bay Lightning favori (63 %) · 3,7 buts attendus pour Tampa Bay Lightning"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020517",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-12T20:30:00+00:00",
+   "time": "21:30",
+   "home": "Minnesota Wild",
+   "away": "Winnipeg Jets",
+   "state": "FUT",
+   "xgH": 3.81,
+   "xgA": 2.61,
+   "pH": 61,
+   "pD": 14,
+   "pA": 25,
+   "winH": 68,
+   "espn_id": "401892912",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_h",
+     "label": "Victoire Minnesota Wild",
+     "p": 0.6819,
+     "prob": 68,
+     "fair": 1.47,
+     "stars": 3,
+     "why": "10 derniers matchs : Minnesota Wild 4 victoires · Winnipeg Jets 5"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Minnesota Wild",
+     "p": 0.6819,
+     "prob": 68,
+     "fair": 1.47,
+     "stars": 3,
+     "why": "10 derniers matchs : Minnesota Wild 4 victoires · Winnipeg Jets 5"
+    },
+    "fun": {
+     "market": "wh_o65",
+     "label": "Minnesota Wild gagne et plus de 6,5 buts",
+     "p": 0.3505,
+     "prob": 35,
+     "fair": 2.85,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Kirill Kaprizov : au moins 1 point",
+     "p": 0.72,
+     "prob": 72,
+     "fair": 1.39,
+     "stars": 4,
+     "player": "Kirill Kaprizov",
+     "pid": 8478864,
+     "team": "Minnesota Wild",
+     "why": "21 buts et 31 passes en 34 matchs · 10 derniers matchs : 3 buts, 6 passes · Minnesota Wild favori (68 %) · 3,8 buts attendus pour Minnesota Wild"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Kirill Kaprizov marque",
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
+     "stars": 1,
+     "player": "Kirill Kaprizov",
+     "pid": 8478864,
+     "team": "Minnesota Wild",
+     "why": "21 buts et 31 passes en 34 matchs · 10 derniers matchs : 3 buts, 6 passes · Minnesota Wild favori (68 %) · 3,8 buts attendus pour Minnesota Wild"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020518",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T00:00:00+00:00",
+   "time": "01:00",
+   "home": "Buffalo Sabres",
+   "away": "Anaheim Ducks",
+   "state": "FUT",
+   "xgH": 3.67,
+   "xgA": 3.33,
+   "pH": 47,
+   "pD": 15,
+   "pA": 37,
+   "winH": 55,
+   "espn_id": "401892913",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6999,
+     "prob": 70,
+     "fair": 1.43,
+     "stars": 3,
+     "why": "10 derniers matchs : Buffalo Sabres 5 victoires · Anaheim Ducks 4"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Buffalo Sabres",
+     "p": 0.5529,
+     "prob": 55,
+     "fair": 1.81,
+     "stars": 2
+    },
+    "fun": {
+     "market": "wh_o55",
+     "label": "Buffalo Sabres gagne et plus de 5,5 buts",
+     "p": 0.3897,
      "prob": 39,
-     "fair": 2.54,
+     "fair": 2.57,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Tage Thompson : au moins 1 point",
+     "p": 0.63,
+     "prob": 63,
+     "fair": 1.59,
+     "stars": 3,
+     "player": "Tage Thompson",
+     "pid": 8479420,
+     "team": "Buffalo Sabres",
+     "why": "18 buts et 15 passes en 31 matchs · 10 derniers matchs : 5 buts, 5 passes · Buffalo Sabres favori (55 %) · 3,7 buts attendus pour Buffalo Sabres"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Tage Thompson marque",
+     "p": 0.39,
+     "prob": 39,
+     "fair": 2.56,
+     "stars": 1,
+     "player": "Tage Thompson",
+     "pid": 8479420,
+     "team": "Buffalo Sabres",
+     "why": "18 buts et 15 passes en 31 matchs · 10 derniers matchs : 5 buts, 5 passes · Buffalo Sabres favori (55 %) · 3,7 buts attendus pour Buffalo Sabres"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020519",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T00:00:00+00:00",
+   "time": "01:00",
+   "home": "Toronto Maple Leafs",
+   "away": "Vegas Golden Knights",
+   "state": "FUT",
+   "xgH": 2.68,
+   "xgA": 3.54,
+   "pH": 29,
+   "pD": 15,
+   "pA": 56,
+   "winH": 37,
+   "espn_id": "401892914",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_a",
+     "label": "Victoire Vegas Golden Knights",
+     "p": 0.6299,
+     "prob": 63,
+     "fair": 1.59,
+     "stars": 3,
+     "why": "10 derniers matchs : Toronto Maple Leafs 3 victoires · Vegas Golden Knights 6"
+    },
+    "winner": {
+     "market": "win_a",
+     "label": "Victoire Vegas Golden Knights",
+     "p": 0.6299,
+     "prob": 63,
+     "fair": 1.59,
+     "stars": 3,
+     "why": "10 derniers matchs : Toronto Maple Leafs 3 victoires · Vegas Golden Knights 6"
+    },
+    "fun": {
+     "market": "wa_o55",
+     "label": "Vegas Golden Knights gagne et plus de 5,5 buts",
+     "p": 0.3811,
+     "prob": 38,
+     "fair": 2.62,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Jack Eichel : au moins 1 point",
+     "p": 0.69,
+     "prob": 69,
+     "fair": 1.45,
+     "stars": 3,
+     "player": "Jack Eichel",
+     "pid": 8478403,
+     "team": "Vegas Golden Knights",
+     "why": "13 buts et 28 passes en 33 matchs · 10 derniers matchs : 4 buts, 9 passes · Vegas Golden Knights favori (63 %) · 3,5 buts attendus pour Vegas Golden Knights"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Mark Stone marque",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
+     "stars": 1,
+     "player": "Mark Stone",
+     "pid": 8475913,
+     "team": "Vegas Golden Knights",
+     "why": "12 buts et 15 passes en 29 matchs · 10 derniers matchs : 1 but, 5 passes (joué 6 sur 10) · Vegas Golden Knights favori (63 %) · 3,5 buts attendus pour Vegas Golden Knights"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020520",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T00:00:00+00:00",
+   "time": "01:00",
+   "home": "Ottawa Senators",
+   "away": "Edmonton Oilers",
+   "state": "FUT",
+   "xgH": 3.01,
+   "xgA": 2.52,
+   "pH": 50,
+   "pD": 17,
+   "pA": 33,
+   "winH": 58,
+   "espn_id": "401892915",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_h",
+     "label": "Victoire Ottawa Senators",
+     "p": 0.5845,
+     "prob": 58,
+     "fair": 1.71,
+     "stars": 2,
+     "why": "10 derniers matchs : Ottawa Senators 7 victoires · Edmonton Oilers 6"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Ottawa Senators",
+     "p": 0.5845,
+     "prob": 58,
+     "fair": 1.71,
+     "stars": 2,
+     "why": "10 derniers matchs : Ottawa Senators 7 victoires · Edmonton Oilers 6"
+    },
+    "fun": {
+     "market": "h2",
+     "label": "Ottawa Senators gagne par 2 buts d'écart ou plus",
+     "p": 0.3692,
+     "prob": 37,
+     "fair": 2.71,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Tim Stützle : au moins 1 point",
+     "p": 0.58,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
+     "player": "Tim Stützle",
+     "pid": 8482116,
+     "team": "Ottawa Senators",
+     "why": "17 buts et 22 passes en 34 matchs · 10 derniers matchs : 4 buts, 4 passes · Ottawa Senators favori (58 %) · 3,0 buts attendus pour Ottawa Senators"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Tim Stützle marque",
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
+     "stars": 1,
+     "player": "Tim Stützle",
+     "pid": 8482116,
+     "team": "Ottawa Senators",
+     "why": "17 buts et 22 passes en 34 matchs · 10 derniers matchs : 4 buts, 4 passes · Ottawa Senators favori (58 %) · 3,0 buts attendus pour Ottawa Senators"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020521",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T00:00:00+00:00",
+   "time": "01:00",
+   "home": "Detroit Red Wings",
+   "away": "Florida Panthers",
+   "state": "FUT",
+   "xgH": 2.82,
+   "xgA": 3.38,
+   "pH": 33,
+   "pD": 16,
+   "pA": 51,
+   "winH": 42,
+   "espn_id": "401892916",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.5869,
+     "prob": 59,
+     "fair": 1.7,
+     "stars": 2,
+     "why": "10 derniers matchs : Detroit Red Wings 2 victoires · Florida Panthers 7"
+    },
+    "winner": {
+     "market": "win_a",
+     "label": "Victoire Florida Panthers",
+     "p": 0.5841,
+     "prob": 58,
+     "fair": 1.71,
+     "stars": 2
+    },
+    "fun": {
+     "market": "a2",
+     "label": "Florida Panthers gagne par 2 buts d'écart ou plus",
+     "p": 0.3867,
+     "prob": 39,
+     "fair": 2.59,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Matthew Tkachuk : au moins 1 point",
+     "p": 0.66,
+     "prob": 66,
+     "fair": 1.52,
+     "stars": 3,
+     "player": "Matthew Tkachuk",
+     "pid": 8479314,
+     "team": "Florida Panthers",
+     "why": "8 buts et 32 passes en 32 matchs · 10 derniers matchs : 3 buts, 7 passes · Florida Panthers favori (58 %) · 3,4 buts attendus pour Florida Panthers"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Sam Reinhart marque",
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
+     "stars": 1,
+     "player": "Sam Reinhart",
+     "pid": 8477933,
+     "team": "Florida Panthers",
+     "why": "13 buts et 17 passes en 32 matchs · 10 derniers matchs : 1 but, 7 passes · Florida Panthers favori (58 %) · 3,4 buts attendus pour Florida Panthers"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020522",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T00:00:00+00:00",
+   "time": "01:00",
+   "home": "Chicago Blackhawks",
+   "away": "Utah Mammoth",
+   "state": "FUT",
+   "xgH": 2.67,
+   "xgA": 3.77,
+   "pH": 26,
+   "pD": 15,
+   "pA": 59,
+   "winH": 34,
+   "espn_id": "401892917",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_a",
+     "label": "Victoire Utah Mammoth",
+     "p": 0.6618,
+     "prob": 66,
+     "fair": 1.51,
+     "stars": 3,
+     "why": "10 derniers matchs : Chicago Blackhawks 5 victoires · Utah Mammoth 6"
+    },
+    "winner": {
+     "market": "win_a",
+     "label": "Victoire Utah Mammoth",
+     "p": 0.6618,
+     "prob": 66,
+     "fair": 1.51,
+     "stars": 3,
+     "why": "10 derniers matchs : Chicago Blackhawks 5 victoires · Utah Mammoth 6"
+    },
+    "fun": {
+     "market": "wa_o65",
+     "label": "Utah Mammoth gagne et plus de 6,5 buts",
+     "p": 0.3412,
+     "prob": 34,
+     "fair": 2.93,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Clayton Keller : au moins 1 point",
+     "p": 0.66,
+     "prob": 66,
+     "fair": 1.52,
+     "stars": 3,
+     "player": "Clayton Keller",
+     "pid": 8479343,
+     "team": "Utah Mammoth",
+     "why": "8 buts et 26 passes en 32 matchs · 10 derniers matchs : 3 buts, 2 passes (joué 9 sur 10) · Utah Mammoth favori (66 %) · 3,8 buts attendus pour Utah Mammoth"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Logan Cooley marque",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
+     "stars": 1,
+     "player": "Logan Cooley",
+     "pid": 8483431,
+     "team": "Utah Mammoth",
+     "why": "17 buts et 18 passes en 29 matchs · 10 derniers matchs : 6 buts, 6 passes (joué 9 sur 10) · Utah Mammoth favori (66 %) · 3,8 buts attendus pour Utah Mammoth"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020523",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T01:00:00+00:00",
+   "time": "02:00",
+   "home": "Dallas Stars",
+   "away": "St. Louis Blues",
+   "state": "FUT",
+   "xgH": 2.99,
+   "xgA": 2.52,
+   "pH": 49,
+   "pD": 17,
+   "pA": 34,
+   "winH": 58,
+   "espn_id": "401892918",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_h",
+     "label": "Victoire Dallas Stars",
+     "p": 0.5815,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
+     "why": "10 derniers matchs : Dallas Stars 7 victoires · St. Louis Blues 6"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Dallas Stars",
+     "p": 0.5815,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
+     "why": "10 derniers matchs : Dallas Stars 7 victoires · St. Louis Blues 6"
+    },
+    "fun": {
+     "market": "h2",
+     "label": "Dallas Stars gagne par 2 buts d'écart ou plus",
+     "p": 0.3659,
+     "prob": 37,
+     "fair": 2.73,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Jason Robertson : au moins 1 point",
+     "p": 0.64,
+     "prob": 64,
+     "fair": 1.56,
+     "stars": 3,
+     "player": "Jason Robertson",
+     "pid": 8480027,
+     "team": "Dallas Stars",
+     "why": "16 buts et 22 passes en 30 matchs · 10 derniers matchs : 6 buts, 10 passes · Dallas Stars favori (58 %) · 3,0 buts attendus pour Dallas Stars"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Jason Robertson marque",
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
+     "stars": 1,
+     "player": "Jason Robertson",
+     "pid": 8480027,
+     "team": "Dallas Stars",
+     "why": "16 buts et 22 passes en 30 matchs · 10 derniers matchs : 6 buts, 10 passes · Dallas Stars favori (58 %) · 3,0 buts attendus pour Dallas Stars"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020524",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T02:00:00+00:00",
+   "time": "03:00",
+   "home": "Colorado Avalanche",
+   "away": "Washington Capitals",
+   "state": "FUT",
+   "xgH": 4.0,
+   "xgA": 2.9,
+   "pH": 59,
+   "pD": 14,
+   "pA": 27,
+   "winH": 66,
+   "espn_id": "401892919",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6856,
+     "prob": 69,
+     "fair": 1.46,
+     "stars": 3,
+     "why": "10 derniers matchs : Colorado Avalanche 8 victoires · Washington Capitals 6"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Colorado Avalanche",
+     "p": 0.6622,
+     "prob": 66,
+     "fair": 1.51,
+     "stars": 3
+    },
+    "fun": {
+     "market": "wh_o65",
+     "label": "Colorado Avalanche gagne et plus de 6,5 buts",
+     "p": 0.387,
+     "prob": 39,
+     "fair": 2.58,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Martin Necas : au moins 1 point",
+     "p": 0.69,
+     "prob": 69,
+     "fair": 1.45,
+     "stars": 3,
+     "player": "Martin Necas",
+     "pid": 8480039,
+     "team": "Colorado Avalanche",
+     "why": "12 buts et 19 passes en 27 matchs · 10 derniers matchs : 2 buts, 5 passes (joué 6 sur 10) · Colorado Avalanche favori (66 %) · 4,0 buts attendus pour Colorado Avalanche"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Martin Necas marque",
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
+     "stars": 1,
+     "player": "Martin Necas",
+     "pid": 8480039,
+     "team": "Colorado Avalanche",
+     "why": "12 buts et 19 passes en 27 matchs · 10 derniers matchs : 2 buts, 5 passes (joué 6 sur 10) · Colorado Avalanche favori (66 %) · 4,0 buts attendus pour Colorado Avalanche"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020525",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T03:00:00+00:00",
+   "time": "04:00",
+   "home": "Los Angeles Kings",
+   "away": "Vancouver Canucks",
+   "state": "FUT",
+   "xgH": 3.87,
+   "xgA": 2.29,
+   "pH": 67,
+   "pD": 14,
+   "pA": 20,
+   "winH": 74,
+   "espn_id": "401892920",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_h",
+     "label": "Victoire Los Angeles Kings",
+     "p": 0.7376,
+     "prob": 74,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Los Angeles Kings 7 victoires · Vancouver Canucks 1"
+    },
+    "winner": {
+     "market": "win_h",
+     "label": "Victoire Los Angeles Kings",
+     "p": 0.7376,
+     "prob": 74,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Los Angeles Kings 7 victoires · Vancouver Canucks 1"
+    },
+    "fun": {
+     "market": "h3",
+     "label": "Los Angeles Kings gagne par 3 buts d'écart ou plus",
+     "p": 0.3606,
+     "prob": 36,
+     "fair": 2.77,
      "stars": 1
     },
     "player": {
      "market": "point",
      "label": "Artemi Panarin : au moins 1 point",
-     "p": 0.69,
-     "prob": 69,
-     "fair": 1.45,
-     "stars": 3,
+     "p": 0.75,
+     "prob": 75,
+     "fair": 1.33,
+     "stars": 4,
      "player": "Artemi Panarin",
      "pid": 8478550,
      "team": "Los Angeles Kings",
-     "why": "12 buts et 18 passes en 24 matchs · 10 derniers matchs : 4 buts, 7 passes (joué 7 sur 10) · Los Angeles Kings favori (59 %) · 3,4 buts attendus pour Los Angeles Kings"
+     "why": "12 buts et 18 passes en 24 matchs · 10 derniers matchs : 5 buts, 8 passes (joué 8 sur 10) · Los Angeles Kings favori (74 %) · 3,9 buts attendus pour Los Angeles Kings"
     },
     "scorer": {
      "market": "goal",
      "label": "Artemi Panarin marque",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
+     "p": 0.39,
+     "prob": 39,
+     "fair": 2.56,
      "stars": 1,
      "player": "Artemi Panarin",
      "pid": 8478550,
      "team": "Los Angeles Kings",
-     "why": "12 buts et 18 passes en 24 matchs · 10 derniers matchs : 4 buts, 7 passes (joué 7 sur 10) · Los Angeles Kings favori (59 %) · 3,4 buts attendus pour Los Angeles Kings"
+     "why": "12 buts et 18 passes en 24 matchs · 10 derniers matchs : 5 buts, 8 passes (joué 8 sur 10) · Los Angeles Kings favori (74 %) · 3,9 buts attendus pour Los Angeles Kings"
+    }
+   }
+  },
+  {
+   "id": "nhl-2026020526",
+   "sport": "nhl",
+   "league": "NHL",
+   "kickoff": "2026-12-13T03:00:00+00:00",
+   "time": "04:00",
+   "home": "Seattle Kraken",
+   "away": "Nashville Predators",
+   "state": "FUT",
+   "xgH": 2.62,
+   "xgA": 3.35,
+   "pH": 31,
+   "pD": 16,
+   "pA": 53,
+   "winH": 39,
+   "espn_id": "401892921",
+   "edate": "20261212",
+   "picks": {
+    "main": {
+     "market": "win_a",
+     "label": "Victoire Nashville Predators",
+     "p": 0.6115,
+     "prob": 61,
+     "fair": 1.64,
+     "stars": 3,
+     "why": "10 derniers matchs : Seattle Kraken 4 victoires · Nashville Predators 5"
+    },
+    "winner": {
+     "market": "win_a",
+     "label": "Victoire Nashville Predators",
+     "p": 0.6115,
+     "prob": 61,
+     "fair": 1.64,
+     "stars": 3,
+     "why": "10 derniers matchs : Seattle Kraken 4 victoires · Nashville Predators 5"
+    },
+    "fun": {
+     "market": "a2",
+     "label": "Nashville Predators gagne par 2 buts d'écart ou plus",
+     "p": 0.4102,
+     "prob": 41,
+     "fair": 2.44,
+     "stars": 1
+    },
+    "player": {
+     "market": "point",
+     "label": "Filip Forsberg : au moins 1 point",
+     "p": 0.63,
+     "prob": 63,
+     "fair": 1.59,
+     "stars": 3,
+     "player": "Filip Forsberg",
+     "pid": 8476887,
+     "team": "Nashville Predators",
+     "why": "12 buts et 24 passes en 32 matchs · 10 derniers matchs : 4 buts, 8 passes · Nashville Predators favori (61 %) · 3,3 buts attendus pour Nashville Predators"
+    },
+    "scorer": {
+     "market": "goal",
+     "label": "Steven Stamkos marque",
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
+     "stars": 1,
+     "player": "Steven Stamkos",
+     "pid": 8474564,
+     "team": "Nashville Predators",
+     "why": "18 buts et 18 passes en 32 matchs · 10 derniers matchs : 6 buts, 7 passes · Nashville Predators favori (61 %) · 3,3 buts attendus pour Nashville Predators"
     }
    }
   }
@@ -2071,11 +2714,11 @@
  "summary": {
   "date": "2026-12-12",
   "yesterday": {
-   "n": 69,
-   "ok": 31
+   "n": 85,
+   "ok": 41
   },
   "foot": 21,
-  "nhl": 4,
+  "nhl": 13,
   "top": [
    {
     "label": "Nul ou Barcelona",
