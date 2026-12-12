@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:32+01:00",
+ "generated": "2026-12-12T14:57+01:00",
  "date": "2026-12-12",
  "nhl_date": "2026-12-12",
  "foot": [
@@ -813,24 +813,24 @@
    "form_a": "VVVVD",
    "rank_h": 1,
    "rank_a": 8,
-   "pH": 60,
+   "pH": 63,
    "pD": 21,
-   "pA": 19,
+   "pA": 16,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
    "xgH": 2.03,
-   "xgA": 1.07,
+   "xgA": 0.91,
    "scores": [
-    "2-1",
-    "1-1",
-    "2-0"
+    "2-0",
+    "1-0",
+    "2-1"
    ],
    "scorep": [
-    10,
-    10,
-    9
+    11,
+    11,
+    10
    ],
-   "over25": 60,
-   "btts": 57,
+   "over25": 56,
+   "btts": 52,
    "squad_h": [
     {
      "name": "Felix Nmecha",
@@ -850,7 +850,8 @@
      "p_dec": 51,
      "pid": "281122",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Serhou Guirassy",
@@ -870,7 +871,8 @@
      "p_dec": 44,
      "pid": "186381",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Fábio Silva",
@@ -890,7 +892,8 @@
      "p_dec": 42,
      "pid": "291629",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Maximilian Beier",
@@ -910,27 +913,8 @@
      "p_dec": 47,
      "pid": "290639",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Daniel Svensson",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Dortmund",
-     "goals": 1,
-     "assists": 0,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 11,
-     "p_dec": 13,
-     "pid": "310709",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Nico Schlotterbeck",
@@ -950,30 +934,32 @@
      "p_dec": 12,
      "pid": "286828",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Jobe Bellingham",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Dortmund",
+     "goals": 0,
+     "assists": 2,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 2
+     },
+     "p_goal": 3,
+     "p_dec": 25,
+     "pid": "324820",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
-    {
-     "name": "Michael Gregoritsch",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Augsburg",
-     "goals": 7,
-     "assists": 0,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 6,
-      "a": 0
-     },
-     "p_goal": 24,
-     "p_dec": 25,
-     "pid": "146804",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
     {
      "name": "Fabian Rieder",
      "pos": "Milieu",
@@ -988,11 +974,12 @@
       "g": 2,
       "a": 5
      },
-     "p_goal": 11,
-     "p_dec": 30,
+     "p_goal": 9,
+     "p_dec": 26,
      "pid": "308908",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Robin Fellhauer",
@@ -1008,11 +995,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 12,
+     "p_goal": 9,
+     "p_dec": 11,
      "pid": "306928",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Juma Bah",
@@ -1028,31 +1016,33 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 8,
-     "p_dec": 8,
+     "p_goal": 7,
+     "p_dec": 7,
      "pid": "370703",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Rodrigo Ribeiro",
+     "name": "Michael Gregoritsch",
      "pos": "Attaquant",
      "side": "a",
      "team": "Augsburg",
-     "goals": 2,
+     "goals": 7,
      "assists": 0,
      "apps": 11,
      "l10": {
       "n": 10,
       "gp": 9,
-      "g": 1,
+      "g": 6,
       "a": 0
      },
      "p_goal": 7,
-     "p_dec": 8,
-     "pid": "332689",
+     "p_dec": 7,
+     "pid": "146804",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Anton Kade",
@@ -1069,10 +1059,32 @@
       "a": 0
      },
      "p_goal": 6,
-     "p_dec": 10,
+     "p_dec": 8,
      "pid": "333837",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Rodrigo Ribeiro",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Augsburg",
+     "goals": 2,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "332689",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
@@ -1080,60 +1092,62 @@
     "Augsburg : 8e, 18 points, 29 buts marqués et 21 encaissés en 12 matchs.",
     "Dortmund : 14 buts marqués et 7 encaissés sur ses 10 derniers matchs de championnat.",
     "Augsburg : 22 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat.",
-    "Dortmund a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Dortmund a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Augsburg : attaque revue à la baisse (−15 %) d'après la compo officielle (Michael Gregoritsch ne commence pas).",
+    "Compositions officielles prises en compte : Michael Gregoritsch (remplaçant) ne commence pas le match."
    ],
-   "reading": "Dortmund est favori sans écraser le match (60 %).",
+   "reading": "Dortmund est nettement favori (63 %).",
    "stakes": "Dortmund est leader (27 points).",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Dortmund ou nul",
-     "p": 0.8074,
-     "prob": 81,
-     "fair": 1.24,
+     "p": 0.8403,
+     "prob": 84,
+     "fair": 1.19,
      "stars": 5,
      "why": "10 derniers matchs : Dortmund 14 marqués / 7 encaissés · Augsburg 22 / 20"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Dortmund",
-     "p": 0.597,
-     "prob": 60,
-     "fair": 1.68,
-     "stars": 2
+     "p": 0.6346,
+     "prob": 63,
+     "fair": 1.58,
+     "stars": 3
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0993,
-     "prob": 10,
-     "fair": 10.07,
+     "label": "Score exact 2-0",
+     "p": 0.1091,
+     "prob": 11,
+     "fair": 9.16,
      "stars": 1,
-     "value": "2-1"
+     "value": "2-0"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Dortmund gagne et plus de 2,5 buts",
-     "p": 0.4121,
-     "prob": 41,
-     "fair": 2.43,
+     "p": 0.4181,
+     "prob": 42,
+     "fair": 2.39,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_h",
       "label": "Dortmund mène à la mi-temps et gagne le match",
-      "p": 0.385,
-      "prob": 38,
-      "fair": 2.6,
+      "p": 0.4126,
+      "prob": 41,
+      "fair": 2.42,
       "stars": 1
      },
      {
-      "market": "o35",
-      "label": "Plus de 3,5 buts",
-      "p": 0.3748,
-      "prob": 37,
-      "fair": 2.67,
+      "market": "h2",
+      "label": "Dortmund gagne avec 2 buts d'écart ou plus",
+      "p": 0.3925,
+      "prob": 39,
+      "fair": 2.55,
       "stars": 1
      }
     ],
@@ -1146,10 +1160,11 @@
      "stars": 1,
      "player": "Felix Nmecha",
      "team": "Dortmund",
+     "lineup": "start",
      "pid": "281122",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · Dortmund favori (60 %) · 2,0 buts attendus pour Dortmund"
+     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · titulaire · Dortmund favori (63 %) · 2,0 buts attendus pour Dortmund"
     },
     "decisive": {
      "market": "dec",
@@ -1165,10 +1180,11 @@
       6,
       0
      ],
+     "lineup": "start",
      "pid": "281122",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · Dortmund favori (60 %) · 2,0 buts attendus pour Dortmund"
+     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 6 buts, 0 passe · titulaire · Dortmund favori (63 %) · 2,0 buts attendus pour Dortmund"
     }
    },
    "second": {
@@ -1195,24 +1211,24 @@
    "form_a": "NDVNV",
    "rank_h": 13,
    "rank_a": 5,
-   "pH": 28,
-   "pD": 21,
-   "pA": 52,
+   "pH": 29,
+   "pD": 23,
+   "pA": 48,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.52,
-   "xgA": 2.12,
+   "xgH": 1.38,
+   "xgA": 1.84,
    "scores": [
-    "1-2",
     "1-1",
-    "2-2"
+    "1-2",
+    "0-1"
    ],
    "scorep": [
+    10,
     9,
-    8,
     7
    ],
-   "over25": 70,
-   "btts": 69,
+   "over25": 63,
+   "btts": 63,
    "squad_h": [
     {
      "name": "Said El Mala",
@@ -1228,31 +1244,12 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 33,
-     "p_dec": 41,
+     "p_goal": 31,
+     "p_dec": 38,
      "pid": "380795",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Marius Bulter",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Cologne",
-     "goals": 4,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 29,
-     "p_dec": 31,
-     "pid": "275797",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Mikey Moore",
@@ -1268,11 +1265,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 13,
-     "p_dec": 22,
+     "p_goal": 11,
+     "p_dec": 20,
      "pid": "365332",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Linton Maina",
@@ -1288,11 +1286,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 24,
+     "p_goal": 9,
+     "p_dec": 22,
      "pid": "231173",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Ísak Jóhannesson",
@@ -1308,54 +1307,57 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 13,
+     "p_goal": 9,
+     "p_dec": 12,
      "pid": "286815",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Ragnar Ache",
+     "name": "Marius Bulter",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Cologne",
+     "goals": 4,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
+      "a": 0
+     },
+     "p_goal": 9,
+     "p_dec": 10,
+     "pid": "275797",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Malek El Mala",
      "pos": "Attaquant",
      "side": "h",
      "team": "Cologne",
      "goals": 1,
-     "assists": 0,
-     "apps": 6,
+     "assists": 1,
+     "apps": 3,
      "l10": {
       "n": 10,
-      "gp": 4,
+      "gp": 3,
       "g": 1,
-      "a": 0
+      "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 10,
-     "pid": "255355",
+     "p_goal": 8,
+     "p_dec": 15,
+     "pid": "384155",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
-    {
-     "name": "Christopher Nkunku",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "RB Leipzig",
-     "goals": 6,
-     "assists": 3,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 6,
-      "a": 2
-     },
-     "p_goal": 31,
-     "p_dec": 41,
-     "pid": "222176",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
     {
      "name": "Rômulo",
      "pos": "Attaquant",
@@ -1370,11 +1372,12 @@
       "g": 6,
       "a": 0
      },
-     "p_goal": 31,
-     "p_dec": 32,
+     "p_goal": 28,
+     "p_dec": 29,
      "pid": "324766",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Antonio Nusa",
@@ -1390,31 +1393,12 @@
       "g": 4,
       "a": 7
      },
-     "p_goal": 24,
-     "p_dec": 51,
+     "p_goal": 21,
+     "p_dec": 46,
      "pid": "319368",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Tidiam Gomis",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "RB Leipzig",
-     "goals": 3,
-     "assists": 4,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 18,
-     "p_dec": 32,
-     "pid": "366911",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Christoph Baumgartner",
@@ -1430,126 +1414,175 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 17,
+     "p_goal": 14,
+     "p_dec": 15,
      "pid": "274897",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Rocco Reitz",
+     "name": "Ezechiel Banzuzi",
      "pos": "Milieu",
+     "side": "a",
+     "team": "RB Leipzig",
+     "goals": 2,
+     "assists": 2,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 11,
+     "p_dec": 21,
+     "pid": "330233",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Ridle Baku",
+     "pos": "Défenseur",
      "side": "a",
      "team": "RB Leipzig",
      "goals": 3,
      "assists": 0,
-     "apps": 8,
+     "apps": 9,
      "l10": {
       "n": 10,
       "gp": 7,
-      "g": 2,
+      "g": 1,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 15,
-     "pid": "307364",
+     "p_goal": 10,
+     "p_dec": 10,
+     "pid": "258963",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Christopher Nkunku",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "RB Leipzig",
+     "goals": 6,
+     "assists": 3,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 6,
+      "a": 2
+     },
+     "p_goal": 9,
+     "p_dec": 13,
+     "pid": "222176",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Cologne : 13e, 13 points, 16 buts marqués et 17 encaissés en 12 matchs.",
     "RB Leipzig : 5e, 22 points, 35 buts marqués et 19 encaissés en 12 matchs.",
     "Cologne : 12 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
-    "RB Leipzig : 31 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
+    "RB Leipzig : 31 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Cologne : attaque revue à la baisse (−9 %) d'après la compo officielle (Marius Bulter ne commence pas).",
+    "RB Leipzig : attaque revue à la baisse (−13 %) d'après la compo officielle (Christopher Nkunku ne commence pas).",
+    "Compositions officielles prises en compte : Marius Bulter (remplaçant), Christopher Nkunku (remplaçant), Tidiam Gomis (remplaçant) ne commencent pas le match."
    ],
-   "reading": "RB Leipzig est favori sans écraser le match (52 %).",
+   "reading": "RB Leipzig est favori sans écraser le match (48 %).",
    "stakes": "Cologne (13e) lutte pour le maintien, 3 points d'avance sur la zone rouge. RB Leipzig (5e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou RB Leipzig",
-     "p": 0.7244,
-     "prob": 72,
-     "fair": 1.38,
+     "p": 0.7104,
+     "prob": 71,
+     "fair": 1.41,
      "stars": 4,
      "why": "10 derniers matchs : Cologne 12 marqués / 11 encaissés · RB Leipzig 31 / 16"
     },
     "winner": {
      "market": "2",
      "label": "Victoire RB Leipzig",
-     "p": 0.5153,
-     "prob": 52,
-     "fair": 1.94,
-     "stars": 2
+     "p": 0.4836,
+     "prob": 48,
+     "fair": 2.07,
+     "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0898,
+     "p": 0.0933,
      "prob": 9,
-     "fair": 11.14,
+     "fair": 10.72,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
-     "market": "wa_o25",
-     "label": "RB Leipzig gagne et plus de 2,5 buts",
-     "p": 0.4004,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4039,
      "prob": 40,
-     "fair": 2.5,
+     "fair": 2.48,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "htft_a",
-      "label": "RB Leipzig mène à la mi-temps et gagne le match",
-      "p": 0.3284,
-      "prob": 33,
-      "fair": 3.05,
+      "market": "wa_o25",
+      "label": "RB Leipzig gagne et plus de 2,5 buts",
+      "p": 0.3432,
+      "prob": 34,
+      "fair": 2.91,
       "stars": 1
      },
      {
-      "market": "wa_btts",
-      "label": "RB Leipzig gagne et les deux équipes marquent",
-      "p": 0.3224,
-      "prob": 32,
-      "fair": 3.1,
+      "market": "htft_a",
+      "label": "RB Leipzig mène à la mi-temps et gagne le match",
+      "p": 0.3009,
+      "prob": 30,
+      "fair": 3.32,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "Christopher Nkunku marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
+     "label": "Rômulo marque",
+     "p": 0.28,
+     "prob": 28,
+     "fair": 3.57,
      "stars": 1,
-     "player": "Christopher Nkunku",
+     "player": "Rômulo",
      "team": "RB Leipzig",
-     "pid": "222176",
+     "lineup": "start",
+     "pid": "324766",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 6 buts, 2 passes (joué 8 sur 10) · RB Leipzig favori (52 %) · 2,1 buts attendus pour RB Leipzig"
+     "why": "6 buts et 0 passe en 10 matchs · titulaire · RB Leipzig favori (48 %) · 1,8 buts attendus pour RB Leipzig"
     },
     "decisive": {
      "market": "dec",
-     "label": "Christopher Nkunku buteur ou passeur",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "label": "Rômulo buteur ou passeur",
+     "p": 0.29,
+     "prob": 29,
+     "fair": 3.45,
      "stars": 1,
-     "player": "Christopher Nkunku",
+     "player": "Rômulo",
      "team": "RB Leipzig",
      "base": [
       10,
       6,
-      3
+      0
      ],
-     "pid": "222176",
+     "lineup": "start",
+     "pid": "324766",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 3 passes en 10 matchs · 10 derniers matchs : 6 buts, 2 passes (joué 8 sur 10) · RB Leipzig favori (52 %) · 2,1 buts attendus pour RB Leipzig"
+     "why": "6 buts et 0 passe en 10 matchs · titulaire · RB Leipzig favori (48 %) · 1,8 buts attendus pour RB Leipzig"
     }
    },
    "second": {
@@ -1576,24 +1609,24 @@
    "form_a": "VDDDV",
    "rank_h": 14,
    "rank_a": 10,
-   "pH": 50,
-   "pD": 21,
-   "pA": 28,
+   "pH": 52,
+   "pD": 22,
+   "pA": 25,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.09,
-   "xgA": 1.54,
+   "xgH": 1.91,
+   "xgA": 1.26,
    "scores": [
-    "2-1",
     "1-1",
-    "2-2"
+    "2-1",
+    "1-0"
    ],
    "scorep": [
-    9,
-    9,
-    7
+    10,
+    10,
+    8
    ],
-   "over25": 70,
-   "btts": 69,
+   "over25": 61,
+   "btts": 61,
    "squad_h": [
     {
      "name": "Stefano Marino",
@@ -1609,11 +1642,12 @@
       "g": 5,
       "a": 0
      },
-     "p_goal": 45,
-     "p_dec": 47,
+     "p_goal": 42,
+     "p_dec": 44,
      "pid": "332543",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Steffen Tigges",
@@ -1629,51 +1663,12 @@
       "g": 3,
       "a": 2
      },
-     "p_goal": 30,
-     "p_dec": 44,
+     "p_goal": 27,
+     "p_dec": 41,
      "pid": "231764",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Gabriel Vidovic",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Paderborn",
-     "goals": 1,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 16,
-     "p_dec": 27,
-     "pid": "323936",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Marvin Pieringer",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Paderborn",
-     "goals": 1,
-     "assists": 0,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 14,
-     "p_dec": 16,
-     "pid": "312389",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Santiago Castaneda",
@@ -1689,15 +1684,16 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 19,
+     "p_goal": 12,
+     "p_dec": 17,
      "pid": "338837",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Raphael Obermair",
-     "pos": "Milieu",
+     "name": "Jano Horst",
+     "pos": "Défenseur",
      "side": "h",
      "team": "Paderborn",
      "goals": 1,
@@ -1709,34 +1705,57 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 18,
-     "pid": "251639",
+     "p_goal": 10,
+     "p_dec": 11,
+     "pid": "366370",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Felix Götze",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Paderborn",
+     "goals": 1,
+     "assists": 1,
+     "apps": 7,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 9,
+     "p_dec": 18,
+     "pid": "245940",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Gabriel Vidovic",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Paderborn",
+     "goals": 1,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 4,
+     "p_dec": 8,
+     "pid": "323936",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
-    {
-     "name": "Maurice Krattenmacher",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Elversberg",
-     "goals": 5,
-     "assists": 2,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 25,
-     "p_dec": 36,
-     "pid": "358496",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
     {
      "name": "Noel Futkeu",
      "pos": "Attaquant",
@@ -1751,11 +1770,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 20,
-     "p_dec": 23,
+     "p_goal": 17,
+     "p_dec": 19,
      "pid": "306991",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Lukas Petkov",
@@ -1771,11 +1791,12 @@
       "g": 1,
       "a": 2
      },
-     "p_goal": 15,
-     "p_dec": 31,
+     "p_goal": 12,
+     "p_dec": 26,
      "pid": "310692",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Francis-Ikechukwu Onyeka",
@@ -1791,11 +1812,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 18,
+     "p_goal": 11,
+     "p_dec": 15,
      "pid": "379180",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Lasse Günther",
@@ -1811,114 +1833,141 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 15,
+     "p_goal": 11,
+     "p_dec": 12,
      "pid": "321061",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Cole Campbell",
-     "pos": "Attaquant",
+     "name": "Felix Keidel",
+     "pos": "Défenseur",
      "side": "a",
      "team": "Elversberg",
      "goals": 2,
-     "assists": 0,
-     "apps": 10,
+     "assists": 1,
+     "apps": 12,
      "l10": {
       "n": 10,
-      "gp": 8,
+      "gp": 10,
       "g": 1,
-      "a": 0
+      "a": 1
      },
-     "p_goal": 12,
-     "p_dec": 13,
-     "pid": "379024",
+     "p_goal": 9,
+     "p_dec": 15,
+     "pid": "340739",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Maurice Krattenmacher",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Elversberg",
+     "goals": 5,
+     "assists": 2,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
+      "a": 2
+     },
+     "p_goal": 7,
+     "p_dec": 11,
+     "pid": "358496",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Paderborn : 14e, 13 points, 16 buts marqués et 17 encaissés en 12 matchs.",
     "Elversberg : 10e, 16 points, 22 buts marqués et 26 encaissés en 12 matchs.",
     "Paderborn : 16 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Elversberg : 15 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat."
+    "Elversberg : 15 buts marqués et 21 encaissés sur ses 10 derniers matchs de championnat.",
+    "Paderborn : attaque revue à la baisse (−9 %) d'après la compo officielle.",
+    "Elversberg : attaque revue à la baisse (−18 %) d'après la compo officielle (Maurice Krattenmacher ne commence pas).",
+    "Compositions officielles prises en compte : Maurice Krattenmacher (remplaçant) ne commence pas le match."
    ],
-   "reading": "Paderborn est favori sans écraser le match (50 %).",
+   "reading": "Paderborn est favori sans écraser le match (52 %).",
    "stakes": "Paderborn (14e) lutte pour le maintien, 3 points d'avance sur la zone rouge. Adversaires directs au classement : 3 points d'écart.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Paderborn ou nul",
-     "p": 0.7156,
-     "prob": 72,
-     "fair": 1.4,
+     "p": 0.7478,
+     "prob": 75,
+     "fair": 1.34,
      "stars": 4,
      "why": "10 derniers matchs : Paderborn 16 marqués / 16 encaissés · Elversberg 15 / 21"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Paderborn",
-     "p": 0.5049,
-     "prob": 50,
-     "fair": 1.98,
+     "p": 0.5248,
+     "prob": 52,
+     "fair": 1.91,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0892,
-     "prob": 9,
-     "fair": 11.21,
+     "p": 0.0965,
+     "prob": 10,
+     "fair": 10.37,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Paderborn gagne et plus de 2,5 buts",
-     "p": 0.3915,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.3911,
      "prob": 39,
-     "fair": 2.55,
+     "fair": 2.56,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "htft_h",
-      "label": "Paderborn mène à la mi-temps et gagne le match",
-      "p": 0.3205,
-      "prob": 32,
-      "fair": 3.12,
+      "market": "wh_o25",
+      "label": "Paderborn gagne et plus de 2,5 buts",
+      "p": 0.3684,
+      "prob": 37,
+      "fair": 2.71,
       "stars": 1
      },
      {
-      "market": "wh_btts",
-      "label": "Paderborn gagne et les deux équipes marquent",
-      "p": 0.3169,
-      "prob": 32,
-      "fair": 3.16,
+      "market": "htft_h",
+      "label": "Paderborn mène à la mi-temps et gagne le match",
+      "p": 0.3306,
+      "prob": 33,
+      "fair": 3.02,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Stefano Marino marque",
-     "p": 0.45,
-     "prob": 45,
-     "fair": 2.22,
+     "p": 0.42,
+     "prob": 42,
+     "fair": 2.38,
      "stars": 1,
      "player": "Stefano Marino",
      "team": "Paderborn",
+     "lineup": "start",
      "pid": "332543",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · Paderborn favori (50 %) · 2,1 buts attendus pour Paderborn"
+     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · titulaire · Paderborn favori (52 %) · 1,9 buts attendus pour Paderborn"
     },
     "decisive": {
      "market": "dec",
      "label": "Stefano Marino buteur ou passeur",
-     "p": 0.47,
-     "prob": 47,
-     "fair": 2.13,
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
      "stars": 1,
      "player": "Stefano Marino",
      "team": "Paderborn",
@@ -1927,10 +1976,11 @@
       5,
       0
      ],
+     "lineup": "start",
      "pid": "332543",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · Paderborn favori (50 %) · 2,1 buts attendus pour Paderborn"
+     "why": "5 buts et 0 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · titulaire · Paderborn favori (52 %) · 1,9 buts attendus pour Paderborn"
     }
    },
    "second": {
@@ -1957,25 +2007,46 @@
    "form_a": "DDDDN",
    "rank_h": 12,
    "rank_a": 17,
-   "pH": 67,
-   "pD": 18,
-   "pA": 15,
+   "pH": 57,
+   "pD": 23,
+   "pA": 19,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.33,
-   "xgA": 1.01,
+   "xgH": 1.75,
+   "xgA": 0.9,
    "scores": [
-    "2-1",
-    "2-0",
-    "1-1"
+    "1-0",
+    "1-1",
+    "2-0"
    ],
    "scorep": [
-    10,
-    10,
-    8
+    12,
+    11,
+    11
    ],
-   "over25": 65,
-   "btts": 57,
+   "over25": 49,
+   "btts": 49,
    "squad_h": [
+    {
+     "name": "Bilal El Khannouss",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Stuttgart",
+     "goals": 2,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 13,
+     "p_dec": 23,
+     "pid": "336595",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
     {
      "name": "Ermedin Demirovic",
      "pos": "Attaquant",
@@ -1990,11 +2061,54 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 44,
-     "p_dec": 52,
+     "p_goal": 12,
+     "p_dec": 15,
      "pid": "269136",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Dzenan Pejcinovic",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Stuttgart",
+     "goals": 1,
+     "assists": 2,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 2
+     },
+     "p_goal": 11,
+     "p_dec": 26,
+     "pid": "345905",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Chris Führich",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Stuttgart",
+     "goals": 1,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 10,
+     "p_dec": 20,
+     "pid": "268951",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Maximilian Mittelstädt",
@@ -2010,31 +2124,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 21,
-     "p_dec": 27,
+     "p_goal": 5,
+     "p_dec": 7,
      "pid": "216225",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Grischa Prömel",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Stuttgart",
-     "goals": 2,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 18,
-     "p_dec": 31,
-     "pid": "218714",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Deniz Undav",
@@ -2050,51 +2145,12 @@
       "g": 1,
       "a": 2
      },
-     "p_goal": 17,
-     "p_dec": 37,
+     "p_goal": 4,
+     "p_dec": 10,
      "pid": "273300",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Bilal El Khannouss",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Stuttgart",
-     "goals": 2,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 17,
-     "p_dec": 29,
-     "pid": "336595",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Jamie Leweling",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Stuttgart",
-     "goals": 1,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 16,
-     "p_dec": 28,
-     "pid": "290811",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -2112,31 +2168,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 23,
-     "p_dec": 26,
+     "p_goal": 21,
+     "p_dec": 24,
      "pid": "170604",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Tim Skarke",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Union Berlin",
-     "goals": 2,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 12,
-     "p_dec": 21,
-     "pid": "220796",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Michel Aebischer",
@@ -2152,31 +2189,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 14,
+     "p_goal": 9,
+     "p_dec": 13,
      "pid": "245623",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Livan Burcu",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Union Berlin",
-     "goals": 1,
-     "assists": 0,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 11,
-     "pid": "366823",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Andrej Ilic",
@@ -2192,11 +2210,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 9,
-     "p_dec": 10,
+     "p_goal": 8,
+     "p_dec": 9,
      "pid": "341441",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Emmanuel Latte Lath",
@@ -2213,10 +2232,53 @@
       "a": 1
      },
      "p_goal": 6,
-     "p_dec": 15,
+     "p_dec": 13,
      "pid": "242439",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Leopold Querfeld",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Union Berlin",
+     "goals": 1,
+     "assists": 1,
+     "apps": 6,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 8,
+     "pid": "330455",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Tim Skarke",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Union Berlin",
+     "goals": 2,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 3,
+     "p_dec": 6,
+     "pid": "220796",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
@@ -2224,98 +2286,100 @@
     "Union Berlin : 17e, 7 points, 10 buts marqués et 30 encaissés en 12 matchs.",
     "Stuttgart : 14 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Union Berlin : 7 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
-    "Stuttgart a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Stuttgart a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Stuttgart : attaque revue à la baisse (−25 %) d'après la compo officielle (Maximilian Mittelstädt, Josha Vagnoman, Grischa Prömel, Ermedin Demirovic ne commencent pas).",
+    "Union Berlin : attaque revue à la baisse (−10 %) d'après la compo officielle (Tim Skarke, Livan Burcu ne commencent pas).",
+    "Compositions officielles prises en compte : Maximilian Mittelstädt (remplaçant), Ermedin Demirovic (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Stuttgart est nettement favori (67 %).",
+   "reading": "Stuttgart est favori sans écraser le match (57 %).",
    "stakes": "Union Berlin (17e) est en zone de relégation : match vital.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Stuttgart ou nul",
-     "p": 0.852,
-     "prob": 85,
-     "fair": 1.17,
+     "p": 0.8084,
+     "prob": 81,
+     "fair": 1.24,
      "stars": 5,
      "why": "10 derniers matchs : Stuttgart 14 marqués / 16 encaissés · Union Berlin 7 / 23"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Stuttgart",
-     "p": 0.6695,
-     "prob": 67,
-     "fair": 1.49,
-     "stars": 3
+     "p": 0.5741,
+     "prob": 57,
+     "fair": 1.74,
+     "stars": 2
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0971,
-     "prob": 10,
-     "fair": 10.3,
+     "label": "Score exact 1-0",
+     "p": 0.1236,
+     "prob": 12,
+     "fair": 8.09,
      "stars": 1,
-     "value": "2-1"
+     "value": "1-0"
     },
     "fun": {
-     "market": "scw",
-     "label": "Ermedin Demirovic marque et Stuttgart gagne",
-     "p": 0.3622,
+     "market": "htft_h",
+     "label": "Stuttgart mène à la mi-temps et gagne le match",
+     "p": 0.3605,
      "prob": 36,
-     "fair": 2.76,
-     "stars": 1,
-     "player": "Ermedin Demirovic",
-     "team": "Stuttgart",
-     "side": "h"
+     "fair": 2.77,
+     "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_btts",
-      "label": "Stuttgart gagne et les deux équipes marquent",
-      "p": 0.3395,
+      "market": "wh_o25",
+      "label": "Stuttgart gagne et plus de 2,5 buts",
+      "p": 0.3424,
       "prob": 34,
-      "fair": 2.95,
+      "fair": 2.92,
       "stars": 1
      },
      {
       "market": "wh_nil",
       "label": "Stuttgart gagne sans encaisser de but",
-      "p": 0.33,
-      "prob": 33,
-      "fair": 3.03,
+      "p": 0.3356,
+      "prob": 34,
+      "fair": 2.98,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "Ermedin Demirovic marque",
-     "p": 0.44,
-     "prob": 44,
-     "fair": 2.27,
+     "label": "Bilal El Khannouss marque",
+     "p": 0.13,
+     "prob": 13,
+     "fair": 7.69,
      "stars": 1,
-     "player": "Ermedin Demirovic",
+     "player": "Bilal El Khannouss",
      "team": "Stuttgart",
-     "pid": "269136",
+     "lineup": "start",
+     "pid": "336595",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 4 buts, 1 passe · Stuttgart favori (67 %) · 2,3 buts attendus pour Stuttgart"
+     "why": "2 buts et 1 passe en 12 matchs · 10 derniers matchs : 1 but, 1 passe · titulaire · Stuttgart favori (57 %) · 1,7 buts attendus pour Stuttgart"
     },
     "decisive": {
      "market": "dec",
-     "label": "Ermedin Demirovic buteur ou passeur",
-     "p": 0.52,
-     "prob": 52,
-     "fair": 1.92,
-     "stars": 2,
-     "player": "Ermedin Demirovic",
+     "label": "Bilal El Khannouss buteur ou passeur",
+     "p": 0.23,
+     "prob": 23,
+     "fair": 4.35,
+     "stars": 1,
+     "player": "Bilal El Khannouss",
      "team": "Stuttgart",
      "base": [
       12,
-      5,
+      2,
       1
      ],
-     "pid": "269136",
+     "lineup": "start",
+     "pid": "336595",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 12 matchs · 10 derniers matchs : 4 buts, 1 passe · Stuttgart favori (67 %) · 2,3 buts attendus pour Stuttgart"
+     "why": "2 buts et 1 passe en 12 matchs · 10 derniers matchs : 1 but, 1 passe · titulaire · Stuttgart favori (57 %) · 1,7 buts attendus pour Stuttgart"
     }
    },
    "second": {
