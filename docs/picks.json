@@ -111144,7 +111144,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401882770|2|": {
   "match": "foot-401882770",
@@ -111168,7 +111168,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401882770|scorer|Raphinha": {
   "match": "foot-401882770",
@@ -111192,7 +111192,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": true
  },
  "foot-401882770|dec|Raphinha": {
   "match": "foot-401882770",
@@ -111220,7 +111220,7 @@
   "kinds": [
    "decisive"
   ],
-  "result": null
+  "result": true
  },
  "foot-401882770|exact|": {
   "match": "foot-401882770",
@@ -111244,7 +111244,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884705|o25|": {
   "match": "foot-401884705",
@@ -111268,7 +111268,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884705|2|": {
   "match": "foot-401884705",
@@ -111292,7 +111292,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884705|scorer|Jonathan Burkardt": {
   "match": "foot-401884705",
@@ -111316,7 +111316,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884705|dec|Jonathan Burkardt": {
   "match": "foot-401884705",
@@ -111368,7 +111368,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884705|exact|": {
   "match": "foot-401884705",
@@ -111392,7 +111392,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401876376|N2|": {
   "match": "foot-401876376",
@@ -112062,30 +112062,6 @@
   ],
   "result": null
  },
- "foot-401882775|o25|": {
-  "match": "foot-401882775",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-12",
-  "home": "Betis",
-  "away": "Racing",
-  "market": "o25",
-  "label": "Plus de 2,5 buts",
-  "p": 0.842,
-  "stars": 5,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "main"
-  ],
-  "result": null
- },
  "foot-401882775|1|": {
   "match": "foot-401882775",
   "sport": "foot",
@@ -112095,7 +112071,7 @@
   "away": "Racing",
   "market": "1",
   "label": "Victoire Betis",
-  "p": 0.6779,
+  "p": 0.6595,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -112119,7 +112095,7 @@
   "away": "Racing",
   "market": "scorer",
   "label": "Abde Ezzalzouli marque",
-  "p": 0.49,
+  "p": 0.45,
   "stars": 1,
   "player": "Abde Ezzalzouli",
   "pid_player": "300912",
@@ -112143,8 +112119,8 @@
   "away": "Racing",
   "market": "dec",
   "label": "Abde Ezzalzouli buteur ou passeur",
-  "p": 0.51,
-  "stars": 2,
+  "p": 0.47,
+  "stars": 1,
   "player": "Abde Ezzalzouli",
   "pid_player": "300912",
   "value": null,
@@ -112171,7 +112147,7 @@
   "away": "Racing",
   "market": "scw",
   "label": "Abde Ezzalzouli marque et Betis gagne",
-  "p": 0.3914,
+  "p": 0.3572,
   "stars": 1,
   "player": "Abde Ezzalzouli",
   "pid_player": null,
@@ -112194,12 +112170,12 @@
   "home": "Betis",
   "away": "Racing",
   "market": "exact",
-  "label": "Score exact 3-1",
-  "p": 0.0732,
+  "label": "Score exact 2-1",
+  "p": 0.0812,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "3-1",
+  "value": "2-1",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -113928,7 +113904,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401876376|o35|": {
   "match": "foot-401876376",
@@ -113999,6 +113975,30 @@
   "group": "fun",
   "kinds": [
    "fun"
+  ],
+  "result": null
+ },
+ "foot-401882775|1N|": {
+  "match": "foot-401882775",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-12",
+  "home": "Betis",
+  "away": "Racing",
+  "market": "1N",
+  "label": "Betis ou nul",
+  "p": 0.8244,
+  "stars": 5,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "main"
   ],
   "result": null
  }
