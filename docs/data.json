@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:57+01:00",
+ "generated": "2026-12-12T15:22+01:00",
  "date": "2026-12-12",
  "nhl_date": "2026-12-12",
  "foot": [
@@ -10,7 +10,7 @@
    "kickoff": "2026-12-12T13:00:00+00:00",
    "time": "14:00",
    "state": "in",
-   "score": "2-0",
+   "score": "3-1",
    "home": "Levante",
    "away": "Alavés",
    "form_h": "NDDNV",
@@ -405,8 +405,8 @@
    "league": "Serie A",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "time": "15:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Cagliari",
    "away": "Venezia",
    "form_h": "DDDVD",
@@ -692,8 +692,6 @@
     "Venezia : 17e, 10 points, 10 buts marqués et 26 encaissés en 14 matchs.",
     "Cagliari : 7 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
     "Venezia : 6 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
-    "Cagliari : attaque revue à la baisse (−5 %) d'après la compo officielle.",
-    "Venezia : attaque revue à la baisse (−3 %) d'après la compo officielle (Enrique Perez ne commence pas).",
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Cagliari est favori sans écraser le match (46 %). Le nul est une issue sérieuse (30 %).",
@@ -710,7 +708,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1681,
+     "p": 0.1682,
      "prob": 17,
      "fair": 5.95,
      "stars": 1,
@@ -780,7 +778,7 @@
     "held": {
      "market": "1N",
      "label": "Cagliari ou nul",
-     "p": 0.7657,
+     "p": 0.7656,
      "prob": 77,
      "fair": 1.31,
      "stars": 4,
@@ -2406,24 +2404,24 @@
    "form_a": "NNVVD",
    "rank_h": 16,
    "rank_a": 6,
-   "pH": 29,
-   "pD": 26,
-   "pA": 45,
+   "pH": 26,
+   "pD": 30,
+   "pA": 44,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.11,
-   "xgA": 1.45,
+   "xgH": 0.87,
+   "xgA": 1.21,
    "scores": [
-    "1-1",
     "0-1",
-    "1-2"
+    "1-1",
+    "0-0"
    ],
    "scorep": [
-    12,
-    11,
-    9
+    15,
+    13,
+    13
    ],
-   "over25": 47,
-   "btts": 51,
+   "over25": 34,
+   "btts": 41,
    "squad_h": [
     {
      "name": "Rodrigo Muniz",
@@ -2439,11 +2437,12 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 27,
-     "p_dec": 33,
+     "p_goal": 22,
+     "p_dec": 27,
      "pid": "301525",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Alex Iwobi",
@@ -2459,18 +2458,61 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 15,
+     "p_goal": 10,
+     "p_dec": 12,
      "pid": "175063",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Josh King",
+     "name": "Kenny Tete",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Fulham",
+     "goals": 1,
+     "assists": 0,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "190974",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "César Palacios",
      "pos": "Milieu",
      "side": "h",
      "team": "Fulham",
-     "goals": 2,
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 3,
+     "p_dec": 5,
+     "pid": "12172",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Sander Berge",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Fulham",
+     "goals": 0,
      "assists": 1,
      "apps": 14,
      "l10": {
@@ -2479,71 +2521,33 @@
       "g": 0,
       "a": 1
      },
-     "p_goal": 9,
-     "p_dec": 19,
-     "pid": "409541",
+     "p_goal": 2,
+     "p_dec": 10,
+     "pid": "218998",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Oscar Bobb",
+     "name": "Shea Charles",
      "pos": "Milieu",
      "side": "h",
      "team": "Fulham",
-     "goals": 1,
+     "goals": 0,
      "assists": 1,
-     "apps": 11,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 7,
-      "g": 1,
+      "gp": 10,
+      "g": 0,
       "a": 1
      },
-     "p_goal": 9,
-     "p_dec": 18,
-     "pid": "307111",
+     "p_goal": 2,
+     "p_dec": 10,
+     "pid": "324164",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Gonzalo García",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Fulham",
-     "goals": 1,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 8,
-     "p_dec": 11,
-     "pid": "87297",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Ryan Sessegnon",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Fulham",
-     "goals": 1,
-     "assists": 0,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 8,
-     "p_dec": 9,
-     "pid": "241328",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -2561,11 +2565,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 21,
-     "p_dec": 26,
+     "p_goal": 18,
+     "p_dec": 22,
      "pid": "284490",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Igor Thiago",
@@ -2581,31 +2586,12 @@
       "g": 3,
       "a": 2
      },
-     "p_goal": 19,
-     "p_dec": 29,
+     "p_goal": 16,
+     "p_dec": 25,
      "pid": "301894",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Kevin Schade",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Brentford",
-     "goals": 4,
-     "assists": 0,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 14,
-     "p_dec": 17,
-     "pid": "310958",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dango Ouattara",
@@ -2621,11 +2607,12 @@
       "g": 2,
       "a": 3
      },
-     "p_goal": 13,
-     "p_dec": 28,
+     "p_goal": 11,
+     "p_dec": 24,
      "pid": "315530",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Vitaly Janelt",
@@ -2641,114 +2628,141 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 15,
+     "p_goal": 10,
+     "p_dec": 13,
      "pid": "225564",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Fábio Carvalho",
+     "name": "Jaidon Anthony",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Brentford",
+     "goals": 1,
+     "assists": 4,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 4
+     },
+     "p_goal": 7,
+     "p_dec": 24,
+     "pid": "307657",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Yehor Yarmoliuk",
      "pos": "Milieu",
      "side": "a",
      "team": "Brentford",
-     "goals": 2,
+     "goals": 1,
      "assists": 1,
-     "apps": 5,
+     "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 5,
-      "g": 2,
-      "a": 1
+      "gp": 7,
+      "g": 1,
+      "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 16,
-     "pid": "231049",
+     "p_goal": 5,
+     "p_dec": 9,
+     "pid": "342029",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Fulham : 16e, 13 points, 15 buts marqués et 18 encaissés en 14 matchs.",
     "Brentford : 6e, 22 points, 26 buts marqués et 13 encaissés en 14 matchs.",
     "Fulham : 11 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
-    "Brentford : 19 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat."
+    "Brentford : 19 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
+    "Fulham : attaque revue à la baisse (−22 %) d'après la compo officielle (Josh King ne commence pas).",
+    "Brentford : attaque revue à la baisse (−16 %) d'après la compo officielle (Kevin Schade ne commence pas).",
+    "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
-   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (30 %).",
    "stakes": "Fulham (16e) lutte pour le maintien, 1 point d'avance sur la zone rouge. Brentford (6e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Brentford",
-     "p": 0.7101,
-     "prob": 71,
-     "fair": 1.41,
+     "p": 0.7357,
+     "prob": 74,
+     "fair": 1.36,
      "stars": 4,
      "why": "10 derniers matchs : Fulham 11 marqués / 11 encaissés · Brentford 19 / 9"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Brentford",
-     "p": 0.4481,
-     "prob": 45,
-     "fair": 2.23,
+     "p": 0.4401,
+     "prob": 44,
+     "fair": 2.27,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1123,
-     "prob": 11,
-     "fair": 8.91,
+     "p": 0.1517,
+     "prob": 15,
+     "fair": 6.59,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
-     "market": "htft_a",
-     "label": "Brentford mène à la mi-temps et gagne le match",
-     "p": 0.268,
-     "prob": 27,
-     "fair": 3.73,
+     "market": "wa_nil",
+     "label": "Brentford gagne sans encaisser de but",
+     "p": 0.295,
+     "prob": 29,
+     "fair": 3.39,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_o25",
-      "label": "Brentford gagne et plus de 2,5 buts",
-      "p": 0.2546,
-      "prob": 25,
-      "fair": 3.93,
+      "market": "htft_a",
+      "label": "Brentford mène à la mi-temps et gagne le match",
+      "p": 0.2561,
+      "prob": 26,
+      "fair": 3.9,
       "stars": 1
      },
      {
-      "market": "o35",
-      "label": "Plus de 3,5 buts",
-      "p": 0.2544,
+      "market": "wa_by1",
+      "label": "Brentford gagne d'un seul but",
+      "p": 0.2464,
       "prob": 25,
-      "fair": 3.93,
+      "fair": 4.06,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Keane Lewis-Potter marque",
-     "p": 0.21,
-     "prob": 21,
-     "fair": 4.76,
+     "p": 0.18,
+     "prob": 18,
+     "fair": 5.56,
      "stars": 1,
      "player": "Keane Lewis-Potter",
      "team": "Brentford",
+     "lineup": "start",
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford annoncé gagnant (45 %) · 1,4 but attendu pour Brentford"
+     "why": "4 buts et 1 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Brentford annoncé gagnant (44 %) · 1,2 but attendu pour Brentford"
     },
     "decisive": {
      "market": "dec",
      "label": "Keane Lewis-Potter buteur ou passeur",
-     "p": 0.26,
-     "prob": 26,
-     "fair": 3.85,
+     "p": 0.22,
+     "prob": 22,
+     "fair": 4.55,
      "stars": 1,
      "player": "Keane Lewis-Potter",
      "team": "Brentford",
@@ -2757,10 +2771,11 @@
       4,
       1
      ],
+     "lineup": "start",
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 1 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford annoncé gagnant (45 %) · 1,4 but attendu pour Brentford"
+     "why": "4 buts et 1 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Brentford annoncé gagnant (44 %) · 1,2 but attendu pour Brentford"
     }
    },
    "second": {
@@ -2788,23 +2803,23 @@
    "rank_h": 17,
    "rank_a": 12,
    "pH": 31,
-   "pD": 24,
-   "pA": 45,
+   "pD": 26,
+   "pA": 42,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.35,
-   "xgA": 1.68,
+   "xgH": 1.19,
+   "xgA": 1.43,
    "scores": [
     "1-1",
-    "1-2",
-    "0-1"
+    "0-1",
+    "1-2"
    ],
    "scorep": [
-    11,
-    9,
-    8
+    12,
+    10,
+    9
    ],
-   "over25": 58,
-   "btts": 60,
+   "over25": 49,
+   "btts": 53,
    "squad_h": [
     {
      "name": "Emersonn",
@@ -2820,11 +2835,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 23,
+     "p_goal": 16,
+     "p_dec": 20,
      "pid": "322654",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Julio Enciso",
@@ -2840,11 +2856,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 15,
-     "p_dec": 30,
+     "p_goal": 14,
+     "p_dec": 27,
      "pid": "20975",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Leif Davis",
@@ -2860,11 +2877,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 19,
+     "p_goal": 13,
+     "p_dec": 17,
      "pid": "283086",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Florentino",
@@ -2880,51 +2898,54 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 16,
+     "p_goal": 13,
+     "p_dec": 15,
      "pid": "256607",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Zian Flemming",
-     "pos": "Attaquant",
+     "name": "Abdoul Ouattara",
+     "pos": "Défenseur",
      "side": "h",
      "team": "Ipswich",
-     "goals": 2,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 12,
-     "p_dec": 12,
-     "pid": "261598",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Jack Clarke",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Ipswich",
-     "goals": 2,
+     "goals": 1,
      "assists": 2,
-     "apps": 13,
+     "apps": 14,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 1,
       "a": 2
      },
-     "p_goal": 11,
-     "p_dec": 25,
-     "pid": "269343",
+     "p_goal": 7,
+     "p_dec": 19,
+     "pid": "336794",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Dara O'Shea",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Ipswich",
+     "goals": 1,
+     "assists": 0,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "243440",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -2942,71 +2963,12 @@
       "g": 5,
       "a": 2
      },
-     "p_goal": 41,
-     "p_dec": 54,
+     "p_goal": 36,
+     "p_dec": 48,
      "pid": "243386",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Joe Willock",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Newcastle",
-     "goals": 2,
-     "assists": 1,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 14,
-     "p_dec": 25,
-     "pid": "259517",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "William Osula",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Newcastle",
-     "goals": 1,
-     "assists": 2,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 12,
-     "p_dec": 25,
-     "pid": "319431",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Anthony Elanga",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Newcastle",
-     "goals": 2,
-     "assists": 1,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 0,
-      "a": 1
-     },
-     "p_goal": 12,
-     "p_dec": 22,
-     "pid": "296622",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Jacob Murphy",
@@ -3022,11 +2984,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 20,
+     "p_goal": 8,
+     "p_dec": 17,
      "pid": "172836",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Malick Thiaw",
@@ -3042,95 +3005,163 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 19,
+     "p_goal": 8,
+     "p_dec": 16,
      "pid": "303444",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Lewis Hall",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Newcastle",
+     "goals": 1,
+     "assists": 1,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 13,
+     "pid": "106139",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Jacob Ramsey",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Newcastle",
+     "goals": 1,
+     "assists": 0,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 6,
+     "pid": "286090",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "William Osula",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Newcastle",
+     "goals": 1,
+     "assists": 2,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 3,
+     "p_dec": 7,
+     "pid": "319431",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Ipswich : 17e, 12 points, 18 buts marqués et 28 encaissés en 14 matchs.",
     "Newcastle : 12e, 19 points, 18 buts marqués et 20 encaissés en 14 matchs.",
     "Ipswich : 11 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
-    "Newcastle : 11 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat."
+    "Newcastle : 11 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
+    "Ipswich : attaque revue à la baisse (−12 %) d'après la compo officielle (Zian Flemming, Jack Clarke ne commencent pas).",
+    "Newcastle : attaque revue à la baisse (−15 %) d'après la compo officielle (Joe Willock, Anthony Elanga ne commencent pas).",
+    "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
-   "reading": "Newcastle est favori sans écraser le match (45 %).",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Ipswich (17e) lutte pour le maintien, 0 point d'avance sur la zone rouge.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Newcastle",
-     "p": 0.6912,
+     "p": 0.6853,
      "prob": 69,
-     "fair": 1.45,
+     "fair": 1.46,
      "stars": 3,
      "why": "10 derniers matchs : Ipswich 11 marqués / 18 encaissés · Newcastle 11 / 12"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Newcastle",
-     "p": 0.4532,
-     "prob": 45,
-     "fair": 2.21,
+     "p": 0.4249,
+     "prob": 42,
+     "fair": 2.35,
      "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0921,
-     "prob": 9,
-     "fair": 10.86,
+     "label": "Score exact 0-1",
+     "p": 0.1039,
+     "prob": 10,
+     "fair": 9.63,
      "stars": 1,
-     "value": "1-2"
+     "value": "0-1"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.3598,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.2687,
+     "prob": 27,
+     "fair": 3.72,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_o25",
-      "label": "Newcastle gagne et plus de 2,5 buts",
-      "p": 0.3039,
-      "prob": 30,
-      "fair": 3.29,
+      "market": "htft_a",
+      "label": "Newcastle mène à la mi-temps et gagne le match",
+      "p": 0.2529,
+      "prob": 25,
+      "fair": 3.95,
       "stars": 1
      },
      {
-      "market": "htft_a",
-      "label": "Newcastle mène à la mi-temps et gagne le match",
-      "p": 0.277,
-      "prob": 28,
-      "fair": 3.61,
+      "market": "wa_o25",
+      "label": "Newcastle gagne et plus de 2,5 buts",
+      "p": 0.2468,
+      "prob": 25,
+      "fair": 4.05,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Harvey Barnes marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
      "stars": 1,
      "player": "Harvey Barnes",
      "team": "Newcastle",
+     "lineup": "start",
      "pid": "243386",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 2 passes en 14 matchs · 10 derniers matchs : 5 buts, 2 passes · Newcastle favori (45 %) · 1,7 buts attendus pour Newcastle"
+     "why": "6 buts et 2 passes en 14 matchs · 10 derniers matchs : 5 buts, 2 passes · titulaire · Newcastle annoncé gagnant (42 %) · 1,4 but attendu pour Newcastle"
     },
     "decisive": {
      "market": "dec",
      "label": "Harvey Barnes buteur ou passeur",
-     "p": 0.54,
-     "prob": 54,
-     "fair": 1.85,
-     "stars": 2,
+     "p": 0.48,
+     "prob": 48,
+     "fair": 2.08,
+     "stars": 1,
      "player": "Harvey Barnes",
      "team": "Newcastle",
      "base": [
@@ -3138,10 +3169,11 @@
       6,
       2
      ],
+     "lineup": "start",
      "pid": "243386",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 2 passes en 14 matchs · 10 derniers matchs : 5 buts, 2 passes · Newcastle favori (45 %) · 1,7 buts attendus pour Newcastle"
+     "why": "6 buts et 2 passes en 14 matchs · 10 derniers matchs : 5 buts, 2 passes · titulaire · Newcastle annoncé gagnant (42 %) · 1,4 but attendu pour Newcastle"
     }
    },
    "second": {
@@ -3168,24 +3200,24 @@
    "form_a": "VDVVV",
    "rank_h": 3,
    "rank_a": 5,
-   "pH": 45,
-   "pD": 28,
-   "pA": 27,
+   "pH": 46,
+   "pD": 29,
+   "pA": 25,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.32,
-   "xgA": 0.97,
+   "xgH": 1.23,
+   "xgA": 0.82,
    "scores": [
     "1-0",
     "1-1",
     "0-0"
    ],
    "scorep": [
+    16,
     13,
-    13,
-    10
+    13
    ],
-   "over25": 40,
-   "btts": 46,
+   "over25": 34,
+   "btts": 40,
    "squad_h": [
     {
      "name": "Alexander Isak",
@@ -3201,11 +3233,12 @@
       "g": 4,
       "a": 0
      },
-     "p_goal": 33,
-     "p_dec": 34,
+     "p_goal": 31,
+     "p_dec": 33,
      "pid": "235662",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Florian Wirtz",
@@ -3221,11 +3254,12 @@
       "g": 3,
       "a": 4
      },
-     "p_goal": 19,
-     "p_dec": 41,
+     "p_goal": 18,
+     "p_dec": 39,
      "pid": "303748",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Víctor Muñoz",
@@ -3241,11 +3275,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 17,
-     "p_dec": 23,
+     "p_goal": 16,
+     "p_dec": 22,
      "pid": "397545",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dominik Szoboszlai",
@@ -3261,31 +3296,33 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 16,
-     "p_dec": 23,
+     "p_goal": 15,
+     "p_dec": 22,
      "pid": "257206",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Bradley Barcola",
+     "name": "Cody Gakpo",
      "pos": "Attaquant",
      "side": "h",
      "team": "Liverpool",
      "goals": 1,
-     "assists": 4,
-     "apps": 12,
+     "assists": 3,
+     "apps": 8,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 4
+      "gp": 4,
+      "g": 0,
+      "a": 0
      },
-     "p_goal": 9,
-     "p_dec": 31,
-     "pid": "328238",
+     "p_goal": 5,
+     "p_dec": 15,
+     "pid": "249524",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Rio Ngumoha",
@@ -3301,11 +3338,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 8,
-     "p_dec": 14,
+     "p_goal": 2,
+     "p_dec": 4,
      "pid": "379588",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -3323,31 +3361,12 @@
       "g": 5,
       "a": 1
      },
-     "p_goal": 30,
-     "p_dec": 36,
+     "p_goal": 26,
+     "p_dec": 32,
      "pid": "197717",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Noah Okafor",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Leeds",
-     "goals": 4,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 19,
-     "p_dec": 20,
-     "pid": "270641",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sean Longstaff",
@@ -3363,11 +3382,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 16,
+     "p_goal": 9,
+     "p_dec": 13,
      "pid": "251658",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "James Justin",
@@ -3383,11 +3403,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 6,
+     "p_goal": 5,
+     "p_dec": 5,
      "pid": "231863",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Jayden Bogle",
@@ -3404,30 +3425,53 @@
       "a": 0
      },
      "p_goal": 5,
-     "p_dec": 6,
+     "p_dec": 5,
      "pid": "243408",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Brenden Aaronson",
+     "name": "Tarik Muharemovic",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Leeds",
+     "goals": 0,
+     "assists": 2,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 1,
+     "p_dec": 8,
+     "pid": "318390",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Ethan Ampadu",
      "pos": "Milieu",
      "side": "a",
      "team": "Leeds",
-     "goals": 1,
-     "assists": 0,
-     "apps": 12,
+     "goals": 0,
+     "assists": 1,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 0
+      "gp": 10,
+      "g": 0,
+      "a": 1
      },
-     "p_goal": 5,
-     "p_dec": 6,
-     "pid": "259653",
+     "p_goal": 1,
+     "p_dec": 8,
+     "pid": "241317",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
@@ -3435,83 +3479,87 @@
     "Leeds : 5e, 23 points, 19 buts marqués et 12 encaissés en 14 matchs.",
     "Liverpool : 15 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat.",
     "Leeds : 12 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
-    "Liverpool a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Liverpool a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Liverpool : attaque revue à la baisse (−7 %) d'après la compo officielle.",
+    "Leeds : attaque revue à la baisse (−16 %) d'après la compo officielle (Noah Okafor ne commence pas).",
+    "Compositions officielles prises en compte : Noah Okafor (absent) ne commence pas le match."
    ],
-   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
+   "reading": "Liverpool est favori sans écraser le match (46 %). Le nul est une issue sérieuse (29 %).",
    "stakes": "Liverpool (3e) défend une place qualificative pour la Ligue des champions. Leeds (5e) est dans la course à l'Europe. Adversaires directs au classement : 2 points d'écart.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Liverpool ou nul",
-     "p": 0.7256,
-     "prob": 73,
-     "fair": 1.38,
+     "p": 0.7543,
+     "prob": 75,
+     "fair": 1.33,
      "stars": 4,
      "why": "10 derniers matchs : Liverpool 15 marqués / 11 encaissés · Leeds 12 / 9"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Liverpool",
-     "p": 0.4472,
-     "prob": 45,
-     "fair": 2.24,
+     "p": 0.4595,
+     "prob": 46,
+     "fair": 2.18,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1333,
-     "prob": 13,
-     "fair": 7.5,
+     "p": 0.1585,
+     "prob": 16,
+     "fair": 6.31,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Liverpool gagne sans encaisser de but",
-     "p": 0.2776,
-     "prob": 28,
-     "fair": 3.6,
+     "p": 0.3128,
+     "prob": 31,
+     "fair": 3.2,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_h",
       "label": "Liverpool mène à la mi-temps et gagne le match",
-      "p": 0.2641,
-      "prob": 26,
-      "fair": 3.79,
+      "p": 0.2689,
+      "prob": 27,
+      "fair": 3.72,
       "stars": 1
      },
      {
       "market": "wh_by1",
       "label": "Liverpool gagne d'un seul but",
-      "p": 0.2395,
-      "prob": 24,
-      "fair": 4.18,
+      "p": 0.2532,
+      "prob": 25,
+      "fair": 3.95,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Alexander Isak marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "p": 0.31,
+     "prob": 31,
+     "fair": 3.23,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
+     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Liverpool annoncé gagnant (45 %) · 1,3 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool favori (46 %) · 1,2 but attendu pour Liverpool"
     },
     "decisive": {
      "market": "dec",
      "label": "Alexander Isak buteur ou passeur",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
@@ -3520,10 +3568,11 @@
       7,
       0
      ],
+     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Liverpool annoncé gagnant (45 %) · 1,3 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · titulaire · Liverpool favori (46 %) · 1,2 but attendu pour Liverpool"
     }
    },
    "second": {
@@ -3550,24 +3599,24 @@
    "form_a": "DVDVD",
    "rank_h": 8,
    "rank_a": 13,
-   "pH": 65,
-   "pD": 19,
-   "pA": 15,
+   "pH": 61,
+   "pD": 23,
+   "pA": 17,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.18,
-   "xgA": 0.94,
+   "xgH": 1.8,
+   "xgA": 0.83,
    "scores": [
+    "1-0",
     "2-0",
-    "2-1",
-    "1-0"
+    "1-1"
    ],
    "scorep": [
-    10,
-    10,
-    10
+    13,
+    12,
+    11
    ],
-   "over25": 60,
-   "btts": 54,
+   "over25": 49,
+   "btts": 47,
    "squad_h": [
     {
      "name": "Georges Mikautadze",
@@ -3583,71 +3632,12 @@
       "g": 5,
       "a": 0
      },
-     "p_goal": 42,
-     "p_dec": 47,
+     "p_goal": 37,
+     "p_dec": 41,
      "pid": "300002",
      "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Pape Gueye",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Villarreal",
-     "goals": 3,
-     "assists": 1,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 22,
-     "p_dec": 32,
-     "pid": "255889",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Tajon Buchanan",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Villarreal",
-     "goals": 2,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 21,
-     "p_dec": 23,
-     "pid": "284769",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Ayoze Pérez",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Villarreal",
-     "goals": 2,
-     "assists": 3,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 20,
-     "p_dec": 38,
-     "pid": "192133",
-     "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Alberto Moleiro",
@@ -3663,11 +3653,12 @@
       "g": 2,
       "a": 5
      },
-     "p_goal": 18,
-     "p_dec": 52,
+     "p_goal": 15,
+     "p_dec": 46,
      "pid": "307390",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Carlos Romero",
@@ -3683,34 +3674,78 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 18,
+     "p_goal": 14,
+     "p_dec": 15,
      "pid": "271904",
      "stats_league": "esp.1",
-     "season": 2026
-    }
-   ],
-   "squad_a": [
+     "season": 2026,
+     "lineup": "start"
+    },
     {
-     "name": "Jorge de Frutos",
+     "name": "Nicolas Pépé",
      "pos": "Attaquant",
-     "side": "a",
-     "team": "Rayo",
-     "goals": 4,
-     "assists": 2,
-     "apps": 13,
+     "side": "h",
+     "team": "Villarreal",
+     "goals": 2,
+     "assists": 1,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 4,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 10,
+     "p_dec": 17,
+     "pid": "210397",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Alex Freeman",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Villarreal",
+     "goals": 1,
+     "assists": 0,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 9,
+     "pid": "248276",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Pape Gueye",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Villarreal",
+     "goals": 3,
+     "assists": 1,
+     "apps": 14,
      "l10": {
       "n": 10,
       "gp": 9,
-      "g": 4,
+      "g": 2,
       "a": 1
      },
-     "p_goal": 22,
-     "p_dec": 29,
-     "pid": "260740",
+     "p_goal": 6,
+     "p_dec": 9,
+     "pid": "255889",
      "stats_league": "esp.1",
-     "season": 2026
-    },
+     "season": 2026,
+     "lineup": "bench"
+    }
+   ],
+   "squad_a": [
     {
      "name": "Sergio Camello",
      "pos": "Attaquant",
@@ -3725,11 +3760,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 22,
-     "p_dec": 29,
+     "p_goal": 19,
+     "p_dec": 26,
      "pid": "276652",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Álvaro García",
@@ -3745,51 +3781,33 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 18,
-     "p_dec": 26,
+     "p_goal": 16,
+     "p_dec": 23,
      "pid": "125200",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Unai López",
-     "pos": "Milieu",
+     "name": "Jorge de Frutos",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Rayo",
-     "goals": 1,
-     "assists": 3,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 7,
-     "p_dec": 16,
-     "pid": "203711",
-     "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Adrià Pedrosa",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Rayo",
-     "goals": 1,
-     "assists": 1,
+     "goals": 4,
+     "assists": 2,
      "apps": 13,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 1,
+      "gp": 9,
+      "g": 4,
       "a": 1
      },
      "p_goal": 6,
-     "p_dec": 11,
-     "pid": "277292",
+     "p_dec": 9,
+     "pid": "260740",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Andrei Ratiu",
@@ -3806,10 +3824,53 @@
       "a": 2
      },
      "p_goal": 3,
-     "p_dec": 13,
+     "p_dec": 12,
      "pid": "287224",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Adrià Pedrosa",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Rayo",
+     "goals": 1,
+     "assists": 1,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 2,
+     "p_dec": 3,
+     "pid": "277292",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Giorgi Tsitaishvili",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Rayo",
+     "goals": 0,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 3,
+     "pid": "276067",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
@@ -3817,83 +3878,87 @@
     "Rayo : 13e, 18 points, 18 buts marqués et 28 encaissés en 15 matchs.",
     "Villarreal : 17 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Rayo : 10 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
-    "Rayo a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Rayo a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Villarreal : attaque revue à la baisse (−17 %) d'après la compo officielle (Pape Gueye ne commence pas).",
+    "Rayo : attaque revue à la baisse (−12 %) d'après la compo officielle (Jorge de Frutos ne commence pas).",
+    "Compositions officielles prises en compte : Pape Gueye (remplaçant), Ayoze Pérez (remplaçant), Tajon Buchanan (absent), Jorge de Frutos (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Villarreal est nettement favori (65 %).",
+   "reading": "Villarreal est nettement favori (61 %).",
    "stakes": "Match de milieu de tableau : enjeu modéré au classement.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Villarreal ou nul",
-     "p": 0.8483,
-     "prob": 85,
-     "fair": 1.18,
+     "p": 0.8322,
+     "prob": 83,
+     "fair": 1.2,
      "stars": 5,
      "why": "10 derniers matchs : Villarreal 17 marqués / 10 encaissés · Rayo 10 / 14"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Villarreal",
-     "p": 0.6548,
-     "prob": 65,
-     "fair": 1.53,
+     "p": 0.6054,
+     "prob": 61,
+     "fair": 1.65,
      "stars": 3
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1045,
-     "prob": 10,
-     "fair": 9.57,
+     "label": "Score exact 1-0",
+     "p": 0.13,
+     "prob": 13,
+     "fair": 7.69,
      "stars": 1,
-     "value": "2-0"
+     "value": "1-0"
     },
     "fun": {
-     "market": "h2",
-     "label": "Villarreal gagne avec 2 buts d'écart ou plus",
-     "p": 0.4199,
-     "prob": 42,
-     "fair": 2.38,
+     "market": "htft_h",
+     "label": "Villarreal mène à la mi-temps et gagne le match",
+     "p": 0.3841,
+     "prob": 38,
+     "fair": 2.6,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "o35",
-      "label": "Plus de 3,5 buts",
-      "p": 0.38,
-      "prob": 38,
-      "fair": 2.63,
+      "market": "wh_nil",
+      "label": "Villarreal gagne sans encaisser de but",
+      "p": 0.3655,
+      "prob": 37,
+      "fair": 2.74,
       "stars": 1
      },
      {
-      "market": "wh_nil",
-      "label": "Villarreal gagne sans encaisser de but",
-      "p": 0.3448,
-      "prob": 34,
-      "fair": 2.9,
+      "market": "wh_o25",
+      "label": "Villarreal gagne et plus de 2,5 buts",
+      "p": 0.3581,
+      "prob": 36,
+      "fair": 2.79,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Georges Mikautadze marque",
-     "p": 0.42,
-     "prob": 42,
-     "fair": 2.38,
+     "p": 0.37,
+     "prob": 37,
+     "fair": 2.7,
      "stars": 1,
      "player": "Georges Mikautadze",
      "team": "Villarreal",
+     "lineup": "start",
      "pid": "300002",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 15 matchs · 10 derniers matchs : 5 buts, 0 passe · Villarreal favori (65 %) · 2,2 buts attendus pour Villarreal"
+     "why": "6 buts et 1 passe en 15 matchs · 10 derniers matchs : 5 buts, 0 passe · titulaire · Villarreal favori (61 %) · 1,8 buts attendus pour Villarreal"
     },
     "decisive": {
      "market": "dec",
      "label": "Georges Mikautadze buteur ou passeur",
-     "p": 0.47,
-     "prob": 47,
-     "fair": 2.13,
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
      "stars": 1,
      "player": "Georges Mikautadze",
      "team": "Villarreal",
@@ -3902,10 +3967,11 @@
       6,
       1
      ],
+     "lineup": "start",
      "pid": "300002",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 15 matchs · 10 derniers matchs : 5 buts, 0 passe · Villarreal favori (65 %) · 2,2 buts attendus pour Villarreal"
+     "why": "6 buts et 1 passe en 15 matchs · 10 derniers matchs : 5 buts, 0 passe · titulaire · Villarreal favori (61 %) · 1,8 buts attendus pour Villarreal"
     }
    },
    "second": {
@@ -45976,7 +46042,7 @@
  },
  "second": {
   "foot": {
-   "ok": 20,
+   "ok": 19,
    "elo": {
     "fra.1": 715,
     "eng.1": 882,
