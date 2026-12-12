@@ -110032,7 +110032,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884701|1|": {
   "match": "foot-401884701",
@@ -110056,7 +110056,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884701|scorer|Stefano Marino": {
   "match": "foot-401884701",
@@ -110080,7 +110080,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884701|dec|Stefano Marino": {
   "match": "foot-401884701",
@@ -110132,7 +110132,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884708|1N|": {
   "match": "foot-401884708",
@@ -110352,7 +110352,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401878744|2|": {
   "match": "foot-401878744",
@@ -110376,7 +110376,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401878744|scorer|Harvey Barnes": {
   "match": "foot-401878744",
@@ -110400,7 +110400,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401878744|dec|Harvey Barnes": {
   "match": "foot-401878744",
@@ -110452,7 +110452,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401878744|exact|": {
   "match": "foot-401878744",
@@ -110476,7 +110476,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401878743|1N|": {
   "match": "foot-401878743",
@@ -111007,7 +111007,7 @@
   "away": "Chelsea",
   "market": "1N",
   "label": "Man City ou nul",
-  "p": 0.7981,
+  "p": 0.788,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -111031,8 +111031,8 @@
   "away": "Chelsea",
   "market": "1",
   "label": "Victoire Man City",
-  "p": 0.6211,
-  "stars": 3,
+  "p": 0.5997,
+  "stars": 2,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -111055,7 +111055,7 @@
   "away": "Chelsea",
   "market": "scorer",
   "label": "Erling Haaland marque",
-  "p": 0.65,
+  "p": 0.62,
   "stars": 3,
   "player": "Erling Haaland",
   "pid_player": "253989",
@@ -111079,7 +111079,7 @@
   "away": "Chelsea",
   "market": "dec",
   "label": "Erling Haaland buteur ou passeur",
-  "p": 0.67,
+  "p": 0.64,
   "stars": 3,
   "player": "Erling Haaland",
   "pid_player": "253989",
@@ -111098,30 +111098,6 @@
   ],
   "result": null
  },
- "foot-401878742|h2|": {
-  "match": "foot-401878742",
-  "sport": "foot",
-  "league": "Premier League",
-  "date": "2026-12-12",
-  "home": "Man City",
-  "away": "Chelsea",
-  "market": "h2",
-  "label": "Man City gagne avec 2 buts d'écart ou plus",
-  "p": 0.4182,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401878742|exact|": {
   "match": "foot-401878742",
   "sport": "foot",
@@ -111131,7 +111107,7 @@
   "away": "Chelsea",
   "market": "exact",
   "label": "Score exact 2-1",
-  "p": 0.0838,
+  "p": 0.0896,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -111155,7 +111131,7 @@
   "away": "Barcelona",
   "market": "N2",
   "label": "Nul ou Barcelona",
-  "p": 0.9479,
+  "p": 0.9325,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -111179,7 +111155,7 @@
   "away": "Barcelona",
   "market": "2",
   "label": "Victoire Barcelona",
-  "p": 0.869,
+  "p": 0.8352,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -111203,7 +111179,7 @@
   "away": "Barcelona",
   "market": "scorer",
   "label": "Raphinha marque",
-  "p": 0.77,
+  "p": 0.72,
   "stars": 4,
   "player": "Raphinha",
   "pid_player": "231050",
@@ -111227,8 +111203,8 @@
   "away": "Barcelona",
   "market": "dec",
   "label": "Raphinha buteur ou passeur",
-  "p": 0.81,
-  "stars": 5,
+  "p": 0.76,
+  "stars": 4,
   "player": "Raphinha",
   "pid_player": "231050",
   "value": null,
@@ -111246,30 +111222,6 @@
   ],
   "result": null
  },
- "foot-401882770|wa_nil|": {
-  "match": "foot-401882770",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-12",
-  "home": "Málaga",
-  "away": "Barcelona",
-  "market": "wa_nil",
-  "label": "Barcelona gagne sans encaisser de but",
-  "p": 0.2961,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401882770|exact|": {
   "match": "foot-401882770",
   "sport": "foot",
@@ -111278,12 +111230,12 @@
   "home": "Málaga",
   "away": "Barcelona",
   "market": "exact",
-  "label": "Score exact 1-4",
-  "p": 0.0698,
+  "label": "Score exact 1-3",
+  "p": 0.0763,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "1-4",
+  "value": "1-3",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -111303,7 +111255,7 @@
   "away": "Frankfurt",
   "market": "o25",
   "label": "Plus de 2,5 buts",
-  "p": 0.7535,
+  "p": 0.7261,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -111327,8 +111279,8 @@
   "away": "Frankfurt",
   "market": "2",
   "label": "Victoire Frankfurt",
-  "p": 0.4795,
-  "stars": 1,
+  "p": 0.5096,
+  "stars": 2,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -111351,8 +111303,8 @@
   "away": "Frankfurt",
   "market": "scorer",
   "label": "Jonathan Burkardt marque",
-  "p": 0.5,
-  "stars": 2,
+  "p": 0.49,
+  "stars": 1,
   "player": "Jonathan Burkardt",
   "pid_player": "274887",
   "value": null,
@@ -111403,7 +111355,7 @@
   "away": "Frankfurt",
   "market": "wa_o25",
   "label": "Frankfurt gagne et plus de 2,5 buts",
-  "p": 0.391,
+  "p": 0.4051,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -111427,7 +111379,7 @@
   "away": "Frankfurt",
   "market": "exact",
   "label": "Score exact 1-2",
-  "p": 0.0813,
+  "p": 0.0869,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -113828,7 +113780,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884708|scorer|Bilal El Khannouss": {
   "match": "foot-401884708",
@@ -113996,6 +113948,54 @@
   "season": null,
   "base": null,
   "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401878742|htft_h|": {
+  "match": "foot-401878742",
+  "sport": "foot",
+  "league": "Premier League",
+  "date": "2026-12-12",
+  "home": "Man City",
+  "away": "Chelsea",
+  "market": "htft_h",
+  "label": "Man City mène à la mi-temps et gagne le match",
+  "p": 0.3961,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401882770|sc2|Raphinha": {
+  "match": "foot-401882770",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-12",
+  "home": "Málaga",
+  "away": "Barcelona",
+  "market": "sc2",
+  "label": "Raphinha marque au moins 2 buts",
+  "p": 0.3636,
+  "stars": 1,
+  "player": "Raphinha",
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": "a",
   "group": "fun",
   "kinds": [
    "fun"
