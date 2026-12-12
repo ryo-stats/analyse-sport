@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:12+01:00",
+ "generated": "2026-12-12T16:37+01:00",
  "date": "2026-12-12",
  "matches": [
   {
@@ -792,7 +792,7 @@
    "time": "16:15",
    "home": "Villarreal",
    "away": "Rayo",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.8,
    "xgA": 0.82,
    "pH": 60,
@@ -803,7 +803,7 @@
     "main": {
      "market": "1N",
      "label": "Villarreal ou nul",
-     "p": 0.8322,
+     "p": 0.8323,
      "prob": 83,
      "fair": 1.2,
      "stars": 5,
@@ -881,67 +881,68 @@
    "home": "PSG",
    "away": "Paris FC",
    "state": "pre",
-   "xgH": 1.89,
-   "xgA": 0.78,
-   "pH": 63,
-   "pD": 22,
-   "pA": 15,
+   "xgH": 1.53,
+   "xgA": 0.71,
+   "pH": 57,
+   "pD": 26,
+   "pA": 17,
    "edate": "20261212",
    "picks": {
     "main": {
      "market": "1N",
      "label": "PSG ou nul",
-     "p": 0.8511,
-     "prob": 85,
-     "fair": 1.17,
+     "p": 0.8268,
+     "prob": 83,
+     "fair": 1.21,
      "stars": 5,
      "why": "10 derniers matchs : PSG 24 marqués / 6 encaissés · Paris FC 15 / 9"
     },
     "winner": {
      "market": "1",
      "label": "Victoire PSG",
-     "p": 0.6349,
-     "prob": 63,
-     "fair": 1.58,
-     "stars": 3
+     "p": 0.5695,
+     "prob": 57,
+     "fair": 1.76,
+     "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1308,
-     "prob": 13,
-     "fair": 7.64,
+     "p": 0.1622,
+     "prob": 16,
+     "fair": 6.17,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "PSG mène à la mi-temps et gagne le match",
-     "p": 0.4081,
-     "prob": 41,
-     "fair": 2.45,
+     "market": "wh_nil",
+     "label": "PSG gagne sans encaisser de but",
+     "p": 0.3841,
+     "prob": 38,
+     "fair": 2.6,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Ferran Torres marque",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
+     "p": 0.25,
+     "prob": 25,
+     "fair": 4.0,
      "stars": 1,
      "player": "Ferran Torres",
      "team": "PSG",
+     "lineup": "start",
      "pid": "265869",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 4 buts, 1 passe · PSG favori (63 %) · 1,9 buts attendus pour PSG"
+     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 4 buts, 1 passe · titulaire · PSG favori (57 %) · 1,5 buts attendus pour PSG"
     },
     "decisive": {
      "market": "dec",
      "label": "Ferran Torres buteur ou passeur",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Ferran Torres",
      "team": "PSG",
@@ -950,10 +951,11 @@
       6,
       1
      ],
+     "lineup": "start",
      "pid": "265869",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 4 buts, 1 passe · PSG favori (63 %) · 1,9 buts attendus pour PSG"
+     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 4 buts, 1 passe · titulaire · PSG favori (57 %) · 1,5 buts attendus pour PSG"
     }
    }
   },
@@ -2748,10 +2750,10 @@
     "match": "Brest – Troyes"
    },
    {
-    "label": "PSG ou nul",
-    "prob": 85,
-    "time": "17:15",
-    "match": "PSG – Paris FC"
+    "label": "Plus de 2,5 buts",
+    "prob": 84,
+    "time": "21:00",
+    "match": "Betis – Racing"
    }
   ]
  }
