@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:17+01:00",
+ "generated": "2026-12-12T18:42+01:00",
  "date": "2026-12-12",
  "matches": [
   {
@@ -1038,7 +1038,7 @@
    "time": "18:30",
    "home": "Man City",
    "away": "Chelsea",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.44,
    "xgA": 1.42,
    "pH": 60,
@@ -1126,7 +1126,7 @@
    "time": "18:30",
    "home": "Málaga",
    "away": "Barcelona",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.1,
    "xgA": 3.71,
    "pH": 7,
@@ -1137,7 +1137,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Barcelona",
-     "p": 0.9325,
+     "p": 0.9324,
      "prob": 93,
      "fair": 1.07,
      "stars": 5,
@@ -1156,7 +1156,7 @@
      "label": "Score exact 1-3",
      "p": 0.0763,
      "prob": 8,
-     "fair": 13.11,
+     "fair": 13.1,
      "stars": 1,
      "value": "1-3"
     },
@@ -1217,7 +1217,7 @@
    "time": "18:30",
    "home": "Gladbach",
    "away": "Frankfurt",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.6,
    "xgA": 2.17,
    "pH": 28,
@@ -1247,14 +1247,14 @@
      "label": "Score exact 1-2",
      "p": 0.0869,
      "prob": 9,
-     "fair": 11.51,
+     "fair": 11.5,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "wa_o25",
      "label": "Frankfurt gagne et plus de 2,5 buts",
-     "p": 0.4051,
+     "p": 0.4052,
      "prob": 41,
      "fair": 2.47,
      "stars": 1
@@ -1823,7 +1823,7 @@
    "time": "19:00",
    "home": "Boston Bruins",
    "away": "New Jersey Devils",
-   "state": "FUT",
+   "state": "PRE",
    "xgH": 2.68,
    "xgA": 3.69,
    "pH": 27,
@@ -1893,7 +1893,7 @@
    "time": "19:00",
    "home": "Columbus Blue Jackets",
    "away": "Montréal Canadiens",
-   "state": "FUT",
+   "state": "PRE",
    "xgH": 3.02,
    "xgA": 3.31,
    "pH": 37,
@@ -2731,12 +2731,6 @@
   "nhl": 13,
   "top": [
    {
-    "label": "Nul ou Barcelona",
-    "prob": 93,
-    "time": "18:30",
-    "match": "Málaga – Barcelona"
-   },
-   {
     "label": "Brest ou nul",
     "prob": 87,
     "time": "20:45",
@@ -2747,6 +2741,12 @@
     "prob": 84,
     "time": "21:00",
     "match": "Betis – Racing"
+   },
+   {
+    "label": "Como ou nul",
+    "prob": 78,
+    "time": "20:45",
+    "match": "Como – Bologna"
    }
   ]
  }
