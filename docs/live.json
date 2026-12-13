@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:21+01:00",
+ "generated": "2026-12-13T18:46+01:00",
  "date": "2026-12-13",
  "matches": [
   {
@@ -1140,7 +1140,7 @@
    "time": "18:30",
    "home": "Real Sociedad",
    "away": "Getafe",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.62,
    "xgA": 1.07,
    "pH": 50,
@@ -1168,9 +1168,9 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1094,
+     "p": 0.1095,
      "prob": 11,
-     "fair": 9.14,
+     "fair": 9.13,
      "stars": 1,
      "value": "1-0"
     },
@@ -1229,67 +1229,59 @@
    "home": "Bremen",
    "away": "Leverkusen",
    "state": "pre",
-   "xgH": 2.16,
-   "xgA": 2.08,
-   "pH": 41,
-   "pD": 20,
-   "pA": 39,
+   "xgH": 2.08,
+   "xgA": 1.68,
+   "pH": 47,
+   "pD": 21,
+   "pA": 32,
    "edate": "20261213",
    "picks": {
-    "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.7949,
-     "prob": 79,
-     "fair": 1.26,
-     "stars": 4,
-     "why": "10 derniers matchs : Bremen 21 marqués / 15 encaissés · Leverkusen 23 / 16"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Bremen",
-     "p": 0.4141,
-     "prob": 41,
-     "fair": 2.42,
+     "p": 0.4741,
+     "prob": 47,
+     "fair": 2.11,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0699,
-     "prob": 7,
-     "fair": 14.31,
+     "p": 0.0845,
+     "prob": 8,
+     "fair": 11.83,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Bremen gagne et plus de 2,5 buts",
-     "p": 0.3494,
-     "prob": 35,
-     "fair": 2.86,
+     "p": 0.3757,
+     "prob": 38,
+     "fair": 2.66,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Niclas Füllkrug marque",
-     "p": 0.6,
-     "prob": 60,
-     "fair": 1.67,
-     "stars": 3,
+     "p": 0.58,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
      "player": "Niclas Füllkrug",
      "team": "Bremen",
+     "lineup": "start",
      "pid": "170257",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · Bremen annoncé gagnant (41 %) · 2,2 buts attendus pour Bremen"
+     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · titulaire · Bremen favori (47 %) · 2,1 buts attendus pour Bremen"
     },
     "decisive": {
      "market": "dec",
      "label": "Niclas Füllkrug buteur ou passeur",
-     "p": 0.64,
-     "prob": 64,
-     "fair": 1.56,
+     "p": 0.63,
+     "prob": 63,
+     "fair": 1.59,
      "stars": 3,
      "player": "Niclas Füllkrug",
      "team": "Bremen",
@@ -1298,10 +1290,11 @@
       11,
       1
      ],
+     "lineup": "start",
      "pid": "170257",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · Bremen annoncé gagnant (41 %) · 2,2 buts attendus pour Bremen"
+     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · titulaire · Bremen favori (47 %) · 2,1 buts attendus pour Bremen"
     }
    }
   },
@@ -1657,7 +1650,7 @@
    "time": "19:00",
    "home": "Carolina Hurricanes",
    "away": "Boston Bruins",
-   "state": "FUT",
+   "state": "PRE",
    "xgH": 4.17,
    "xgA": 2.33,
    "pH": 70,
@@ -1947,14 +1940,14 @@
    {
     "label": "Plus de 2,5 buts",
     "prob": 79,
-    "time": "19:30",
-    "match": "Bremen – Leverkusen"
-   },
-   {
-    "label": "Plus de 2,5 buts",
-    "prob": 79,
     "time": "20:00",
     "match": "C Palace – Man Utd"
+   },
+   {
+    "label": "Victoire Carolina Hurricanes",
+    "prob": 77,
+    "time": "19:00",
+    "match": "Carolina Hurricanes – Boston Bruins"
    }
   ]
  }

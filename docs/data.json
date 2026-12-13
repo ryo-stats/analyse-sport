@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:21+01:00",
+ "generated": "2026-12-13T18:46+01:00",
  "date": "2026-12-13",
  "nhl_date": "2026-12-13",
  "foot": [
@@ -3297,7 +3297,7 @@
     "Deportivo : 11e, 19 points, 20 buts marqués et 24 encaissés en 16 matchs.",
     "Athletic : 6e, 24 points, 26 buts marqués et 17 encaissés en 16 matchs.",
     "Deportivo : 11 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Athletic : 18 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat."
+    "Athletic : 19 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Athletic (6e) est dans la course à l'Europe.",
@@ -3402,7 +3402,7 @@
    "kickoff": "2026-12-13T16:15:00+00:00",
    "time": "17:15",
    "state": "in",
-   "score": "2-1",
+   "score": "2-2",
    "home": "Rennes",
    "away": "Monaco",
    "form_h": "VVDDN",
@@ -3801,7 +3801,7 @@
    "kickoff": "2026-12-13T16:30:00+00:00",
    "time": "17:30",
    "state": "in",
-   "score": "0-2",
+   "score": "0-3",
    "home": "Coventry",
    "away": "Aston Villa",
    "form_h": "DVDVD",
@@ -4593,7 +4593,7 @@
    "kickoff": "2026-12-13T17:00:00+00:00",
    "time": "18:00",
    "state": "in",
-   "score": "0-0",
+   "score": "1-0",
    "home": "Parma",
    "away": "Fiorentina",
    "form_h": "DDDDV",
@@ -4988,8 +4988,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-13T17:30:00+00:00",
    "time": "18:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Real Sociedad",
    "away": "Getafe",
    "form_h": "VDDDD",
@@ -5275,9 +5275,6 @@
     "Getafe : 18e, 13 points, 8 buts marqués et 24 encaissés en 15 matchs.",
     "Real Sociedad : 20 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
     "Getafe : 5 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
-    "Real Sociedad a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
-    "Real Sociedad : attaque revue à la baisse (−19 %) d'après la compo officielle (Luka Sucic, Gonçalo Guedes ne commencent pas).",
-    "Getafe : attaque revue à la baisse (−6 %) d'après la compo officielle (Orel Mangala ne commence pas).",
     "Compositions officielles prises en compte : Luka Sucic (remplaçant), Gonçalo Guedes (remplaçant) ne commencent pas le match."
    ],
    "reading": "Real Sociedad est favori sans écraser le match (50 %).",
@@ -5303,9 +5300,9 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1094,
+     "p": 0.1095,
      "prob": 11,
-     "fair": 9.14,
+     "fair": 9.13,
      "stars": 1,
      "value": "1-0"
     },
@@ -5329,7 +5326,7 @@
      {
       "market": "o35",
       "label": "Plus de 3,5 buts",
-      "p": 0.2849,
+      "p": 0.2848,
       "prob": 28,
       "fair": 3.51,
       "stars": 1
@@ -5395,24 +5392,24 @@
    "form_a": "VVDVV",
    "rank_h": 7,
    "rank_a": 4,
-   "pH": 41,
-   "pD": 20,
-   "pA": 39,
+   "pH": 47,
+   "pD": 21,
+   "pA": 32,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 2.16,
-   "xgA": 2.08,
+   "xgH": 2.08,
+   "xgA": 1.68,
    "scores": [
-    "2-2",
     "2-1",
-    "1-2"
+    "1-1",
+    "2-2"
    ],
    "scorep": [
-    7,
-    7,
+    8,
+    8,
     7
    ],
-   "over25": 79,
-   "btts": 77,
+   "over25": 73,
+   "btts": 71,
    "squad_h": [
     {
      "name": "Niclas Füllkrug",
@@ -5428,11 +5425,12 @@
       "g": 10,
       "a": 1
      },
-     "p_goal": 60,
-     "p_dec": 64,
+     "p_goal": 58,
+     "p_dec": 63,
      "pid": "170257",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Eren Dinkci",
@@ -5448,11 +5446,12 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 28,
-     "p_dec": 36,
+     "p_goal": 27,
+     "p_dec": 35,
      "pid": "312112",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Ludovit Reis",
@@ -5468,11 +5467,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 17,
-     "p_dec": 27,
+     "p_goal": 16,
+     "p_dec": 26,
      "pid": "261363",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Marco Grüll",
@@ -5488,31 +5488,12 @@
       "g": 1,
       "a": 4
      },
-     "p_goal": 16,
-     "p_dec": 45,
+     "p_goal": 15,
+     "p_dec": 44,
      "pid": "305853",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Justin Njinmah",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Bremen",
-     "goals": 2,
-     "assists": 0,
-     "apps": 3,
-     "l10": {
-      "n": 10,
-      "gp": 2,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 16,
-     "p_dec": 16,
-     "pid": "340639",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Marco Friedl",
@@ -5528,11 +5509,33 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 9,
+     "p_goal": 8,
      "p_dec": 10,
      "pid": "232477",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Mick Schmetgens",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Bremen",
+     "goals": 1,
+     "assists": 0,
+     "apps": 10,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 8,
+     "pid": "399865",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -5550,11 +5553,12 @@
       "g": 11,
       "a": 1
      },
-     "p_goal": 59,
-     "p_dec": 64,
+     "p_goal": 19,
+     "p_dec": 22,
      "pid": "212330",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Ibrahim Maza",
@@ -5570,11 +5574,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 18,
-     "p_dec": 34,
+     "p_goal": 14,
+     "p_dec": 28,
      "pid": "361212",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Afonso Moreira",
@@ -5590,11 +5595,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 17,
-     "p_dec": 30,
+     "p_goal": 14,
+     "p_dec": 25,
      "pid": "361258",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Ezequiel Fernández",
@@ -5610,11 +5616,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 20,
+     "p_goal": 14,
+     "p_dec": 17,
      "pid": "364080",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Christian Kofane",
@@ -5630,11 +5637,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
+     "p_goal": 9,
+     "p_dec": 9,
      "pid": "398709",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Moussa Diaby",
@@ -5650,11 +5658,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 11,
+     "p_goal": 8,
+     "p_dec": 9,
      "pid": "270670",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
@@ -5662,52 +5671,46 @@
     "Leverkusen : 4e, 25 points, 29 buts marqués et 19 encaissés en 12 matchs.",
     "Bremen : 21 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
     "Leverkusen : 23 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Leverkusen a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Leverkusen a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Bremen : attaque revue à la baisse (−3 %) d'après la compo officielle.",
+    "Leverkusen : attaque revue à la baisse (−19 %) d'après la compo officielle (Patrik Schick ne commence pas).",
+    "Compositions officielles prises en compte : Justin Njinmah (remplaçant), Patrik Schick (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
+   "reading": "Bremen est favori sans écraser le match (47 %).",
    "stakes": "Bremen (7e) est dans la course à l'Europe. Leverkusen (4e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
-    "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.7949,
-     "prob": 79,
-     "fair": 1.26,
-     "stars": 4,
-     "why": "10 derniers matchs : Bremen 21 marqués / 15 encaissés · Leverkusen 23 / 16"
-    },
     "winner": {
      "market": "1",
      "label": "Victoire Bremen",
-     "p": 0.4141,
-     "prob": 41,
-     "fair": 2.42,
+     "p": 0.4741,
+     "prob": 47,
+     "fair": 2.11,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0699,
-     "prob": 7,
-     "fair": 14.31,
+     "p": 0.0845,
+     "prob": 8,
+     "fair": 11.83,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Bremen gagne et plus de 2,5 buts",
-     "p": 0.3494,
-     "prob": 35,
-     "fair": 2.86,
+     "p": 0.3757,
+     "prob": 38,
+     "fair": 2.66,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "scw",
       "label": "Niclas Füllkrug marque et Bremen gagne",
-      "p": 0.3248,
-      "prob": 32,
-      "fair": 3.08,
+      "p": 0.3579,
+      "prob": 36,
+      "fair": 2.79,
       "stars": 1,
       "player": "Niclas Füllkrug",
       "team": "Bremen",
@@ -5716,32 +5719,33 @@
      {
       "market": "wh_btts",
       "label": "Bremen gagne et les deux équipes marquent",
-      "p": 0.3038,
-      "prob": 30,
-      "fair": 3.29,
+      "p": 0.3114,
+      "prob": 31,
+      "fair": 3.21,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Niclas Füllkrug marque",
-     "p": 0.6,
-     "prob": 60,
-     "fair": 1.67,
-     "stars": 3,
+     "p": 0.58,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
      "player": "Niclas Füllkrug",
      "team": "Bremen",
+     "lineup": "start",
      "pid": "170257",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · Bremen annoncé gagnant (41 %) · 2,2 buts attendus pour Bremen"
+     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · titulaire · Bremen favori (47 %) · 2,1 buts attendus pour Bremen"
     },
     "decisive": {
      "market": "dec",
      "label": "Niclas Füllkrug buteur ou passeur",
-     "p": 0.64,
-     "prob": 64,
-     "fair": 1.56,
+     "p": 0.63,
+     "prob": 63,
+     "fair": 1.59,
      "stars": 3,
      "player": "Niclas Füllkrug",
      "team": "Bremen",
@@ -5750,15 +5754,27 @@
       11,
       1
      ],
+     "lineup": "start",
      "pid": "170257",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · Bremen annoncé gagnant (41 %) · 2,2 buts attendus pour Bremen"
+     "why": "11 buts et 1 passe en 12 matchs · 10 derniers matchs : 10 buts, 1 passe · titulaire · Bremen favori (47 %) · 2,1 buts attendus pour Bremen"
+    },
+    "held": {
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.7258,
+     "prob": 73,
+     "fair": 1.38,
+     "stars": 4,
+     "why": "10 derniers matchs : Bremen 21 marqués / 15 encaissés · Leverkusen 23 / 16",
+     "note": "l'analyse et le marché des paris ne désignent pas le même favori"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "l'analyse et le marché des paris ne désignent pas le même favori"
    },
    "country": "Allemagne",
    "code": "ger.1",
@@ -7303,7 +7319,7 @@
    "league": "NHL",
    "kickoff": "2026-12-13T18:00:00+00:00",
    "time": "19:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Carolina Hurricanes",
    "away": "Boston Bruins",
@@ -44138,7 +44154,7 @@
  },
  "second": {
   "foot": {
-   "ok": 6,
+   "ok": 5,
    "elo": {
     "fra.1": 720,
     "eng.1": 886,
