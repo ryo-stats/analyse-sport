@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T01:56+01:00",
+ "generated": "2026-12-13T07:29+01:00",
  "date": "2026-12-13",
- "nhl_date": "2026-12-12",
+ "nhl_date": "2026-12-13",
  "foot": [
   {
    "id": "foot-401875007",
@@ -2945,6 +2945,15 @@
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Freiburg (4e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
+    "main": {
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.7415,
+     "prob": 74,
+     "fair": 1.35,
+     "stars": 4,
+     "why": "10 derniers matchs : Mainz 19 marqués / 24 encaissés · Freiburg 19 / 12"
+    },
     "winner": {
      "market": "2",
      "label": "Victoire Freiburg",
@@ -3020,22 +3029,11 @@
      "stats_league": "ger.1",
      "season": 2026,
      "why": "6 buts et 1 passe en 12 matchs · 10 derniers matchs : 5 buts, 0 passe · Freiburg annoncé gagnant (44 %) · 2,1 buts attendus pour Freiburg"
-    },
-    "held": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.7415,
-     "prob": 74,
-     "fair": 1.35,
-     "stars": 4,
-     "why": "10 derniers matchs : Mainz 19 marqués / 24 encaissés · Freiburg 19 / 12",
-     "note": "l'analyse et le marché des paris ne désignent pas le même favori"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": false,
-    "note": "l'analyse et le marché des paris ne désignent pas le même favori"
+    "agree": true
    },
    "country": "Allemagne",
    "code": "ger.1",
@@ -7257,30 +7255,30 @@
  ],
  "nhl": [
   {
-   "id": "nhl-2026020514",
+   "id": "nhl-2026020527",
    "sport": "nhl",
    "league": "NHL",
-   "kickoff": "2026-12-12T18:00:00+00:00",
+   "kickoff": "2026-12-13T18:00:00+00:00",
    "time": "19:00",
-   "state": "OFF",
-   "score": "3-5",
-   "home": "Boston Bruins",
-   "away": "New Jersey Devils",
-   "rec_h": "18-12-1 · 5e Atlantic · 1 défaite de suite",
-   "rec_a": "25-8-0 · 2e Metropolitan · 10 victoires de suite",
-   "winH": 35,
-   "winA": 65,
-   "pH": 27,
-   "pD": 15,
-   "pA": 58,
+   "state": "FUT",
+   "score": null,
+   "home": "Carolina Hurricanes",
+   "away": "Boston Bruins",
+   "rec_h": "24-4-3 · 1e Metropolitan · 3 victoires de suite",
+   "rec_a": "18-12-1 · 5e Atlantic · 1 défaite de suite",
+   "winH": 77,
+   "winA": 23,
+   "pH": 70,
+   "pD": 13,
+   "pA": 17,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.69,
-   "xgA": 3.69,
-   "total": 6.4,
+   "xgH": 4.17,
+   "xgA": 2.32,
+   "total": 6.5,
    "scores": [
-    "2-3",
-    "2-4",
-    "3-4"
+    "4-2",
+    "3-2",
+    "4-1"
    ],
    "scorep": [
     5,
@@ -7288,28 +7286,156 @@
     4
    ],
    "goalie_h": {
-    "name": "Jeremy Swayman",
-    "starts": 23,
-    "shots": 627,
-    "saves": 558,
-    "sv": "89,0 % d'arrêts",
+    "name": "Pyotr Kochetkov",
+    "starts": 18,
+    "shots": 369,
+    "saves": 337,
+    "sv": "91,3 % d'arrêts",
     "note": ""
    },
    "goalie_a": {
-    "name": "Connor Hellebuyck",
-    "starts": 17,
-    "shots": 417,
-    "saves": 380,
-    "sv": "91,1 % d'arrêts",
-    "note": ""
+    "name": "Michael DiPietro",
+    "starts": 8,
+    "shots": 240,
+    "saves": 222,
+    "sv": "92,5 % d'arrêts",
+    "note": "le titulaire d'hier devrait souffler"
    },
    "squad_h": [
+    {
+     "name": "Andrei Svechnikov",
+     "pos": "Ailier",
+     "cur": "15 buts, 11 passes en 29",
+     "new": false,
+     "side": "h",
+     "team": "Carolina Hurricanes",
+     "goals": 15,
+     "assists": 11,
+     "gp": 29,
+     "pid": 8480830,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 4,
+      "a": 1
+     },
+     "p_goal": 35,
+     "p_point": 59,
+     "p_assist": 37
+    },
+    {
+     "name": "Sebastian Aho",
+     "pos": "Centre",
+     "cur": "17 buts, 26 passes en 31",
+     "new": false,
+     "side": "h",
+     "team": "Carolina Hurricanes",
+     "goals": 17,
+     "assists": 26,
+     "gp": 31,
+     "pid": 8478427,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 9
+     },
+     "p_goal": 34,
+     "p_point": 69,
+     "p_assist": 52
+    },
+    {
+     "name": "Seth Jarvis",
+     "pos": "Ailier",
+     "cur": "4 buts, 15 passes en 20",
+     "new": false,
+     "side": "h",
+     "team": "Carolina Hurricanes",
+     "goals": 4,
+     "assists": 15,
+     "gp": 20,
+     "pid": 8482093,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 8
+     },
+     "p_goal": 31,
+     "p_point": 61,
+     "p_assist": 43
+    },
+    {
+     "name": "Jackson Blake",
+     "pos": "Ailier",
+     "cur": "11 buts, 20 passes en 31",
+     "new": false,
+     "side": "h",
+     "team": "Carolina Hurricanes",
+     "goals": 11,
+     "assists": 20,
+     "gp": 31,
+     "pid": 8482809,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 5
+     },
+     "p_goal": 27,
+     "p_point": 55,
+     "p_assist": 38
+    },
+    {
+     "name": "Logan Stankoven",
+     "pos": "Centre",
+     "cur": "11 buts, 13 passes en 30",
+     "new": false,
+     "side": "h",
+     "team": "Carolina Hurricanes",
+     "goals": 11,
+     "assists": 13,
+     "gp": 30,
+     "pid": 8482702,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 4
+     },
+     "p_goal": 24,
+     "p_point": 47,
+     "p_assist": 30
+    },
+    {
+     "name": "Taylor Hall",
+     "pos": "Ailier",
+     "cur": "5 buts, 11 passes en 22",
+     "new": false,
+     "side": "h",
+     "team": "Carolina Hurricanes",
+     "goals": 5,
+     "assists": 11,
+     "gp": 22,
+     "pid": 8475791,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 7
+     },
+     "p_goal": 21,
+     "p_point": 50,
+     "p_assist": 36
+    }
+   ],
+   "squad_a": [
     {
      "name": "Morgan Geekie",
      "pos": "Centre",
      "cur": "11 buts, 20 passes en 31",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Boston Bruins",
      "goals": 11,
      "assists": 20,
@@ -7321,16 +7447,16 @@
       "g": 6,
       "a": 10
      },
-     "p_goal": 28,
-     "p_point": 50,
-     "p_assist": 30
+     "p_goal": 25,
+     "p_point": 45,
+     "p_assist": 27
     },
     {
      "name": "Pavel Zacha",
      "pos": "Centre",
      "cur": "7 buts, 16 passes en 30",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Boston Bruins",
      "goals": 7,
      "assists": 16,
@@ -7342,37 +7468,16 @@
       "g": 2,
       "a": 6
      },
-     "p_goal": 21,
-     "p_point": 45,
-     "p_assist": 30
-    },
-    {
-     "name": "Casey Mittelstadt",
-     "pos": "Centre",
-     "cur": "12 buts, 6 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Boston Bruins",
-     "goals": 12,
-     "assists": 6,
-     "gp": 31,
-     "pid": 8479999,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 1
-     },
      "p_goal": 19,
-     "p_point": 36,
-     "p_assist": 21
+     "p_point": 40,
+     "p_assist": 26
     },
     {
      "name": "JJ Peterka",
      "pos": "Ailier",
      "cur": "9 buts, 16 passes en 31",
      "new": true,
-     "side": "h",
+     "side": "a",
      "team": "Boston Bruins",
      "goals": 9,
      "assists": 16,
@@ -7384,16 +7489,37 @@
       "g": 4,
       "a": 7
      },
-     "p_goal": 18,
-     "p_point": 43,
-     "p_assist": 30
+     "p_goal": 16,
+     "p_point": 39,
+     "p_assist": 26
+    },
+    {
+     "name": "Casey Mittelstadt",
+     "pos": "Centre",
+     "cur": "12 buts, 6 passes en 31",
+     "new": false,
+     "side": "a",
+     "team": "Boston Bruins",
+     "goals": 12,
+     "assists": 6,
+     "gp": 31,
+     "pid": 8479999,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 1
+     },
+     "p_goal": 16,
+     "p_point": 32,
+     "p_assist": 18
     },
     {
      "name": "James Hagens",
      "pos": "Centre",
      "cur": "8 buts, 9 passes en 23",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Boston Bruins",
      "goals": 8,
      "assists": 9,
@@ -7405,16 +7531,16 @@
       "g": 2,
       "a": 3
      },
-     "p_goal": 17,
-     "p_point": 38,
-     "p_assist": 23
+     "p_goal": 15,
+     "p_point": 34,
+     "p_assist": 21
     },
     {
      "name": "Fraser Minten",
      "pos": "Centre",
      "cur": "11 buts, 9 passes en 31",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Boston Bruins",
      "goals": 11,
      "assists": 9,
@@ -7426,252 +7552,125 @@
       "g": 4,
       "a": 3
      },
-     "p_goal": 17,
-     "p_point": 32,
-     "p_assist": 17
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Jack Hughes",
-     "pos": "Centre",
-     "cur": "16 buts, 32 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "New Jersey Devils",
-     "goals": 16,
-     "assists": 32,
-     "gp": 33,
-     "pid": 8481559,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 13
-     },
-     "p_goal": 38,
-     "p_point": 76,
-     "p_assist": 60
-    },
-    {
-     "name": "Nico Hischier",
-     "pos": "Centre",
-     "cur": "17 buts, 16 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "New Jersey Devils",
-     "goals": 17,
-     "assists": 16,
-     "gp": 33,
-     "pid": 8480002,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 8,
-      "a": 9
-     },
-     "p_goal": 36,
-     "p_point": 63,
-     "p_assist": 42
-    },
-    {
-     "name": "Timo Meier",
-     "pos": "Ailier",
-     "cur": "14 buts, 10 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "New Jersey Devils",
-     "goals": 14,
-     "assists": 10,
-     "gp": 33,
-     "pid": 8478414,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 8,
-      "a": 4
-     },
-     "p_goal": 33,
-     "p_point": 51,
-     "p_assist": 27
-    },
-    {
-     "name": "Connor Brown",
-     "pos": "Ailier",
-     "cur": "13 buts, 10 passes en 25",
-     "new": false,
-     "side": "a",
-     "team": "New Jersey Devils",
-     "goals": 13,
-     "assists": 10,
-     "gp": 25,
-     "pid": 8477015,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 7,
-      "a": 5
-     },
-     "p_goal": 30,
-     "p_point": 53,
-     "p_assist": 33
-    },
-    {
-     "name": "Arseny Gritsyuk",
-     "pos": "Ailier",
-     "cur": "13 buts, 17 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "New Jersey Devils",
-     "goals": 13,
-     "assists": 17,
-     "gp": 33,
-     "pid": 8481721,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 8
-     },
-     "p_goal": 26,
-     "p_point": 52,
-     "p_assist": 35
-    },
-    {
-     "name": "Luke Evangelista",
-     "pos": "Ailier",
-     "cur": "8 buts, 16 passes en 30",
-     "new": true,
-     "side": "a",
-     "team": "New Jersey Devils",
-     "goals": 8,
-     "assists": 16,
-     "gp": 30,
-     "pid": 8482146,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 9
-     },
-     "p_goal": 22,
-     "p_point": 56,
-     "p_assist": 43
+     "p_goal": 15,
+     "p_point": 28,
+     "p_assist": 15
     }
    ],
    "ctx": [
+    "Carolina Hurricanes : 126 buts marqués et 66 encaissés en 31 matchs.",
     "Boston Bruins : 110 buts marqués et 93 encaissés en 31 matchs.",
-    "New Jersey Devils : 139 buts marqués et 94 encaissés en 33 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
+    "Boston Bruins a joué hier soir : deuxième match en deux soirs, fatigue probable.",
+    "Gardien probable de Boston Bruins : Michael DiPietro (92,5 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 4 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
-   "reading": "New Jersey Devils est favori (65 % en comptant la prolongation).",
-   "stakes": "Boston Bruins est qualifié pour les séries s'ils commençaient ce soir. New Jersey Devils est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892909",
+   "reading": "Carolina Hurricanes est nettement favori (77 % en comptant la prolongation).",
+   "stakes": "Carolina Hurricanes est qualifié pour les séries s'ils commençaient ce soir. Boston Bruins est qualifié pour les séries s'ils commençaient ce soir.",
+   "espn_id": "401892922",
    "picks": {
     "main": {
-     "market": "win_a",
-     "label": "Victoire New Jersey Devils",
-     "p": 0.6486,
-     "prob": 65,
-     "fair": 1.54,
-     "stars": 3,
-     "why": "10 derniers matchs : Boston Bruins 5 victoires · New Jersey Devils 9"
+     "market": "win_h",
+     "label": "Victoire Carolina Hurricanes",
+     "p": 0.7657,
+     "prob": 77,
+     "fair": 1.31,
+     "stars": 4,
+     "why": "10 derniers matchs : Carolina Hurricanes 8 victoires · Boston Bruins 5"
     },
     "winner": {
-     "market": "win_a",
-     "label": "Victoire New Jersey Devils",
-     "p": 0.6486,
-     "prob": 65,
-     "fair": 1.54,
-     "stars": 3,
-     "why": "10 derniers matchs : Boston Bruins 5 victoires · New Jersey Devils 9"
+     "market": "win_h",
+     "label": "Victoire Carolina Hurricanes",
+     "p": 0.7657,
+     "prob": 77,
+     "fair": 1.31,
+     "stars": 4,
+     "why": "10 derniers matchs : Carolina Hurricanes 8 victoires · Boston Bruins 5"
     },
     "fun": {
-     "market": "wa_o55",
-     "label": "New Jersey Devils gagne et plus de 5,5 buts",
-     "p": 0.4073,
-     "prob": 41,
-     "fair": 2.46,
+     "market": "h3",
+     "label": "Carolina Hurricanes gagne par 3 buts d'écart ou plus",
+     "p": 0.4025,
+     "prob": 40,
+     "fair": 2.48,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_o65",
-      "label": "New Jersey Devils gagne et plus de 6,5 buts",
-      "p": 0.3278,
-      "prob": 33,
-      "fair": 3.05,
+      "market": "wh_o65",
+      "label": "Carolina Hurricanes gagne et plus de 6,5 buts",
+      "p": 0.3976,
+      "prob": 40,
+      "fair": 2.52,
       "stars": 1
      },
      {
-      "market": "a3",
-      "label": "New Jersey Devils gagne par 3 buts d'écart ou plus",
-      "p": 0.2827,
-      "prob": 28,
-      "fair": 3.54,
+      "market": "wh_by1",
+      "label": "Carolina Hurricanes gagne d'un seul but (prolongation comprise)",
+      "p": 0.1808,
+      "prob": 18,
+      "fair": 5.53,
       "stars": 1
      }
     ],
     "player": {
      "market": "point",
-     "label": "Jack Hughes : au moins 1 point",
-     "p": 0.76,
-     "prob": 76,
-     "fair": 1.32,
-     "stars": 4,
-     "player": "Jack Hughes",
-     "pid": 8481559,
-     "team": "New Jersey Devils",
-     "why": "16 buts et 32 passes en 33 matchs · 10 derniers matchs : 6 buts, 13 passes · New Jersey Devils favori (65 %) · 3,7 buts attendus pour New Jersey Devils"
+     "label": "Sebastian Aho : au moins 1 point",
+     "p": 0.69,
+     "prob": 69,
+     "fair": 1.45,
+     "stars": 3,
+     "player": "Sebastian Aho",
+     "pid": 8478427,
+     "team": "Carolina Hurricanes",
+     "why": "17 buts et 26 passes en 31 matchs · 10 derniers matchs : 5 buts, 9 passes · Carolina Hurricanes favori (77 %) · 4,2 buts attendus pour Carolina Hurricanes"
     },
     "scorer": {
      "market": "goal",
-     "label": "Jack Hughes marque",
-     "p": 0.38,
-     "prob": 38,
-     "fair": 2.63,
+     "label": "Sebastian Aho marque",
+     "p": 0.34,
+     "prob": 34,
+     "fair": 2.94,
      "stars": 1,
-     "player": "Jack Hughes",
-     "pid": 8481559,
-     "team": "New Jersey Devils",
-     "why": "16 buts et 32 passes en 33 matchs · 10 derniers matchs : 6 buts, 13 passes · New Jersey Devils favori (65 %) · 3,7 buts attendus pour New Jersey Devils"
+     "player": "Sebastian Aho",
+     "pid": 8478427,
+     "team": "Carolina Hurricanes",
+     "why": "17 buts et 26 passes en 31 matchs · 10 derniers matchs : 5 buts, 9 passes · Carolina Hurricanes favori (77 %) · 4,2 buts attendus pour Carolina Hurricanes"
     }
    },
    "second": {
     "src": "marché des paris",
     "agree": true
    },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg"
+   "logo_h": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+   "logo_a": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/CAR_dark.svg",
+   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/BOS_dark.svg"
   },
   {
-   "id": "nhl-2026020515",
+   "id": "nhl-2026020528",
    "sport": "nhl",
    "league": "NHL",
-   "kickoff": "2026-12-12T18:00:00+00:00",
-   "time": "19:00",
-   "state": "OFF",
-   "score": "2-5",
-   "home": "Columbus Blue Jackets",
-   "away": "Montréal Canadiens",
-   "rec_h": "14-15-1 · 6e Metropolitan · 1 défaite de suite",
-   "rec_a": "16-12-6 · 4e Atlantic · 1 victoire de suite",
-   "winH": 46,
-   "winA": 54,
-   "pH": 37,
+   "kickoff": "2026-12-13T23:00:00+00:00",
+   "time": "00:00",
+   "state": "FUT",
+   "score": null,
+   "home": "New York Rangers",
+   "away": "Columbus Blue Jackets",
+   "rec_h": "16-14-2 · 5e Metropolitan · 1 victoire de suite",
+   "rec_a": "14-15-1 · 6e Metropolitan · 1 défaite de suite",
+   "winH": 59,
+   "winA": 41,
+   "pH": 50,
    "pD": 16,
-   "pA": 46,
+   "pA": 34,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.02,
-   "xgA": 3.31,
-   "total": 6.3,
+   "xgH": 3.36,
+   "xgA": 2.83,
+   "total": 6.2,
    "scores": [
-    "2-3",
     "3-2",
-    "3-4"
+    "2-3",
+    "4-2"
    ],
    "scorep": [
     5,
@@ -7679,28 +7678,156 @@
     4
    ],
    "goalie_h": {
-    "name": "Cam Talbot",
-    "starts": 16,
-    "shots": 446,
-    "saves": 403,
-    "sv": "90,4 % d'arrêts",
+    "name": "Dylan Garand",
+    "starts": 17,
+    "shots": 483,
+    "saves": 435,
+    "sv": "90,1 % d'arrêts",
     "note": ""
    },
    "goalie_a": {
-    "name": "Jacob Fowler",
-    "starts": 21,
-    "shots": 579,
-    "saves": 525,
-    "sv": "90,7 % d'arrêts",
-    "note": ""
+    "name": "Jet Greaves",
+    "starts": 14,
+    "shots": 401,
+    "saves": 358,
+    "sv": "89,3 % d'arrêts",
+    "note": "le titulaire d'hier devrait souffler"
    },
    "squad_h": [
+    {
+     "name": "Mika Zibanejad",
+     "pos": "Centre",
+     "cur": "10 buts, 17 passes en 31",
+     "new": false,
+     "side": "h",
+     "team": "New York Rangers",
+     "goals": 10,
+     "assists": 17,
+     "gp": 31,
+     "pid": 8476459,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 5,
+      "a": 3
+     },
+     "p_goal": 35,
+     "p_point": 63,
+     "p_assist": 43
+    },
+    {
+     "name": "Will Cuylle",
+     "pos": "Ailier",
+     "cur": "12 buts, 7 passes en 32",
+     "new": false,
+     "side": "h",
+     "team": "New York Rangers",
+     "goals": 12,
+     "assists": 7,
+     "gp": 32,
+     "pid": 8482157,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 6,
+      "a": 2
+     },
+     "p_goal": 28,
+     "p_point": 44,
+     "p_assist": 22
+    },
+    {
+     "name": "Alexis Lafrenière",
+     "pos": "Ailier",
+     "cur": "11 buts, 18 passes en 32",
+     "new": false,
+     "side": "h",
+     "team": "New York Rangers",
+     "goals": 11,
+     "assists": 18,
+     "gp": 32,
+     "pid": 8482109,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 6
+     },
+     "p_goal": 27,
+     "p_point": 56,
+     "p_assist": 39
+    },
+    {
+     "name": "J.T. Miller",
+     "pos": "Centre",
+     "cur": "9 buts, 21 passes en 32",
+     "new": false,
+     "side": "h",
+     "team": "New York Rangers",
+     "goals": 9,
+     "assists": 21,
+     "gp": 32,
+     "pid": 8476468,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 5,
+      "a": 8
+     },
+     "p_goal": 26,
+     "p_point": 60,
+     "p_assist": 46
+    },
+    {
+     "name": "Tye Kartye",
+     "pos": "Ailier",
+     "cur": "9 buts, 8 passes en 32",
+     "new": false,
+     "side": "h",
+     "team": "New York Rangers",
+     "goals": 9,
+     "assists": 8,
+     "gp": 32,
+     "pid": 8481789,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 1
+     },
+     "p_goal": 22,
+     "p_point": 43,
+     "p_assist": 26
+    },
+    {
+     "name": "Vladislav Gavrikov",
+     "pos": "Défenseur",
+     "cur": "3 buts, 8 passes en 32",
+     "new": false,
+     "side": "h",
+     "team": "New York Rangers",
+     "goals": 3,
+     "assists": 8,
+     "gp": 32,
+     "pid": 8478882,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 16,
+     "p_point": 37,
+     "p_assist": 25
+    }
+   ],
+   "squad_a": [
     {
      "name": "Zach Werenski",
      "pos": "Défenseur",
      "cur": "8 buts, 20 passes en 30",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Columbus Blue Jackets",
      "goals": 8,
      "assists": 20,
@@ -7712,37 +7839,16 @@
       "g": 4,
       "a": 6
      },
-     "p_goal": 24,
-     "p_point": 62,
-     "p_assist": 49
-    },
-    {
-     "name": "Charlie Coyle",
-     "pos": "Centre",
-     "cur": "9 buts, 12 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Columbus Blue Jackets",
-     "goals": 9,
-     "assists": 12,
-     "gp": 30,
-     "pid": 8475745,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 1
-     },
-     "p_goal": 24,
-     "p_point": 49,
-     "p_assist": 33
+     "p_goal": 23,
+     "p_point": 60,
+     "p_assist": 47
     },
     {
      "name": "Adam Fantilli",
      "pos": "Centre",
      "cur": "9 buts, 6 passes en 30",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Columbus Blue Jackets",
      "goals": 9,
      "assists": 6,
@@ -7754,16 +7860,37 @@
       "g": 3,
       "a": 3
      },
-     "p_goal": 24,
+     "p_goal": 23,
+     "p_point": 45,
+     "p_assist": 28
+    },
+    {
+     "name": "Charlie Coyle",
+     "pos": "Centre",
+     "cur": "9 buts, 12 passes en 30",
+     "new": false,
+     "side": "a",
+     "team": "Columbus Blue Jackets",
+     "goals": 9,
+     "assists": 12,
+     "gp": 30,
+     "pid": 8475745,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 6,
+      "a": 1
+     },
+     "p_goal": 22,
      "p_point": 47,
-     "p_assist": 30
+     "p_assist": 31
     },
     {
      "name": "Matthew Knies",
      "pos": "Ailier",
      "cur": "9 buts, 10 passes en 30",
      "new": true,
-     "side": "h",
+     "side": "a",
      "team": "Columbus Blue Jackets",
      "goals": 9,
      "assists": 10,
@@ -7775,37 +7902,16 @@
       "g": 4,
       "a": 3
      },
-     "p_goal": 23,
-     "p_point": 43,
-     "p_assist": 25
-    },
-    {
-     "name": "Kent Johnson",
-     "pos": "Centre",
-     "cur": "10 buts, 17 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Columbus Blue Jackets",
-     "goals": 10,
-     "assists": 17,
-     "gp": 30,
-     "pid": 8482660,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 5
-     },
-     "p_goal": 14,
-     "p_point": 38,
-     "p_assist": 27
+     "p_goal": 22,
+     "p_point": 41,
+     "p_assist": 24
     },
     {
      "name": "Denton Mateychuk",
      "pos": "Défenseur",
      "cur": "4 buts, 3 passes en 26",
      "new": false,
-     "side": "h",
+     "side": "a",
      "team": "Columbus Blue Jackets",
      "goals": 4,
      "assists": 3,
@@ -7818,1420 +7924,143 @@
       "a": 0
      },
      "p_goal": 14,
-     "p_point": 31,
-     "p_assist": 18
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Cole Caufield",
-     "pos": "Ailier",
-     "cur": "13 buts, 10 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Montréal Canadiens",
-     "goals": 13,
-     "assists": 10,
-     "gp": 34,
-     "pid": 8481540,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 2
-     },
-     "p_goal": 38,
-     "p_point": 57,
-     "p_assist": 31
-    },
-    {
-     "name": "Nick Suzuki",
-     "pos": "Centre",
-     "cur": "12 buts, 18 passes en 28",
-     "new": false,
-     "side": "a",
-     "team": "Montréal Canadiens",
-     "goals": 12,
-     "assists": 18,
-     "gp": 28,
-     "pid": 8480018,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 7
-     },
-     "p_goal": 28,
-     "p_point": 66,
-     "p_assist": 52
-    },
-    {
-     "name": "Juraj Slafkovský",
-     "pos": "Ailier",
-     "cur": "6 buts, 16 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Montréal Canadiens",
-     "goals": 6,
-     "assists": 16,
-     "gp": 34,
-     "pid": 8483515,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 4
-     },
-     "p_goal": 25,
-     "p_point": 54,
-     "p_assist": 37
-    },
-    {
-     "name": "Oliver Kapanen",
-     "pos": "Centre",
-     "cur": "5 buts, 4 passes en 27",
-     "new": false,
-     "side": "a",
-     "team": "Montréal Canadiens",
-     "goals": 5,
-     "assists": 4,
-     "gp": 27,
-     "pid": 8482775,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 21,
-     "p_point": 35,
+     "p_point": 29,
      "p_assist": 17
     },
     {
-     "name": "Alex Newhook",
+     "name": "Kent Johnson",
      "pos": "Centre",
-     "cur": "7 buts, 7 passes en 34",
+     "cur": "10 buts, 17 passes en 30",
      "new": false,
      "side": "a",
-     "team": "Montréal Canadiens",
-     "goals": 7,
-     "assists": 7,
-     "gp": 34,
-     "pid": 8481618,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 20,
-     "p_point": 37,
-     "p_assist": 21
-    },
-    {
-     "name": "Dylan Larkin",
-     "pos": "Centre",
-     "cur": "3 buts, 2 passes en 10",
-     "new": true,
-     "side": "a",
-     "team": "Montréal Canadiens",
-     "goals": 3,
-     "assists": 2,
-     "gp": 10,
-     "pid": 8477946,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 18,
-     "p_point": 35,
-     "p_assist": 18
-    }
-   ],
-   "ctx": [
-    "Columbus Blue Jackets : 80 buts marqués et 93 encaissés en 30 matchs.",
-    "Montréal Canadiens : 97 buts marqués et 103 encaissés en 34 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
-   "stakes": "Columbus Blue Jackets est hors des places en séries pour l'instant. Montréal Canadiens est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892910",
-   "picks": {
-    "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.6046,
-     "prob": 60,
-     "fair": 1.65,
-     "stars": 3,
-     "why": "10 derniers matchs : Columbus Blue Jackets 7 victoires · Montréal Canadiens 1"
-    },
-    "winner": {
-     "market": "win_a",
-     "label": "Victoire Montréal Canadiens",
-     "p": 0.5417,
-     "prob": 54,
-     "fair": 1.85,
-     "stars": 2
-    },
-    "fun": {
-     "market": "a2",
-     "label": "Montréal Canadiens gagne par 2 buts d'écart ou plus",
-     "p": 0.3481,
-     "prob": 35,
-     "fair": 2.87,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "wa_o55",
-      "label": "Montréal Canadiens gagne et plus de 5,5 buts",
-      "p": 0.3307,
-      "prob": 33,
-      "fair": 3.02,
-      "stars": 1
-     },
-     {
-      "market": "wa_o65",
-      "label": "Montréal Canadiens gagne et plus de 6,5 buts",
-      "p": 0.2689,
-      "prob": 27,
-      "fair": 3.72,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Nick Suzuki : au moins 1 point",
-     "p": 0.66,
-     "prob": 66,
-     "fair": 1.52,
-     "stars": 3,
-     "player": "Nick Suzuki",
-     "pid": 8480018,
-     "team": "Montréal Canadiens",
-     "why": "12 buts et 18 passes en 28 matchs · 10 derniers matchs : 3 buts, 7 passes · Montréal Canadiens favori (54 %) · 3,3 buts attendus pour Montréal Canadiens"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Cole Caufield marque",
-     "p": 0.38,
-     "prob": 38,
-     "fair": 2.63,
-     "stars": 1,
-     "player": "Cole Caufield",
-     "pid": 8481540,
-     "team": "Montréal Canadiens",
-     "why": "13 buts et 10 passes en 34 matchs · 10 derniers matchs : 1 but, 2 passes · Montréal Canadiens favori (54 %) · 3,3 buts attendus pour Montréal Canadiens"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/MTL_dark.svg"
-  },
-  {
-   "id": "nhl-2026020516",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-12T20:30:00+00:00",
-   "time": "21:30",
-   "state": "OFF",
-   "score": "1-2",
-   "home": "Tampa Bay Lightning",
-   "away": "Pittsburgh Penguins",
-   "rec_h": "17-10-4 · 3e Atlantic · 1 défaite en prolongation de suite",
-   "rec_a": "13-18-2 · 7e Metropolitan · 1 victoire de suite",
-   "winH": 63,
-   "winA": 37,
-   "pH": 55,
-   "pD": 15,
-   "pA": 30,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.74,
-   "xgA": 2.89,
-   "total": 6.6,
-   "scores": [
-    "3-2",
-    "4-2",
-    "4-3"
-   ],
-   "scorep": [
-    5,
-    4,
-    4
-   ],
-   "goalie_h": {
-    "name": "Andrei Vasilevskiy",
-    "starts": 24,
-    "shots": 575,
-    "saves": 517,
-    "sv": "89,9 % d'arrêts",
-    "note": ""
-   },
-   "goalie_a": {
-    "name": "Arturs Silovs",
-    "starts": 19,
-    "shots": 494,
-    "saves": 434,
-    "sv": "87,9 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Jake Guentzel",
-     "pos": "Centre",
-     "cur": "15 buts, 19 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Tampa Bay Lightning",
-     "goals": 15,
-     "assists": 19,
-     "gp": 31,
-     "pid": 8477404,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 6
-     },
-     "p_goal": 36,
-     "p_point": 66,
-     "p_assist": 46
-    },
-    {
-     "name": "Brayden Point",
-     "pos": "Centre",
-     "cur": "5 buts, 15 passes en 28",
-     "new": false,
-     "side": "h",
-     "team": "Tampa Bay Lightning",
-     "goals": 5,
-     "assists": 15,
-     "gp": 28,
-     "pid": 8478010,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 3
-     },
-     "p_goal": 20,
-     "p_point": 52,
-     "p_assist": 39
-    },
-    {
-     "name": "Ilya Mikheyev",
-     "pos": "Ailier",
-     "cur": "7 buts, 4 passes en 31",
-     "new": true,
-     "side": "h",
-     "team": "Tampa Bay Lightning",
-     "goals": 7,
-     "assists": 4,
-     "gp": 31,
-     "pid": 8481624,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 1
-     },
-     "p_goal": 20,
-     "p_point": 33,
-     "p_assist": 15
-    },
-    {
-     "name": "John Carlson",
-     "pos": "Défenseur",
-     "cur": "7 buts, 15 passes en 31",
-     "new": true,
-     "side": "h",
-     "team": "Tampa Bay Lightning",
-     "goals": 7,
-     "assists": 15,
-     "gp": 31,
-     "pid": 8474590,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 2
-     },
-     "p_goal": 17,
-     "p_point": 44,
-     "p_assist": 32
-    },
-    {
-     "name": "Gage Goncalves",
-     "pos": "Centre",
-     "cur": "2 buts, 3 passes en 28",
-     "new": false,
-     "side": "h",
-     "team": "Tampa Bay Lightning",
-     "goals": 2,
-     "assists": 3,
-     "gp": 28,
-     "pid": 8482201,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 13,
-     "p_point": 33,
-     "p_assist": 22
-    },
-    {
-     "name": "Lucas Mercuri",
-     "pos": "Centre",
-     "cur": "1 but, 0 passe en 6",
-     "new": true,
-     "side": "h",
-     "team": "Tampa Bay Lightning",
-     "goals": 1,
-     "assists": 0,
-     "gp": 6,
-     "pid": 8482518,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 13,
-     "p_point": 27,
-     "p_assist": 13
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Sidney Crosby",
-     "pos": "Centre",
-     "cur": "10 buts, 12 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "Pittsburgh Penguins",
+     "team": "Columbus Blue Jackets",
      "goals": 10,
-     "assists": 12,
-     "gp": 33,
-     "pid": 8471675,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 3
-     },
-     "p_goal": 25,
-     "p_point": 51,
-     "p_assist": 34
-    },
-    {
-     "name": "Evgeni Malkin",
-     "pos": "Centre",
-     "cur": "11 buts, 18 passes en 29",
-     "new": false,
-     "side": "a",
-     "team": "Pittsburgh Penguins",
-     "goals": 11,
-     "assists": 18,
-     "gp": 29,
-     "pid": 8471215,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 6
-     },
-     "p_goal": 24,
-     "p_point": 55,
-     "p_assist": 41
-    },
-    {
-     "name": "Rickard Rakell",
-     "pos": "Ailier",
-     "cur": "10 buts, 7 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Pittsburgh Penguins",
-     "goals": 10,
-     "assists": 7,
-     "gp": 32,
-     "pid": 8476483,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 24,
-     "p_point": 42,
-     "p_assist": 23
-    },
-    {
-     "name": "Bryan Rust",
-     "pos": "Ailier",
-     "cur": "3 buts, 4 passes en 14",
-     "new": false,
-     "side": "a",
-     "team": "Pittsburgh Penguins",
-     "goals": 3,
-     "assists": 4,
-     "gp": 14,
-     "pid": 8475810,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 0,
-      "a": 2
-     },
-     "p_goal": 23,
-     "p_point": 46,
-     "p_assist": 29
-    },
-    {
-     "name": "Tommy Novak",
-     "pos": "Centre",
-     "cur": "11 buts, 10 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "Pittsburgh Penguins",
-     "goals": 11,
-     "assists": 10,
-     "gp": 33,
-     "pid": 8478438,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 17,
-     "p_point": 36,
-     "p_assist": 22
-    },
-    {
-     "name": "Ben Kindel",
-     "pos": "Centre",
-     "cur": "6 buts, 12 passes en 30",
-     "new": false,
-     "side": "a",
-     "team": "Pittsburgh Penguins",
-     "goals": 6,
-     "assists": 12,
-     "gp": 30,
-     "pid": 8485414,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 6
-     },
-     "p_goal": 16,
-     "p_point": 35,
-     "p_assist": 22
-    }
-   ],
-   "ctx": [
-    "Tampa Bay Lightning : 95 buts marqués et 93 encaissés en 31 matchs.",
-    "Pittsburgh Penguins : 99 buts marqués et 114 encaissés en 33 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Tampa Bay Lightning est favori (63 % en comptant la prolongation).",
-   "stakes": "Tampa Bay Lightning est qualifié pour les séries s'ils commençaient ce soir. Pittsburgh Penguins est hors des places en séries pour l'instant.",
-   "espn_id": "401892911",
-   "picks": {
-    "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.65,
-     "prob": 65,
-     "fair": 1.54,
-     "stars": 3,
-     "why": "10 derniers matchs : Tampa Bay Lightning 4 victoires · Pittsburgh Penguins 5"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Tampa Bay Lightning",
-     "p": 0.6302,
-     "prob": 63,
-     "fair": 1.59,
-     "stars": 3
-    },
-    "fun": {
-     "market": "wh_o55",
-     "label": "Tampa Bay Lightning gagne et plus de 5,5 buts",
-     "p": 0.4178,
-     "prob": 42,
-     "fair": 2.39,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "wh_o65",
-      "label": "Tampa Bay Lightning gagne et plus de 6,5 buts",
-      "p": 0.3444,
-      "prob": 34,
-      "fair": 2.9,
-      "stars": 1
-     },
-     {
-      "market": "h3",
-      "label": "Tampa Bay Lightning gagne par 3 buts d'écart ou plus",
-      "p": 0.2673,
-      "prob": 27,
-      "fair": 3.74,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Jake Guentzel : au moins 1 point",
-     "p": 0.66,
-     "prob": 66,
-     "fair": 1.52,
-     "stars": 3,
-     "player": "Jake Guentzel",
-     "pid": 8477404,
-     "team": "Tampa Bay Lightning",
-     "why": "15 buts et 19 passes en 31 matchs · 10 derniers matchs : 2 buts, 6 passes · Tampa Bay Lightning favori (63 %) · 3,7 buts attendus pour Tampa Bay Lightning"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Jake Guentzel marque",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
-     "stars": 1,
-     "player": "Jake Guentzel",
-     "pid": 8477404,
-     "team": "Tampa Bay Lightning",
-     "why": "15 buts et 19 passes en 31 matchs · 10 derniers matchs : 2 buts, 6 passes · Tampa Bay Lightning favori (63 %) · 3,7 buts attendus pour Tampa Bay Lightning"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/PIT_dark.svg"
-  },
-  {
-   "id": "nhl-2026020517",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-12T20:30:00+00:00",
-   "time": "21:30",
-   "state": "OFF",
-   "score": "3-1",
-   "home": "Minnesota Wild",
-   "away": "Winnipeg Jets",
-   "rec_h": "22-7-6 · 1e Central · 1 victoire de suite",
-   "rec_a": "16-14-5 · 7e Central · 1 défaite de suite",
-   "winH": 68,
-   "winA": 32,
-   "pH": 61,
-   "pD": 14,
-   "pA": 25,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.81,
-   "xgA": 2.61,
-   "total": 6.4,
-   "scores": [
-    "3-2",
-    "4-2",
-    "4-3"
-   ],
-   "scorep": [
-    5,
-    5,
-    4
-   ],
-   "goalie_h": {
-    "name": "Jesper Wallstedt",
-    "starts": 28,
-    "shots": 743,
-    "saves": 677,
-    "sv": "91,1 % d'arrêts",
-    "note": ""
-   },
-   "goalie_a": {
-    "name": "Stuart Skinner",
-    "starts": 22,
-    "shots": 589,
-    "saves": 522,
-    "sv": "88,6 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Matt Boldy",
-     "pos": "Ailier",
-     "cur": "16 buts, 22 passes en 35",
-     "new": false,
-     "side": "h",
-     "team": "Minnesota Wild",
-     "goals": 16,
-     "assists": 22,
-     "gp": 35,
-     "pid": 8481557,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 7
-     },
-     "p_goal": 39,
-     "p_point": 68,
-     "p_assist": 46
-    },
-    {
-     "name": "Blake Coleman",
-     "pos": "Ailier",
-     "cur": "13 buts, 10 passes en 35",
-     "new": true,
-     "side": "h",
-     "team": "Minnesota Wild",
-     "goals": 13,
-     "assists": 10,
-     "gp": 35,
-     "pid": 8476399,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 4
-     },
-     "p_goal": 31,
-     "p_point": 50,
-     "p_assist": 27
-    },
-    {
-     "name": "Joel Eriksson Ek",
-     "pos": "Centre",
-     "cur": "13 buts, 17 passes en 35",
-     "new": false,
-     "side": "h",
-     "team": "Minnesota Wild",
-     "goals": 13,
      "assists": 17,
-     "gp": 35,
-     "pid": 8478493,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 2
-     },
-     "p_goal": 28,
-     "p_point": 55,
-     "p_assist": 37
-    },
-    {
-     "name": "Maxim Shabanov",
-     "pos": "Ailier",
-     "cur": "12 buts, 7 passes en 34",
-     "new": true,
-     "side": "h",
-     "team": "Minnesota Wild",
-     "goals": 12,
-     "assists": 7,
-     "gp": 34,
-     "pid": 8485702,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 26,
-     "p_point": 42,
-     "p_assist": 21
-    },
-    {
-     "name": "Ryan Hartman",
-     "pos": "Ailier",
-     "cur": "4 buts, 10 passes en 35",
-     "new": false,
-     "side": "h",
-     "team": "Minnesota Wild",
-     "goals": 4,
-     "assists": 10,
-     "gp": 35,
-     "pid": 8477451,
+     "gp": 30,
+     "pid": 8482660,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 1,
       "a": 5
      },
-     "p_goal": 22,
-     "p_point": 43,
-     "p_assist": 27
-    },
-    {
-     "name": "Bobby Brink",
-     "pos": "Ailier",
-     "cur": "7 buts, 12 passes en 35",
-     "new": false,
-     "side": "h",
-     "team": "Minnesota Wild",
-     "goals": 7,
-     "assists": 12,
-     "gp": 35,
-     "pid": 8481553,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 3
-     },
-     "p_goal": 21,
-     "p_point": 43,
-     "p_assist": 26
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Kyle Connor",
-     "pos": "Ailier",
-     "cur": "25 buts, 19 passes en 35",
-     "new": false,
-     "side": "a",
-     "team": "Winnipeg Jets",
-     "goals": 25,
-     "assists": 19,
-     "gp": 35,
-     "pid": 8478398,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 6
-     },
-     "p_goal": 36,
-     "p_point": 61,
-     "p_assist": 40
-    },
-    {
-     "name": "Mark Scheifele",
-     "pos": "Centre",
-     "cur": "13 buts, 28 passes en 35",
-     "new": false,
-     "side": "a",
-     "team": "Winnipeg Jets",
-     "goals": 13,
-     "assists": 28,
-     "gp": 35,
-     "pid": 8476460,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 5
-     },
-     "p_goal": 29,
-     "p_point": 63,
-     "p_assist": 47
-    },
-    {
-     "name": "Gabriel Vilardi",
-     "pos": "Centre",
-     "cur": "7 buts, 18 passes en 35",
-     "new": false,
-     "side": "a",
-     "team": "Winnipeg Jets",
-     "goals": 7,
-     "assists": 18,
-     "gp": 35,
-     "pid": 8480014,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 5
-     },
-     "p_goal": 22,
-     "p_point": 48,
-     "p_assist": 33
-    },
-    {
-     "name": "Cole Perfetti",
-     "pos": "Centre",
-     "cur": "11 buts, 16 passes en 35",
-     "new": false,
-     "side": "a",
-     "team": "Winnipeg Jets",
-     "goals": 11,
-     "assists": 16,
-     "gp": 35,
-     "pid": 8482149,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 5
-     },
-     "p_goal": 17,
-     "p_point": 39,
-     "p_assist": 26
-    },
-    {
-     "name": "Morgan Barron",
-     "pos": "Centre",
-     "cur": "9 buts, 8 passes en 35",
-     "new": false,
-     "side": "a",
-     "team": "Winnipeg Jets",
-     "goals": 9,
-     "assists": 8,
-     "gp": 35,
-     "pid": 8480289,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 1
-     },
-     "p_goal": 17,
-     "p_point": 30,
-     "p_assist": 16
-    },
-    {
-     "name": "Dawson Mercer",
-     "pos": "Centre",
-     "cur": "6 buts, 6 passes en 25",
-     "new": true,
-     "side": "a",
-     "team": "Winnipeg Jets",
-     "goals": 6,
-     "assists": 6,
-     "gp": 25,
-     "pid": 8482110,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 3
-     },
-     "p_goal": 14,
-     "p_point": 32,
-     "p_assist": 19
-    }
-   ],
-   "ctx": [
-    "Minnesota Wild : 123 buts marqués et 90 encaissés en 35 matchs.",
-    "Winnipeg Jets : 109 buts marqués et 113 encaissés en 35 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Minnesota Wild est nettement favori (68 % en comptant la prolongation).",
-   "stakes": "Match de division (Central) : battre un rival direct compte double au classement. Minnesota Wild est qualifié pour les séries s'ils commençaient ce soir. Winnipeg Jets est hors des places en séries pour l'instant.",
-   "espn_id": "401892912",
-   "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Minnesota Wild",
-     "p": 0.682,
-     "prob": 68,
-     "fair": 1.47,
-     "stars": 3,
-     "why": "10 derniers matchs : Minnesota Wild 4 victoires · Winnipeg Jets 5"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Minnesota Wild",
-     "p": 0.682,
-     "prob": 68,
-     "fair": 1.47,
-     "stars": 3,
-     "why": "10 derniers matchs : Minnesota Wild 4 victoires · Winnipeg Jets 5"
-    },
-    "fun": {
-     "market": "wh_o65",
-     "label": "Minnesota Wild gagne et plus de 6,5 buts",
-     "p": 0.3506,
-     "prob": 35,
-     "fair": 2.85,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "h3",
-      "label": "Minnesota Wild gagne par 3 buts d'écart ou plus",
-      "p": 0.3098,
-      "prob": 31,
-      "fair": 3.23,
-      "stars": 1
-     },
-     {
-      "market": "wh_by1",
-      "label": "Minnesota Wild gagne d'un seul but (prolongation comprise)",
-      "p": 0.1961,
-      "prob": 20,
-      "fair": 5.1,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Matt Boldy : au moins 1 point",
-     "p": 0.68,
-     "prob": 68,
-     "fair": 1.47,
-     "stars": 3,
-     "player": "Matt Boldy",
-     "pid": 8481557,
-     "team": "Minnesota Wild",
-     "why": "16 buts et 22 passes en 35 matchs · 10 derniers matchs : 2 buts, 7 passes · Minnesota Wild favori (68 %) · 3,8 buts attendus pour Minnesota Wild"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Matt Boldy marque",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
-     "stars": 1,
-     "player": "Matt Boldy",
-     "pid": 8481557,
-     "team": "Minnesota Wild",
-     "why": "16 buts et 22 passes en 35 matchs · 10 derniers matchs : 2 buts, 7 passes · Minnesota Wild favori (68 %) · 3,8 buts attendus pour Minnesota Wild"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/MIN_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg"
-  },
-  {
-   "id": "nhl-2026020518",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T00:00:00+00:00",
-   "time": "01:00",
-   "state": "LIVE",
-   "score": "1-1",
-   "home": "Buffalo Sabres",
-   "away": "Anaheim Ducks",
-   "rec_h": "13-13-5 · 6e Atlantic · 2 défaites de suite",
-   "rec_a": "15-16-2 · 4e Pacific · 1 victoire de suite",
-   "winH": 55,
-   "winA": 45,
-   "pH": 47,
-   "pD": 15,
-   "pA": 37,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.67,
-   "xgA": 3.33,
-   "total": 7.0,
-   "scores": [
-    "4-3",
-    "3-2",
-    "3-4"
-   ],
-   "scorep": [
-    4,
-    4,
-    4
-   ],
-   "goalie_h": {
-    "name": "Ukko-Pekka Luukkonen",
-    "starts": 17,
-    "shots": 465,
-    "saves": 411,
-    "sv": "88,4 % d'arrêts",
-    "note": ""
-   },
-   "goalie_a": {
-    "name": "Lukas Dostal",
-    "starts": 17,
-    "shots": 419,
-    "saves": 355,
-    "sv": "84,7 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Tage Thompson",
-     "pos": "Centre",
-     "cur": "18 buts, 15 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Buffalo Sabres",
-     "goals": 18,
-     "assists": 15,
-     "gp": 31,
-     "pid": 8479420,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 5
-     },
-     "p_goal": 39,
-     "p_point": 63,
-     "p_assist": 39
-    },
-    {
-     "name": "Jack Quinn",
-     "pos": "Ailier",
-     "cur": "16 buts, 14 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Buffalo Sabres",
-     "goals": 16,
-     "assists": 14,
-     "gp": 31,
-     "pid": 8482097,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 7,
-      "a": 4
-     },
-     "p_goal": 29,
-     "p_point": 53,
-     "p_assist": 33
-    },
-    {
-     "name": "Jason Zucker",
-     "pos": "Ailier",
-     "cur": "2 buts, 4 passes en 22",
-     "new": false,
-     "side": "h",
-     "team": "Buffalo Sabres",
-     "goals": 2,
-     "assists": 4,
-     "gp": 22,
-     "pid": 8475722,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 4
-     },
-     "p_goal": 24,
-     "p_point": 45,
-     "p_assist": 27
-    },
-    {
-     "name": "Rasmus Dahlin",
-     "pos": "Défenseur",
-     "cur": "7 buts, 15 passes en 28",
-     "new": false,
-     "side": "h",
-     "team": "Buffalo Sabres",
-     "goals": 7,
-     "assists": 15,
-     "gp": 28,
-     "pid": 8480839,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 6
-     },
-     "p_goal": 23,
-     "p_point": 60,
-     "p_assist": 48
-    },
-    {
-     "name": "Zach Benson",
-     "pos": "Ailier",
-     "cur": "8 buts, 21 passes en 29",
-     "new": false,
-     "side": "h",
-     "team": "Buffalo Sabres",
-     "goals": 8,
-     "assists": 21,
-     "gp": 29,
-     "pid": 8484145,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 6,
-      "a": 7
-     },
-     "p_goal": 23,
-     "p_point": 56,
-     "p_assist": 43
-    },
-    {
-     "name": "Josh Doan",
-     "pos": "Ailier",
-     "cur": "5 buts, 6 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Buffalo Sabres",
-     "goals": 5,
-     "assists": 6,
-     "gp": 31,
-     "pid": 8482659,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 4
-     },
-     "p_goal": 22,
-     "p_point": 44,
-     "p_assist": 27
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Cutter Gauthier",
-     "pos": "Ailier",
-     "cur": "26 buts, 12 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Anaheim Ducks",
-     "goals": 26,
-     "assists": 12,
-     "gp": 32,
-     "pid": 8483445,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 4
-     },
-     "p_goal": 41,
-     "p_point": 59,
-     "p_assist": 29
-    },
-    {
-     "name": "Beckett Sennecke",
-     "pos": "Ailier",
-     "cur": "17 buts, 19 passes en 29",
-     "new": false,
-     "side": "a",
-     "team": "Anaheim Ducks",
-     "goals": 17,
-     "assists": 19,
-     "gp": 29,
-     "pid": 8484762,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 5,
-      "a": 5
-     },
-     "p_goal": 29,
-     "p_point": 55,
-     "p_assist": 37
-    },
-    {
-     "name": "Leo Carlsson",
-     "pos": "Centre",
-     "cur": "7 buts, 23 passes en 28",
-     "new": false,
-     "side": "a",
-     "team": "Anaheim Ducks",
-     "goals": 7,
-     "assists": 23,
-     "gp": 28,
-     "pid": 8484153,
-     "l10": {
-      "n": 10,
-      "gp": 5,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 27,
-     "p_point": 57,
-     "p_assist": 41
-    },
-    {
-     "name": "Mikael Granlund",
-     "pos": "Centre",
-     "cur": "9 buts, 28 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Anaheim Ducks",
-     "goals": 9,
-     "assists": 28,
-     "gp": 32,
-     "pid": 8475798,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 10
-     },
-     "p_goal": 23,
-     "p_point": 55,
-     "p_assist": 41
-    },
-    {
-     "name": "Stian Solberg",
-     "pos": "Défenseur",
-     "cur": "4 buts, 7 passes en 11",
-     "new": true,
-     "side": "a",
-     "team": "Anaheim Ducks",
-     "goals": 4,
-     "assists": 7,
-     "gp": 11,
-     "pid": 8484859,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 7
-     },
-     "p_goal": 21,
-     "p_point": 50,
-     "p_assist": 35
-    },
-    {
-     "name": "Ryan Poehling",
-     "pos": "Centre",
-     "cur": "4 buts, 2 passes en 11",
-     "new": false,
-     "side": "a",
-     "team": "Anaheim Ducks",
-     "goals": 4,
-     "assists": 2,
-     "gp": 11,
-     "pid": 8480068,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 3,
-      "a": 1
-     },
-     "p_goal": 16,
-     "p_point": 37,
+     "p_goal": 13,
+     "p_point": 36,
      "p_assist": 25
     }
    ],
    "ctx": [
-    "Buffalo Sabres : 97 buts marqués et 105 encaissés en 31 matchs.",
-    "Anaheim Ducks : 123 buts marqués et 126 encaissés en 33 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
+    "New York Rangers : 92 buts marqués et 101 encaissés en 32 matchs.",
+    "Columbus Blue Jackets : 80 buts marqués et 93 encaissés en 30 matchs.",
+    "Columbus Blue Jackets a joué hier soir : deuxième match en deux soirs, fatigue probable.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
-   "reading": "Buffalo Sabres est favori (55 % en comptant la prolongation).",
-   "stakes": "Buffalo Sabres est hors des places en séries pour l'instant. Anaheim Ducks est hors des places en séries pour l'instant.",
-   "espn_id": "401892913",
+   "reading": "New York Rangers est favori (59 % en comptant la prolongation).",
+   "stakes": "Match de division (Metropolitan) : battre un rival direct compte double au classement. New York Rangers est hors des places en séries pour l'instant. Columbus Blue Jackets est hors des places en séries pour l'instant.",
+   "espn_id": "401892923",
    "picks": {
     "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.7001,
-     "prob": 70,
-     "fair": 1.43,
-     "stars": 4,
-     "why": "10 derniers matchs : Buffalo Sabres 5 victoires · Anaheim Ducks 4"
+     "market": "win_h",
+     "label": "Victoire New York Rangers",
+     "p": 0.586,
+     "prob": 59,
+     "fair": 1.71,
+     "stars": 2,
+     "why": "10 derniers matchs : New York Rangers 3 victoires · Columbus Blue Jackets 6"
     },
     "winner": {
      "market": "win_h",
-     "label": "Victoire Buffalo Sabres",
-     "p": 0.5529,
-     "prob": 55,
-     "fair": 1.81,
-     "stars": 2
+     "label": "Victoire New York Rangers",
+     "p": 0.586,
+     "prob": 59,
+     "fair": 1.71,
+     "stars": 2,
+     "why": "10 derniers matchs : New York Rangers 3 victoires · Columbus Blue Jackets 6"
     },
     "fun": {
-     "market": "wh_o55",
-     "label": "Buffalo Sabres gagne et plus de 5,5 buts",
-     "p": 0.3898,
-     "prob": 39,
-     "fair": 2.57,
+     "market": "h2",
+     "label": "New York Rangers gagne par 2 buts d'écart ou plus",
+     "p": 0.3819,
+     "prob": 38,
+     "fair": 2.62,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "h2",
-      "label": "Buffalo Sabres gagne par 2 buts d'écart ou plus",
-      "p": 0.3618,
-      "prob": 36,
-      "fair": 2.76,
+      "market": "wh_o55",
+      "label": "New York Rangers gagne et plus de 5,5 buts",
+      "p": 0.3477,
+      "prob": 35,
+      "fair": 2.88,
       "stars": 1
      },
      {
       "market": "wh_o65",
-      "label": "Buffalo Sabres gagne et plus de 6,5 buts",
-      "p": 0.3316,
-      "prob": 33,
-      "fair": 3.02,
+      "label": "New York Rangers gagne et plus de 6,5 buts",
+      "p": 0.2792,
+      "prob": 28,
+      "fair": 3.58,
       "stars": 1
      }
     ],
     "player": {
      "market": "point",
-     "label": "Tage Thompson : au moins 1 point",
-     "p": 0.63,
-     "prob": 63,
-     "fair": 1.59,
+     "label": "Adam Fox : au moins 1 point",
+     "p": 0.65,
+     "prob": 65,
+     "fair": 1.54,
      "stars": 3,
-     "player": "Tage Thompson",
-     "pid": 8479420,
-     "team": "Buffalo Sabres",
-     "why": "18 buts et 15 passes en 31 matchs · 10 derniers matchs : 5 buts, 5 passes · Buffalo Sabres favori (55 %) · 3,7 buts attendus pour Buffalo Sabres"
+     "player": "Adam Fox",
+     "pid": 8479323,
+     "team": "New York Rangers",
+     "why": "3 buts et 30 passes en 31 matchs · 10 derniers matchs : 1 but, 8 passes (joué 9 sur 10) · New York Rangers favori (59 %) · 3,4 buts attendus pour New York Rangers"
     },
     "scorer": {
      "market": "goal",
-     "label": "Tage Thompson marque",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
+     "label": "Mika Zibanejad marque",
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
      "stars": 1,
-     "player": "Tage Thompson",
-     "pid": 8479420,
-     "team": "Buffalo Sabres",
-     "why": "18 buts et 15 passes en 31 matchs · 10 derniers matchs : 5 buts, 5 passes · Buffalo Sabres favori (55 %) · 3,7 buts attendus pour Buffalo Sabres"
+     "player": "Mika Zibanejad",
+     "pid": 8476459,
+     "team": "New York Rangers",
+     "why": "10 buts et 17 passes en 31 matchs · 10 derniers matchs : 5 buts, 3 passes (joué 9 sur 10) · New York Rangers favori (59 %) · 3,4 buts attendus pour New York Rangers"
     }
    },
    "second": {
     "src": "marché des paris",
     "agree": true
    },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg"
+   "logo_h": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+   "logo_a": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
+   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg"
   },
   {
-   "id": "nhl-2026020519",
+   "id": "nhl-2026020529",
    "sport": "nhl",
    "league": "NHL",
-   "kickoff": "2026-12-13T00:00:00+00:00",
+   "kickoff": "2026-12-14T00:00:00+00:00",
    "time": "01:00",
-   "state": "LIVE",
-   "score": "0-0",
+   "state": "FUT",
+   "score": null,
    "home": "Toronto Maple Leafs",
-   "away": "Vegas Golden Knights",
-   "rec_h": "11-16-5 · 7e Atlantic · 1 défaite de suite",
-   "rec_a": "19-8-6 · 2e Pacific · 1 défaite de suite",
-   "winH": 37,
-   "winA": 63,
-   "pH": 29,
-   "pD": 15,
-   "pA": 56,
+   "away": "Anaheim Ducks",
+   "rec_h": "12-16-5 · 7e Atlantic · 1 victoire de suite",
+   "rec_a": "15-16-3 · 3e Pacific · 1 défaite en prolongation de suite",
+   "winH": 50,
+   "winA": 50,
+   "pH": 41,
+   "pD": 16,
+   "pA": 43,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.68,
-   "xgA": 3.54,
-   "total": 6.2,
+   "xgH": 3.14,
+   "xgA": 3.19,
+   "total": 6.3,
    "scores": [
     "2-3",
-    "2-4",
+    "3-2",
     "3-4"
    ],
    "scorep": [
@@ -9245,349 +8074,351 @@
     "shots": 490,
     "saves": 431,
     "sv": "88,0 % d'arrêts",
-    "note": ""
+    "note": "le titulaire d'hier devrait souffler"
    },
    "goalie_a": {
-    "name": "Carter Hart",
-    "starts": 18,
-    "shots": 445,
-    "saves": 393,
-    "sv": "88,3 % d'arrêts",
-    "note": ""
+    "name": "Lukas Dostal",
+    "starts": 17,
+    "shots": 419,
+    "saves": 355,
+    "sv": "84,7 % d'arrêts",
+    "note": "le titulaire d'hier devrait souffler"
    },
    "squad_h": [
     {
      "name": "Auston Matthews",
      "pos": "Centre",
-     "cur": "15 buts, 22 passes en 32",
+     "cur": "15 buts, 22 passes en 33",
      "new": false,
      "side": "h",
      "team": "Toronto Maple Leafs",
      "goals": 15,
      "assists": 22,
-     "gp": 32,
+     "gp": 33,
      "pid": 8479318,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 3,
-      "a": 5
+      "a": 4
      },
-     "p_goal": 29,
-     "p_point": 53,
-     "p_assist": 34
+     "p_goal": 33,
+     "p_point": 58,
+     "p_assist": 38
     },
     {
      "name": "William Nylander",
      "pos": "Ailier",
-     "cur": "11 buts, 14 passes en 32",
+     "cur": "12 buts, 14 passes en 33",
      "new": false,
      "side": "h",
      "team": "Toronto Maple Leafs",
-     "goals": 11,
+     "goals": 12,
      "assists": 14,
-     "gp": 32,
+     "gp": 33,
      "pid": 8477939,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 0,
+      "g": 1,
       "a": 3
      },
-     "p_goal": 26,
-     "p_point": 55,
-     "p_assist": 39
+     "p_goal": 30,
+     "p_point": 61,
+     "p_assist": 43
     },
     {
      "name": "John Tavares",
      "pos": "Centre",
-     "cur": "5 buts, 7 passes en 22",
+     "cur": "6 buts, 8 passes en 23",
      "new": false,
      "side": "h",
      "team": "Toronto Maple Leafs",
-     "goals": 5,
-     "assists": 7,
-     "gp": 22,
+     "goals": 6,
+     "assists": 8,
+     "gp": 23,
      "pid": 8475166,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 3,
-      "a": 2
+      "a": 3
      },
-     "p_goal": 24,
-     "p_point": 47,
-     "p_assist": 29
+     "p_goal": 27,
+     "p_point": 53,
+     "p_assist": 34
     },
     {
      "name": "Jack Roslovic",
      "pos": "Centre",
-     "cur": "10 buts, 14 passes en 29",
+     "cur": "10 buts, 14 passes en 30",
      "new": true,
      "side": "h",
      "team": "Toronto Maple Leafs",
      "goals": 10,
      "assists": 14,
-     "gp": 29,
+     "gp": 30,
      "pid": 8478458,
      "l10": {
       "n": 10,
       "gp": 8,
       "g": 1,
-      "a": 3
-     },
-     "p_goal": 18,
-     "p_point": 42,
-     "p_assist": 28
-    },
-    {
-     "name": "Easton Cowan",
-     "pos": "Ailier",
-     "cur": "9 buts, 11 passes en 32",
-     "new": false,
-     "side": "h",
-     "team": "Toronto Maple Leafs",
-     "goals": 9,
-     "assists": 11,
-     "gp": 32,
-     "pid": 8484158,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
       "a": 2
      },
-     "p_goal": 15,
-     "p_point": 34,
-     "p_assist": 21
+     "p_goal": 21,
+     "p_point": 45,
+     "p_assist": 30
     },
     {
-     "name": "Kirill Marchenko",
+     "name": "Gavin McKenna",
      "pos": "Ailier",
-     "cur": "6 buts, 9 passes en 20",
+     "cur": "8 buts, 12 passes en 31",
      "new": true,
      "side": "h",
      "team": "Toronto Maple Leafs",
-     "goals": 6,
-     "assists": 9,
-     "gp": 20,
-     "pid": 8480893,
+     "goals": 8,
+     "assists": 12,
+     "gp": 31,
+     "pid": 8486067,
      "l10": {
       "n": 10,
-      "gp": 6,
-      "g": 0,
+      "gp": 8,
+      "g": 2,
+      "a": 4
+     },
+     "p_goal": 19,
+     "p_point": 44,
+     "p_assist": 30
+    },
+    {
+     "name": "Colton Sissons",
+     "pos": "Centre",
+     "cur": "5 buts, 5 passes en 26",
+     "new": true,
+     "side": "h",
+     "team": "Toronto Maple Leafs",
+     "goals": 5,
+     "assists": 5,
+     "gp": 26,
+     "pid": 8476925,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 3,
       "a": 1
      },
-     "p_goal": 14,
-     "p_point": 36,
-     "p_assist": 24
+     "p_goal": 18,
+     "p_point": 34,
+     "p_assist": 18
     }
    ],
    "squad_a": [
     {
-     "name": "Mark Stone",
+     "name": "Cutter Gauthier",
      "pos": "Ailier",
-     "cur": "12 buts, 15 passes en 29",
+     "cur": "27 buts, 12 passes en 33",
      "new": false,
      "side": "a",
-     "team": "Vegas Golden Knights",
-     "goals": 12,
-     "assists": 15,
-     "gp": 29,
-     "pid": 8475913,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 5
-     },
-     "p_goal": 33,
-     "p_point": 65,
-     "p_assist": 47
-    },
-    {
-     "name": "Victor Olofsson",
-     "pos": "Ailier",
-     "cur": "11 buts, 7 passes en 20",
-     "new": true,
-     "side": "a",
-     "team": "Vegas Golden Knights",
-     "goals": 11,
-     "assists": 7,
-     "gp": 20,
-     "pid": 8478109,
+     "team": "Anaheim Ducks",
+     "goals": 27,
+     "assists": 12,
+     "gp": 33,
+     "pid": 8483445,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 4,
+      "g": 6,
       "a": 3
      },
-     "p_goal": 31,
-     "p_point": 50,
-     "p_assist": 26
+     "p_goal": 40,
+     "p_point": 57,
+     "p_assist": 27
     },
     {
-     "name": "Jack Eichel",
-     "pos": "Centre",
-     "cur": "13 buts, 28 passes en 33",
+     "name": "Beckett Sennecke",
+     "pos": "Ailier",
+     "cur": "17 buts, 19 passes en 30",
      "new": false,
      "side": "a",
-     "team": "Vegas Golden Knights",
-     "goals": 13,
+     "team": "Anaheim Ducks",
+     "goals": 17,
+     "assists": 19,
+     "gp": 30,
+     "pid": 8484762,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 5,
+      "a": 5
+     },
+     "p_goal": 27,
+     "p_point": 54,
+     "p_assist": 36
+    },
+    {
+     "name": "Leo Carlsson",
+     "pos": "Centre",
+     "cur": "7 buts, 24 passes en 29",
+     "new": false,
+     "side": "a",
+     "team": "Anaheim Ducks",
+     "goals": 7,
+     "assists": 24,
+     "gp": 29,
+     "pid": 8484153,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 0,
+      "a": 2
+     },
+     "p_goal": 25,
+     "p_point": 56,
+     "p_assist": 41
+    },
+    {
+     "name": "Mikael Granlund",
+     "pos": "Centre",
+     "cur": "9 buts, 28 passes en 33",
+     "new": false,
+     "side": "a",
+     "team": "Anaheim Ducks",
+     "goals": 9,
      "assists": 28,
      "gp": 33,
-     "pid": 8478403,
+     "pid": 8475798,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 10
+     },
+     "p_goal": 22,
+     "p_point": 53,
+     "p_assist": 39
+    },
+    {
+     "name": "Stian Solberg",
+     "pos": "Défenseur",
+     "cur": "4 buts, 8 passes en 12",
+     "new": true,
+     "side": "a",
+     "team": "Anaheim Ducks",
+     "goals": 4,
+     "assists": 8,
+     "gp": 12,
+     "pid": 8484859,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 4,
-      "a": 9
+      "a": 8
      },
-     "p_goal": 30,
-     "p_point": 69,
-     "p_assist": 56
+     "p_goal": 20,
+     "p_point": 50,
+     "p_assist": 36
     },
     {
-     "name": "William Karlsson",
+     "name": "Ryan Poehling",
      "pos": "Centre",
-     "cur": "12 buts, 6 passes en 33",
+     "cur": "5 buts, 2 passes en 12",
      "new": false,
      "side": "a",
-     "team": "Vegas Golden Knights",
-     "goals": 12,
-     "assists": 6,
-     "gp": 33,
-     "pid": 8476448,
+     "team": "Anaheim Ducks",
+     "goals": 5,
+     "assists": 2,
+     "gp": 12,
+     "pid": 8480068,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 7,
+      "gp": 7,
+      "g": 4,
       "a": 1
      },
-     "p_goal": 29,
-     "p_point": 43,
-     "p_assist": 18
-    },
-    {
-     "name": "Tomas Hertl",
-     "pos": "Centre",
-     "cur": "12 buts, 13 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "Vegas Golden Knights",
-     "goals": 12,
-     "assists": 13,
-     "gp": 33,
-     "pid": 8476881,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 5
-     },
-     "p_goal": 26,
-     "p_point": 52,
-     "p_assist": 34
-    },
-    {
-     "name": "Mitch Marner",
-     "pos": "Ailier",
-     "cur": "6 buts, 32 passes en 31",
-     "new": false,
-     "side": "a",
-     "team": "Vegas Golden Knights",
-     "goals": 6,
-     "assists": 32,
-     "gp": 31,
-     "pid": 8478483,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 9
-     },
-     "p_goal": 23,
-     "p_point": 64,
-     "p_assist": 53
+     "p_goal": 17,
+     "p_point": 37,
+     "p_assist": 23
     }
    ],
    "ctx": [
-    "Toronto Maple Leafs : 94 buts marqués et 107 encaissés en 32 matchs.",
-    "Vegas Golden Knights : 116 buts marqués et 99 encaissés en 33 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
+    "Toronto Maple Leafs : 98 buts marqués et 110 encaissés en 33 matchs.",
+    "Toronto Maple Leafs a joué hier soir : deuxième match en deux soirs, fatigue probable.",
+    "Anaheim Ducks : 125 buts marqués et 129 encaissés en 34 matchs.",
+    "Anaheim Ducks a joué hier soir : deuxième match en deux soirs, fatigue probable.",
+    "Gardien probable de Toronto Maple Leafs : Sergei Bobrovsky (88,0 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 5 % de buts en plus.",
+    "Gardien probable de Anaheim Ducks : Lukas Dostal (84,7 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 11 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
-   "reading": "Vegas Golden Knights est favori (63 % en comptant la prolongation).",
-   "stakes": "Toronto Maple Leafs est hors des places en séries pour l'instant. Vegas Golden Knights est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892914",
+   "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
+   "stakes": "Toronto Maple Leafs est hors des places en séries pour l'instant. Anaheim Ducks est qualifié pour les séries s'ils commençaient ce soir.",
+   "espn_id": "401892924",
    "picks": {
     "main": {
-     "market": "win_a",
-     "label": "Victoire Vegas Golden Knights",
-     "p": 0.6299,
-     "prob": 63,
-     "fair": 1.59,
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6062,
+     "prob": 61,
+     "fair": 1.65,
      "stars": 3,
-     "why": "10 derniers matchs : Toronto Maple Leafs 3 victoires · Vegas Golden Knights 6"
+     "why": "10 derniers matchs : Toronto Maple Leafs 4 victoires · Anaheim Ducks 4"
     },
     "winner": {
      "market": "win_a",
-     "label": "Victoire Vegas Golden Knights",
-     "p": 0.6299,
-     "prob": 63,
-     "fair": 1.59,
-     "stars": 3,
-     "why": "10 derniers matchs : Toronto Maple Leafs 3 victoires · Vegas Golden Knights 6"
+     "label": "Victoire Anaheim Ducks",
+     "p": 0.5043,
+     "prob": 50,
+     "fair": 1.98,
+     "stars": 2
     },
     "fun": {
-     "market": "wa_o55",
-     "label": "Vegas Golden Knights gagne et plus de 5,5 buts",
-     "p": 0.3812,
-     "prob": 38,
-     "fair": 2.62,
+     "market": "a2",
+     "label": "Anaheim Ducks gagne par 2 buts d'écart ou plus",
+     "p": 0.314,
+     "prob": 31,
+     "fair": 3.18,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_o65",
-      "label": "Vegas Golden Knights gagne et plus de 6,5 buts",
-      "p": 0.3041,
-      "prob": 30,
-      "fair": 3.29,
+      "market": "wa_o55",
+      "label": "Anaheim Ducks gagne et plus de 5,5 buts",
+      "p": 0.3061,
+      "prob": 31,
+      "fair": 3.27,
       "stars": 1
      },
      {
-      "market": "a3",
-      "label": "Vegas Golden Knights gagne par 3 buts d'écart ou plus",
-      "p": 0.2627,
-      "prob": 26,
-      "fair": 3.81,
+      "market": "wa_o65",
+      "label": "Anaheim Ducks gagne et plus de 6,5 buts",
+      "p": 0.2501,
+      "prob": 25,
+      "fair": 4.0,
       "stars": 1
      }
     ],
     "player": {
      "market": "point",
-     "label": "Jack Eichel : au moins 1 point",
-     "p": 0.69,
-     "prob": 69,
-     "fair": 1.45,
-     "stars": 3,
-     "player": "Jack Eichel",
-     "pid": 8478403,
-     "team": "Vegas Golden Knights",
-     "why": "13 buts et 28 passes en 33 matchs · 10 derniers matchs : 4 buts, 9 passes · Vegas Golden Knights favori (63 %) · 3,5 buts attendus pour Vegas Golden Knights"
+     "label": "Cutter Gauthier : au moins 1 point",
+     "p": 0.57,
+     "prob": 57,
+     "fair": 1.75,
+     "stars": 2,
+     "player": "Cutter Gauthier",
+     "pid": 8483445,
+     "team": "Anaheim Ducks",
+     "why": "27 buts et 12 passes en 33 matchs · 10 derniers matchs : 6 buts, 3 passes · Anaheim Ducks favori (50 %) · 3,2 buts attendus pour Anaheim Ducks"
     },
     "scorer": {
      "market": "goal",
-     "label": "Mark Stone marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "label": "Cutter Gauthier marque",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
      "stars": 1,
-     "player": "Mark Stone",
-     "pid": 8475913,
-     "team": "Vegas Golden Knights",
-     "why": "12 buts et 15 passes en 29 matchs · 10 derniers matchs : 1 but, 5 passes (joué 6 sur 10) · Vegas Golden Knights favori (63 %) · 3,5 buts attendus pour Vegas Golden Knights"
+     "player": "Cutter Gauthier",
+     "pid": 8483445,
+     "team": "Anaheim Ducks",
+     "why": "27 buts et 12 passes en 33 matchs · 10 derniers matchs : 6 buts, 3 passes · Anaheim Ducks favori (50 %) · 3,2 buts attendus pour Anaheim Ducks"
     }
    },
    "second": {
@@ -9595,812 +8426,31 @@
     "agree": true
    },
    "logo_h": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+   "logo_a": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
    "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/VGK_dark.svg"
+   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg"
   },
   {
-   "id": "nhl-2026020520",
+   "id": "nhl-2026020530",
    "sport": "nhl",
    "league": "NHL",
-   "kickoff": "2026-12-13T00:00:00+00:00",
-   "time": "01:00",
-   "state": "LIVE",
-   "score": "0-0",
-   "home": "Ottawa Senators",
-   "away": "Edmonton Oilers",
-   "rec_h": "22-9-3 · 1e Atlantic · 4 victoires de suite",
-   "rec_a": "23-7-4 · 1e Pacific · 6 victoires de suite",
-   "winH": 58,
-   "winA": 42,
-   "pH": 50,
-   "pD": 17,
-   "pA": 33,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.01,
-   "xgA": 2.52,
-   "total": 5.5,
-   "scores": [
-    "3-2",
-    "2-3",
-    "3-1"
-   ],
-   "scorep": [
-    6,
-    5,
-    5
-   ],
-   "goalie_h": {
-    "name": "Linus Ullmark",
-    "starts": 20,
-    "shots": 474,
-    "saves": 441,
-    "sv": "93,0 % d'arrêts",
-    "note": ""
-   },
-   "goalie_a": {
-    "name": "Devon Levi",
-    "starts": 19,
-    "shots": 502,
-    "saves": 453,
-    "sv": "90,2 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Tim Stützle",
-     "pos": "Centre",
-     "cur": "17 buts, 22 passes en 34",
-     "new": false,
-     "side": "h",
-     "team": "Ottawa Senators",
-     "goals": 17,
-     "assists": 22,
-     "gp": 34,
-     "pid": 8482116,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 4
-     },
-     "p_goal": 30,
-     "p_point": 58,
-     "p_assist": 39
-    },
-    {
-     "name": "Drake Batherson",
-     "pos": "Ailier",
-     "cur": "13 buts, 12 passes en 34",
-     "new": false,
-     "side": "h",
-     "team": "Ottawa Senators",
-     "goals": 13,
-     "assists": 12,
-     "gp": 34,
-     "pid": 8480208,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 2
-     },
-     "p_goal": 27,
-     "p_point": 49,
-     "p_assist": 30
-    },
-    {
-     "name": "Dylan Cozens",
-     "pos": "Centre",
-     "cur": "11 buts, 13 passes en 34",
-     "new": false,
-     "side": "h",
-     "team": "Ottawa Senators",
-     "goals": 11,
-     "assists": 13,
-     "gp": 34,
-     "pid": 8481528,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 3
-     },
-     "p_goal": 25,
-     "p_point": 45,
-     "p_assist": 27
-    },
-    {
-     "name": "Shane Pinto",
-     "pos": "Centre",
-     "cur": "14 buts, 11 passes en 34",
-     "new": false,
-     "side": "h",
-     "team": "Ottawa Senators",
-     "goals": 14,
-     "assists": 11,
-     "gp": 34,
-     "pid": 8481596,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 3
-     },
-     "p_goal": 25,
-     "p_point": 43,
-     "p_assist": 24
-    },
-    {
-     "name": "Michael Amadio",
-     "pos": "Ailier",
-     "cur": "12 buts, 10 passes en 34",
-     "new": false,
-     "side": "h",
-     "team": "Ottawa Senators",
-     "goals": 12,
-     "assists": 10,
-     "gp": 34,
-     "pid": 8478020,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 4
-     },
-     "p_goal": 19,
-     "p_point": 36,
-     "p_assist": 21
-    },
-    {
-     "name": "Jake Sanderson",
-     "pos": "Défenseur",
-     "cur": "3 buts, 15 passes en 26",
-     "new": false,
-     "side": "h",
-     "team": "Ottawa Senators",
-     "goals": 3,
-     "assists": 15,
-     "gp": 26,
-     "pid": 8482105,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 3
-     },
-     "p_goal": 14,
-     "p_point": 46,
-     "p_assist": 36
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Leon Draisaitl",
-     "pos": "Centre",
-     "cur": "29 buts, 30 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Edmonton Oilers",
-     "goals": 29,
-     "assists": 30,
-     "gp": 34,
-     "pid": 8477934,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 8,
-      "a": 7
-     },
-     "p_goal": 34,
-     "p_point": 63,
-     "p_assist": 43
-    },
-    {
-     "name": "Connor McDavid",
-     "pos": "Centre",
-     "cur": "21 buts, 52 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Edmonton Oilers",
-     "goals": 21,
-     "assists": 52,
-     "gp": 34,
-     "pid": 8478402,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 8,
-      "a": 10
-     },
-     "p_goal": 32,
-     "p_point": 68,
-     "p_assist": 53
-    },
-    {
-     "name": "Vasily Podkolzin",
-     "pos": "Ailier",
-     "cur": "17 buts, 11 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Edmonton Oilers",
-     "goals": 17,
-     "assists": 11,
-     "gp": 34,
-     "pid": 8481617,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 3
-     },
-     "p_goal": 19,
-     "p_point": 32,
-     "p_assist": 16
-    },
-    {
-     "name": "Evan Bouchard",
-     "pos": "Défenseur",
-     "cur": "13 buts, 37 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Edmonton Oilers",
-     "goals": 13,
-     "assists": 37,
-     "gp": 34,
-     "pid": 8480803,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 12
-     },
-     "p_goal": 17,
-     "p_point": 55,
-     "p_assist": 46
-    },
-    {
-     "name": "Ryan Nugent-Hopkins",
-     "pos": "Centre",
-     "cur": "4 buts, 10 passes en 20",
-     "new": false,
-     "side": "a",
-     "team": "Edmonton Oilers",
-     "goals": 4,
-     "assists": 10,
-     "gp": 20,
-     "pid": 8476454,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 0,
-      "a": 3
-     },
-     "p_goal": 14,
-     "p_point": 38,
-     "p_assist": 27
-    },
-    {
-     "name": "Colton Dach",
-     "pos": "Centre",
-     "cur": "7 buts, 3 passes en 27",
-     "new": false,
-     "side": "a",
-     "team": "Edmonton Oilers",
-     "goals": 7,
-     "assists": 3,
-     "gp": 27,
-     "pid": 8482703,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 3,
-      "a": 1
-     },
-     "p_goal": 14,
-     "p_point": 24,
-     "p_assist": 11
-    }
-   ],
-   "ctx": [
-    "Ottawa Senators : 113 buts marqués et 92 encaissés en 34 matchs.",
-    "Edmonton Oilers : 128 buts marqués et 96 encaissés en 34 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Ottawa Senators est favori (58 % en comptant la prolongation).",
-   "stakes": "Ottawa Senators est qualifié pour les séries s'ils commençaient ce soir. Edmonton Oilers est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892915",
-   "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Ottawa Senators",
-     "p": 0.5845,
-     "prob": 58,
-     "fair": 1.71,
-     "stars": 2,
-     "why": "10 derniers matchs : Ottawa Senators 7 victoires · Edmonton Oilers 6"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Ottawa Senators",
-     "p": 0.5845,
-     "prob": 58,
-     "fair": 1.71,
-     "stars": 2,
-     "why": "10 derniers matchs : Ottawa Senators 7 victoires · Edmonton Oilers 6"
-    },
-    "fun": {
-     "market": "h2",
-     "label": "Ottawa Senators gagne par 2 buts d'écart ou plus",
-     "p": 0.3692,
-     "prob": 37,
-     "fair": 2.71,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "o65",
-      "label": "Plus de 6,5 buts",
-      "p": 0.3668,
-      "prob": 37,
-      "fair": 2.73,
-      "stars": 1
-     },
-     {
-      "market": "wh_o55",
-      "label": "Ottawa Senators gagne et plus de 5,5 buts",
-      "p": 0.2852,
-      "prob": 29,
-      "fair": 3.51,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Tim Stützle : au moins 1 point",
-     "p": 0.58,
-     "prob": 58,
-     "fair": 1.72,
-     "stars": 2,
-     "player": "Tim Stützle",
-     "pid": 8482116,
-     "team": "Ottawa Senators",
-     "why": "17 buts et 22 passes en 34 matchs · 10 derniers matchs : 4 buts, 4 passes · Ottawa Senators favori (58 %) · 3,0 buts attendus pour Ottawa Senators"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Tim Stützle marque",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
-     "stars": 1,
-     "player": "Tim Stützle",
-     "pid": 8482116,
-     "team": "Ottawa Senators",
-     "why": "17 buts et 22 passes en 34 matchs · 10 derniers matchs : 4 buts, 4 passes · Ottawa Senators favori (58 %) · 3,0 buts attendus pour Ottawa Senators"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/OTT_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/EDM_dark.svg"
-  },
-  {
-   "id": "nhl-2026020521",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T00:00:00+00:00",
-   "time": "01:00",
-   "state": "LIVE",
-   "score": "1-1",
-   "home": "Detroit Red Wings",
-   "away": "Florida Panthers",
-   "rec_h": "10-17-4 · 8e Atlantic · 1 défaite en prolongation de suite",
-   "rec_a": "19-10-3 · 2e Atlantic · 2 victoires de suite",
-   "winH": 42,
-   "winA": 58,
-   "pH": 33,
+   "kickoff": "2026-12-14T01:00:00+00:00",
+   "time": "02:00",
+   "state": "FUT",
+   "score": null,
+   "home": "St. Louis Blues",
+   "away": "Tampa Bay Lightning",
+   "rec_h": "17-13-3 · 6e Central · 2 défaites de suite",
+   "rec_a": "17-10-4 · 3e Atlantic · 1 défaite en prolongation de suite",
+   "winH": 38,
+   "winA": 62,
+   "pH": 30,
    "pD": 16,
-   "pA": 51,
+   "pA": 54,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.82,
-   "xgA": 3.38,
+   "xgH": 2.69,
+   "xgA": 3.48,
    "total": 6.2,
-   "scores": [
-    "2-3",
-    "2-4",
-    "3-2"
-   ],
-   "scorep": [
-    5,
-    4,
-    4
-   ],
-   "goalie_h": {
-    "name": "John Gibson",
-    "starts": 17,
-    "shots": 389,
-    "saves": 335,
-    "sv": "86,1 % d'arrêts",
-    "note": "le titulaire d'hier devrait souffler"
-   },
-   "goalie_a": {
-    "name": "Jacob Markstrom",
-    "starts": 19,
-    "shots": 460,
-    "saves": 416,
-    "sv": "90,4 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Alex DeBrincat",
-     "pos": "Ailier",
-     "cur": "10 buts, 10 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Detroit Red Wings",
-     "goals": 10,
-     "assists": 10,
-     "gp": 31,
-     "pid": 8479337,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 1
-     },
-     "p_goal": 33,
-     "p_point": 56,
-     "p_assist": 34
-    },
-    {
-     "name": "Lucas Raymond",
-     "pos": "Ailier",
-     "cur": "12 buts, 18 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Detroit Red Wings",
-     "goals": 12,
-     "assists": 18,
-     "gp": 31,
-     "pid": 8482078,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 5
-     },
-     "p_goal": 26,
-     "p_point": 58,
-     "p_assist": 43
-    },
-    {
-     "name": "Emmitt Finnie",
-     "pos": "Centre",
-     "cur": "11 buts, 6 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Detroit Red Wings",
-     "goals": 11,
-     "assists": 6,
-     "gp": 31,
-     "pid": 8484471,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 2
-     },
-     "p_goal": 19,
-     "p_point": 34,
-     "p_assist": 18
-    },
-    {
-     "name": "Viktor Arvidsson",
-     "pos": "Ailier",
-     "cur": "9 buts, 12 passes en 31",
-     "new": true,
-     "side": "h",
-     "team": "Detroit Red Wings",
-     "goals": 9,
-     "assists": 12,
-     "gp": 31,
-     "pid": 8478042,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 5
-     },
-     "p_goal": 18,
-     "p_point": 43,
-     "p_assist": 29
-    },
-    {
-     "name": "J.T. Compher",
-     "pos": "Ailier",
-     "cur": "6 buts, 5 passes en 24",
-     "new": false,
-     "side": "h",
-     "team": "Detroit Red Wings",
-     "goals": 6,
-     "assists": 5,
-     "gp": 24,
-     "pid": 8477456,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 1
-     },
-     "p_goal": 15,
-     "p_point": 31,
-     "p_assist": 18
-    },
-    {
-     "name": "Justin Faulk",
-     "pos": "Défenseur",
-     "cur": "4 buts, 6 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Detroit Red Wings",
-     "goals": 4,
-     "assists": 6,
-     "gp": 31,
-     "pid": 8475753,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 14,
-     "p_point": 28,
-     "p_assist": 15
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Brady Tkachuk",
-     "pos": "Ailier",
-     "cur": "16 buts, 15 passes en 32",
-     "new": true,
-     "side": "a",
-     "team": "Florida Panthers",
-     "goals": 16,
-     "assists": 15,
-     "gp": 32,
-     "pid": 8480801,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 3
-     },
-     "p_goal": 34,
-     "p_point": 56,
-     "p_assist": 32
-    },
-    {
-     "name": "Sam Reinhart",
-     "pos": "Centre",
-     "cur": "13 buts, 17 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Florida Panthers",
-     "goals": 13,
-     "assists": 17,
-     "gp": 32,
-     "pid": 8477933,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 7
-     },
-     "p_goal": 33,
-     "p_point": 60,
-     "p_assist": 41
-    },
-    {
-     "name": "Brad Marchand",
-     "pos": "Ailier",
-     "cur": "2 buts, 5 passes en 10",
-     "new": false,
-     "side": "a",
-     "team": "Florida Panthers",
-     "goals": 2,
-     "assists": 5,
-     "gp": 10,
-     "pid": 8473419,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 5
-     },
-     "p_goal": 32,
-     "p_point": 60,
-     "p_assist": 39
-    },
-    {
-     "name": "Sam Bennett",
-     "pos": "Centre",
-     "cur": "13 buts, 9 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Florida Panthers",
-     "goals": 13,
-     "assists": 9,
-     "gp": 32,
-     "pid": 8477935,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 5
-     },
-     "p_goal": 31,
-     "p_point": 54,
-     "p_assist": 33
-    },
-    {
-     "name": "Carter Verhaeghe",
-     "pos": "Centre",
-     "cur": "13 buts, 14 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Florida Panthers",
-     "goals": 13,
-     "assists": 14,
-     "gp": 32,
-     "pid": 8477409,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 4
-     },
-     "p_goal": 29,
-     "p_point": 53,
-     "p_assist": 34
-    },
-    {
-     "name": "Matthew Tkachuk",
-     "pos": "Ailier",
-     "cur": "8 buts, 32 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Florida Panthers",
-     "goals": 8,
-     "assists": 32,
-     "gp": 32,
-     "pid": 8479314,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 7
-     },
-     "p_goal": 27,
-     "p_point": 66,
-     "p_assist": 53
-    }
-   ],
-   "ctx": [
-    "Detroit Red Wings : 78 buts marqués et 100 encaissés en 31 matchs.",
-    "Detroit Red Wings a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Florida Panthers : 104 buts marqués et 89 encaissés en 32 matchs.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Florida Panthers est favori (58 % en comptant la prolongation).",
-   "stakes": "Match de division (Atlantic) : battre un rival direct compte double au classement. Detroit Red Wings est hors des places en séries pour l'instant. Florida Panthers est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892916",
-   "picks": {
-    "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.587,
-     "prob": 59,
-     "fair": 1.7,
-     "stars": 2,
-     "why": "10 derniers matchs : Detroit Red Wings 2 victoires · Florida Panthers 7"
-    },
-    "winner": {
-     "market": "win_a",
-     "label": "Victoire Florida Panthers",
-     "p": 0.5841,
-     "prob": 58,
-     "fair": 1.71,
-     "stars": 2
-    },
-    "fun": {
-     "market": "a2",
-     "label": "Florida Panthers gagne par 2 buts d'écart ou plus",
-     "p": 0.3868,
-     "prob": 39,
-     "fair": 2.59,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "wa_o55",
-      "label": "Florida Panthers gagne et plus de 5,5 buts",
-      "p": 0.3493,
-      "prob": 35,
-      "fair": 2.86,
-      "stars": 1
-     },
-     {
-      "market": "wa_o65",
-      "label": "Florida Panthers gagne et plus de 6,5 buts",
-      "p": 0.2801,
-      "prob": 28,
-      "fair": 3.57,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Matthew Tkachuk : au moins 1 point",
-     "p": 0.66,
-     "prob": 66,
-     "fair": 1.52,
-     "stars": 3,
-     "player": "Matthew Tkachuk",
-     "pid": 8479314,
-     "team": "Florida Panthers",
-     "why": "8 buts et 32 passes en 32 matchs · 10 derniers matchs : 3 buts, 7 passes · Florida Panthers favori (58 %) · 3,4 buts attendus pour Florida Panthers"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Sam Reinhart marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
-     "stars": 1,
-     "player": "Sam Reinhart",
-     "pid": 8477933,
-     "team": "Florida Panthers",
-     "why": "13 buts et 17 passes en 32 matchs · 10 derniers matchs : 1 but, 7 passes · Florida Panthers favori (58 %) · 3,4 buts attendus pour Florida Panthers"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg"
-  },
-  {
-   "id": "nhl-2026020522",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T00:00:00+00:00",
-   "time": "01:00",
-   "state": "LIVE",
-   "score": "1-2",
-   "home": "Chicago Blackhawks",
-   "away": "Utah Mammoth",
-   "rec_h": "12-19-2 · 8e Central · 5 défaites de suite",
-   "rec_a": "17-13-3 · 6e Central · 1 victoire de suite",
-   "winH": 34,
-   "winA": 66,
-   "pH": 26,
-   "pD": 15,
-   "pA": 59,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.67,
-   "xgA": 3.77,
-   "total": 6.4,
    "scores": [
     "2-3",
     "2-4",
@@ -10412,656 +8462,116 @@
     4
    ],
    "goalie_h": {
-    "name": "Spencer Knight",
-    "starts": 25,
-    "shots": 710,
-    "saves": 631,
-    "sv": "88,9 % d'arrêts",
-    "note": ""
+    "name": "Jordan Binnington",
+    "starts": 9,
+    "shots": 284,
+    "saves": 242,
+    "sv": "85,2 % d'arrêts",
+    "note": "le titulaire d'hier devrait souffler"
    },
    "goalie_a": {
-    "name": "Karel Vejmelka",
-    "starts": 21,
-    "shots": 540,
-    "saves": 475,
-    "sv": "88,0 % d'arrêts",
-    "note": ""
+    "name": "Dennis Hildeby",
+    "starts": 7,
+    "shots": 177,
+    "saves": 153,
+    "sv": "86,4 % d'arrêts",
+    "note": "le titulaire d'hier devrait souffler"
    },
    "squad_h": [
-    {
-     "name": "Roman Kantserov",
-     "pos": "Ailier",
-     "cur": "15 buts, 10 passes en 33",
-     "new": true,
-     "side": "h",
-     "team": "Chicago Blackhawks",
-     "goals": 15,
-     "assists": 10,
-     "gp": 33,
-     "pid": 8484390,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 6
-     },
-     "p_goal": 31,
-     "p_point": 51,
-     "p_assist": 28
-    },
-    {
-     "name": "Tyler Bertuzzi",
-     "pos": "Ailier",
-     "cur": "7 buts, 8 passes en 29",
-     "new": false,
-     "side": "h",
-     "team": "Chicago Blackhawks",
-     "goals": 7,
-     "assists": 8,
-     "gp": 29,
-     "pid": 8477479,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 29,
-     "p_point": 48,
-     "p_assist": 27
-    },
-    {
-     "name": "Frank Nazar",
-     "pos": "Centre",
-     "cur": "13 buts, 5 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Chicago Blackhawks",
-     "goals": 13,
-     "assists": 5,
-     "gp": 31,
-     "pid": 8483493,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 23,
-     "p_point": 44,
-     "p_assist": 26
-    },
-    {
-     "name": "Anton Frondell",
-     "pos": "Centre",
-     "cur": "7 buts, 9 passes en 32",
-     "new": false,
-     "side": "h",
-     "team": "Chicago Blackhawks",
-     "goals": 7,
-     "assists": 9,
-     "gp": 32,
-     "pid": 8485391,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 19,
-     "p_point": 41,
-     "p_assist": 26
-    },
-    {
-     "name": "Andrew Mangiapane",
-     "pos": "Ailier",
-     "cur": "4 buts, 3 passes en 20",
-     "new": false,
-     "side": "h",
-     "team": "Chicago Blackhawks",
-     "goals": 4,
-     "assists": 3,
-     "gp": 20,
-     "pid": 8478233,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 1
-     },
-     "p_goal": 18,
-     "p_point": 31,
-     "p_assist": 15
-    },
-    {
-     "name": "Teuvo Teravainen",
-     "pos": "Centre",
-     "cur": "4 buts, 8 passes en 29",
-     "new": false,
-     "side": "h",
-     "team": "Chicago Blackhawks",
-     "goals": 4,
-     "assists": 8,
-     "gp": 29,
-     "pid": 8476882,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 16,
-     "p_point": 37,
-     "p_assist": 24
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Logan Cooley",
-     "pos": "Centre",
-     "cur": "17 buts, 18 passes en 29",
-     "new": false,
-     "side": "a",
-     "team": "Utah Mammoth",
-     "goals": 17,
-     "assists": 18,
-     "gp": 29,
-     "pid": 8483431,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 6,
-      "a": 6
-     },
-     "p_goal": 40,
-     "p_point": 63,
-     "p_assist": 38
-    },
-    {
-     "name": "Dylan Guenther",
-     "pos": "Ailier",
-     "cur": "8 buts, 12 passes en 27",
-     "new": false,
-     "side": "a",
-     "team": "Utah Mammoth",
-     "goals": 8,
-     "assists": 12,
-     "gp": 27,
-     "pid": 8482699,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 6
-     },
-     "p_goal": 36,
-     "p_point": 60,
-     "p_assist": 37
-    },
-    {
-     "name": "Nick Schmaltz",
-     "pos": "Centre",
-     "cur": "10 buts, 11 passes en 20",
-     "new": false,
-     "side": "a",
-     "team": "Utah Mammoth",
-     "goals": 10,
-     "assists": 11,
-     "gp": 20,
-     "pid": 8477951,
-     "l10": {
-      "n": 10,
-      "gp": 1,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 35,
-     "p_point": 62,
-     "p_assist": 41
-    },
-    {
-     "name": "Clayton Keller",
-     "pos": "Ailier",
-     "cur": "8 buts, 26 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Utah Mammoth",
-     "goals": 8,
-     "assists": 26,
-     "gp": 32,
-     "pid": 8479343,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 27,
-     "p_point": 66,
-     "p_assist": 53
-    },
-    {
-     "name": "Vincent Trocheck",
-     "pos": "Centre",
-     "cur": "9 buts, 12 passes en 33",
-     "new": true,
-     "side": "a",
-     "team": "Utah Mammoth",
-     "goals": 9,
-     "assists": 12,
-     "gp": 33,
-     "pid": 8476389,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 4
-     },
-     "p_goal": 24,
-     "p_point": 48,
-     "p_assist": 31
-    },
-    {
-     "name": "Lawson Crouse",
-     "pos": "Ailier",
-     "cur": "5 buts, 5 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "Utah Mammoth",
-     "goals": 5,
-     "assists": 5,
-     "gp": 33,
-     "pid": 8478474,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 24,
-     "p_point": 40,
-     "p_assist": 21
-    }
-   ],
-   "ctx": [
-    "Chicago Blackhawks : 82 buts marqués et 125 encaissés en 33 matchs.",
-    "Utah Mammoth : 108 buts marqués et 116 encaissés en 33 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Utah Mammoth est nettement favori (66 % en comptant la prolongation).",
-   "stakes": "Match de division (Central) : battre un rival direct compte double au classement. Chicago Blackhawks est hors des places en séries pour l'instant. Utah Mammoth est hors des places en séries pour l'instant.",
-   "espn_id": "401892917",
-   "picks": {
-    "main": {
-     "market": "win_a",
-     "label": "Victoire Utah Mammoth",
-     "p": 0.6619,
-     "prob": 66,
-     "fair": 1.51,
-     "stars": 3,
-     "why": "10 derniers matchs : Chicago Blackhawks 5 victoires · Utah Mammoth 6"
-    },
-    "winner": {
-     "market": "win_a",
-     "label": "Victoire Utah Mammoth",
-     "p": 0.6619,
-     "prob": 66,
-     "fair": 1.51,
-     "stars": 3,
-     "why": "10 derniers matchs : Chicago Blackhawks 5 victoires · Utah Mammoth 6"
-    },
-    "fun": {
-     "market": "wa_o65",
-     "label": "Utah Mammoth gagne et plus de 6,5 buts",
-     "p": 0.3414,
-     "prob": 34,
-     "fair": 2.93,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "a3",
-      "label": "Utah Mammoth gagne par 3 buts d'écart ou plus",
-      "p": 0.2964,
-      "prob": 30,
-      "fair": 3.37,
-      "stars": 1
-     },
-     {
-      "market": "wa_by1",
-      "label": "Utah Mammoth gagne d'un seul but (prolongation comprise)",
-      "p": 0.1915,
-      "prob": 19,
-      "fair": 5.22,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Clayton Keller : au moins 1 point",
-     "p": 0.66,
-     "prob": 66,
-     "fair": 1.52,
-     "stars": 3,
-     "player": "Clayton Keller",
-     "pid": 8479343,
-     "team": "Utah Mammoth",
-     "why": "8 buts et 26 passes en 32 matchs · 10 derniers matchs : 3 buts, 2 passes (joué 9 sur 10) · Utah Mammoth favori (66 %) · 3,8 buts attendus pour Utah Mammoth"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Logan Cooley marque",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
-     "stars": 1,
-     "player": "Logan Cooley",
-     "pid": 8483431,
-     "team": "Utah Mammoth",
-     "why": "17 buts et 18 passes en 29 matchs · 10 derniers matchs : 6 buts, 6 passes (joué 9 sur 10) · Utah Mammoth favori (66 %) · 3,8 buts attendus pour Utah Mammoth"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/CHI_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg"
-  },
-  {
-   "id": "nhl-2026020523",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T01:00:00+00:00",
-   "time": "02:00",
-   "state": "PRE",
-   "score": null,
-   "home": "Dallas Stars",
-   "away": "St. Louis Blues",
-   "rec_h": "19-9-2 · 3e Central · 2 victoires de suite",
-   "rec_a": "17-12-3 · 5e Central · 1 défaite de suite",
-   "winH": 58,
-   "winA": 42,
-   "pH": 49,
-   "pD": 17,
-   "pA": 34,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.99,
-   "xgA": 2.52,
-   "total": 5.5,
-   "scores": [
-    "3-2",
-    "2-3",
-    "2-1"
-   ],
-   "scorep": [
-    6,
-    5,
-    5
-   ],
-   "goalie_h": {
-    "name": "Jake Oettinger",
-    "starts": 23,
-    "shots": 543,
-    "saves": 496,
-    "sv": "91,3 % d'arrêts",
-    "note": ""
-   },
-   "goalie_a": {
-    "name": "Joel Hofer",
-    "starts": 23,
-    "shots": 668,
-    "saves": 616,
-    "sv": "92,2 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Jason Robertson",
-     "pos": "Ailier",
-     "cur": "16 buts, 22 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Dallas Stars",
-     "goals": 16,
-     "assists": 22,
-     "gp": 30,
-     "pid": 8480027,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 10
-     },
-     "p_goal": 36,
-     "p_point": 64,
-     "p_assist": 43
-    },
-    {
-     "name": "Wyatt Johnston",
-     "pos": "Centre",
-     "cur": "11 buts, 20 passes en 28",
-     "new": false,
-     "side": "h",
-     "team": "Dallas Stars",
-     "goals": 11,
-     "assists": 20,
-     "gp": 28,
-     "pid": 8482740,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 7
-     },
-     "p_goal": 34,
-     "p_point": 59,
-     "p_assist": 38
-    },
-    {
-     "name": "Mikko Rantanen",
-     "pos": "Ailier",
-     "cur": "15 buts, 23 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Dallas Stars",
-     "goals": 15,
-     "assists": 23,
-     "gp": 30,
-     "pid": 8478420,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 10
-     },
-     "p_goal": 28,
-     "p_point": 64,
-     "p_assist": 49
-    },
-    {
-     "name": "Roope Hintz",
-     "pos": "Centre",
-     "cur": "10 buts, 15 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Dallas Stars",
-     "goals": 10,
-     "assists": 15,
-     "gp": 30,
-     "pid": 8478449,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 4
-     },
-     "p_goal": 21,
-     "p_point": 49,
-     "p_assist": 35
-    },
-    {
-     "name": "Jamie Benn",
-     "pos": "Ailier",
-     "cur": "6 buts, 6 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Dallas Stars",
-     "goals": 6,
-     "assists": 6,
-     "gp": 30,
-     "pid": 8473994,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 17,
-     "p_point": 36,
-     "p_assist": 22
-    },
-    {
-     "name": "Tyler Seguin",
-     "pos": "Centre",
-     "cur": "5 buts, 7 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Dallas Stars",
-     "goals": 5,
-     "assists": 7,
-     "gp": 30,
-     "pid": 8475794,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 4
-     },
-     "p_goal": 16,
-     "p_point": 36,
-     "p_assist": 23
-    }
-   ],
-   "squad_a": [
     {
      "name": "Jimmy Snuggerud",
      "pos": "Ailier",
-     "cur": "18 buts, 8 passes en 29",
+     "cur": "19 buts, 10 passes en 30",
      "new": false,
-     "side": "a",
+     "side": "h",
      "team": "St. Louis Blues",
-     "goals": 18,
-     "assists": 8,
-     "gp": 29,
+     "goals": 19,
+     "assists": 10,
+     "gp": 30,
      "pid": 8483516,
      "l10": {
       "n": 10,
       "gp": 7,
       "g": 6,
-      "a": 3
+      "a": 5
      },
-     "p_goal": 27,
-     "p_point": 47,
-     "p_assist": 26
+     "p_goal": 29,
+     "p_point": 50,
+     "p_assist": 30
     },
     {
      "name": "Dylan Holloway",
      "pos": "Ailier",
-     "cur": "9 buts, 14 passes en 32",
+     "cur": "10 buts, 14 passes en 33",
      "new": false,
-     "side": "a",
+     "side": "h",
      "team": "St. Louis Blues",
-     "goals": 9,
+     "goals": 10,
      "assists": 14,
-     "gp": 32,
+     "gp": 33,
      "pid": 8482077,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 4,
+      "a": 2
+     },
+     "p_goal": 25,
+     "p_point": 48,
+     "p_assist": 31
+    },
+    {
+     "name": "Pavel Buchnevich",
+     "pos": "Ailier",
+     "cur": "7 buts, 10 passes en 29",
+     "new": false,
+     "side": "h",
+     "team": "St. Louis Blues",
+     "goals": 7,
+     "assists": 10,
+     "gp": 29,
+     "pid": 8477402,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 2,
+      "a": 5
+     },
+     "p_goal": 19,
+     "p_point": 41,
+     "p_assist": 27
+    },
+    {
+     "name": "Jake Neighbours",
+     "pos": "Ailier",
+     "cur": "8 buts, 16 passes en 33",
+     "new": false,
+     "side": "h",
+     "team": "St. Louis Blues",
+     "goals": 8,
+     "assists": 16,
+     "gp": 33,
+     "pid": 8482089,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 3,
       "a": 3
      },
-     "p_goal": 22,
-     "p_point": 46,
-     "p_assist": 30
-    },
-    {
-     "name": "Robert Thomas",
-     "pos": "Centre",
-     "cur": "6 buts, 29 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "St. Louis Blues",
-     "goals": 6,
-     "assists": 29,
-     "gp": 32,
-     "pid": 8480023,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 13
-     },
-     "p_goal": 21,
-     "p_point": 56,
-     "p_assist": 44
-    },
-    {
-     "name": "Pavel Buchnevich",
-     "pos": "Ailier",
-     "cur": "7 buts, 9 passes en 28",
-     "new": false,
-     "side": "a",
-     "team": "St. Louis Blues",
-     "goals": 7,
-     "assists": 9,
-     "gp": 28,
-     "pid": 8477402,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 3,
-      "a": 4
-     },
      "p_goal": 18,
-     "p_point": 39,
-     "p_assist": 25
-    },
-    {
-     "name": "Jake Neighbours",
-     "pos": "Ailier",
-     "cur": "7 buts, 16 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "St. Louis Blues",
-     "goals": 7,
-     "assists": 16,
-     "gp": 32,
-     "pid": 8482089,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 8
-     },
-     "p_goal": 16,
-     "p_point": 39,
-     "p_assist": 27
+     "p_point": 40,
+     "p_assist": 26
     },
     {
      "name": "Mason McTavish",
      "pos": "Centre",
-     "cur": "9 buts, 7 passes en 32",
+     "cur": "10 buts, 7 passes en 33",
      "new": true,
-     "side": "a",
+     "side": "h",
      "team": "St. Louis Blues",
-     "goals": 9,
+     "goals": 10,
      "assists": 7,
-     "gp": 32,
+     "gp": 33,
      "pid": 8482745,
      "l10": {
       "n": 10,
@@ -11069,1267 +8579,250 @@
       "g": 2,
       "a": 2
      },
+     "p_goal": 18,
+     "p_point": 33,
+     "p_assist": 17
+    },
+    {
+     "name": "Pius Suter",
+     "pos": "Centre",
+     "cur": "7 buts, 6 passes en 33",
+     "new": false,
+     "side": "h",
+     "team": "St. Louis Blues",
+     "goals": 7,
+     "assists": 6,
+     "gp": 33,
+     "pid": 8480459,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 1
+     },
      "p_goal": 16,
      "p_point": 31,
-     "p_assist": 16
-    }
-   ],
-   "ctx": [
-    "Dallas Stars : 91 buts marqués et 76 encaissés en 30 matchs.",
-    "St. Louis Blues : 106 buts marqués et 99 encaissés en 32 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Dallas Stars : Jake Oettinger (91,3 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 3 % de buts en moins.",
-    "Gardien probable de St. Louis Blues : Joel Hofer (92,2 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 6 % de buts en moins.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Dallas Stars est favori (58 % en comptant la prolongation).",
-   "stakes": "Match de division (Central) : battre un rival direct compte double au classement. Dallas Stars est qualifié pour les séries s'ils commençaient ce soir. St. Louis Blues est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892918",
-   "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Dallas Stars",
-     "p": 0.5815,
-     "prob": 58,
-     "fair": 1.72,
-     "stars": 2,
-     "why": "10 derniers matchs : Dallas Stars 7 victoires · St. Louis Blues 6"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Dallas Stars",
-     "p": 0.5815,
-     "prob": 58,
-     "fair": 1.72,
-     "stars": 2,
-     "why": "10 derniers matchs : Dallas Stars 7 victoires · St. Louis Blues 6"
-    },
-    "fun": {
-     "market": "h2",
-     "label": "Dallas Stars gagne par 2 buts d'écart ou plus",
-     "p": 0.3659,
-     "prob": 37,
-     "fair": 2.73,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "o65",
-      "label": "Plus de 6,5 buts",
-      "p": 0.3627,
-      "prob": 36,
-      "fair": 2.76,
-      "stars": 1
-     },
-     {
-      "market": "wh_o55",
-      "label": "Dallas Stars gagne et plus de 5,5 buts",
-      "p": 0.281,
-      "prob": 28,
-      "fair": 3.56,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Jason Robertson : au moins 1 point",
-     "p": 0.64,
-     "prob": 64,
-     "fair": 1.56,
-     "stars": 3,
-     "player": "Jason Robertson",
-     "pid": 8480027,
-     "team": "Dallas Stars",
-     "why": "16 buts et 22 passes en 30 matchs · 10 derniers matchs : 6 buts, 10 passes · Dallas Stars favori (58 %) · 3,0 buts attendus pour Dallas Stars"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Jason Robertson marque",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
-     "stars": 1,
-     "player": "Jason Robertson",
-     "pid": 8480027,
-     "team": "Dallas Stars",
-     "why": "16 buts et 22 passes en 30 matchs · 10 derniers matchs : 6 buts, 10 passes · Dallas Stars favori (58 %) · 3,0 buts attendus pour Dallas Stars"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg"
-  },
-  {
-   "id": "nhl-2026020524",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T02:00:00+00:00",
-   "time": "03:00",
-   "state": "FUT",
-   "score": null,
-   "home": "Colorado Avalanche",
-   "away": "Washington Capitals",
-   "rec_h": "20-8-3 · 2e Central · 1 défaite de suite",
-   "rec_a": "16-13-0 · 5e Metropolitan · 3 victoires de suite",
-   "winH": 66,
-   "winA": 34,
-   "pH": 59,
-   "pD": 14,
-   "pA": 27,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 4.0,
-   "xgA": 2.9,
-   "total": 6.9,
-   "scores": [
-    "3-2",
-    "4-2",
-    "4-3"
-   ],
-   "scorep": [
-    5,
-    5,
-    4
-   ],
-   "goalie_h": {
-    "name": "Scott Wedgewood",
-    "starts": 10,
-    "shots": 268,
-    "saves": 240,
-    "sv": "89,6 % d'arrêts",
-    "note": ""
-   },
-   "goalie_a": {
-    "name": "Logan Thompson",
-    "starts": 22,
-    "shots": 538,
-    "saves": 475,
-    "sv": "88,3 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Martin Necas",
-     "pos": "Centre",
-     "cur": "12 buts, 19 passes en 27",
-     "new": false,
-     "side": "h",
-     "team": "Colorado Avalanche",
-     "goals": 12,
-     "assists": 19,
-     "gp": 27,
-     "pid": 8480039,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 5
-     },
-     "p_goal": 36,
-     "p_point": 69,
-     "p_assist": 52
-    },
-    {
-     "name": "Brock Nelson",
-     "pos": "Centre",
-     "cur": "12 buts, 14 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Colorado Avalanche",
-     "goals": 12,
-     "assists": 14,
-     "gp": 31,
-     "pid": 8475754,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 7
-     },
-     "p_goal": 33,
-     "p_point": 57,
-     "p_assist": 35
-    },
-    {
-     "name": "Artturi Lehkonen",
-     "pos": "Ailier",
-     "cur": "20 buts, 11 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Colorado Avalanche",
-     "goals": 20,
-     "assists": 11,
-     "gp": 31,
-     "pid": 8477476,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 5
-     },
-     "p_goal": 32,
-     "p_point": 54,
-     "p_assist": 32
-    },
-    {
-     "name": "Cale Makar",
-     "pos": "Défenseur",
-     "cur": "7 buts, 24 passes en 27",
-     "new": false,
-     "side": "h",
-     "team": "Colorado Avalanche",
-     "goals": 7,
-     "assists": 24,
-     "gp": 27,
-     "pid": 8480069,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 2,
-      "a": 6
-     },
-     "p_goal": 23,
-     "p_point": 64,
-     "p_assist": 53
-    },
-    {
-     "name": "Nazem Kadri",
-     "pos": "Centre",
-     "cur": "9 buts, 16 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Colorado Avalanche",
-     "goals": 9,
-     "assists": 16,
-     "gp": 31,
-     "pid": 8475172,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 4
-     },
-     "p_goal": 23,
-     "p_point": 49,
-     "p_assist": 33
-    },
-    {
-     "name": "Gabriel Landeskog",
-     "pos": "Ailier",
-     "cur": "10 buts, 11 passes en 31",
-     "new": false,
-     "side": "h",
-     "team": "Colorado Avalanche",
-     "goals": 10,
-     "assists": 11,
-     "gp": 31,
-     "pid": 8476455,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 6
-     },
-     "p_goal": 22,
-     "p_point": 47,
-     "p_assist": 31
+     "p_assist": 18
     }
    ],
    "squad_a": [
     {
-     "name": "Boone Jenner",
+     "name": "Jake Guentzel",
      "pos": "Centre",
-     "cur": "15 buts, 5 passes en 29",
-     "new": true,
+     "cur": "15 buts, 19 passes en 31",
+     "new": false,
      "side": "a",
-     "team": "Washington Capitals",
+     "team": "Tampa Bay Lightning",
      "goals": 15,
-     "assists": 5,
-     "gp": 29,
-     "pid": 8476432,
+     "assists": 19,
+     "gp": 31,
+     "pid": 8477404,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 9,
+      "g": 2,
+      "a": 6
+     },
+     "p_goal": 34,
+     "p_point": 63,
+     "p_assist": 44
+    },
+    {
+     "name": "Brayden Point",
+     "pos": "Centre",
+     "cur": "5 buts, 15 passes en 28",
+     "new": false,
+     "side": "a",
+     "team": "Tampa Bay Lightning",
+     "goals": 5,
+     "assists": 15,
+     "gp": 28,
+     "pid": 8478010,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
       "a": 3
      },
-     "p_goal": 32,
-     "p_point": 44,
-     "p_assist": 16
+     "p_goal": 19,
+     "p_point": 49,
+     "p_assist": 37
     },
     {
-     "name": "Alex Tuch",
+     "name": "Ilya Mikheyev",
      "pos": "Ailier",
-     "cur": "16 buts, 9 passes en 29",
+     "cur": "7 buts, 4 passes en 31",
      "new": true,
      "side": "a",
-     "team": "Washington Capitals",
-     "goals": 16,
-     "assists": 9,
-     "gp": 29,
-     "pid": 8477949,
+     "team": "Tampa Bay Lightning",
+     "goals": 7,
+     "assists": 4,
+     "gp": 31,
+     "pid": 8481624,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 4,
-      "a": 7
+      "g": 3,
+      "a": 1
      },
-     "p_goal": 28,
-     "p_point": 47,
-     "p_assist": 25
+     "p_goal": 18,
+     "p_point": 31,
+     "p_assist": 14
     },
     {
-     "name": "Cole Hutson",
+     "name": "John Carlson",
      "pos": "Défenseur",
-     "cur": "13 buts, 17 passes en 29",
-     "new": false,
+     "cur": "7 buts, 15 passes en 31",
+     "new": true,
      "side": "a",
-     "team": "Washington Capitals",
-     "goals": 13,
-     "assists": 17,
-     "gp": 29,
-     "pid": 8484873,
+     "team": "Tampa Bay Lightning",
+     "goals": 7,
+     "assists": 15,
+     "gp": 31,
+     "pid": 8474590,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 8,
-      "a": 7
+      "g": 1,
+      "a": 2
      },
-     "p_goal": 27,
-     "p_point": 52,
-     "p_assist": 34
-    },
-    {
-     "name": "Ryan Leonard",
-     "pos": "Ailier",
-     "cur": "12 buts, 16 passes en 29",
-     "new": false,
-     "side": "a",
-     "team": "Washington Capitals",
-     "goals": 12,
-     "assists": 16,
-     "gp": 29,
-     "pid": 8484186,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 9
-     },
-     "p_goal": 22,
-     "p_point": 45,
+     "p_goal": 16,
+     "p_point": 42,
      "p_assist": 30
     },
     {
-     "name": "Tom Wilson",
-     "pos": "Ailier",
-     "cur": "4 buts, 8 passes en 29",
+     "name": "Gage Goncalves",
+     "pos": "Centre",
+     "cur": "2 buts, 3 passes en 28",
      "new": false,
      "side": "a",
-     "team": "Washington Capitals",
-     "goals": 4,
-     "assists": 8,
-     "gp": 29,
-     "pid": 8476880,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 3
-     },
-     "p_goal": 22,
-     "p_point": 43,
-     "p_assist": 27
-    },
-    {
-     "name": "Alex Ovechkin",
-     "pos": "Ailier",
-     "cur": "2 buts, 8 passes en 29",
-     "new": false,
-     "side": "a",
-     "team": "Washington Capitals",
+     "team": "Tampa Bay Lightning",
      "goals": 2,
-     "assists": 8,
-     "gp": 29,
-     "pid": 8471214,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 4
-     },
-     "p_goal": 20,
-     "p_point": 41,
-     "p_assist": 26
-    }
-   ],
-   "ctx": [
-    "Colorado Avalanche : 124 buts marqués et 86 encaissés en 31 matchs.",
-    "Washington Capitals : 110 buts marqués et 102 encaissés en 29 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Washington Capitals : Logan Thompson (88,3 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 4 % de buts en plus.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Colorado Avalanche est nettement favori (66 % en comptant la prolongation).",
-   "stakes": "Colorado Avalanche est qualifié pour les séries s'ils commençaient ce soir. Washington Capitals est hors des places en séries pour l'instant.",
-   "espn_id": "401892919",
-   "picks": {
-    "main": {
-     "market": "o55",
-     "label": "Plus de 5,5 buts",
-     "p": 0.6857,
-     "prob": 69,
-     "fair": 1.46,
-     "stars": 3,
-     "why": "10 derniers matchs : Colorado Avalanche 8 victoires · Washington Capitals 6"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Colorado Avalanche",
-     "p": 0.6622,
-     "prob": 66,
-     "fair": 1.51,
-     "stars": 3
-    },
-    "fun": {
-     "market": "wh_o65",
-     "label": "Colorado Avalanche gagne et plus de 6,5 buts",
-     "p": 0.3871,
-     "prob": 39,
-     "fair": 2.58,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "h3",
-      "label": "Colorado Avalanche gagne par 3 buts d'écart ou plus",
-      "p": 0.302,
-      "prob": 30,
-      "fair": 3.31,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Martin Necas : au moins 1 point",
-     "p": 0.69,
-     "prob": 69,
-     "fair": 1.45,
-     "stars": 3,
-     "player": "Martin Necas",
-     "pid": 8480039,
-     "team": "Colorado Avalanche",
-     "why": "12 buts et 19 passes en 27 matchs · 10 derniers matchs : 2 buts, 5 passes (joué 6 sur 10) · Colorado Avalanche favori (66 %) · 4,0 buts attendus pour Colorado Avalanche"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Martin Necas marque",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
-     "stars": 1,
-     "player": "Martin Necas",
-     "pid": 8480039,
-     "team": "Colorado Avalanche",
-     "why": "12 buts et 19 passes en 27 matchs · 10 derniers matchs : 2 buts, 5 passes (joué 6 sur 10) · Colorado Avalanche favori (66 %) · 4,0 buts attendus pour Colorado Avalanche"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg"
-  },
-  {
-   "id": "nhl-2026020525",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T03:00:00+00:00",
-   "time": "04:00",
-   "state": "FUT",
-   "score": null,
-   "home": "Los Angeles Kings",
-   "away": "Vancouver Canucks",
-   "rec_h": "13-14-2 · 7e Pacific · 1 défaite de suite",
-   "rec_a": "6-26-2 · 8e Pacific · 5 défaites de suite",
-   "winH": 73,
-   "winA": 27,
-   "pH": 66,
-   "pD": 14,
-   "pA": 20,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 3.85,
-   "xgA": 2.31,
-   "total": 6.2,
-   "scores": [
-    "3-2",
-    "4-2",
-    "3-1"
-   ],
-   "scorep": [
-    5,
-    5,
-    5
-   ],
-   "goalie_h": {
-    "name": "Anton Forsberg",
-    "starts": 10,
-    "shots": 282,
-    "saves": 255,
-    "sv": "90,4 % d'arrêts",
-    "note": "le titulaire d'hier devrait souffler"
-   },
-   "goalie_a": {
-    "name": "Kevin Lankinen",
-    "starts": 10,
-    "shots": 301,
-    "saves": 250,
-    "sv": "83,1 % d'arrêts",
-    "note": "le titulaire a été remplacé en cours de match la dernière fois (blessure possible)"
-   },
-   "squad_h": [
-    {
-     "name": "Artemi Panarin",
-     "pos": "Ailier",
-     "cur": "13 buts, 19 passes en 25",
-     "new": false,
-     "side": "h",
-     "team": "Los Angeles Kings",
-     "goals": 13,
-     "assists": 19,
-     "gp": 25,
-     "pid": 8478550,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 5,
-      "a": 8
-     },
-     "p_goal": 40,
-     "p_point": 75,
-     "p_assist": 58
-    },
-    {
-     "name": "Adrian Kempe",
-     "pos": "Ailier",
-     "cur": "8 buts, 14 passes en 28",
-     "new": false,
-     "side": "h",
-     "team": "Los Angeles Kings",
-     "goals": 8,
-     "assists": 14,
+     "assists": 3,
      "gp": 28,
-     "pid": 8477960,
+     "pid": 8482201,
      "l10": {
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 7
+      "a": 0
      },
-     "p_goal": 38,
-     "p_point": 67,
-     "p_assist": 46
-    },
-    {
-     "name": "Alex Laferriere",
-     "pos": "Ailier",
-     "cur": "10 buts, 16 passes en 29",
-     "new": false,
-     "side": "h",
-     "team": "Los Angeles Kings",
-     "goals": 10,
-     "assists": 16,
-     "gp": 29,
-     "pid": 8482155,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 7,
-      "a": 6
-     },
-     "p_goal": 32,
-     "p_point": 59,
-     "p_assist": 38
-    },
-    {
-     "name": "Kevin Fiala",
-     "pos": "Ailier",
-     "cur": "2 buts, 5 passes en 13",
-     "new": false,
-     "side": "h",
-     "team": "Los Angeles Kings",
-     "goals": 2,
-     "assists": 5,
-     "gp": 13,
-     "pid": 8477942,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 4
-     },
-     "p_goal": 28,
-     "p_point": 57,
-     "p_assist": 39
-    },
-    {
-     "name": "Trevor Moore",
-     "pos": "Ailier",
-     "cur": "7 buts, 4 passes en 27",
-     "new": false,
-     "side": "h",
-     "team": "Los Angeles Kings",
-     "goals": 7,
-     "assists": 4,
-     "gp": 27,
-     "pid": 8479675,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 4,
-      "a": 1
-     },
-     "p_goal": 25,
-     "p_point": 46,
-     "p_assist": 27
-    },
-    {
-     "name": "Mats Zuccarello",
-     "pos": "Ailier",
-     "cur": "5 buts, 3 passes en 20",
-     "new": true,
-     "side": "h",
-     "team": "Los Angeles Kings",
-     "goals": 5,
-     "assists": 3,
-     "gp": 20,
-     "pid": 8475692,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 24,
-     "p_point": 42,
-     "p_assist": 22
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Brock Boeser",
-     "pos": "Ailier",
-     "cur": "8 buts, 23 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Vancouver Canucks",
-     "goals": 8,
-     "assists": 23,
-     "gp": 34,
-     "pid": 8478444,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 7
-     },
-     "p_goal": 19,
-     "p_point": 45,
-     "p_assist": 32
-    },
-    {
-     "name": "Marco Rossi",
-     "pos": "Centre",
-     "cur": "7 buts, 9 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Vancouver Canucks",
-     "goals": 7,
-     "assists": 9,
-     "gp": 32,
-     "pid": 8482079,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 5
-     },
-     "p_goal": 18,
-     "p_point": 40,
-     "p_assist": 26
-    },
-    {
-     "name": "Jonathan Lekkerimäki",
-     "pos": "Ailier",
-     "cur": "10 buts, 13 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Vancouver Canucks",
-     "goals": 10,
-     "assists": 13,
-     "gp": 34,
-     "pid": 8483476,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 18,
-     "p_point": 36,
-     "p_assist": 21
-    },
-    {
-     "name": "Liam Ohgren",
-     "pos": "Ailier",
-     "cur": "9 buts, 7 passes en 33",
-     "new": false,
-     "side": "a",
-     "team": "Vancouver Canucks",
-     "goals": 9,
-     "assists": 7,
-     "gp": 33,
-     "pid": 8483499,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 3
-     },
-     "p_goal": 16,
+     "p_goal": 12,
      "p_point": 31,
-     "p_assist": 17
-    },
-    {
-     "name": "Drew O'Connor",
-     "pos": "Ailier",
-     "cur": "4 buts, 3 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Vancouver Canucks",
-     "goals": 4,
-     "assists": 3,
-     "gp": 34,
-     "pid": 8482055,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 14,
-     "p_point": 24,
-     "p_assist": 11
-    },
-    {
-     "name": "Linus Karlsson",
-     "pos": "Centre",
-     "cur": "6 buts, 6 passes en 34",
-     "new": false,
-     "side": "a",
-     "team": "Vancouver Canucks",
-     "goals": 6,
-     "assists": 6,
-     "gp": 34,
-     "pid": 8481024,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 13,
-     "p_point": 29,
-     "p_assist": 17
-    }
-   ],
-   "ctx": [
-    "Los Angeles Kings : 89 buts marqués et 95 encaissés en 29 matchs.",
-    "Los Angeles Kings a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Vancouver Canucks : 89 buts marqués et 151 encaissés en 34 matchs.",
-    "Gardien probable de Vancouver Canucks : Kevin Lankinen (83,1 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 12 % de buts en plus.",
-    "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
-   ],
-   "reading": "Los Angeles Kings est nettement favori (73 % en comptant la prolongation).",
-   "stakes": "Match de division (Pacific) : battre un rival direct compte double au classement. Los Angeles Kings est hors des places en séries pour l'instant. Vancouver Canucks est hors des places en séries pour l'instant.",
-   "espn_id": "401892920",
-   "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Los Angeles Kings",
-     "p": 0.7324,
-     "prob": 73,
-     "fair": 1.37,
-     "stars": 4,
-     "why": "10 derniers matchs : Los Angeles Kings 7 victoires · Vancouver Canucks 1"
-    },
-    "winner": {
-     "market": "win_h",
-     "label": "Victoire Los Angeles Kings",
-     "p": 0.7324,
-     "prob": 73,
-     "fair": 1.37,
-     "stars": 4,
-     "why": "10 derniers matchs : Los Angeles Kings 7 victoires · Vancouver Canucks 1"
-    },
-    "fun": {
-     "market": "h3",
-     "label": "Los Angeles Kings gagne par 3 buts d'écart ou plus",
-     "p": 0.3544,
-     "prob": 35,
-     "fair": 2.82,
-     "stars": 1
-    },
-    "fun_alt": [
-     {
-      "market": "wh_o65",
-      "label": "Los Angeles Kings gagne et plus de 6,5 buts",
-      "p": 0.3433,
-      "prob": 34,
-      "fair": 2.91,
-      "stars": 1
-     },
-     {
-      "market": "wh_by1",
-      "label": "Los Angeles Kings gagne d'un seul but (prolongation comprise)",
-      "p": 0.1934,
-      "prob": 19,
-      "fair": 5.17,
-      "stars": 1
-     }
-    ],
-    "player": {
-     "market": "point",
-     "label": "Artemi Panarin : au moins 1 point",
-     "p": 0.75,
-     "prob": 75,
-     "fair": 1.33,
-     "stars": 4,
-     "player": "Artemi Panarin",
-     "pid": 8478550,
-     "team": "Los Angeles Kings",
-     "why": "13 buts et 19 passes en 25 matchs · 10 derniers matchs : 5 buts, 8 passes (joué 8 sur 10) · Los Angeles Kings favori (73 %) · 3,8 buts attendus pour Los Angeles Kings"
-    },
-    "scorer": {
-     "market": "goal",
-     "label": "Artemi Panarin marque",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
-     "stars": 1,
-     "player": "Artemi Panarin",
-     "pid": 8478550,
-     "team": "Los Angeles Kings",
-     "why": "13 buts et 19 passes en 25 matchs · 10 derniers matchs : 5 buts, 8 passes (joué 8 sur 10) · Los Angeles Kings favori (73 %) · 3,8 buts attendus pour Los Angeles Kings"
-    }
-   },
-   "second": {
-    "src": "marché des paris",
-    "agree": true
-   },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg"
-  },
-  {
-   "id": "nhl-2026020526",
-   "sport": "nhl",
-   "league": "NHL",
-   "kickoff": "2026-12-13T03:00:00+00:00",
-   "time": "04:00",
-   "state": "FUT",
-   "score": null,
-   "home": "Seattle Kraken",
-   "away": "Nashville Predators",
-   "rec_h": "14-13-3 · 5e Pacific · 1 défaite de suite",
-   "rec_a": "16-9-7 · 4e Central · 1 victoire de suite",
-   "winH": 39,
-   "winA": 61,
-   "pH": 31,
-   "pD": 16,
-   "pA": 53,
-   "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
-   "xgH": 2.62,
-   "xgA": 3.35,
-   "total": 6.0,
-   "scores": [
-    "2-3",
-    "2-4",
-    "3-2"
-   ],
-   "scorep": [
-    5,
-    5,
-    4
-   ],
-   "goalie_h": {
-    "name": "Nikke Kokko",
-    "starts": 3,
-    "shots": 106,
-    "saves": 94,
-    "sv": "88,7 % d'arrêts",
-    "note": "le titulaire a été remplacé en cours de match la dernière fois (blessure possible)"
-   },
-   "goalie_a": {
-    "name": "Juuse Saros",
-    "starts": 23,
-    "shots": 686,
-    "saves": 626,
-    "sv": "91,3 % d'arrêts",
-    "note": ""
-   },
-   "squad_h": [
-    {
-     "name": "Jordan Eberle",
-     "pos": "Ailier",
-     "cur": "10 buts, 10 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Seattle Kraken",
-     "goals": 10,
-     "assists": 10,
-     "gp": 30,
-     "pid": 8474586,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 3
-     },
-     "p_goal": 24,
-     "p_point": 44,
-     "p_assist": 26
-    },
-    {
-     "name": "Matty Beniers",
-     "pos": "Centre",
-     "cur": "9 buts, 11 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Seattle Kraken",
-     "goals": 9,
-     "assists": 11,
-     "gp": 30,
-     "pid": 8482665,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 5
-     },
-     "p_goal": 19,
-     "p_point": 42,
-     "p_assist": 27
-    },
-    {
-     "name": "Bobby McMann",
-     "pos": "Centre",
-     "cur": "3 buts, 6 passes en 26",
-     "new": false,
-     "side": "h",
-     "team": "Seattle Kraken",
-     "goals": 3,
-     "assists": 6,
-     "gp": 26,
-     "pid": 8482259,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 0,
-      "a": 3
-     },
-     "p_goal": 18,
-     "p_point": 35,
      "p_assist": 20
     },
     {
-     "name": "Brandon Montour",
-     "pos": "Défenseur",
-     "cur": "8 buts, 17 passes en 29",
-     "new": false,
-     "side": "h",
-     "team": "Seattle Kraken",
-     "goals": 8,
-     "assists": 17,
-     "gp": 29,
-     "pid": 8477986,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 5,
-      "a": 5
-     },
-     "p_goal": 17,
-     "p_point": 42,
-     "p_assist": 29
-    },
-    {
-     "name": "Kaapo Kakko",
-     "pos": "Ailier",
-     "cur": "6 buts, 13 passes en 30",
-     "new": false,
-     "side": "h",
-     "team": "Seattle Kraken",
-     "goals": 6,
-     "assists": 13,
-     "gp": 30,
-     "pid": 8481554,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 2
-     },
-     "p_goal": 16,
-     "p_point": 40,
-     "p_assist": 28
-    },
-    {
-     "name": "Matthew Wood",
-     "pos": "Ailier",
-     "cur": "3 buts, 7 passes en 16",
-     "new": true,
-     "side": "h",
-     "team": "Seattle Kraken",
-     "goals": 3,
-     "assists": 7,
-     "gp": 16,
-     "pid": 8484241,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 4
-     },
-     "p_goal": 15,
-     "p_point": 38,
-     "p_assist": 26
-    }
-   ],
-   "squad_a": [
-    {
-     "name": "Steven Stamkos",
+     "name": "Lucas Mercuri",
      "pos": "Centre",
-     "cur": "18 buts, 18 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Nashville Predators",
-     "goals": 18,
-     "assists": 18,
-     "gp": 32,
-     "pid": 8474564,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 7
-     },
-     "p_goal": 41,
-     "p_point": 61,
-     "p_assist": 33
-    },
-    {
-     "name": "Filip Forsberg",
-     "pos": "Ailier",
-     "cur": "12 buts, 24 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Nashville Predators",
-     "goals": 12,
-     "assists": 24,
-     "gp": 32,
-     "pid": 8476887,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 8
-     },
-     "p_goal": 36,
-     "p_point": 63,
-     "p_assist": 42
-    },
-    {
-     "name": "Ryan O'Reilly",
-     "pos": "Centre",
-     "cur": "11 buts, 22 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Nashville Predators",
-     "goals": 11,
-     "assists": 22,
-     "gp": 32,
-     "pid": 8475158,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 11
-     },
-     "p_goal": 27,
-     "p_point": 62,
-     "p_assist": 48
-    },
-    {
-     "name": "Jonathan Marchessault",
-     "pos": "Ailier",
-     "cur": "9 buts, 4 passes en 25",
-     "new": false,
-     "side": "a",
-     "team": "Nashville Predators",
-     "goals": 9,
-     "assists": 4,
-     "gp": 25,
-     "pid": 8476539,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 1
-     },
-     "p_goal": 24,
-     "p_point": 42,
-     "p_assist": 23
-    },
-    {
-     "name": "Ross Colton",
-     "pos": "Centre",
-     "cur": "9 buts, 3 passes en 32",
+     "cur": "1 but, 0 passe en 6",
      "new": true,
      "side": "a",
-     "team": "Nashville Predators",
-     "goals": 9,
-     "assists": 3,
-     "gp": 32,
-     "pid": 8479525,
+     "team": "Tampa Bay Lightning",
+     "goals": 1,
+     "assists": 0,
+     "gp": 6,
+     "pid": 8482518,
      "l10": {
       "n": 10,
-      "gp": 10,
-      "g": 4,
+      "gp": 6,
+      "g": 1,
       "a": 0
      },
-     "p_goal": 23,
-     "p_point": 34,
+     "p_goal": 12,
+     "p_point": 25,
      "p_assist": 12
-    },
-    {
-     "name": "Roman Josi",
-     "pos": "Défenseur",
-     "cur": "8 buts, 27 passes en 32",
-     "new": false,
-     "side": "a",
-     "team": "Nashville Predators",
-     "goals": 8,
-     "assists": 27,
-     "gp": 32,
-     "pid": 8474600,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 6,
-      "a": 6
-     },
-     "p_goal": 22,
-     "p_point": 60,
-     "p_assist": 49
     }
    ],
    "ctx": [
-    "Seattle Kraken : 99 buts marqués et 109 encaissés en 30 matchs.",
-    "Nashville Predators : 105 buts marqués et 95 encaissés en 32 matchs.",
-    "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Nashville Predators : Juuse Saros (91,3 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 3 % de buts en moins.",
+    "St. Louis Blues : 110 buts marqués et 107 encaissés en 33 matchs.",
+    "St. Louis Blues a joué hier soir : deuxième match en deux soirs, fatigue probable.",
+    "Tampa Bay Lightning : 95 buts marqués et 93 encaissés en 31 matchs.",
+    "Tampa Bay Lightning a joué hier soir : deuxième match en deux soirs, fatigue probable.",
+    "Gardien probable de St. Louis Blues : Jordan Binnington (85,2 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 8 % de buts en plus.",
+    "Gardien probable de Tampa Bay Lightning : Dennis Hildeby (86,4 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 4 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
-   "reading": "Nashville Predators est favori (61 % en comptant la prolongation).",
-   "stakes": "Seattle Kraken est hors des places en séries pour l'instant. Nashville Predators est qualifié pour les séries s'ils commençaient ce soir.",
-   "espn_id": "401892921",
+   "reading": "Tampa Bay Lightning est favori (62 % en comptant la prolongation).",
+   "stakes": "St. Louis Blues est hors des places en séries pour l'instant. Tampa Bay Lightning est qualifié pour les séries s'ils commençaient ce soir.",
+   "espn_id": "401892925",
    "picks": {
     "main": {
      "market": "win_a",
-     "label": "Victoire Nashville Predators",
-     "p": 0.6115,
-     "prob": 61,
-     "fair": 1.64,
+     "label": "Victoire Tampa Bay Lightning",
+     "p": 0.6197,
+     "prob": 62,
+     "fair": 1.61,
      "stars": 3,
-     "why": "10 derniers matchs : Seattle Kraken 4 victoires · Nashville Predators 5"
+     "why": "10 derniers matchs : St. Louis Blues 5 victoires · Tampa Bay Lightning 3"
     },
     "winner": {
      "market": "win_a",
-     "label": "Victoire Nashville Predators",
-     "p": 0.6115,
-     "prob": 61,
-     "fair": 1.64,
+     "label": "Victoire Tampa Bay Lightning",
+     "p": 0.6197,
+     "prob": 62,
+     "fair": 1.61,
      "stars": 3,
-     "why": "10 derniers matchs : Seattle Kraken 4 victoires · Nashville Predators 5"
+     "why": "10 derniers matchs : St. Louis Blues 5 victoires · Tampa Bay Lightning 3"
     },
     "fun": {
-     "market": "a2",
-     "label": "Nashville Predators gagne par 2 buts d'écart ou plus",
-     "p": 0.4103,
-     "prob": 41,
-     "fair": 2.44,
+     "market": "wa_o55",
+     "label": "Tampa Bay Lightning gagne et plus de 5,5 buts",
+     "p": 0.3691,
+     "prob": 37,
+     "fair": 2.71,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_o55",
-      "label": "Nashville Predators gagne et plus de 5,5 buts",
-      "p": 0.3452,
-      "prob": 35,
-      "fair": 2.9,
+      "market": "wa_o65",
+      "label": "Tampa Bay Lightning gagne et plus de 6,5 buts",
+      "p": 0.2936,
+      "prob": 29,
+      "fair": 3.41,
       "stars": 1
      },
      {
-      "market": "wa_o65",
-      "label": "Nashville Predators gagne et plus de 6,5 buts",
-      "p": 0.2706,
-      "prob": 27,
-      "fair": 3.7,
+      "market": "a3",
+      "label": "Tampa Bay Lightning gagne par 3 buts d'écart ou plus",
+      "p": 0.2526,
+      "prob": 25,
+      "fair": 3.96,
       "stars": 1
      }
     ],
     "player": {
      "market": "point",
-     "label": "Filip Forsberg : au moins 1 point",
+     "label": "Jake Guentzel : au moins 1 point",
      "p": 0.63,
      "prob": 63,
      "fair": 1.59,
      "stars": 3,
-     "player": "Filip Forsberg",
-     "pid": 8476887,
-     "team": "Nashville Predators",
-     "why": "12 buts et 24 passes en 32 matchs · 10 derniers matchs : 4 buts, 8 passes · Nashville Predators favori (61 %) · 3,4 buts attendus pour Nashville Predators"
+     "player": "Jake Guentzel",
+     "pid": 8477404,
+     "team": "Tampa Bay Lightning",
+     "why": "15 buts et 19 passes en 31 matchs · 10 derniers matchs : 2 buts, 6 passes · Tampa Bay Lightning favori (62 %) · 3,5 buts attendus pour Tampa Bay Lightning"
     },
     "scorer": {
      "market": "goal",
-     "label": "Steven Stamkos marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "label": "Jake Guentzel marque",
+     "p": 0.34,
+     "prob": 34,
+     "fair": 2.94,
      "stars": 1,
-     "player": "Steven Stamkos",
-     "pid": 8474564,
-     "team": "Nashville Predators",
-     "why": "18 buts et 18 passes en 32 matchs · 10 derniers matchs : 6 buts, 7 passes · Nashville Predators favori (61 %) · 3,4 buts attendus pour Nashville Predators"
+     "player": "Jake Guentzel",
+     "pid": 8477404,
+     "team": "Tampa Bay Lightning",
+     "why": "15 buts et 19 passes en 31 matchs · 10 derniers matchs : 2 buts, 6 passes · Tampa Bay Lightning favori (62 %) · 3,5 buts attendus pour Tampa Bay Lightning"
     }
    },
    "second": {
     "src": "marché des paris",
     "agree": true
    },
-   "logo_h": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-   "logo_a": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
-   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg"
+   "logo_h": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+   "logo_a": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+   "logo_h_dark": "https://assets.nhle.com/logos/nhl/svg/STL_dark.svg",
+   "logo_a_dark": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg"
   }
  ],
  "bilan": {
@@ -12384,34 +8877,34 @@
    ]
   },
   "nhl": {
-   "n": 430,
+   "n": 443,
    "fav_rate": 63,
-   "fav_expected": 59,
-   "brier": 0.458,
+   "fav_expected": 60,
+   "brier": 0.46,
    "brier_naive": 0.5,
    "vs_mkt": {
-    "n": 327,
-    "model": 0.456,
+    "n": 340,
+    "model": 0.458,
     "mkt": 0.457
    },
    "bins": [
     {
      "range": "50-60 %",
-     "n": 259,
+     "n": 264,
      "announced": 55,
-     "actual": 56
+     "actual": 57
     },
     {
      "range": "60-70 %",
-     "n": 134,
+     "n": 141,
      "announced": 64,
-     "actual": 71
+     "actual": 70
     },
     {
      "range": "70-80 %",
-     "n": 34,
+     "n": 35,
      "announced": 74,
-     "actual": 79
+     "actual": 77
     },
     {
      "range": "80-90 %",
@@ -12422,14 +8915,14 @@
    ]
   },
   "picks": {
-   "n": 3274,
+   "n": 3318,
    "rate": 54,
    "expected": 53,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 3274,
-     "ok": 1764,
+     "n": 3318,
+     "ok": 1788,
      "rate": 54,
      "expected": 53
     },
@@ -12440,18 +8933,18 @@
      "expected": 51
     },
     "nhl": {
-     "n": 1329,
-     "ok": 749,
+     "n": 1373,
+     "ok": 773,
      "rate": 56,
      "expected": 55
     }
    },
    "fun": {
     "all": {
-     "n": 1339,
-     "ok": 364,
+     "n": 1352,
+     "ok": 368,
      "rate": 27,
-     "expected": 27
+     "expected": 28
     },
     "foot": {
      "n": 970,
@@ -12460,19 +8953,56 @@
      "expected": 23
     },
     "nhl": {
-     "n": 369,
-     "ok": 155,
+     "n": 382,
+     "ok": 159,
      "rate": 42,
      "expected": 38
     }
    },
    "days": [
     {
+     "date": "2026-12-13",
+     "all": {
+      "n": 30,
+      "ok": 16,
+      "rate": 53,
+      "expected": 56
+     },
+     "foot": {
+      "n": 0,
+      "ok": 0
+     },
+     "nhl": {
+      "n": 30,
+      "ok": 16,
+      "rate": 53,
+      "expected": 56
+     },
+     "fun": {
+      "all": {
+       "n": 9,
+       "ok": 2,
+       "rate": 22,
+       "expected": 38
+      },
+      "foot": {
+       "n": 0,
+       "ok": 0
+      },
+      "nhl": {
+       "n": 9,
+       "ok": 2,
+       "rate": 22,
+       "expected": 38
+      }
+     }
+    },
+    {
      "date": "2026-12-12",
      "all": {
-      "n": 80,
-      "ok": 40,
-      "rate": 50,
+      "n": 94,
+      "ok": 48,
+      "rate": 51,
       "expected": 55
      },
      "foot": {
@@ -12482,17 +9012,17 @@
       "expected": 55
      },
      "nhl": {
-      "n": 13,
-      "ok": 9,
-      "rate": 69,
-      "expected": 54
+      "n": 27,
+      "ok": 17,
+      "rate": 63,
+      "expected": 56
      },
      "fun": {
       "all": {
-       "n": 45,
-       "ok": 9,
-       "rate": 20,
-       "expected": 25
+       "n": 49,
+       "ok": 11,
+       "rate": 22,
+       "expected": 26
       },
       "foot": {
        "n": 42,
@@ -12501,9 +9031,9 @@
        "expected": 24
       },
       "nhl": {
-       "n": 3,
-       "ok": 1,
-       "rate": 33,
+       "n": 7,
+       "ok": 3,
+       "rate": 43,
        "expected": 38
       }
      }
@@ -14778,8 +11308,8 @@
     {
      "sport": "nhl",
      "league": "NHL",
-     "n": 1329,
-     "ok": 749,
+     "n": 1373,
+     "ok": 773,
      "rate": 56,
      "expected": 55
     }
@@ -14787,25 +11317,25 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1395,
+     "n": 1408,
      "announced": 35,
-     "actual": 34
+     "actual": 35
     },
     {
      "stars": 2,
-     "n": 570,
+     "n": 577,
      "announced": 55,
      "actual": 55
     },
     {
      "stars": 3,
-     "n": 728,
+     "n": 747,
      "announced": 64,
      "actual": 70
     },
     {
      "stars": 4,
-     "n": 384,
+     "n": 389,
      "announced": 74,
      "actual": 76
     },
@@ -14817,6 +11347,513 @@
     }
    ],
    "details": [
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020519",
+     "score": "4-3 (prol.)",
+     "match": "Toronto Maple Leafs – Vegas Golden Knights",
+     "label": "Victoire Vegas Golden Knights",
+     "prob": 63,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020519",
+     "score": "4-3 (prol.)",
+     "match": "Toronto Maple Leafs – Vegas Golden Knights",
+     "label": "Jack Eichel : au moins 1 point",
+     "prob": 69,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020519",
+     "score": "4-3 (prol.)",
+     "match": "Toronto Maple Leafs – Vegas Golden Knights",
+     "label": "Mark Stone marque",
+     "prob": 33,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020519",
+     "score": "4-3 (prol.)",
+     "match": "Toronto Maple Leafs – Vegas Golden Knights",
+     "label": "Vegas Golden Knights gagne et plus de 5,5 buts",
+     "prob": 38,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020526",
+     "score": "2-3 (prol.)",
+     "match": "Seattle Kraken – Nashville Predators",
+     "label": "Victoire Nashville Predators",
+     "prob": 61,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020526",
+     "score": "2-3 (prol.)",
+     "match": "Seattle Kraken – Nashville Predators",
+     "label": "Filip Forsberg : au moins 1 point",
+     "prob": 63,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020526",
+     "score": "2-3 (prol.)",
+     "match": "Seattle Kraken – Nashville Predators",
+     "label": "Steven Stamkos marque",
+     "prob": 41,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020526",
+     "score": "2-3 (prol.)",
+     "match": "Seattle Kraken – Nashville Predators",
+     "label": "Nashville Predators gagne par 2 buts d'écart ou plus",
+     "prob": 41,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020520",
+     "score": "0-1 (prol.)",
+     "match": "Ottawa Senators – Edmonton Oilers",
+     "label": "Victoire Ottawa Senators",
+     "prob": 58,
+     "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020520",
+     "score": "0-1 (prol.)",
+     "match": "Ottawa Senators – Edmonton Oilers",
+     "label": "Tim Stützle : au moins 1 point",
+     "prob": 58,
+     "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020520",
+     "score": "0-1 (prol.)",
+     "match": "Ottawa Senators – Edmonton Oilers",
+     "label": "Tim Stützle marque",
+     "prob": 30,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020520",
+     "score": "0-1 (prol.)",
+     "match": "Ottawa Senators – Edmonton Oilers",
+     "label": "Ottawa Senators gagne par 2 buts d'écart ou plus",
+     "prob": 37,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020525",
+     "score": "2-3",
+     "match": "Los Angeles Kings – Vancouver Canucks",
+     "label": "Victoire Los Angeles Kings",
+     "prob": 73,
+     "stars": 4,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020525",
+     "score": "2-3",
+     "match": "Los Angeles Kings – Vancouver Canucks",
+     "label": "Artemi Panarin : au moins 1 point",
+     "prob": 75,
+     "stars": 4,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020525",
+     "score": "2-3",
+     "match": "Los Angeles Kings – Vancouver Canucks",
+     "label": "Artemi Panarin marque",
+     "prob": 40,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020525",
+     "score": "2-3",
+     "match": "Los Angeles Kings – Vancouver Canucks",
+     "label": "Los Angeles Kings gagne par 3 buts d'écart ou plus",
+     "prob": 35,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020521",
+     "score": "4-5 (tirs au but)",
+     "match": "Detroit Red Wings – Florida Panthers",
+     "label": "Plus de 5,5 buts",
+     "prob": 59,
+     "stars": 2,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020521",
+     "score": "4-5 (tirs au but)",
+     "match": "Detroit Red Wings – Florida Panthers",
+     "label": "Victoire Florida Panthers",
+     "prob": 58,
+     "stars": 2,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020521",
+     "score": "4-5 (tirs au but)",
+     "match": "Detroit Red Wings – Florida Panthers",
+     "label": "Matthew Tkachuk : au moins 1 point",
+     "prob": 66,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020521",
+     "score": "4-5 (tirs au but)",
+     "match": "Detroit Red Wings – Florida Panthers",
+     "label": "Sam Reinhart marque",
+     "prob": 33,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020521",
+     "score": "4-5 (tirs au but)",
+     "match": "Detroit Red Wings – Florida Panthers",
+     "label": "Florida Panthers gagne par 2 buts d'écart ou plus",
+     "prob": 39,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020523",
+     "score": "8-4",
+     "match": "Dallas Stars – St. Louis Blues",
+     "label": "Victoire Dallas Stars",
+     "prob": 58,
+     "stars": 2,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020523",
+     "score": "8-4",
+     "match": "Dallas Stars – St. Louis Blues",
+     "label": "Jason Robertson : au moins 1 point",
+     "prob": 64,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020523",
+     "score": "8-4",
+     "match": "Dallas Stars – St. Louis Blues",
+     "label": "Jason Robertson marque",
+     "prob": 36,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020523",
+     "score": "8-4",
+     "match": "Dallas Stars – St. Louis Blues",
+     "label": "Dallas Stars gagne par 2 buts d'écart ou plus",
+     "prob": 37,
+     "stars": 1,
+     "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020524",
+     "score": "0-2",
+     "match": "Colorado Avalanche – Washington Capitals",
+     "label": "Plus de 5,5 buts",
+     "prob": 69,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020524",
+     "score": "0-2",
+     "match": "Colorado Avalanche – Washington Capitals",
+     "label": "Victoire Colorado Avalanche",
+     "prob": 66,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020524",
+     "score": "0-2",
+     "match": "Colorado Avalanche – Washington Capitals",
+     "label": "Martin Necas : au moins 1 point",
+     "prob": 69,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020524",
+     "score": "0-2",
+     "match": "Colorado Avalanche – Washington Capitals",
+     "label": "Martin Necas marque",
+     "prob": 36,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020524",
+     "score": "0-2",
+     "match": "Colorado Avalanche – Washington Capitals",
+     "label": "Colorado Avalanche gagne et plus de 6,5 buts",
+     "prob": 39,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020522",
+     "score": "1-7",
+     "match": "Chicago Blackhawks – Utah Mammoth",
+     "label": "Victoire Utah Mammoth",
+     "prob": 66,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020522",
+     "score": "1-7",
+     "match": "Chicago Blackhawks – Utah Mammoth",
+     "label": "Clayton Keller : au moins 1 point",
+     "prob": 66,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020522",
+     "score": "1-7",
+     "match": "Chicago Blackhawks – Utah Mammoth",
+     "label": "Logan Cooley marque",
+     "prob": 40,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020522",
+     "score": "1-7",
+     "match": "Chicago Blackhawks – Utah Mammoth",
+     "label": "Utah Mammoth gagne et plus de 6,5 buts",
+     "prob": 34,
+     "stars": 1,
+     "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020518",
+     "score": "3-2 (prol.)",
+     "match": "Buffalo Sabres – Anaheim Ducks",
+     "label": "Plus de 5,5 buts",
+     "prob": 70,
+     "stars": 4,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020518",
+     "score": "3-2 (prol.)",
+     "match": "Buffalo Sabres – Anaheim Ducks",
+     "label": "Victoire Buffalo Sabres",
+     "prob": 55,
+     "stars": 2,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020518",
+     "score": "3-2 (prol.)",
+     "match": "Buffalo Sabres – Anaheim Ducks",
+     "label": "Tage Thompson : au moins 1 point",
+     "prob": 63,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020518",
+     "score": "3-2 (prol.)",
+     "match": "Buffalo Sabres – Anaheim Ducks",
+     "label": "Tage Thompson marque",
+     "prob": 39,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020518",
+     "score": "3-2 (prol.)",
+     "match": "Buffalo Sabres – Anaheim Ducks",
+     "label": "Buffalo Sabres gagne et plus de 5,5 buts",
+     "prob": 39,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
     {
      "date": "2026-12-12",
      "sport": "foot",
@@ -14880,6 +11917,71 @@
      "prob": 38,
      "stars": 1,
      "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020516",
+     "score": "1-2 (tirs au but)",
+     "match": "Tampa Bay Lightning – Pittsburgh Penguins",
+     "label": "Plus de 5,5 buts",
+     "prob": 65,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020516",
+     "score": "1-2 (tirs au but)",
+     "match": "Tampa Bay Lightning – Pittsburgh Penguins",
+     "label": "Victoire Tampa Bay Lightning",
+     "prob": 63,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020516",
+     "score": "1-2 (tirs au but)",
+     "match": "Tampa Bay Lightning – Pittsburgh Penguins",
+     "label": "Jake Guentzel : au moins 1 point",
+     "prob": 66,
+     "stars": 3,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020516",
+     "score": "1-2 (tirs au but)",
+     "match": "Tampa Bay Lightning – Pittsburgh Penguins",
+     "label": "Jake Guentzel marque",
+     "prob": 37,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020516",
+     "score": "1-2 (tirs au but)",
+     "match": "Tampa Bay Lightning – Pittsburgh Penguins",
+     "label": "Tampa Bay Lightning gagne et plus de 5,5 buts",
+     "prob": 42,
+     "stars": 1,
+     "ok": false,
      "fun": true
     },
     {
@@ -15333,6 +12435,58 @@
      "match": "Málaga – Barcelona",
      "label": "Raphinha marque au moins 2 buts",
      "prob": 36,
+     "stars": 1,
+     "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020517",
+     "score": "3-1",
+     "match": "Minnesota Wild – Winnipeg Jets",
+     "label": "Victoire Minnesota Wild",
+     "prob": 68,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020517",
+     "score": "3-1",
+     "match": "Minnesota Wild – Winnipeg Jets",
+     "label": "Kirill Kaprizov : au moins 1 point",
+     "prob": 72,
+     "stars": 4,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020517",
+     "score": "3-1",
+     "match": "Minnesota Wild – Winnipeg Jets",
+     "label": "Kirill Kaprizov marque",
+     "prob": 43,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020517",
+     "score": "3-1",
+     "match": "Minnesota Wild – Winnipeg Jets",
+     "label": "Minnesota Wild gagne et plus de 6,5 buts",
+     "prob": 35,
      "stars": 1,
      "ok": false,
      "fun": true
@@ -16093,6 +13247,71 @@
     },
     {
      "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020515",
+     "score": "2-5",
+     "match": "Columbus Blue Jackets – Montréal Canadiens",
+     "label": "Plus de 5,5 buts",
+     "prob": 60,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020515",
+     "score": "2-5",
+     "match": "Columbus Blue Jackets – Montréal Canadiens",
+     "label": "Victoire Montréal Canadiens",
+     "prob": 54,
+     "stars": 2,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020515",
+     "score": "2-5",
+     "match": "Columbus Blue Jackets – Montréal Canadiens",
+     "label": "Nick Suzuki : au moins 1 point",
+     "prob": 65,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020515",
+     "score": "2-5",
+     "match": "Columbus Blue Jackets – Montréal Canadiens",
+     "label": "Cole Caufield marque",
+     "prob": 37,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020515",
+     "score": "2-5",
+     "match": "Columbus Blue Jackets – Montréal Canadiens",
+     "label": "Montréal Canadiens gagne par 2 buts d'écart ou plus",
+     "prob": 35,
+     "stars": 1,
+     "ok": true,
+     "fun": true
+    },
+    {
+     "date": "2026-12-12",
      "sport": "foot",
      "league": "Bundesliga",
      "mid": "foot-401884703",
@@ -16310,6 +13529,58 @@
      "prob": 42,
      "stars": 1,
      "ok": false,
+     "fun": true
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020514",
+     "score": "3-5",
+     "match": "Boston Bruins – New Jersey Devils",
+     "label": "Victoire New Jersey Devils",
+     "prob": 65,
+     "stars": 3,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020514",
+     "score": "3-5",
+     "match": "Boston Bruins – New Jersey Devils",
+     "label": "Jack Hughes : au moins 1 point",
+     "prob": 76,
+     "stars": 4,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020514",
+     "score": "3-5",
+     "match": "Boston Bruins – New Jersey Devils",
+     "label": "Jack Hughes marque",
+     "prob": 37,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-12",
+     "sport": "nhl",
+     "league": "NHL",
+     "mid": "nhl-2026020514",
+     "score": "3-5",
+     "match": "Boston Bruins – New Jersey Devils",
+     "label": "New Jersey Devils gagne et plus de 5,5 buts",
+     "prob": 41,
+     "stars": 1,
+     "ok": true,
      "fun": true
     },
     {
@@ -45938,591 +43209,6 @@
      "stars": 1,
      "ok": false,
      "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020307",
-     "score": "0-1 (tirs au but)",
-     "match": "Utah Mammoth – St. Louis Blues",
-     "label": "Victoire Utah Mammoth",
-     "prob": 56,
-     "stars": 2,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020307",
-     "score": "0-1 (tirs au but)",
-     "match": "Utah Mammoth – St. Louis Blues",
-     "label": "Clayton Keller : au moins 1 point",
-     "prob": 62,
-     "stars": 3,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020307",
-     "score": "0-1 (tirs au but)",
-     "match": "Utah Mammoth – St. Louis Blues",
-     "label": "Nick Schmaltz marque",
-     "prob": 29,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020307",
-     "score": "0-1 (tirs au but)",
-     "match": "Utah Mammoth – St. Louis Blues",
-     "label": "Utah Mammoth gagne par 2 buts d'écart ou plus",
-     "prob": 36,
-     "stars": 1,
-     "ok": false,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020300",
-     "score": "2-5",
-     "match": "Toronto Maple Leafs – Minnesota Wild",
-     "label": "Victoire Minnesota Wild",
-     "prob": 70,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020300",
-     "score": "2-5",
-     "match": "Toronto Maple Leafs – Minnesota Wild",
-     "label": "Kirill Kaprizov : au moins 1 point",
-     "prob": 74,
-     "stars": 4,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020300",
-     "score": "2-5",
-     "match": "Toronto Maple Leafs – Minnesota Wild",
-     "label": "Kirill Kaprizov marque",
-     "prob": 48,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020300",
-     "score": "2-5",
-     "match": "Toronto Maple Leafs – Minnesota Wild",
-     "label": "Minnesota Wild gagne et plus de 6,5 buts",
-     "prob": 36,
-     "stars": 1,
-     "ok": true,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020301",
-     "score": "4-3 (prol.)",
-     "match": "Ottawa Senators – Colorado Avalanche",
-     "label": "Plus de 5,5 buts",
-     "prob": 56,
-     "stars": 2,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020301",
-     "score": "4-3 (prol.)",
-     "match": "Ottawa Senators – Colorado Avalanche",
-     "label": "Victoire Colorado Avalanche",
-     "prob": 53,
-     "stars": 2,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020301",
-     "score": "4-3 (prol.)",
-     "match": "Ottawa Senators – Colorado Avalanche",
-     "label": "Nathan MacKinnon : au moins 1 point",
-     "prob": 69,
-     "stars": 3,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020301",
-     "score": "4-3 (prol.)",
-     "match": "Ottawa Senators – Colorado Avalanche",
-     "label": "Nathan MacKinnon marque",
-     "prob": 36,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020301",
-     "score": "4-3 (prol.)",
-     "match": "Ottawa Senators – Colorado Avalanche",
-     "label": "Colorado Avalanche gagne par 2 buts d'écart ou plus",
-     "prob": 33,
-     "stars": 1,
-     "ok": false,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020303",
-     "score": "5-2",
-     "match": "New Jersey Devils – Washington Capitals",
-     "label": "Plus de 5,5 buts",
-     "prob": 65,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020303",
-     "score": "5-2",
-     "match": "New Jersey Devils – Washington Capitals",
-     "label": "Victoire New Jersey Devils",
-     "prob": 63,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020303",
-     "score": "5-2",
-     "match": "New Jersey Devils – Washington Capitals",
-     "label": "Jack Hughes : au moins 1 point",
-     "prob": 77,
-     "stars": 4,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020303",
-     "score": "5-2",
-     "match": "New Jersey Devils – Washington Capitals",
-     "label": "Jack Hughes marque",
-     "prob": 41,
-     "stars": 1,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020303",
-     "score": "5-2",
-     "match": "New Jersey Devils – Washington Capitals",
-     "label": "New Jersey Devils gagne et plus de 5,5 buts",
-     "prob": 42,
-     "stars": 1,
-     "ok": true,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020308",
-     "score": "2-5",
-     "match": "Los Angeles Kings – New York Islanders",
-     "label": "Victoire Los Angeles Kings",
-     "prob": 58,
-     "stars": 2,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020308",
-     "score": "2-5",
-     "match": "Los Angeles Kings – New York Islanders",
-     "label": "Artemi Panarin : au moins 1 point",
-     "prob": 67,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020308",
-     "score": "2-5",
-     "match": "Los Angeles Kings – New York Islanders",
-     "label": "Adrian Kempe marque",
-     "prob": 38,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020308",
-     "score": "2-5",
-     "match": "Los Angeles Kings – New York Islanders",
-     "label": "Los Angeles Kings gagne par 2 buts d'écart ou plus",
-     "prob": 38,
-     "stars": 1,
-     "ok": false,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020302",
-     "score": "5-4",
-     "match": "Florida Panthers – Detroit Red Wings",
-     "label": "Plus de 5,5 buts",
-     "prob": 63,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020302",
-     "score": "5-4",
-     "match": "Florida Panthers – Detroit Red Wings",
-     "label": "Victoire Florida Panthers",
-     "prob": 59,
-     "stars": 2,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020302",
-     "score": "5-4",
-     "match": "Florida Panthers – Detroit Red Wings",
-     "label": "Matthew Tkachuk : au moins 1 point",
-     "prob": 69,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020302",
-     "score": "5-4",
-     "match": "Florida Panthers – Detroit Red Wings",
-     "label": "Sam Reinhart marque",
-     "prob": 38,
-     "stars": 1,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020302",
-     "score": "5-4",
-     "match": "Florida Panthers – Detroit Red Wings",
-     "label": "Florida Panthers gagne par 2 buts d'écart ou plus",
-     "prob": 39,
-     "stars": 1,
-     "ok": false,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020306",
-     "score": "3-8",
-     "match": "Dallas Stars – Winnipeg Jets",
-     "label": "Victoire Dallas Stars",
-     "prob": 62,
-     "stars": 3,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020306",
-     "score": "3-8",
-     "match": "Dallas Stars – Winnipeg Jets",
-     "label": "Mikko Rantanen : au moins 1 point",
-     "prob": 67,
-     "stars": 3,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020306",
-     "score": "3-8",
-     "match": "Dallas Stars – Winnipeg Jets",
-     "label": "Jason Robertson marque",
-     "prob": 40,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020306",
-     "score": "3-8",
-     "match": "Dallas Stars – Winnipeg Jets",
-     "label": "Dallas Stars gagne par 2 buts d'écart ou plus",
-     "prob": 42,
-     "stars": 1,
-     "ok": false,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020304",
-     "score": "1-3",
-     "match": "Columbus Blue Jackets – Tampa Bay Lightning",
-     "label": "Victoire Tampa Bay Lightning",
-     "prob": 58,
-     "stars": 2,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020304",
-     "score": "1-3",
-     "match": "Columbus Blue Jackets – Tampa Bay Lightning",
-     "label": "Nikita Kucherov : au moins 1 point",
-     "prob": 74,
-     "stars": 4,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020304",
-     "score": "1-3",
-     "match": "Columbus Blue Jackets – Tampa Bay Lightning",
-     "label": "Nikita Kucherov marque",
-     "prob": 36,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020304",
-     "score": "1-3",
-     "match": "Columbus Blue Jackets – Tampa Bay Lightning",
-     "label": "Tampa Bay Lightning gagne par 2 buts d'écart ou plus",
-     "prob": 39,
-     "stars": 1,
-     "ok": true,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020305",
-     "score": "3-2 (prol.)",
-     "match": "Chicago Blackhawks – Buffalo Sabres",
-     "label": "Plus de 5,5 buts",
-     "prob": 60,
-     "stars": 2,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020305",
-     "score": "3-2 (prol.)",
-     "match": "Chicago Blackhawks – Buffalo Sabres",
-     "label": "Victoire Buffalo Sabres",
-     "prob": 58,
-     "stars": 2,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020305",
-     "score": "3-2 (prol.)",
-     "match": "Chicago Blackhawks – Buffalo Sabres",
-     "label": "Tage Thompson : au moins 1 point",
-     "prob": 61,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020305",
-     "score": "3-2 (prol.)",
-     "match": "Chicago Blackhawks – Buffalo Sabres",
-     "label": "Tage Thompson marque",
-     "prob": 38,
-     "stars": 1,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020305",
-     "score": "3-2 (prol.)",
-     "match": "Chicago Blackhawks – Buffalo Sabres",
-     "label": "Buffalo Sabres gagne par 2 buts d'écart ou plus",
-     "prob": 39,
-     "stars": 1,
-     "ok": false,
-     "fun": true
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020299",
-     "score": "2-5",
-     "match": "Boston Bruins – Montréal Canadiens",
-     "label": "Plus de 5,5 buts",
-     "prob": 61,
-     "stars": 3,
-     "ok": true,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020299",
-     "score": "2-5",
-     "match": "Boston Bruins – Montréal Canadiens",
-     "label": "Victoire Boston Bruins",
-     "prob": 52,
-     "stars": 2,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020299",
-     "score": "2-5",
-     "match": "Boston Bruins – Montréal Canadiens",
-     "label": "David Pastrnak : au moins 1 point",
-     "prob": 67,
-     "stars": 3,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020299",
-     "score": "2-5",
-     "match": "Boston Bruins – Montréal Canadiens",
-     "label": "David Pastrnak marque",
-     "prob": 29,
-     "stars": 1,
-     "ok": false,
-     "fun": false
-    },
-    {
-     "date": "2026-11-13",
-     "sport": "nhl",
-     "league": "NHL",
-     "mid": "nhl-2026020299",
-     "score": "2-5",
-     "match": "Boston Bruins – Montréal Canadiens",
-     "label": "Boston Bruins gagne par 2 buts d'écart ou plus",
-     "prob": 32,
-     "stars": 1,
-     "ok": false,
-     "fun": true
     }
    ]
   }
@@ -46530,26 +43216,42 @@
  "notes": [],
  "form": {
   "foot": 38,
-  "nhl": 26
+  "nhl": 8
  },
  "second": {
   "foot": {
    "ok": 19,
    "elo": {
-    "fra.1": 716,
-    "eng.1": 885,
-    "esp.1": 889,
-    "ita.1": 894,
-    "ger.1": 699
+    "fra.1": 720,
+    "eng.1": 886,
+    "esp.1": 891,
+    "ita.1": 896,
+    "ger.1": 700
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 123
+    },
+    "eng.1": {
+     "2026": 144
+    },
+    "esp.1": {
+     "2026": 157
+    },
+    "ita.1": {
+     "2026": 144
+    },
+    "ger.1": {
+     "2026": 114
+    }
+   },
    "status": "ok"
   },
   "nhl": {
    "ok": 4,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94188 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94321 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   }
