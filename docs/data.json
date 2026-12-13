@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:16+01:00",
+ "generated": "2026-12-13T16:41+01:00",
  "date": "2026-12-13",
  "nhl_date": "2026-12-13",
  "foot": [
@@ -1148,7 +1148,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "3-1",
+   "score": "4-1",
    "home": "Arsenal",
    "away": "Bournemouth",
    "form_h": "DNNNN",
@@ -1544,7 +1544,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "1-0",
+   "score": "2-1",
    "home": "Brighton",
    "away": "Everton",
    "form_h": "NNNDV",
@@ -1940,7 +1940,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "1-2",
+   "score": "2-2",
    "home": "Sunderland",
    "away": "Nottm Forest",
    "form_h": "DVDDN",
@@ -2319,7 +2319,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "2-2",
+   "score": "2-3",
    "home": "Inter Milan",
    "away": "Torino",
    "form_h": "DNVVV",
@@ -3113,8 +3113,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-13T15:15:00+00:00",
    "time": "16:15",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "1-0",
    "home": "Deportivo",
    "away": "Athletic",
    "form_h": "VVDDN",
@@ -3400,8 +3400,6 @@
     "Athletic : 7e, 23 points, 25 buts marqués et 16 encaissés en 15 matchs.",
     "Deportivo : 10 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
     "Athletic : 18 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
-    "Deportivo : attaque revue à la baisse (−7 %) d'après la compo officielle.",
-    "Athletic : attaque revue à la baisse (−6 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -3436,7 +3434,7 @@
     "fun": {
      "market": "htft_a",
      "label": "Athletic mène à la mi-temps et gagne le match",
-     "p": 0.2683,
+     "p": 0.2684,
      "prob": 27,
      "fair": 3.73,
      "stars": 1
@@ -3447,13 +3445,13 @@
       "label": "Plus de 3,5 buts",
       "p": 0.2649,
       "prob": 26,
-      "fair": 3.77,
+      "fair": 3.78,
       "stars": 1
      },
      {
       "market": "wa_o25",
       "label": "Athletic gagne et plus de 2,5 buts",
-      "p": 0.2593,
+      "p": 0.2594,
       "prob": 26,
       "fair": 3.86,
       "stars": 1
@@ -3516,24 +3514,24 @@
    "form_a": "NVVVN",
    "rank_h": 10,
    "rank_a": 5,
-   "pH": 40,
+   "pH": 46,
    "pD": 21,
-   "pA": 40,
+   "pA": 33,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
    "xgH": 1.99,
-   "xgA": 1.99,
+   "xgA": 1.67,
    "scores": [
     "1-1",
     "2-1",
     "1-2"
    ],
    "scorep": [
-    7,
-    7,
+    9,
+    8,
     7
    ],
-   "over25": 76,
-   "btts": 75,
+   "over25": 71,
+   "btts": 70,
    "squad_h": [
     {
      "name": "Esteban Lepaul",
@@ -3553,7 +3551,8 @@
      "p_dec": 56,
      "pid": "323850",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Boulaye Dia",
@@ -3573,7 +3572,8 @@
      "p_dec": 38,
      "pid": "282381",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sebastian Szymanski",
@@ -3593,7 +3593,8 @@
      "p_dec": 33,
      "pid": "243844",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Adrien Thomasson",
@@ -3613,7 +3614,8 @@
      "p_dec": 28,
      "pid": "173266",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Eliezer Mayenda",
@@ -3633,27 +3635,29 @@
      "p_dec": 9,
      "pid": "332862",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Arnaud Nordin",
-     "pos": "Attaquant",
+     "name": "Przemyslaw Frankowski",
+     "pos": "Milieu",
      "side": "h",
      "team": "Rennes",
      "goals": 1,
-     "assists": 0,
-     "apps": 5,
+     "assists": 2,
+     "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 3,
-      "g": 1,
-      "a": 0
+      "gp": 7,
+      "g": 0,
+      "a": 1
      },
-     "p_goal": 8,
-     "p_dec": 8,
-     "pid": "242738",
+     "p_goal": 5,
+     "p_dec": 17,
+     "pid": "190806",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -3671,31 +3675,12 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 37,
-     "p_dec": 45,
+     "p_goal": 32,
+     "p_dec": 40,
      "pid": "318389",
      "stats_league": "fra.1",
-     "season": 2026
-    },
-    {
-     "name": "Paris Brunner",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Monaco",
-     "goals": 4,
-     "assists": 0,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 30,
-     "p_dec": 32,
-     "pid": "365789",
-     "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Edan Diop",
@@ -3711,11 +3696,12 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 27,
-     "p_dec": 35,
+     "p_goal": 23,
+     "p_dec": 31,
      "pid": "345645",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Folarin Balogun",
@@ -3731,31 +3717,54 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 21,
-     "p_dec": 22,
+     "p_goal": 18,
+     "p_dec": 19,
      "pid": "282643",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Vanderson",
+     "name": "Eric Dier",
      "pos": "Défenseur",
      "side": "a",
      "team": "Monaco",
      "goals": 1,
-     "assists": 3,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 10,
+     "pid": "155532",
+     "stats_league": "fra.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Lamine Camara",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Monaco",
+     "goals": 0,
+     "assists": 1,
      "apps": 13,
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 1,
-      "a": 3
+      "g": 0,
+      "a": 1
      },
-     "p_goal": 11,
-     "p_dec": 36,
-     "pid": "310640",
+     "p_goal": 3,
+     "p_dec": 16,
+     "pid": "38721",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Mamadou Coulibaly",
@@ -3771,11 +3780,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
+     "p_goal": 3,
+     "p_dec": 3,
      "pid": "208518",
      "stats_league": "fra.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
@@ -3783,64 +3793,66 @@
     "Monaco : 5e, 23 points, 19 buts marqués et 14 encaissés en 13 matchs.",
     "Rennes : 21 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
     "Monaco : 14 buts marqués et 13 encaissés sur ses 10 derniers matchs de championnat.",
-    "Rennes a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Rennes a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Monaco : attaque revue à la baisse (−16 %) d'après la compo officielle (Paris Brunner ne commence pas).",
+    "Compositions officielles prises en compte : Paris Brunner (absent) ne commence pas le match."
    ],
-   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
+   "reading": "Rennes est favori sans écraser le match (46 %).",
    "stakes": "Monaco (5e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "o25",
      "label": "Plus de 2,5 buts",
-     "p": 0.7593,
-     "prob": 76,
-     "fair": 1.32,
+     "p": 0.7091,
+     "prob": 71,
+     "fair": 1.41,
      "stars": 4,
      "why": "10 derniers matchs : Rennes 21 marqués / 23 encaissés · Monaco 14 / 13"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Rennes",
-     "p": 0.3972,
-     "prob": 40,
-     "fair": 2.52,
+     "p": 0.4567,
+     "prob": 46,
+     "fair": 2.19,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0737,
-     "prob": 7,
-     "fair": 13.57,
+     "p": 0.085,
+     "prob": 8,
+     "fair": 11.77,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Rennes gagne et plus de 2,5 buts",
-     "p": 0.323,
-     "prob": 32,
-     "fair": 3.1,
+     "p": 0.355,
+     "prob": 36,
+     "fair": 2.82,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_btts",
-      "label": "Rennes gagne et les deux équipes marquent",
-      "p": 0.279,
-      "prob": 28,
-      "fair": 3.58,
-      "stars": 1
-     },
-     {
       "market": "scw",
       "label": "Esteban Lepaul marque et Rennes gagne",
-      "p": 0.2775,
-      "prob": 28,
-      "fair": 3.6,
+      "p": 0.3129,
+      "prob": 31,
+      "fair": 3.2,
       "stars": 1,
       "player": "Esteban Lepaul",
       "team": "Rennes",
       "side": "h"
+     },
+     {
+      "market": "wh_btts",
+      "label": "Rennes gagne et les deux équipes marquent",
+      "p": 0.2947,
+      "prob": 29,
+      "fair": 3.39,
+      "stars": 1
      }
     ],
     "player": {
@@ -3852,10 +3864,11 @@
      "stars": 2,
      "player": "Esteban Lepaul",
      "team": "Rennes",
+     "lineup": "start",
      "pid": "323850",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "11 buts et 1 passe en 10 matchs · 10 derniers matchs : 8 buts, 1 passe (joué 7 sur 10) · Rennes annoncé gagnant (40 %) · 2,0 buts attendus pour Rennes"
+     "why": "11 buts et 1 passe en 10 matchs · 10 derniers matchs : 8 buts, 1 passe (joué 7 sur 10) · titulaire · Rennes favori (46 %) · 2,0 buts attendus pour Rennes"
     },
     "decisive": {
      "market": "dec",
@@ -3871,10 +3884,11 @@
       11,
       1
      ],
+     "lineup": "start",
      "pid": "323850",
      "stats_league": "fra.1",
      "season": 2026,
-     "why": "11 buts et 1 passe en 10 matchs · 10 derniers matchs : 8 buts, 1 passe (joué 7 sur 10) · Rennes annoncé gagnant (40 %) · 2,0 buts attendus pour Rennes"
+     "why": "11 buts et 1 passe en 10 matchs · 10 derniers matchs : 8 buts, 1 passe (joué 7 sur 10) · titulaire · Rennes favori (46 %) · 2,0 buts attendus pour Rennes"
     }
    },
    "second": {
@@ -3901,24 +3915,24 @@
    "form_a": "NNVND",
    "rank_h": 14,
    "rank_a": 12,
-   "pH": 33,
-   "pD": 21,
-   "pA": 46,
+   "pH": 34,
+   "pD": 23,
+   "pA": 43,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.76,
-   "xgA": 2.08,
+   "xgH": 1.56,
+   "xgA": 1.77,
    "scores": [
-    "1-2",
     "1-1",
-    "2-2"
+    "1-2",
+    "2-1"
    ],
    "scorep": [
-    8,
-    8,
-    7
+    10,
+    9,
+    8
    ],
-   "over25": 74,
-   "btts": 72,
+   "over25": 65,
+   "btts": 66,
    "squad_h": [
     {
      "name": "Jack Rudoni",
@@ -3934,11 +3948,12 @@
       "g": 4,
       "a": 3
      },
-     "p_goal": 33,
-     "p_dec": 52,
+     "p_goal": 30,
+     "p_dec": 48,
      "pid": "286967",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Brandon Thomas-Asante",
@@ -3954,31 +3969,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 21,
-     "p_dec": 36,
+     "p_goal": 19,
+     "p_dec": 33,
      "pid": "240495",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Taiwo Awoniyi",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Coventry",
-     "goals": 2,
-     "assists": 0,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 5,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 20,
-     "p_dec": 21,
-     "pid": "194686",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Tatsuhiro Sakamoto",
@@ -3994,11 +3990,54 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 18,
-     "p_dec": 21,
+     "p_goal": 16,
+     "p_dec": 19,
      "pid": "302002",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Jay Da Silva",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Coventry",
+     "goals": 1,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 9,
+     "p_dec": 17,
+     "pid": "206172",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Stephen Mfuni",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Coventry",
+     "goals": 1,
+     "assists": 0,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 9,
+     "pid": "374220",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Yann Gboho",
@@ -4014,31 +4053,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 11,
-     "p_dec": 12,
+     "p_goal": 3,
+     "p_dec": 3,
      "pid": "277383",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Sidiki Cherif",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Coventry",
-     "goals": 1,
-     "assists": 0,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 11,
-     "p_dec": 12,
-     "pid": "366817",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -4056,51 +4076,12 @@
       "g": 6,
       "a": 1
      },
-     "p_goal": 43,
-     "p_dec": 50,
+     "p_goal": 38,
+     "p_dec": 44,
      "pid": "308524",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Alysson",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Aston Villa",
-     "goals": 4,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 28,
-     "p_dec": 30,
-     "pid": "382839",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "John McGinn",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Aston Villa",
-     "goals": 2,
-     "assists": 4,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 3
-     },
-     "p_goal": 18,
-     "p_dec": 42,
-     "pid": "162843",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Johan Manzambi",
@@ -4116,135 +4097,184 @@
       "g": 2,
       "a": 4
      },
-     "p_goal": 17,
-     "p_dec": 43,
+     "p_goal": 15,
+     "p_dec": 38,
      "pid": "386992",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "João Gomes",
+     "name": "John McGinn",
      "pos": "Milieu",
      "side": "a",
      "team": "Aston Villa",
      "goals": 2,
-     "assists": 1,
-     "apps": 10,
+     "assists": 4,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 10,
       "g": 2,
-      "a": 1
+      "a": 3
      },
-     "p_goal": 17,
-     "p_dec": 26,
-     "pid": "301524",
+     "p_goal": 15,
+     "p_dec": 37,
+     "pid": "162843",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Brian Madjo",
+     "name": "Ibrahim Mbaye",
      "pos": "Attaquant",
      "side": "a",
      "team": "Aston Villa",
-     "goals": 2,
-     "assists": 0,
-     "apps": 6,
+     "goals": 1,
+     "assists": 2,
+     "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 6,
-      "g": 2,
+      "gp": 10,
+      "g": 1,
+      "a": 2
+     },
+     "p_goal": 8,
+     "p_dec": 21,
+     "pid": "388522",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Alysson",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Aston Villa",
+     "goals": 4,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 3,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 16,
-     "pid": "401451",
+     "p_goal": 8,
+     "p_dec": 9,
+     "pid": "382839",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Leon Goretzka",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Aston Villa",
+     "goals": 1,
+     "assists": 0,
+     "apps": 8,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 9,
+     "pid": "174550",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Coventry : 14e, 15 points, 16 buts marqués et 27 encaissés en 14 matchs.",
     "Aston Villa : 12e, 19 points, 21 buts marqués et 23 encaissés en 14 matchs.",
     "Coventry : 16 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Aston Villa : 20 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
+    "Aston Villa : 20 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Coventry : attaque revue à la baisse (−11 %) d'après la compo officielle (Taiwo Awoniyi ne commence pas).",
+    "Aston Villa : attaque revue à la baisse (−15 %) d'après la compo officielle (Alysson ne commence pas).",
+    "Compositions officielles prises en compte : Taiwo Awoniyi (absent), Alysson (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Aston Villa est favori sans écraser le match (46 %).",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Match de milieu de tableau : enjeu modéré au classement.",
    "picks": {
     "main": {
-     "market": "o25",
-     "label": "Plus de 2,5 buts",
-     "p": 0.7381,
-     "prob": 74,
-     "fair": 1.35,
-     "stars": 4,
+     "market": "N2",
+     "label": "Nul ou Aston Villa",
+     "p": 0.6582,
+     "prob": 66,
+     "fair": 1.52,
+     "stars": 3,
      "why": "10 derniers matchs : Coventry 16 marqués / 17 encaissés · Aston Villa 20 / 16"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Aston Villa",
-     "p": 0.459,
-     "prob": 46,
-     "fair": 2.18,
+     "p": 0.4304,
+     "prob": 43,
+     "fair": 2.32,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0818,
-     "prob": 8,
-     "fair": 12.22,
+     "p": 0.0875,
+     "prob": 9,
+     "fair": 11.43,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "wa_o25",
      "label": "Aston Villa gagne et plus de 2,5 buts",
-     "p": 0.3679,
-     "prob": 37,
-     "fair": 2.72,
+     "p": 0.311,
+     "prob": 31,
+     "fair": 3.22,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_btts",
-      "label": "Aston Villa gagne et les deux équipes marquent",
-      "p": 0.3083,
-      "prob": 31,
-      "fair": 3.24,
+      "market": "htft_a",
+      "label": "Aston Villa mène à la mi-temps et gagne le match",
+      "p": 0.2639,
+      "prob": 26,
+      "fair": 3.79,
       "stars": 1
      },
      {
-      "market": "htft_a",
-      "label": "Aston Villa mène à la mi-temps et gagne le match",
-      "p": 0.2885,
-      "prob": 29,
-      "fair": 3.47,
+      "market": "wa_btts",
+      "label": "Aston Villa gagne et les deux équipes marquent",
+      "p": 0.256,
+      "prob": 26,
+      "fair": 3.91,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Nicolas Jackson marque",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
+     "p": 0.38,
+     "prob": 38,
+     "fair": 2.63,
      "stars": 1,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 6 buts, 1 passe · Aston Villa favori (46 %) · 2,1 buts attendus pour Aston Villa"
+     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 6 buts, 1 passe · titulaire · Aston Villa annoncé gagnant (43 %) · 1,8 buts attendus pour Aston Villa"
     },
     "decisive": {
      "market": "dec",
      "label": "Nicolas Jackson buteur ou passeur",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
+     "stars": 1,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
      "base": [
@@ -4252,10 +4282,11 @@
       6,
       1
      ],
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 6 buts, 1 passe · Aston Villa favori (46 %) · 2,1 buts attendus pour Aston Villa"
+     "why": "6 buts et 1 passe en 13 matchs · 10 derniers matchs : 6 buts, 1 passe · titulaire · Aston Villa annoncé gagnant (43 %) · 1,8 buts attendus pour Aston Villa"
     }
    },
    "second": {
@@ -4282,24 +4313,24 @@
    "form_a": "DVVND",
    "rank_h": 15,
    "rank_a": 2,
-   "pH": 13,
-   "pD": 17,
-   "pA": 70,
+   "pH": 17,
+   "pD": 22,
+   "pA": 60,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.01,
-   "xgA": 2.49,
+   "xgH": 0.89,
+   "xgA": 1.87,
    "scores": [
-    "1-2",
+    "0-1",
     "0-2",
-    "1-3"
+    "1-1"
    ],
    "scorep": [
-    9,
-    9,
-    8
+    12,
+    11,
+    11
    ],
-   "over25": 68,
-   "btts": 58,
+   "over25": 52,
+   "btts": 50,
    "squad_h": [
     {
      "name": "Adam Daghim",
@@ -4315,11 +4346,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 16,
-     "p_dec": 25,
+     "p_goal": 15,
+     "p_dec": 22,
      "pid": "338854",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Adam Hlozek",
@@ -4335,11 +4367,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 13,
-     "p_dec": 19,
+     "p_goal": 12,
+     "p_dec": 17,
      "pid": "292169",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Bambasé Conté",
@@ -4355,11 +4388,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 11,
-     "p_dec": 20,
+     "p_goal": 10,
+     "p_dec": 18,
      "pid": "336355",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Alexander Prass",
@@ -4375,31 +4409,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 11,
-     "p_dec": 16,
+     "p_goal": 10,
+     "p_dec": 14,
      "pid": "320939",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Tim Lemperle",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Hoffenheim",
-     "goals": 2,
-     "assists": 0,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 12,
-     "pid": "303792",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Fisnik Asllani",
@@ -4415,54 +4430,36 @@
       "g": 1,
       "a": 3
      },
-     "p_goal": 8,
-     "p_dec": 23,
+     "p_goal": 7,
+     "p_dec": 21,
      "pid": "331057",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Leon Avdullahu",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Hoffenheim",
+     "goals": 1,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 7,
+     "pid": "362590",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
-    {
-     "name": "Michael Olise",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Bayern",
-     "goals": 7,
-     "assists": 3,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 6,
-      "a": 3
-     },
-     "p_goal": 41,
-     "p_dec": 55,
-     "pid": "286831",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Harry Kane",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Bayern",
-     "goals": 4,
-     "assists": 8,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 4,
-      "a": 8
-     },
-     "p_goal": 30,
-     "p_dec": 64,
-     "pid": "142200",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
     {
      "name": "Luis Díaz",
      "pos": "Attaquant",
@@ -4477,11 +4474,12 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 26,
-     "p_dec": 33,
+     "p_goal": 21,
+     "p_dec": 26,
      "pid": "257390",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dayot Upamecano",
@@ -4497,31 +4495,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 18,
-     "p_dec": 19,
+     "p_goal": 14,
+     "p_dec": 15,
      "pid": "222793",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Nathaniel Brown",
-     "pos": "Défenseur",
-     "side": "a",
-     "team": "Bayern",
-     "goals": 2,
-     "assists": 2,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 2
-     },
-     "p_goal": 15,
-     "p_dec": 28,
-     "pid": "120829",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Lennart Karl",
@@ -4537,11 +4516,75 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 15,
-     "p_dec": 24,
+     "p_goal": 12,
+     "p_dec": 18,
      "pid": "402841",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Nathaniel Brown",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Bayern",
+     "goals": 2,
+     "assists": 2,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 2
+     },
+     "p_goal": 11,
+     "p_dec": 22,
+     "pid": "120829",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Aleksandar Pavlovic",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Bayern",
+     "goals": 2,
+     "assists": 1,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 10,
+     "p_dec": 18,
+     "pid": "359370",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Serge Gnabry",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Bayern",
+     "goals": 1,
+     "assists": 0,
+     "apps": 5,
+     "l10": {
+      "n": 10,
+      "gp": 5,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 2,
+     "pid": "178980",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
@@ -4549,105 +4592,105 @@
     "Bayern : 2e, 26 points, 31 buts marqués et 10 encaissés en 12 matchs.",
     "Hoffenheim : 13 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
     "Bayern : 26 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
-    "Hoffenheim a joué il y a 3 jours : fatigue probable, chances un peu réduites."
+    "Hoffenheim a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
+    "Hoffenheim : attaque revue à la baisse (−12 %) d'après la compo officielle (Tim Lemperle ne commence pas).",
+    "Bayern : attaque revue à la baisse (−25 %) d'après la compo officielle (Michael Olise, Harry Kane ne commencent pas).",
+    "Compositions officielles prises en compte : Michael Olise (absent), Harry Kane (absent) ne commencent pas le match."
    ],
-   "reading": "Bayern est nettement favori (70 %).",
+   "reading": "Bayern est nettement favori (60 %).",
    "stakes": "Hoffenheim (15e) lutte pour le maintien, 3 points d'avance sur la zone rouge. Bayern (2e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Bayern",
+     "p": 0.8263,
+     "prob": 83,
+     "fair": 1.21,
+     "stars": 5,
+     "why": "10 derniers matchs : Hoffenheim 13 marqués / 17 encaissés · Bayern 26 / 9"
+    },
     "winner": {
      "market": "2",
      "label": "Victoire Bayern",
-     "p": 0.6977,
-     "prob": 70,
-     "fair": 1.43,
+     "p": 0.6049,
+     "prob": 60,
+     "fair": 1.65,
      "stars": 3
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0945,
-     "prob": 9,
-     "fair": 10.58,
+     "label": "Score exact 0-1",
+     "p": 0.1186,
+     "prob": 12,
+     "fair": 8.43,
      "stars": 1,
-     "value": "1-2"
+     "value": "0-1"
     },
     "fun": {
-     "market": "wa_btts",
-     "label": "Bayern gagne et les deux équipes marquent",
-     "p": 0.3628,
-     "prob": 36,
-     "fair": 2.76,
+     "market": "htft_a",
+     "label": "Bayern mène à la mi-temps et gagne le match",
+     "p": 0.386,
+     "prob": 39,
+     "fair": 2.59,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "scw",
-      "label": "Michael Olise marque et Bayern gagne",
-      "p": 0.3457,
-      "prob": 35,
-      "fair": 2.89,
-      "stars": 1,
-      "player": "Michael Olise",
-      "team": "Bayern",
-      "side": "a"
+      "market": "wa_o25",
+      "label": "Bayern gagne et plus de 2,5 buts",
+      "p": 0.3755,
+      "prob": 38,
+      "fair": 2.66,
+      "stars": 1
      },
      {
-      "market": "wa_nil",
-      "label": "Bayern gagne sans encaisser de but",
-      "p": 0.3349,
-      "prob": 33,
-      "fair": 2.99,
+      "market": "a2",
+      "label": "Bayern gagne avec 2 buts d'écart ou plus",
+      "p": 0.3566,
+      "prob": 36,
+      "fair": 2.8,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
-     "label": "Michael Olise marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "label": "Luis Díaz marque",
+     "p": 0.21,
+     "prob": 21,
+     "fair": 4.76,
      "stars": 1,
-     "player": "Michael Olise",
+     "player": "Luis Díaz",
      "team": "Bayern",
-     "pid": "286831",
+     "lineup": "start",
+     "pid": "257390",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "7 buts et 3 passes en 11 matchs · 10 derniers matchs : 6 buts, 3 passes (joué 9 sur 10) · Bayern favori (70 %) · 2,5 buts attendus pour Bayern"
+     "why": "4 buts et 1 passe en 8 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 6 sur 10) · titulaire · Bayern favori (60 %) · 1,9 buts attendus pour Bayern"
     },
     "decisive": {
      "market": "dec",
-     "label": "Michael Olise buteur ou passeur",
-     "p": 0.55,
-     "prob": 55,
-     "fair": 1.82,
-     "stars": 2,
-     "player": "Michael Olise",
+     "label": "Luis Díaz buteur ou passeur",
+     "p": 0.26,
+     "prob": 26,
+     "fair": 3.85,
+     "stars": 1,
+     "player": "Luis Díaz",
      "team": "Bayern",
      "base": [
-      11,
-      7,
-      3
+      8,
+      4,
+      1
      ],
-     "pid": "286831",
+     "lineup": "start",
+     "pid": "257390",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "7 buts et 3 passes en 11 matchs · 10 derniers matchs : 6 buts, 3 passes (joué 9 sur 10) · Bayern favori (70 %) · 2,5 buts attendus pour Bayern"
-    },
-    "held": {
-     "market": "N2",
-     "label": "Nul ou Bayern",
-     "p": 0.8669,
-     "prob": 87,
-     "fair": 1.15,
-     "stars": 5,
-     "why": "10 derniers matchs : Hoffenheim 13 marqués / 17 encaissés · Bayern 26 / 9",
-     "note": "« Nul ou Bayern » : 87 % selon l'analyse, le marché des paris est nettement moins confiant"
+     "why": "4 buts et 1 passe en 8 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 6 sur 10) · titulaire · Bayern favori (60 %) · 1,9 buts attendus pour Bayern"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": false,
-    "note": "« Nul ou Bayern » : 87 % selon l'analyse, le marché des paris est nettement moins confiant"
+    "agree": true
    },
    "country": "Allemagne",
    "code": "ger.1",
@@ -43668,7 +43711,7 @@
  },
  "second": {
   "foot": {
-   "ok": 11,
+   "ok": 10,
    "elo": {
     "fra.1": 720,
     "eng.1": 886,
