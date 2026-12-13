@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:36+01:00",
+ "generated": "2026-12-13T15:01+01:00",
  "date": "2026-12-13",
  "nhl_date": "2026-12-13",
  "foot": [
@@ -68,10 +68,10 @@
       "n": 10,
       "gp": 10,
       "g": 5,
-      "a": 2
+      "a": 3
      },
      "p_goal": 26,
-     "p_dec": 35,
+     "p_dec": 37,
      "pid": "291550",
      "stats_league": "ita.1",
      "season": 2026
@@ -126,7 +126,7 @@
      "apps": 12,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 8,
       "g": 2,
       "a": 1
      },
@@ -282,7 +282,7 @@
    "ctx": [
     "Lazio : 1er, 39 points, 34 buts marqués et 13 encaissés en 15 matchs.",
     "AS Roma : 4e, 33 points, 41 buts marqués et 14 encaissés en 15 matchs.",
-    "Lazio : 26 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
+    "Lazio : 26 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "AS Roma : 27 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -388,7 +388,7 @@
    "kickoff": "2026-12-13T13:00:00+00:00",
    "time": "14:00",
    "state": "in",
-   "score": "2-1",
+   "score": "2-2",
    "home": "Atlético",
    "away": "Valencia",
    "form_h": "NDDVV",
@@ -783,8 +783,8 @@
    "league": "Ligue 1",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Lorient",
    "away": "Lille",
    "form_h": "VDNVD",
@@ -1070,8 +1070,6 @@
     "Lille : 6e, 22 points, 16 buts marqués et 11 encaissés en 13 matchs.",
     "Lorient : 10 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
     "Lille : 11 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
-    "Lorient : attaque revue à la baisse (−10 %) d'après la compo officielle.",
-    "Lille : attaque revue à la baisse (−17 %) d'après la compo officielle (Ethan Mbappé, Olivier Giroud, Dilane Bakwa ne commencent pas).",
     "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (37 %).",
@@ -1080,7 +1078,7 @@
     "main": {
      "market": "u25",
      "label": "Moins de 2,5 buts",
-     "p": 0.8147,
+     "p": 0.8146,
      "prob": 81,
      "fair": 1.23,
      "stars": 5,
@@ -1097,7 +1095,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1778,
+     "p": 0.1779,
      "prob": 18,
      "fair": 5.62,
      "stars": 1,
@@ -1106,9 +1104,9 @@
     "fun": {
      "market": "wh_nil",
      "label": "Lorient gagne sans encaisser de but",
-     "p": 0.2691,
+     "p": 0.2693,
      "prob": 27,
-     "fair": 3.72,
+     "fair": 3.71,
      "stars": 1
     },
     "fun_alt": [],
@@ -1164,8 +1162,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Arsenal",
    "away": "Bournemouth",
    "form_h": "DNNNN",
@@ -1451,8 +1449,6 @@
     "Bournemouth : 8e, 22 points, 20 buts marqués et 17 encaissés en 14 matchs.",
     "Arsenal : 13 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Bournemouth : 14 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
-    "Bournemouth a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
-    "Arsenal : attaque revue à la baisse (−7 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Eberechi Eze (remplaçant) ne commence pas le match."
    ],
    "reading": "Arsenal est favori sans écraser le match (55 %).",
@@ -1478,7 +1474,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1498,
+     "p": 0.1497,
      "prob": 15,
      "fair": 6.68,
      "stars": 1,
@@ -1487,7 +1483,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Arsenal gagne sans encaisser de but",
-     "p": 0.3588,
+     "p": 0.3587,
      "prob": 36,
      "fair": 2.79,
      "stars": 1
@@ -1496,7 +1492,7 @@
      {
       "market": "htft_h",
       "label": "Arsenal mène à la mi-temps et gagne le match",
-      "p": 0.3408,
+      "p": 0.3407,
       "prob": 34,
       "fair": 2.93,
       "stars": 1
@@ -1562,8 +1558,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Brighton",
    "away": "Everton",
    "form_h": "NNNDV",
@@ -1849,8 +1845,6 @@
     "Everton : 13e, 18 points, 16 buts marqués et 19 encaissés en 14 matchs.",
     "Brighton : 13 buts marqués et 5 encaissés sur ses 10 derniers matchs de championnat.",
     "Everton : 11 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Brighton : attaque revue à la baisse (−15 %) d'après la compo officielle (Yasin Ayari ne commence pas).",
-    "Everton : attaque revue à la baisse (−5 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Yasin Ayari (remplaçant) ne commence pas le match."
    ],
    "reading": "Brighton est favori sans écraser le match (58 %).",
@@ -1859,7 +1853,7 @@
     "main": {
      "market": "1N",
      "label": "Brighton ou nul",
-     "p": 0.8335,
+     "p": 0.8334,
      "prob": 83,
      "fair": 1.2,
      "stars": 5,
@@ -1876,7 +1870,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1574,
+     "p": 0.1575,
      "prob": 16,
      "fair": 6.35,
      "stars": 1,
@@ -1885,7 +1879,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Brighton gagne sans encaisser de but",
-     "p": 0.3887,
+     "p": 0.3888,
      "prob": 39,
      "fair": 2.57,
      "stars": 1
@@ -1894,7 +1888,7 @@
      {
       "market": "htft_h",
       "label": "Brighton mène à la mi-temps et gagne le match",
-      "p": 0.3626,
+      "p": 0.3627,
       "prob": 36,
       "fair": 2.76,
       "stars": 1
@@ -1902,7 +1896,7 @@
      {
       "market": "h2",
       "label": "Brighton gagne avec 2 buts d'écart ou plus",
-      "p": 0.3177,
+      "p": 0.3178,
       "prob": 32,
       "fair": 3.15,
       "stars": 1
@@ -1960,8 +1954,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Sunderland",
    "away": "Nottm Forest",
    "form_h": "DVDDN",
@@ -2247,9 +2241,6 @@
     "Nottm Forest : 15e, 14 points, 13 buts marqués et 18 encaissés en 14 matchs.",
     "Sunderland : 7 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Nottm Forest : 9 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
-    "Sunderland a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
-    "Sunderland : attaque revue à la baisse (−15 %) d'après la compo officielle (Enzo Le Fée ne commence pas).",
-    "Nottm Forest : attaque revue à la baisse (−8 %) d'après la compo officielle (Igor Jesus ne commence pas).",
     "Compositions officielles prises en compte : Enzo Le Fée (absent), Brian Brobbey (remplaçant) ne commencent pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (32 %).",
@@ -2258,7 +2249,7 @@
     "main": {
      "market": "u25",
      "label": "Moins de 2,5 buts",
-     "p": 0.7208,
+     "p": 0.7207,
      "prob": 72,
      "fair": 1.39,
      "stars": 4,
@@ -2284,7 +2275,7 @@
     "fun": {
      "market": "wa_nil",
      "label": "Nottm Forest gagne sans encaisser de but",
-     "p": 0.2708,
+     "p": 0.2707,
      "prob": 27,
      "fair": 3.69,
      "stars": 1
@@ -2342,8 +2333,8 @@
    "league": "Serie A",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Inter Milan",
    "away": "Torino",
    "form_h": "DNVVV",
@@ -2629,8 +2620,6 @@
     "Torino : 13e, 15 points, 18 buts marqués et 22 encaissés en 14 matchs.",
     "Inter Milan : 27 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
     "Torino : 14 buts marqués et 15 encaissés sur ses 10 derniers matchs de championnat.",
-    "Inter Milan : attaque revue à la baisse (−23 %) d'après la compo officielle (Marcus Thuram ne commence pas).",
-    "Torino : attaque revue à la baisse (−13 %) d'après la compo officielle (Giovanni Simeone, Sandro Kulenovic ne commencent pas).",
     "Compositions officielles prises en compte : Marcus Thuram (remplaçant) ne commence pas le match."
    ],
    "reading": "Inter Milan est nettement favori (69 %).",
@@ -2665,7 +2654,7 @@
     "fun": {
      "market": "wh_btts",
      "label": "Inter Milan gagne et les deux équipes marquent",
-     "p": 0.3589,
+     "p": 0.359,
      "prob": 36,
      "fair": 2.79,
      "stars": 1
@@ -2685,7 +2674,7 @@
      {
       "market": "wh_nil",
       "label": "Inter Milan gagne sans encaisser de but",
-      "p": 0.3323,
+      "p": 0.3322,
       "prob": 33,
       "fair": 3.01,
       "stars": 1
@@ -43604,7 +43593,7 @@
  },
  "second": {
   "foot": {
-   "ok": 17,
+   "ok": 12,
    "elo": {
     "fra.1": 720,
     "eng.1": 886,
