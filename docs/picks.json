@@ -114812,7 +114812,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884706|scorer|Igor Matanovic": {
   "match": "foot-401884706",
@@ -114836,7 +114836,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884706|dec|Igor Matanovic": {
   "match": "foot-401884706",
@@ -114864,7 +114864,7 @@
   "kinds": [
    "decisive"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884706|wa_o25|": {
   "match": "foot-401884706",
@@ -114888,7 +114888,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": true
  },
  "foot-401884706|exact|": {
   "match": "foot-401884706",
@@ -114912,7 +114912,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882774|N2|": {
   "match": "foot-401882774",
@@ -115367,8 +115367,8 @@
   "away": "Fiorentina",
   "market": "N2",
   "label": "Nul ou Fiorentina",
-  "p": 0.6461,
-  "stars": 3,
+  "p": 0.7145,
+  "stars": 4,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -115391,7 +115391,7 @@
   "away": "Fiorentina",
   "market": "2",
   "label": "Victoire Fiorentina",
-  "p": 0.4068,
+  "p": 0.4541,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -115415,7 +115415,7 @@
   "away": "Fiorentina",
   "market": "scorer",
   "label": "Mateo Pellegrino marque",
-  "p": 0.36,
+  "p": 0.34,
   "stars": 1,
   "player": "Mateo Pellegrino",
   "pid_player": "312757",
@@ -115439,7 +115439,7 @@
   "away": "Fiorentina",
   "market": "dec",
   "label": "Mateo Pellegrino buteur ou passeur",
-  "p": 0.38,
+  "p": 0.36,
   "stars": 1,
   "player": "Mateo Pellegrino",
   "pid_player": "312757",
@@ -115458,30 +115458,6 @@
   ],
   "result": null
  },
- "foot-401874761|o35|": {
-  "match": "foot-401874761",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-13",
-  "home": "Parma",
-  "away": "Fiorentina",
-  "market": "o35",
-  "label": "Plus de 3,5 buts",
-  "p": 0.3687,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401874761|exact|": {
   "match": "foot-401874761",
   "sport": "foot",
@@ -115490,12 +115466,12 @@
   "home": "Parma",
   "away": "Fiorentina",
   "market": "exact",
-  "label": "Score exact 1-2",
-  "p": 0.0871,
+  "label": "Score exact 0-1",
+  "p": 0.112,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "1-2",
+  "value": "0-1",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -115515,7 +115491,7 @@
   "away": "Getafe",
   "market": "1N",
   "label": "Real Sociedad ou nul",
-  "p": 0.7853,
+  "p": 0.7482,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -115539,7 +115515,7 @@
   "away": "Getafe",
   "market": "1",
   "label": "Victoire Real Sociedad",
-  "p": 0.5697,
+  "p": 0.5007,
   "stars": 2,
   "player": null,
   "pid_player": null,
@@ -115554,82 +115530,6 @@
   ],
   "result": null
  },
- "foot-401882768|scorer|Luka Sucic": {
-  "match": "foot-401882768",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-13",
-  "home": "Real Sociedad",
-  "away": "Getafe",
-  "market": "scorer",
-  "label": "Luka Sucic marque",
-  "p": 0.32,
-  "stars": 1,
-  "player": "Luka Sucic",
-  "pid_player": "306263",
-  "value": null,
-  "stats_league": "esp.1",
-  "season": 2026,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "player"
-  ],
-  "result": null
- },
- "foot-401882768|dec|Luka Sucic": {
-  "match": "foot-401882768",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-13",
-  "home": "Real Sociedad",
-  "away": "Getafe",
-  "market": "dec",
-  "label": "Luka Sucic buteur ou passeur",
-  "p": 0.35,
-  "stars": 1,
-  "player": "Luka Sucic",
-  "pid_player": "306263",
-  "value": null,
-  "stats_league": "esp.1",
-  "season": 2026,
-  "base": [
-   15,
-   6,
-   0
-  ],
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "decisive"
-  ],
-  "result": null
- },
- "foot-401882768|wh_o25|": {
-  "match": "foot-401882768",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-13",
-  "home": "Real Sociedad",
-  "away": "Getafe",
-  "market": "wh_o25",
-  "label": "Real Sociedad gagne et plus de 2,5 buts",
-  "p": 0.397,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401882768|exact|": {
   "match": "foot-401882768",
   "sport": "foot",
@@ -115638,12 +115538,12 @@
   "home": "Real Sociedad",
   "away": "Getafe",
   "market": "exact",
-  "label": "Score exact 2-1",
-  "p": 0.0986,
+  "label": "Score exact 1-0",
+  "p": 0.1097,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "2-1",
+  "value": "1-0",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -115663,7 +115563,7 @@
   "away": "Leverkusen",
   "market": "o25",
   "label": "Plus de 2,5 buts",
-  "p": 0.7961,
+  "p": 0.7949,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -115687,7 +115587,7 @@
   "away": "Leverkusen",
   "market": "1",
   "label": "Victoire Bremen",
-  "p": 0.4142,
+  "p": 0.4141,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -115763,7 +115663,7 @@
   "away": "Leverkusen",
   "market": "wh_o25",
   "label": "Bremen gagne et plus de 2,5 buts",
-  "p": 0.35,
+  "p": 0.3494,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -115787,7 +115687,7 @@
   "away": "Leverkusen",
   "market": "exact",
   "label": "Score exact 2-1",
-  "p": 0.0697,
+  "p": 0.0699,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -117075,7 +116975,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401882774|htft_a|": {
   "match": "foot-401882774",
@@ -117211,6 +117111,106 @@
   "market": "htft_a",
   "label": "Bayern mène à la mi-temps et gagne le match",
   "p": 0.386,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401874761|htft_a|": {
+  "match": "foot-401874761",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-13",
+  "home": "Parma",
+  "away": "Fiorentina",
+  "market": "htft_a",
+  "label": "Fiorentina mène à la mi-temps et gagne le match",
+  "p": 0.2724,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401882768|scorer|Orri Óskarsson": {
+  "match": "foot-401882768",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-13",
+  "home": "Real Sociedad",
+  "away": "Getafe",
+  "market": "scorer",
+  "label": "Orri Óskarsson marque",
+  "p": 0.21,
+  "stars": 1,
+  "player": "Orri Óskarsson",
+  "pid_player": "341367",
+  "value": null,
+  "stats_league": "esp.1",
+  "season": 2026,
+  "base": null,
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "player"
+  ],
+  "result": null
+ },
+ "foot-401882768|dec|Orri Óskarsson": {
+  "match": "foot-401882768",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-13",
+  "home": "Real Sociedad",
+  "away": "Getafe",
+  "market": "dec",
+  "label": "Orri Óskarsson buteur ou passeur",
+  "p": 0.22,
+  "stars": 1,
+  "player": "Orri Óskarsson",
+  "pid_player": "341367",
+  "value": null,
+  "stats_league": "esp.1",
+  "season": 2026,
+  "base": [
+   13,
+   4,
+   0
+  ],
+  "side": null,
+  "group": "safe",
+  "kinds": [
+   "decisive"
+  ],
+  "result": null
+ },
+ "foot-401882768|htft_h|": {
+  "match": "foot-401882768",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-13",
+  "home": "Real Sociedad",
+  "away": "Getafe",
+  "market": "htft_h",
+  "label": "Real Sociedad mène à la mi-temps et gagne le match",
+  "p": 0.3069,
   "stars": 1,
   "player": null,
   "pid_player": null,
