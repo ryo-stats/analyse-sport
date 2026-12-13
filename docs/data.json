@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:01+01:00",
+ "generated": "2026-12-13T15:26+01:00",
  "date": "2026-12-13",
  "nhl_date": "2026-12-13",
  "foot": [
@@ -1163,7 +1163,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "0-0",
+   "score": "1-0",
    "home": "Arsenal",
    "away": "Bournemouth",
    "form_h": "DNNNN",
@@ -1559,7 +1559,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "0-0",
+   "score": "1-0",
    "home": "Brighton",
    "away": "Everton",
    "form_h": "NNNDV",
@@ -1955,7 +1955,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "0-0",
+   "score": "1-0",
    "home": "Sunderland",
    "away": "Nottm Forest",
    "form_h": "DVDDN",
@@ -2334,7 +2334,7 @@
    "kickoff": "2026-12-13T14:00:00+00:00",
    "time": "15:00",
    "state": "in",
-   "score": "0-0",
+   "score": "1-1",
    "home": "Inter Milan",
    "away": "Torino",
    "form_h": "DNVVV",
@@ -3138,12 +3138,12 @@
    "form_a": "VNVVD",
    "rank_h": 12,
    "rank_a": 7,
-   "pH": 30,
-   "pD": 25,
+   "pH": 29,
+   "pD": 26,
    "pA": 45,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.22,
-   "xgA": 1.57,
+   "xgH": 1.14,
+   "xgA": 1.47,
    "scores": [
     "1-1",
     "0-1",
@@ -3151,11 +3151,11 @@
    ],
    "scorep": [
     12,
-    10,
+    11,
     9
    ],
-   "over25": 53,
-   "btts": 56,
+   "over25": 48,
+   "btts": 52,
    "squad_h": [
     {
      "name": "Pierre-Emerick Aubameyang",
@@ -3171,11 +3171,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 31,
-     "p_dec": 38,
+     "p_goal": 30,
+     "p_dec": 36,
      "pid": "122260",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Bil Nsongo",
@@ -3191,11 +3192,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 18,
-     "p_dec": 20,
+     "p_goal": 17,
+     "p_dec": 19,
      "pid": "414299",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Mario Soriano Carreno",
@@ -3211,31 +3213,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 15,
-     "p_dec": 27,
+     "p_goal": 14,
+     "p_dec": 26,
      "pid": "297353",
      "stats_league": "esp.1",
-     "season": 2026
-    },
-    {
-     "name": "Yeremay Hernández",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Deportivo",
-     "goals": 1,
-     "assists": 1,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 15,
-     "pid": "312392",
-     "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Giacomo Quagliata",
@@ -3251,31 +3234,54 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 8,
-     "p_dec": 9,
+     "p_goal": 7,
+     "p_dec": 8,
      "pid": "275924",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Diego Villares",
-     "pos": "Milieu",
+     "name": "Yeremay Hernández",
+     "pos": "Attaquant",
      "side": "h",
      "team": "Deportivo",
      "goals": 1,
-     "assists": 0,
-     "apps": 9,
+     "assists": 1,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 7,
+      "gp": 10,
       "g": 1,
       "a": 0
      },
-     "p_goal": 8,
-     "p_dec": 9,
-     "pid": "331742",
+     "p_goal": 3,
+     "p_dec": 4,
+     "pid": "312392",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Lorenzo Amatucci",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Deportivo",
+     "goals": 0,
+     "assists": 1,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 8,
+     "pid": "356639",
+     "stats_league": "esp.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -3293,11 +3299,12 @@
       "g": 5,
       "a": 5
      },
-     "p_goal": 32,
-     "p_dec": 52,
+     "p_goal": 30,
+     "p_dec": 50,
      "pid": "209579",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Iñaki Williams",
@@ -3313,11 +3320,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 18,
-     "p_dec": 34,
+     "p_goal": 17,
+     "p_dec": 32,
      "pid": "214412",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Nico Williams",
@@ -3333,11 +3341,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 17,
-     "p_dec": 28,
+     "p_goal": 16,
+     "p_dec": 27,
      "pid": "312146",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Oihan Sancet",
@@ -3353,11 +3362,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 15,
-     "p_dec": 22,
+     "p_goal": 14,
+     "p_dec": 21,
      "pid": "291616",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Aymeric Laporte",
@@ -3373,11 +3383,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 13,
+     "p_goal": 11,
+     "p_dec": 12,
      "pid": "159317",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Aitor Paredes",
@@ -3394,93 +3405,98 @@
       "a": 0
      },
      "p_goal": 9,
-     "p_dec": 10,
+     "p_dec": 9,
      "pid": "308254",
      "stats_league": "esp.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Deportivo : 12e, 18 points, 19 buts marqués et 23 encaissés en 15 matchs.",
     "Athletic : 7e, 23 points, 25 buts marqués et 16 encaissés en 15 matchs.",
     "Deportivo : 10 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Athletic : 18 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat."
+    "Athletic : 18 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
+    "Deportivo : attaque revue à la baisse (−7 %) d'après la compo officielle.",
+    "Athletic : attaque revue à la baisse (−6 %) d'après la compo officielle.",
+    "Compositions officielles prises en compte : les joueurs clés sont titulaires."
    ],
-   "reading": "Athletic est favori sans écraser le match (45 %).",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Athletic (7e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Athletic",
-     "p": 0.7037,
-     "prob": 70,
-     "fair": 1.42,
+     "p": 0.7069,
+     "prob": 71,
+     "fair": 1.41,
      "stars": 4,
      "why": "10 derniers matchs : Deportivo 10 marqués / 17 encaissés · Athletic 18 / 10"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Athletic",
-     "p": 0.4544,
+     "p": 0.4478,
      "prob": 45,
-     "fair": 2.2,
+     "fair": 2.23,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.0968,
-     "prob": 10,
-     "fair": 10.33,
+     "p": 0.1084,
+     "prob": 11,
+     "fair": 9.23,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3046,
-     "prob": 30,
-     "fair": 3.28,
+     "market": "htft_a",
+     "label": "Athletic mène à la mi-temps et gagne le match",
+     "p": 0.2685,
+     "prob": 27,
+     "fair": 3.72,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wa_o25",
-      "label": "Athletic gagne et plus de 2,5 buts",
-      "p": 0.2818,
-      "prob": 28,
-      "fair": 3.55,
+      "market": "o35",
+      "label": "Plus de 3,5 buts",
+      "p": 0.2656,
+      "prob": 27,
+      "fair": 3.77,
       "stars": 1
      },
      {
-      "market": "htft_a",
-      "label": "Athletic mène à la mi-temps et gagne le match",
-      "p": 0.2752,
-      "prob": 28,
-      "fair": 3.63,
+      "market": "wa_o25",
+      "label": "Athletic gagne et plus de 2,5 buts",
+      "p": 0.2598,
+      "prob": 26,
+      "fair": 3.85,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Álex Berenguer marque",
-     "p": 0.32,
-     "prob": 32,
-     "fair": 3.12,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Álex Berenguer",
      "team": "Athletic",
+     "lineup": "start",
      "pid": "209579",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 6 passes en 15 matchs · 10 derniers matchs : 5 buts, 5 passes · Athletic favori (45 %) · 1,6 buts attendus pour Athletic"
+     "why": "6 buts et 6 passes en 15 matchs · 10 derniers matchs : 5 buts, 5 passes · titulaire · Athletic annoncé gagnant (45 %) · 1,5 but attendu pour Athletic"
     },
     "decisive": {
      "market": "dec",
      "label": "Álex Berenguer buteur ou passeur",
-     "p": 0.52,
-     "prob": 52,
-     "fair": 1.92,
+     "p": 0.5,
+     "prob": 50,
+     "fair": 2.0,
      "stars": 2,
      "player": "Álex Berenguer",
      "team": "Athletic",
@@ -3489,10 +3505,11 @@
       6,
       6
      ],
+     "lineup": "start",
      "pid": "209579",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "6 buts et 6 passes en 15 matchs · 10 derniers matchs : 5 buts, 5 passes · Athletic favori (45 %) · 1,6 buts attendus pour Athletic"
+     "why": "6 buts et 6 passes en 15 matchs · 10 derniers matchs : 5 buts, 5 passes · titulaire · Athletic annoncé gagnant (45 %) · 1,5 but attendu pour Athletic"
     }
    },
    "second": {
