@@ -115380,7 +115380,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874761|2|": {
   "match": "foot-401874761",
@@ -115404,7 +115404,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874761|scorer|Mateo Pellegrino": {
   "match": "foot-401874761",
@@ -115428,7 +115428,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874761|dec|Mateo Pellegrino": {
   "match": "foot-401874761",
@@ -115480,7 +115480,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882768|1N|": {
   "match": "foot-401882768",
@@ -116007,7 +116007,7 @@
   "away": "Milan",
   "market": "1N",
   "label": "Napoli ou nul",
-  "p": 0.6323,
+  "p": 0.6736,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -116031,7 +116031,7 @@
   "away": "Milan",
   "market": "1",
   "label": "Victoire Napoli",
-  "p": 0.3723,
+  "p": 0.3854,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -116055,7 +116055,7 @@
   "away": "Milan",
   "market": "scorer",
   "label": "Kevin De Bruyne marque",
-  "p": 0.23,
+  "p": 0.2,
   "stars": 1,
   "player": "Kevin De Bruyne",
   "pid_player": "134947",
@@ -116079,7 +116079,7 @@
   "away": "Milan",
   "market": "dec",
   "label": "Kevin De Bruyne buteur ou passeur",
-  "p": 0.27,
+  "p": 0.25,
   "stars": 1,
   "player": "Kevin De Bruyne",
   "pid_player": "134947",
@@ -116098,30 +116098,6 @@
   ],
   "result": null
  },
- "foot-401875028|htft_h|": {
-  "match": "foot-401875028",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-13",
-  "home": "Napoli",
-  "away": "Milan",
-  "market": "htft_h",
-  "label": "Napoli mène à la mi-temps et gagne le match",
-  "p": 0.2181,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401875028|exact|": {
   "match": "foot-401875028",
   "sport": "foot",
@@ -116131,7 +116107,7 @@
   "away": "Milan",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.0929,
+  "p": 0.1261,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -116155,7 +116131,7 @@
   "away": "Osasuna",
   "market": "1N",
   "label": "Real Madrid ou nul",
-  "p": 0.9261,
+  "p": 0.9263,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -116179,7 +116155,7 @@
   "away": "Osasuna",
   "market": "1",
   "label": "Victoire Real Madrid",
-  "p": 0.793,
+  "p": 0.7852,
   "stars": 4,
   "player": null,
   "pid_player": null,
@@ -116203,8 +116179,8 @@
   "away": "Osasuna",
   "market": "scorer",
   "label": "Kylian Mbappé marque",
-  "p": 0.6,
-  "stars": 3,
+  "p": 0.58,
+  "stars": 2,
   "player": "Kylian Mbappé",
   "pid_player": "231388",
   "value": null,
@@ -116227,7 +116203,7 @@
   "away": "Osasuna",
   "market": "dec",
   "label": "Kylian Mbappé buteur ou passeur",
-  "p": 0.68,
+  "p": 0.65,
   "stars": 3,
   "player": "Kylian Mbappé",
   "pid_player": "231388",
@@ -116246,30 +116222,6 @@
   ],
   "result": null
  },
- "foot-401882769|h3|": {
-  "match": "foot-401882769",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-13",
-  "home": "Real Madrid",
-  "away": "Osasuna",
-  "market": "h3",
-  "label": "Real Madrid gagne avec 3 buts d'écart ou plus",
-  "p": 0.3709,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401882769|exact|": {
   "match": "foot-401882769",
   "sport": "foot",
@@ -116279,7 +116231,7 @@
   "away": "Osasuna",
   "market": "exact",
   "label": "Score exact 2-0",
-  "p": 0.1174,
+  "p": 0.13,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -117147,7 +117099,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882768|scorer|Orri Óskarsson": {
   "match": "foot-401882768",
@@ -117211,6 +117163,54 @@
   "market": "htft_h",
   "label": "Real Sociedad mène à la mi-temps et gagne le match",
   "p": 0.3071,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401875028|wh_nil|": {
+  "match": "foot-401875028",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-13",
+  "home": "Napoli",
+  "away": "Milan",
+  "market": "wh_nil",
+  "label": "Napoli gagne sans encaisser de but",
+  "p": 0.2402,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401882769|o35|": {
+  "match": "foot-401882769",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-13",
+  "home": "Real Madrid",
+  "away": "Osasuna",
+  "market": "o35",
+  "label": "Plus de 3,5 buts",
+  "p": 0.406,
   "stars": 1,
   "player": null,
   "pid_player": null,
