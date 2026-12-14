@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T07:28+01:00",
+ "generated": "2026-12-14T12:30+01:00",
  "date": "2026-12-14",
  "nhl_date": "2026-12-14",
  "foot": [
@@ -3576,20 +3576,20 @@
    ]
   },
   "picks": {
-   "n": 3413,
+   "n": 3423,
    "rate": 54,
-   "expected": 53,
+   "expected": 52,
    "since": "2026-10-18",
    "total": {
     "all": {
-     "n": 3413,
-     "ok": 1842,
+     "n": 3423,
+     "ok": 1844,
      "rate": 54,
-     "expected": 53
+     "expected": 52
     },
     "foot": {
-     "n": 2027,
-     "ok": 1059,
+     "n": 2037,
+     "ok": 1061,
      "rate": 52,
      "expected": 51
     },
@@ -3661,16 +3661,16 @@
     {
      "date": "2026-12-13",
      "all": {
-      "n": 102,
-      "ok": 61,
-      "rate": 60,
-      "expected": 53
+      "n": 112,
+      "ok": 63,
+      "rate": 56,
+      "expected": 51
      },
      "foot": {
-      "n": 66,
-      "ok": 42,
-      "rate": 64,
-      "expected": 51
+      "n": 76,
+      "ok": 44,
+      "rate": 58,
+      "expected": 49
      },
      "nhl": {
       "n": 36,
@@ -5954,15 +5954,15 @@
     {
      "sport": "foot",
      "league": "Serie A",
-     "n": 326,
-     "ok": 177,
+     "n": 329,
+     "ok": 178,
      "rate": 54,
      "expected": 51
     },
     {
      "sport": "foot",
      "league": "Premier League",
-     "n": 324,
+     "n": 325,
      "ok": 163,
      "rate": 50,
      "expected": 50
@@ -5970,10 +5970,10 @@
     {
      "sport": "foot",
      "league": "LaLiga",
-     "n": 305,
-     "ok": 162,
+     "n": 307,
+     "ok": 163,
      "rate": 53,
-     "expected": 53
+     "expected": 52
     },
     {
      "sport": "foot",
@@ -5994,15 +5994,15 @@
     {
      "sport": "foot",
      "league": "Ligue 1",
-     "n": 264,
+     "n": 266,
      "ok": 145,
      "rate": 55,
-     "expected": 51
+     "expected": 50
     },
     {
      "sport": "foot",
      "league": "Bundesliga",
-     "n": 256,
+     "n": 258,
      "ok": 142,
      "rate": 55,
      "expected": 53
@@ -6019,19 +6019,19 @@
    "by_stars": [
     {
      "stars": 1,
-     "n": 1459,
+     "n": 1466,
      "announced": 35,
      "actual": 35
     },
     {
      "stars": 2,
-     "n": 589,
+     "n": 591,
      "announced": 55,
-     "actual": 56
+     "actual": 55
     },
     {
      "stars": 3,
-     "n": 764,
+     "n": 765,
      "announced": 64,
      "actual": 69
     },
@@ -6485,6 +6485,19 @@
      "mid": "foot-401882768",
      "score": "2-0",
      "match": "Real Sociedad – Getafe",
+     "label": "Orri Óskarsson buteur ou passeur",
+     "prob": 22,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882768",
+     "score": "2-0",
+     "match": "Real Sociedad – Getafe",
      "label": "Real Sociedad mène à la mi-temps et gagne le match",
      "prob": 31,
      "stars": 1,
@@ -6604,6 +6617,19 @@
      "match": "Parma – Fiorentina",
      "label": "Mateo Pellegrino marque",
      "prob": 34,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401874761",
+     "score": "1-0",
+     "match": "Parma – Fiorentina",
+     "label": "Mateo Pellegrino buteur ou passeur",
+     "prob": 36,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -6784,6 +6810,19 @@
      "mid": "foot-401875028",
      "score": "1-1",
      "match": "Napoli – Milan",
+     "label": "Kevin De Bruyne buteur ou passeur",
+     "prob": 25,
+     "stars": 1,
+     "ok": true,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401875028",
+     "score": "1-1",
+     "match": "Napoli – Milan",
      "label": "Score exact 1-0",
      "prob": 13,
      "stars": 1,
@@ -6927,6 +6966,19 @@
      "mid": "foot-401876368",
      "score": "1-2",
      "match": "Lyon – Marseille",
+     "label": "Ernest Nuamah buteur ou passeur",
+     "prob": 32,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Ligue 1",
+     "mid": "foot-401876368",
+     "score": "1-2",
+     "match": "Lyon – Marseille",
      "label": "Plus de 3,5 buts",
      "prob": 31,
      "stars": 1,
@@ -7033,6 +7085,19 @@
      "match": "Lorient – Lille",
      "label": "Mamadou Koné marque",
      "prob": 14,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Ligue 1",
+     "mid": "foot-401876372",
+     "score": "2-0",
+     "match": "Lorient – Lille",
+     "label": "Mamadou Koné buteur ou passeur",
+     "prob": 19,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -7200,6 +7265,19 @@
      "mid": "foot-401874766",
      "score": "3-3",
      "match": "Inter Milan – Torino",
+     "label": "Pio Esposito buteur ou passeur",
+     "prob": 44,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Serie A",
+     "mid": "foot-401874766",
+     "score": "3-3",
+     "match": "Inter Milan – Torino",
      "label": "Inter Milan gagne et les deux équipes marquent",
      "prob": 36,
      "stars": 1,
@@ -7254,6 +7332,19 @@
      "match": "Hoffenheim – Bayern",
      "label": "Luis Díaz marque",
      "prob": 21,
+     "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884707",
+     "score": "3-1",
+     "match": "Hoffenheim – Bayern",
+     "label": "Luis Díaz buteur ou passeur",
+     "prob": 26,
      "stars": 1,
      "ok": false,
      "fun": false
@@ -7372,6 +7463,19 @@
      "label": "Álex Berenguer marque",
      "prob": 30,
      "stars": 1,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "LaLiga",
+     "mid": "foot-401882774",
+     "score": "1-1",
+     "match": "Deportivo – Athletic",
+     "label": "Álex Berenguer buteur ou passeur",
+     "prob": 50,
+     "stars": 2,
      "ok": false,
      "fun": false
     },
@@ -7746,6 +7850,19 @@
      "mid": "foot-401879207",
      "score": "2-1",
      "match": "C Palace – Man Utd",
+     "label": "Bruno Fernandes buteur ou passeur",
+     "prob": 57,
+     "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Premier League",
+     "mid": "foot-401879207",
+     "score": "2-1",
+     "match": "C Palace – Man Utd",
      "label": "Man Utd gagne et plus de 2,5 buts",
      "prob": 33,
      "stars": 1,
@@ -7944,6 +8061,19 @@
      "label": "Niclas Füllkrug marque",
      "prob": 58,
      "stars": 2,
+     "ok": false,
+     "fun": false
+    },
+    {
+     "date": "2026-12-13",
+     "sport": "foot",
+     "league": "Bundesliga",
+     "mid": "foot-401884702",
+     "score": "0-3",
+     "match": "Bremen – Leverkusen",
+     "label": "Niclas Füllkrug buteur ou passeur",
+     "prob": 63,
+     "stars": 3,
      "ok": false,
      "fun": false
     },
@@ -39488,17 +39618,7 @@
     "esp.1": 895,
     "ita.1": 900
    },
-   "elo_fetch": {
-    "eng.1": {
-     "2026": 149
-    },
-    "esp.1": {
-     "2026": 161
-    },
-    "ita.1": {
-     "2026": 148
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
