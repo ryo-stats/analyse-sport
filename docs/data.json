@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:41+01:00",
+ "generated": "2026-12-16T01:06+01:00",
  "date": "2026-12-16",
  "nhl_date": "2026-12-15",
  "foot": [],
@@ -10,8 +10,8 @@
    "league": "NHL",
    "kickoff": "2026-12-16T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Boston Bruins",
    "away": "Florida Panthers",
    "rec_h": "18-13-1 · 5e Atlantic · 2 défaites de suite",
@@ -23,7 +23,7 @@
    "pA": 45,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
    "xgH": 3.06,
-   "xgA": 3.28,
+   "xgA": 3.29,
    "total": 6.3,
    "scores": [
     "2-3",
@@ -346,7 +346,7 @@
      {
       "market": "wa_o55",
       "label": "Florida Panthers gagne et plus de 5,5 buts",
-      "p": 0.3257,
+      "p": 0.3258,
       "prob": 33,
       "fair": 3.07,
       "stars": 1
@@ -354,7 +354,7 @@
      {
       "market": "wa_o65",
       "label": "Florida Panthers gagne et plus de 6,5 buts",
-      "p": 0.2655,
+      "p": 0.2656,
       "prob": 27,
       "fair": 3.77,
       "stars": 1
@@ -400,8 +400,8 @@
    "league": "NHL",
    "kickoff": "2026-12-16T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Buffalo Sabres",
    "away": "Calgary Flames",
    "rec_h": "15-13-5 · 6e Atlantic · 2 victoires de suite",
@@ -701,7 +701,6 @@
     "Buffalo Sabres : 104 buts marqués et 110 encaissés en 33 matchs.",
     "Buffalo Sabres a joué hier soir : deuxième match en deux soirs, fatigue probable.",
     "Calgary Flames : 85 buts marqués et 121 encaissés en 34 matchs.",
-    "Gardien probable de Calgary Flames : Dustin Wolf (87,9 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 5 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Buffalo Sabres est favori (61 % en comptant la prolongation).",
@@ -738,7 +737,7 @@
      {
       "market": "wh_o55",
       "label": "Buffalo Sabres gagne et plus de 5,5 buts",
-      "p": 0.3753,
+      "p": 0.3752,
       "prob": 38,
       "fair": 2.66,
       "stars": 1
@@ -746,9 +745,9 @@
      {
       "market": "wh_o65",
       "label": "Buffalo Sabres gagne et plus de 6,5 buts",
-      "p": 0.3036,
+      "p": 0.3035,
       "prob": 30,
-      "fair": 3.29,
+      "fair": 3.3,
       "stars": 1
      }
     ],
@@ -1965,7 +1964,7 @@
    "league": "NHL",
    "kickoff": "2026-12-16T00:30:00+00:00",
    "time": "01:30",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Detroit Red Wings",
    "away": "Los Angeles Kings",
@@ -3449,15 +3448,6 @@
    "stakes": "Minnesota Wild est qualifié pour les séries s'ils commençaient ce soir. Toronto Maple Leafs est hors des places en séries pour l'instant.",
    "espn_id": "401892939",
    "picks": {
-    "main": {
-     "market": "win_h",
-     "label": "Victoire Minnesota Wild",
-     "p": 0.732,
-     "prob": 73,
-     "fair": 1.37,
-     "stars": 4,
-     "why": "10 derniers matchs : Minnesota Wild 5 victoires · Toronto Maple Leafs 4"
-    },
     "winner": {
      "market": "win_h",
      "label": "Victoire Minnesota Wild",
@@ -3516,11 +3506,22 @@
      "pid": 8481557,
      "team": "Minnesota Wild",
      "why": "16 buts et 22 passes en 35 matchs · 10 derniers matchs : 2 buts, 7 passes · Minnesota Wild favori (73 %) · 3,9 buts attendus pour Minnesota Wild"
+    },
+    "held": {
+     "market": "win_h",
+     "label": "Victoire Minnesota Wild",
+     "p": 0.732,
+     "prob": 73,
+     "fair": 1.37,
+     "stars": 4,
+     "why": "10 derniers matchs : Minnesota Wild 5 victoires · Toronto Maple Leafs 4",
+     "note": "« Victoire Minnesota Wild » : 73 % selon l'analyse, le marché des paris est nettement moins confiant"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": true
+    "agree": false,
+    "note": "« Victoire Minnesota Wild » : 73 % selon l'analyse, le marché des paris est nettement moins confiant"
    },
    "logo_h": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
    "logo_a": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
@@ -40379,7 +40380,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 11,
+   "ok": 9,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94428 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
