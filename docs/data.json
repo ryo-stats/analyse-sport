@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T01:13+01:00",
+ "generated": "2026-12-17T01:52+01:00",
  "date": "2026-12-17",
  "nhl_date": "2026-12-16",
  "foot": [],
@@ -10,8 +10,8 @@
    "league": "NHL",
    "kickoff": "2026-12-17T00:30:00+00:00",
    "time": "01:30",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "1-0",
    "home": "Philadelphia Flyers",
    "away": "New York Rangers",
    "rec_h": "12-17-6 · 7e Metropolitan · 2 victoires de suite",
@@ -337,7 +337,7 @@
     "fun": {
      "market": "h2",
      "label": "Philadelphia Flyers gagne par 2 buts d'écart ou plus",
-     "p": 0.3191,
+     "p": 0.3192,
      "prob": 32,
      "fair": 3.13,
      "stars": 1
@@ -346,7 +346,7 @@
      {
       "market": "wh_o55",
       "label": "Philadelphia Flyers gagne et plus de 5,5 buts",
-      "p": 0.2816,
+      "p": 0.2817,
       "prob": 28,
       "fair": 3.55,
       "stars": 1
@@ -38059,7 +38059,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 4,
+   "ok": 3,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94566 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
