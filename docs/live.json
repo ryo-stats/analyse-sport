@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:15+01:00",
+ "generated": "2026-12-18T20:40+01:00",
  "date": "2026-12-18",
  "matches": [
   {
@@ -11,7 +11,7 @@
    "time": "18:30",
    "home": "Frosinone",
    "away": "Lazio",
-   "state": "in",
+   "state": "post",
    "xgH": 1.63,
    "xgA": 2.24,
    "pH": 28,
@@ -56,24 +56,23 @@
     "player": {
      "market": "scorer",
      "label": "Tijjani Noslin marque",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
      "stars": 1,
      "player": "Tijjani Noslin",
      "team": "Lazio",
-     "lineup": "start",
      "pid": "323113",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 5 passes · titulaire · Lazio favori (52 %) · 2,2 buts attendus pour Lazio"
+     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 3 passes · Lazio favori (52 %) · 2,2 buts attendus pour Lazio"
     },
     "decisive": {
      "market": "dec",
      "label": "Tijjani Noslin buteur ou passeur",
-     "p": 0.56,
-     "prob": 56,
-     "fair": 1.79,
+     "p": 0.51,
+     "prob": 51,
+     "fair": 1.96,
      "stars": 2,
      "player": "Tijjani Noslin",
      "team": "Lazio",
@@ -82,11 +81,10 @@
       7,
       5
      ],
-     "lineup": "start",
      "pid": "323113",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 5 passes · titulaire · Lazio favori (52 %) · 2,2 buts attendus pour Lazio"
+     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 3 passes · Lazio favori (52 %) · 2,2 buts attendus pour Lazio"
     }
    }
   },
@@ -99,7 +97,7 @@
    "time": "20:30",
    "home": "Bayern",
    "away": "Bremen",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.47,
    "xgA": 1.04,
    "pH": 69,
@@ -188,8 +186,8 @@
    "home": "Lecce",
    "away": "Inter Milan",
    "state": "pre",
-   "xgH": 1.11,
-   "xgA": 2.3,
+   "xgH": 1.1,
+   "xgA": 2.29,
    "pH": 17,
    "pD": 19,
    "pA": 64,
@@ -198,7 +196,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Inter Milan",
-     "p": 0.8292,
+     "p": 0.8291,
      "prob": 83,
      "fair": 1.21,
      "stars": 5,
@@ -207,26 +205,26 @@
     "winner": {
      "market": "2",
      "label": "Victoire Inter Milan",
-     "p": 0.64,
+     "p": 0.6389,
      "prob": 64,
-     "fair": 1.56,
+     "fair": 1.57,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.097,
+     "p": 0.0972,
      "prob": 10,
-     "fair": 10.31,
+     "fair": 10.28,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "a2",
      "label": "Inter Milan gagne avec 2 buts d'écart ou plus",
-     "p": 0.4158,
-     "prob": 42,
-     "fair": 2.4,
+     "p": 0.414,
+     "prob": 41,
+     "fair": 2.42,
      "stars": 1
     },
     "player": {
@@ -827,18 +825,12 @@
  "summary": {
   "date": "2026-12-18",
   "yesterday": {
-   "n": 54,
-   "ok": 24
+   "n": 59,
+   "ok": 27
   },
   "foot": 3,
   "nhl": 8,
   "top": [
-   {
-    "label": "Bayern ou nul",
-    "prob": 86,
-    "time": "20:30",
-    "match": "Bayern – Bremen"
-   },
    {
     "label": "Nul ou Inter Milan",
     "prob": 83,
@@ -848,6 +840,12 @@
    {
     "label": "Victoire Minnesota Wild",
     "prob": 71,
+    "time": "02:00",
+    "match": "Minnesota Wild – Anaheim Ducks"
+   },
+   {
+    "label": "Quinn Hughes : au moins 1 point",
+    "prob": 70,
     "time": "02:00",
     "match": "Minnesota Wild – Anaheim Ducks"
    }
