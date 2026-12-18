@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:15+01:00",
+ "generated": "2026-12-18T17:40+01:00",
  "date": "2026-12-18",
  "nhl_date": "2026-12-18",
  "foot": [
@@ -17,45 +17,25 @@
    "form_a": "VNVVN",
    "rank_h": 6,
    "rank_a": 1,
-   "pH": 30,
+   "pH": 24,
    "pD": 19,
-   "pA": 52,
+   "pA": 57,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.9,
+   "xgH": 1.63,
    "xgA": 2.51,
    "scores": [
     "1-2",
-    "2-2",
-    "1-3"
+    "1-3",
+    "2-2"
    ],
    "scorep": [
+    8,
     7,
-    7,
-    6
+    7
    ],
-   "over25": 82,
-   "btts": 78,
+   "over25": 78,
+   "btts": 74,
    "squad_h": [
-    {
-     "name": "Antonio Raimondo",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Frosinone",
-     "goals": 8,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 4,
-      "a": 0
-     },
-     "p_goal": 30,
-     "p_dec": 31,
-     "pid": "319265",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
     {
      "name": "Giacomo Calo",
      "pos": "Milieu",
@@ -70,11 +50,12 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 23,
-     "p_dec": 32,
+     "p_goal": 20,
+     "p_dec": 28,
      "pid": "236038",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Tomas Bobcek",
@@ -90,11 +71,12 @@
       "g": 4,
       "a": 1
      },
-     "p_goal": 21,
-     "p_dec": 25,
+     "p_goal": 18,
+     "p_dec": 22,
      "pid": "306390",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Farès Ghedjemis",
@@ -110,11 +92,12 @@
       "g": 3,
       "a": 5
      },
-     "p_goal": 18,
-     "p_dec": 39,
+     "p_goal": 16,
+     "p_dec": 35,
      "pid": "356536",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Romano Schmid",
@@ -130,11 +113,12 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 17,
-     "p_dec": 30,
+     "p_goal": 14,
+     "p_dec": 26,
      "pid": "238296",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Giorgi Kvernadze",
@@ -150,11 +134,33 @@
       "g": 0,
       "a": 3
      },
-     "p_goal": 11,
-     "p_dec": 28,
+     "p_goal": 10,
+     "p_dec": 25,
      "pid": "360714",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Antonio Raimondo",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Frosinone",
+     "goals": 8,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 4,
+      "a": 0
+     },
+     "p_goal": 9,
+     "p_dec": 9,
+     "pid": "319265",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -283,60 +289,62 @@
     "Frosinone : 6e, 27 points, 35 buts marqués et 26 encaissés en 15 matchs.",
     "Lazio : 1er, 39 points, 34 buts marqués et 13 encaissés en 15 matchs.",
     "Frosinone : 26 buts marqués et 22 encaissés sur ses 10 derniers matchs de championnat.",
-    "Lazio : 26 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat."
+    "Lazio : 26 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
+    "Frosinone : attaque revue à la baisse (−14 %) d'après la compo officielle (Antonio Raimondo ne commence pas).",
+    "Compositions officielles prises en compte : Antonio Raimondo (remplaçant) ne commence pas le match."
    ],
-   "reading": "Lazio est favori sans écraser le match (52 %).",
+   "reading": "Lazio est favori sans écraser le match (57 %).",
    "stakes": "Frosinone (6e) est dans la course à l'Europe. Lazio est leader (39 points).",
    "picks": {
     "main": {
      "market": "o25",
      "label": "Plus de 2,5 buts",
-     "p": 0.8161,
-     "prob": 82,
-     "fair": 1.23,
-     "stars": 5,
+     "p": 0.7812,
+     "prob": 78,
+     "fair": 1.28,
+     "stars": 4,
      "why": "10 derniers matchs : Frosinone 26 marqués / 22 encaissés · Lazio 26 / 10"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Lazio",
-     "p": 0.5155,
-     "prob": 52,
-     "fair": 1.94,
+     "p": 0.5693,
+     "prob": 57,
+     "fair": 1.76,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0727,
-     "prob": 7,
-     "fair": 13.76,
+     "p": 0.0818,
+     "prob": 8,
+     "fair": 12.22,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "wa_btts",
      "label": "Lazio gagne et les deux équipes marquent",
-     "p": 0.3786,
-     "prob": 38,
-     "fair": 2.64,
+     "p": 0.3891,
+     "prob": 39,
+     "fair": 2.57,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_a",
       "label": "Lazio mène à la mi-temps et gagne le match",
-      "p": 0.3346,
-      "prob": 33,
-      "fair": 2.99,
+      "p": 0.3745,
+      "prob": 37,
+      "fair": 2.67,
       "stars": 1
      },
      {
       "market": "a2",
       "label": "Lazio gagne avec 2 buts d'écart ou plus",
-      "p": 0.3251,
-      "prob": 33,
-      "fair": 3.08,
+      "p": 0.3682,
+      "prob": 37,
+      "fair": 2.72,
       "stars": 1
      }
     ],
@@ -352,7 +360,7 @@
      "pid": "323113",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 5 passes · Lazio favori (52 %) · 2,5 buts attendus pour Lazio"
+     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 5 passes · Lazio favori (57 %) · 2,5 buts attendus pour Lazio"
     },
     "decisive": {
      "market": "dec",
@@ -371,7 +379,7 @@
      "pid": "323113",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 5 passes · Lazio favori (52 %) · 2,5 buts attendus pour Lazio"
+     "why": "7 buts et 5 passes en 14 matchs · 10 derniers matchs : 5 buts, 5 passes · Lazio favori (57 %) · 2,5 buts attendus pour Lazio"
     }
    },
    "second": {
