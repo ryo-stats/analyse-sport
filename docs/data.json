@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:30+01:00",
+ "generated": "2026-12-18T19:24+01:00",
  "date": "2026-12-18",
  "nhl_date": "2026-12-18",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Serie A",
    "kickoff": "2026-12-18T17:30:00+00:00",
    "time": "18:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-2",
    "home": "Frosinone",
    "away": "Lazio",
    "form_h": "VNVDD",
@@ -296,8 +296,6 @@
     "Lazio : 1er, 39 points, 34 buts marqués et 13 encaissés en 15 matchs.",
     "Frosinone : 26 buts marqués et 22 encaissés sur ses 10 derniers matchs de championnat.",
     "Lazio : 26 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
-    "Frosinone : attaque revue à la baisse (−14 %) d'après la compo officielle (Antonio Raimondo ne commence pas).",
-    "Lazio : attaque revue à la baisse (−11 %) d'après la compo officielle (Davide Frattesi ne commence pas).",
     "Compositions officielles prises en compte : Antonio Raimondo (remplaçant), Davide Frattesi (remplaçant) ne commencent pas le match."
    ],
    "reading": "Lazio est favori sans écraser le match (52 %).",
@@ -306,7 +304,7 @@
     "main": {
      "market": "o25",
      "label": "Plus de 2,5 buts",
-     "p": 0.7423,
+     "p": 0.7424,
      "prob": 74,
      "fair": 1.35,
      "stars": 4,
@@ -1174,8 +1172,8 @@
    "league": "NHL",
    "kickoff": "2026-12-18T18:00:00+00:00",
    "time": "19:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Ottawa Senators",
    "away": "Chicago Blackhawks",
    "rec_h": "22-9-5 · 1e Atlantic · 2 défaites en prolongation de suite",
@@ -1475,8 +1473,6 @@
     "Ottawa Senators : 116 buts marqués et 97 encaissés en 36 matchs.",
     "Chicago Blackhawks : 83 buts marqués et 132 encaissés en 34 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Ottawa Senators : Linus Ullmark (93,2 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 7 % de buts en moins.",
-    "Gardien probable de Chicago Blackhawks : Spencer Knight (88,4 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 4 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Ottawa Senators est nettement favori (75 % en comptant la prolongation).",
@@ -1504,7 +1500,7 @@
     "fun": {
      "market": "wh_o55",
      "label": "Ottawa Senators gagne et plus de 5,5 buts",
-     "p": 0.4199,
+     "p": 0.42,
      "prob": 42,
      "fair": 2.38,
      "stars": 1
@@ -1513,7 +1509,7 @@
      {
       "market": "o65",
       "label": "Plus de 6,5 buts",
-      "p": 0.4159,
+      "p": 0.4161,
       "prob": 42,
       "fair": 2.4,
       "stars": 1
@@ -40723,7 +40719,7 @@
  },
  "second": {
   "foot": {
-   "ok": 3,
+   "ok": 2,
    "elo": {
     "ita.1": 902,
     "ger.1": 703
@@ -40732,7 +40728,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 8,
+   "ok": 7,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 94756 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
