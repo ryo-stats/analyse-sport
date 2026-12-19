@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:43+01:00",
+ "generated": "2026-12-19T21:08+01:00",
  "date": "2026-12-19",
  "matches": [
   {
@@ -1292,7 +1292,7 @@
    "time": "20:45",
    "home": "AS Roma",
    "away": "Juventus",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.11,
    "xgA": 0.96,
    "pH": 64,
@@ -1322,14 +1322,14 @@
      "label": "Score exact 2-0",
      "p": 0.1029,
      "prob": 10,
-     "fair": 9.71,
+     "fair": 9.72,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "htft_h",
      "label": "AS Roma mène à la mi-temps et gagne le match",
-     "p": 0.4173,
+     "p": 0.4172,
      "prob": 42,
      "fair": 2.4,
      "stars": 1
@@ -1380,7 +1380,7 @@
    "time": "21:00",
    "home": "Barcelona",
    "away": "Real Sociedad",
-   "state": "pre",
+   "state": "in",
    "xgH": 3.81,
    "xgA": 1.13,
    "pH": 84,
@@ -1509,9 +1509,9 @@
     "player": {
      "market": "point",
      "label": "Jack Hughes : au moins 1 point",
-     "p": 0.74,
-     "prob": 74,
-     "fair": 1.35,
+     "p": 0.73,
+     "prob": 73,
+     "fair": 1.37,
      "stars": 4,
      "player": "Jack Hughes",
      "pid": 8481559,
@@ -1610,7 +1610,7 @@
    "time": "21:30",
    "home": "Edmonton Oilers",
    "away": "Utah Mammoth",
-   "state": "FUT",
+   "state": "PRE",
    "xgH": 3.03,
    "xgA": 2.96,
    "pH": 43,
@@ -2099,22 +2099,22 @@
   "nhl": 9,
   "top": [
    {
-    "label": "Barcelona ou nul",
-    "prob": 93,
-    "time": "21:00",
-    "match": "Barcelona – Real Sociedad"
-   },
-   {
-    "label": "AS Roma ou nul",
-    "prob": 84,
-    "time": "20:45",
-    "match": "AS Roma – Juventus"
-   },
-   {
     "label": "Macklin Celebrini : au moins 1 point",
     "prob": 79,
     "time": "04:00",
     "match": "Vancouver Canucks – San Jose Sharks"
+   },
+   {
+    "label": "Connor McDavid : au moins 1 point",
+    "prob": 75,
+    "time": "21:30",
+    "match": "Edmonton Oilers – Utah Mammoth"
+   },
+   {
+    "label": "Nikita Kucherov : au moins 1 point",
+    "prob": 75,
+    "time": "01:00",
+    "match": "Toronto Maple Leafs – Tampa Bay Lightning"
    }
   ]
  }
