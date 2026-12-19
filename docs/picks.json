@@ -123896,7 +123896,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884699|exact|": {
   "match": "foot-401884699",
@@ -123920,7 +123920,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874813|1N|": {
   "match": "foot-401874813",
@@ -123931,7 +123931,7 @@
   "away": "Juventus",
   "market": "1N",
   "label": "AS Roma ou nul",
-  "p": 0.8319,
+  "p": 0.8377,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -123955,7 +123955,7 @@
   "away": "Juventus",
   "market": "1",
   "label": "Victoire AS Roma",
-  "p": 0.6479,
+  "p": 0.6376,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -123979,8 +123979,8 @@
   "away": "Juventus",
   "market": "scorer",
   "label": "Donyell Malen marque",
-  "p": 0.53,
-  "stars": 2,
+  "p": 0.48,
+  "stars": 1,
   "player": "Donyell Malen",
   "pid_player": "259481",
   "value": null,
@@ -124003,8 +124003,8 @@
   "away": "Juventus",
   "market": "dec",
   "label": "Donyell Malen buteur ou passeur",
-  "p": 0.62,
-  "stars": 3,
+  "p": 0.57,
+  "stars": 2,
   "player": "Donyell Malen",
   "pid_player": "259481",
   "value": null,
@@ -124022,30 +124022,6 @@
   ],
   "result": null
  },
- "foot-401874813|scw|Donyell Malen": {
-  "match": "foot-401874813",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-19",
-  "home": "AS Roma",
-  "away": "Juventus",
-  "market": "scw",
-  "label": "Donyell Malen marque et AS Roma gagne",
-  "p": 0.4195,
-  "stars": 1,
-  "player": "Donyell Malen",
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": "h",
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401874813|exact|": {
   "match": "foot-401874813",
   "sport": "foot",
@@ -124054,12 +124030,12 @@
   "home": "AS Roma",
   "away": "Juventus",
   "market": "exact",
-  "label": "Score exact 2-1",
-  "p": 0.0955,
+  "label": "Score exact 2-0",
+  "p": 0.1029,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "2-1",
+  "value": "2-0",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -124079,7 +124055,7 @@
   "away": "Real Sociedad",
   "market": "1N",
   "label": "Barcelona ou nul",
-  "p": 0.943,
+  "p": 0.9346,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -124103,7 +124079,7 @@
   "away": "Real Sociedad",
   "market": "1",
   "label": "Victoire Barcelona",
-  "p": 0.8615,
+  "p": 0.8404,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -124127,8 +124103,8 @@
   "away": "Real Sociedad",
   "market": "scorer",
   "label": "Raphinha marque",
-  "p": 0.74,
-  "stars": 4,
+  "p": 0.69,
+  "stars": 3,
   "player": "Raphinha",
   "pid_player": "231050",
   "value": null,
@@ -124151,7 +124127,7 @@
   "away": "Real Sociedad",
   "market": "dec",
   "label": "Raphinha buteur ou passeur",
-  "p": 0.79,
+  "p": 0.75,
   "stars": 4,
   "player": "Raphinha",
   "pid_player": "231050",
@@ -124179,7 +124155,7 @@
   "away": "Real Sociedad",
   "market": "sc2",
   "label": "Raphinha marque au moins 2 buts",
-  "p": 0.3898,
+  "p": 0.3269,
   "stars": 1,
   "player": "Raphinha",
   "pid_player": null,
@@ -124202,12 +124178,12 @@
   "home": "Barcelona",
   "away": "Real Sociedad",
   "market": "exact",
-  "label": "Score exact 4-1",
-  "p": 0.0677,
+  "label": "Score exact 3-1",
+  "p": 0.0746,
   "stars": 1,
   "player": null,
   "pid_player": null,
-  "value": "4-1",
+  "value": "3-1",
   "stats_league": null,
   "season": null,
   "base": null,
@@ -125569,7 +125545,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884699|dec|Serhou Guirassy": {
   "match": "foot-401884699",
@@ -125609,6 +125585,30 @@
   "market": "wa_o25",
   "label": "Dortmund gagne et plus de 2,5 buts",
   "p": 0.2435,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": false
+ },
+ "foot-401874813|htft_h|": {
+  "match": "foot-401874813",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-19",
+  "home": "AS Roma",
+  "away": "Juventus",
+  "market": "htft_h",
+  "label": "AS Roma mène à la mi-temps et gagne le match",
+  "p": 0.4173,
   "stars": 1,
   "player": null,
   "pid_player": null,
