@@ -122384,7 +122384,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": true
  },
  "foot-401874973|1|": {
   "match": "foot-401874973",
@@ -122408,7 +122408,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401874973|scorer|Armand Laurienté": {
   "match": "foot-401874973",
@@ -122432,7 +122432,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401874973|dec|Armand Laurienté": {
   "match": "foot-401874973",
@@ -122484,7 +122484,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884698|1N|": {
   "match": "foot-401884698",
@@ -123487,8 +123487,8 @@
   "away": "Como",
   "market": "1N",
   "label": "Milan ou nul",
-  "p": 0.7108,
-  "stars": 4,
+  "p": 0.6948,
+  "stars": 3,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -123511,7 +123511,7 @@
   "away": "Como",
   "market": "1",
   "label": "Victoire Milan",
-  "p": 0.4513,
+  "p": 0.4138,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -123535,7 +123535,7 @@
   "away": "Como",
   "market": "scorer",
   "label": "Christian Pulisic marque",
-  "p": 0.26,
+  "p": 0.22,
   "stars": 1,
   "player": "Christian Pulisic",
   "pid_player": "225607",
@@ -123559,7 +123559,7 @@
   "away": "Como",
   "market": "dec",
   "label": "Christian Pulisic buteur ou passeur",
-  "p": 0.29,
+  "p": 0.26,
   "stars": 1,
   "player": "Christian Pulisic",
   "pid_player": "225607",
@@ -123578,30 +123578,6 @@
   ],
   "result": null
  },
- "foot-401875044|htft_h|": {
-  "match": "foot-401875044",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2026-12-19",
-  "home": "Milan",
-  "away": "Como",
-  "market": "htft_h",
-  "label": "Milan mène à la mi-temps et gagne le match",
-  "p": 0.2708,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401875044|exact|": {
   "match": "foot-401875044",
   "sport": "foot",
@@ -123611,7 +123587,7 @@
   "away": "Como",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.1098,
+  "p": 0.1259,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -124103,7 +124079,7 @@
   "away": "Juventus",
   "market": "1",
   "label": "Victoire AS Roma",
-  "p": 0.6482,
+  "p": 0.6479,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -124179,7 +124155,7 @@
   "away": "Juventus",
   "market": "scw",
   "label": "Donyell Malen marque et AS Roma gagne",
-  "p": 0.4196,
+  "p": 0.4195,
   "stars": 1,
   "player": "Donyell Malen",
   "pid_player": null,
@@ -124203,7 +124179,7 @@
   "away": "Juventus",
   "market": "exact",
   "label": "Score exact 2-1",
-  "p": 0.0954,
+  "p": 0.0955,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -125453,7 +125429,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401884698|wh_btts|": {
   "match": "foot-401884698",
@@ -125644,6 +125620,30 @@
   "group": "safe",
   "kinds": [
    "main"
+  ],
+  "result": null
+ },
+ "foot-401875044|wh_nil|": {
+  "match": "foot-401875044",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2026-12-19",
+  "home": "Milan",
+  "away": "Como",
+  "market": "wh_nil",
+  "label": "Milan gagne sans encaisser de but",
+  "p": 0.2528,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
   ],
   "result": null
  }
