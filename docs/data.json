@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:54+01:00",
+ "generated": "2026-12-19T14:19+01:00",
  "date": "2026-12-19",
  "nhl_date": "2026-12-19",
  "foot": [
@@ -10,7 +10,7 @@
    "kickoff": "2026-12-19T12:30:00+00:00",
    "time": "13:30",
    "state": "in",
-   "score": "1-0",
+   "score": "1-1",
    "home": "Brentford",
    "away": "Newcastle",
    "form_h": "VNNVV",
@@ -405,8 +405,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-19T13:00:00+00:00",
    "time": "14:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "1-0",
    "home": "Sevilla",
    "away": "Racing",
    "form_h": "VNVVV",
@@ -692,8 +692,6 @@
     "Racing : 10e, 21 points, 25 buts marqués et 36 encaissés en 16 matchs.",
     "Sevilla : 19 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
     "Racing : 14 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat.",
-    "Sevilla : attaque revue à la baisse (−13 %) d'après la compo officielle (Isaac Romero ne commence pas).",
-    "Racing : attaque revue à la baisse (−6 %) d'après la compo officielle (Pablo García ne commence pas).",
     "Compositions officielles prises en compte : Isaac Romero (remplaçant), Pablo García (absent) ne commencent pas le match."
    ],
    "reading": "Sevilla est favori sans écraser le match (57 %).",
@@ -719,7 +717,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.089,
+     "p": 0.0889,
      "prob": 9,
      "fair": 11.24,
      "stars": 1,
@@ -728,7 +726,7 @@
     "fun": {
      "market": "htft_h",
      "label": "Sevilla mène à la mi-temps et gagne le match",
-     "p": 0.3722,
+     "p": 0.3723,
      "prob": 37,
      "fair": 2.69,
      "stars": 1
@@ -737,7 +735,7 @@
      {
       "market": "wh_btts",
       "label": "Sevilla gagne et les deux équipes marquent",
-      "p": 0.363,
+      "p": 0.3631,
       "prob": 36,
       "fair": 2.75,
       "stars": 1
@@ -745,7 +743,7 @@
      {
       "market": "h2",
       "label": "Sevilla gagne avec 2 buts d'écart ou plus",
-      "p": 0.3608,
+      "p": 0.3609,
       "prob": 36,
       "fair": 2.77,
       "stars": 1
@@ -811,24 +809,24 @@
    "form_a": "VDDDD",
    "rank_h": 17,
    "rank_a": 18,
-   "pH": 47,
-   "pD": 25,
-   "pA": 28,
+   "pH": 49,
+   "pD": 26,
+   "pA": 25,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.59,
-   "xgA": 1.17,
+   "xgH": 1.49,
+   "xgA": 0.99,
    "scores": [
-    "1-1",
     "1-0",
-    "2-1"
+    "1-1",
+    "2-0"
    ],
    "scorep": [
     12,
-    10,
+    12,
     9
    ],
-   "over25": 52,
-   "btts": 55,
+   "over25": 45,
+   "btts": 49,
    "squad_h": [
     {
      "name": "Armand Laurienté",
@@ -844,11 +842,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 23,
-     "p_dec": 30,
+     "p_goal": 22,
+     "p_dec": 28,
      "pid": "272719",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Kristian Thorstvedt",
@@ -864,11 +863,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 22,
-     "p_dec": 25,
+     "p_goal": 21,
+     "p_dec": 24,
      "pid": "284212",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Domenico Berardi",
@@ -884,31 +884,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 18,
-     "p_dec": 21,
+     "p_goal": 17,
+     "p_dec": 20,
      "pid": "173817",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Kieron Bowie",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Sassuolo",
-     "goals": 2,
-     "assists": 0,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 17,
-     "p_dec": 19,
-     "pid": "283375",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sebastiano Esposito",
@@ -925,30 +906,53 @@
       "a": 1
      },
      "p_goal": 16,
-     "p_dec": 26,
+     "p_dec": 24,
      "pid": "286929",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Vasilije Adzic",
-     "pos": "Milieu",
+     "name": "Kieron Bowie",
+     "pos": "Attaquant",
      "side": "h",
      "team": "Sassuolo",
-     "goals": 3,
-     "assists": 1,
-     "apps": 9,
+     "goals": 2,
+     "assists": 0,
+     "apps": 14,
      "l10": {
       "n": 10,
-      "gp": 4,
-      "g": 0,
+      "gp": 9,
+      "g": 1,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 20,
-     "pid": "344917",
+     "p_goal": 5,
+     "p_dec": 6,
+     "pid": "283375",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Cas Odenthal",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Sassuolo",
+     "goals": 2,
+     "assists": 0,
+     "apps": 4,
+     "l10": {
+      "n": 10,
+      "gp": 3,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 4,
+     "pid": "291729",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -966,11 +970,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 25,
-     "p_dec": 26,
+     "p_goal": 21,
+     "p_dec": 23,
      "pid": "413818",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Nesta Elphege",
@@ -986,31 +991,54 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 21,
-     "p_dec": 26,
+     "p_goal": 18,
+     "p_dec": 23,
      "pid": "361749",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "José Romero",
+     "name": "Pontus Almqvist",
      "pos": "Attaquant",
      "side": "a",
      "team": "Parma",
-     "goals": 2,
-     "assists": 0,
+     "goals": 1,
+     "assists": 1,
      "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 6,
+      "gp": 5,
       "g": 0,
       "a": 0
      },
-     "p_goal": 12,
-     "p_dec": 14,
-     "pid": "301980",
+     "p_goal": 5,
+     "p_dec": 10,
+     "pid": "253569",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Mandela Keita",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Parma",
+     "goals": 0,
+     "assists": 0,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 3,
+     "p_dec": 8,
+     "pid": "316609",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Vincent Sierro",
@@ -1026,134 +1054,120 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 11,
-     "p_dec": 22,
+     "p_goal": 3,
+     "p_dec": 6,
      "pid": "218857",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
-     "name": "Giovanni Fabbian",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Parma",
-     "goals": 1,
-     "assists": 2,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 2
-     },
-     "p_goal": 10,
-     "p_dec": 28,
-     "pid": "323118",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "El Bilal Toure",
+     "name": "José Romero",
      "pos": "Attaquant",
      "side": "a",
      "team": "Parma",
-     "goals": 0,
-     "assists": 1,
-     "apps": 14,
+     "goals": 2,
+     "assists": 0,
+     "apps": 10,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 6,
       "g": 0,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 14,
-     "pid": "287430",
+     "p_goal": 3,
+     "p_dec": 4,
+     "pid": "301980",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Sassuolo : 17e, 12 points, 18 buts marqués et 33 encaissés en 15 matchs.",
     "Parma : 18e, 11 points, 11 buts marqués et 26 encaissés en 15 matchs.",
     "Sassuolo : 9 buts marqués et 24 encaissés sur ses 10 derniers matchs de championnat.",
-    "Parma : 7 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat."
+    "Parma : 7 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
+    "Sassuolo : attaque revue à la baisse (−6 %) d'après la compo officielle (Kieron Bowie ne commence pas).",
+    "Parma : attaque revue à la baisse (−15 %) d'après la compo officielle (Vincent Sierro, Giovanni Fabbian, José Romero ne commencent pas).",
+    "Compositions officielles prises en compte : Kieron Bowie (remplaçant) ne commence pas le match."
    ],
-   "reading": "Sassuolo est favori sans écraser le match (47 %).",
+   "reading": "Sassuolo est favori sans écraser le match (49 %).",
    "stakes": "Sassuolo (17e) lutte pour le maintien, 1 point d'avance sur la zone rouge. Parma (18e) est en zone de relégation : match vital. Adversaires directs au classement : 1 point d'écart.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Sassuolo ou nul",
-     "p": 0.7182,
-     "prob": 72,
-     "fair": 1.39,
+     "p": 0.7483,
+     "prob": 75,
+     "fair": 1.34,
      "stars": 4,
      "why": "10 derniers matchs : Sassuolo 9 marqués / 24 encaissés · Parma 7 / 19"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Sassuolo",
-     "p": 0.4693,
-     "prob": 47,
-     "fair": 2.13,
+     "p": 0.4871,
+     "prob": 49,
+     "fair": 2.05,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1006,
-     "prob": 10,
-     "fair": 9.94,
+     "p": 0.1249,
+     "prob": 12,
+     "fair": 8.01,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.2986,
-     "prob": 30,
-     "fair": 3.35,
+     "market": "htft_h",
+     "label": "Sassuolo mène à la mi-temps et gagne le match",
+     "p": 0.2942,
+     "prob": 29,
+     "fair": 3.4,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_o25",
-      "label": "Sassuolo gagne et plus de 2,5 buts",
-      "p": 0.2889,
+      "market": "wh_nil",
+      "label": "Sassuolo gagne sans encaisser de but",
+      "p": 0.2876,
       "prob": 29,
-      "fair": 3.46,
+      "fair": 3.48,
       "stars": 1
      },
      {
-      "market": "htft_h",
-      "label": "Sassuolo mène à la mi-temps et gagne le match",
-      "p": 0.2854,
-      "prob": 29,
-      "fair": 3.5,
+      "market": "wh_o25",
+      "label": "Sassuolo gagne et plus de 2,5 buts",
+      "p": 0.2693,
+      "prob": 27,
+      "fair": 3.71,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Armand Laurienté marque",
-     "p": 0.23,
-     "prob": 23,
-     "fair": 4.35,
+     "p": 0.22,
+     "prob": 22,
+     "fair": 4.55,
      "stars": 1,
      "player": "Armand Laurienté",
      "team": "Sassuolo",
+     "lineup": "start",
      "pid": "272719",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "2 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · Sassuolo favori (47 %) · 1,6 buts attendus pour Sassuolo"
+     "why": "2 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Sassuolo favori (49 %) · 1,5 but attendu pour Sassuolo"
     },
     "decisive": {
      "market": "dec",
      "label": "Armand Laurienté buteur ou passeur",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
+     "p": 0.28,
+     "prob": 28,
+     "fair": 3.57,
      "stars": 1,
      "player": "Armand Laurienté",
      "team": "Sassuolo",
@@ -1162,10 +1176,11 @@
       2,
       1
      ],
+     "lineup": "start",
      "pid": "272719",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "2 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · Sassuolo favori (47 %) · 1,6 buts attendus pour Sassuolo"
+     "why": "2 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · titulaire · Sassuolo favori (49 %) · 1,5 but attendu pour Sassuolo"
     }
    },
    "second": {
@@ -46957,7 +46972,7 @@
  },
  "second": {
   "foot": {
-   "ok": 16,
+   "ok": 15,
    "elo": {
     "eng.1": 892,
     "esp.1": 896,
