@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:06+01:00",
+ "generated": "2026-12-20T12:31+01:00",
  "date": "2026-12-20",
  "nhl_date": "2026-12-20",
  "foot": [
@@ -303,6 +303,15 @@
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Fiorentina (17e) lutte pour le maintien, 1 point d'avance sur la zone rouge.",
    "picks": {
+    "main": {
+     "market": "N2",
+     "label": "Nul ou Bologna",
+     "p": 0.6668,
+     "prob": 67,
+     "fair": 1.5,
+     "stars": 3,
+     "why": "10 derniers matchs : Fiorentina 14 marqués / 19 encaissés · Bologna 16 / 11"
+    },
     "winner": {
      "market": "2",
      "label": "Victoire Bologna",
@@ -380,23 +389,9 @@
      "stats_league": "ita.1",
      "season": 2026,
      "why": "3 buts et 0 passe en 8 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 6 sur 10) · titulaire · Bologna annoncé gagnant (39 %) · 1,2 but attendu pour Bologna"
-    },
-    "held": {
-     "market": "N2",
-     "label": "Nul ou Bologna",
-     "p": 0.6668,
-     "prob": 67,
-     "fair": 1.5,
-     "stars": 3,
-     "why": "10 derniers matchs : Fiorentina 14 marqués / 19 encaissés · Bologna 16 / 11",
-     "note": "l'analyse et le marché des paris ne désignent pas le même favori"
     }
    },
-   "second": {
-    "src": "marché des paris",
-    "agree": false,
-    "note": "l'analyse et le marché des paris ne désignent pas le même favori"
-   },
+   "second": null,
    "country": "Italie",
    "code": "ita.1",
    "league_logo": "https://a.espncdn.com/i/leaguelogos/soccer/500/12.png",
