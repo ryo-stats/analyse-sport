@@ -1,1466 +1,176 @@
 {
- "generated": "2026-12-20T23:51+01:00",
- "date": "2026-12-20",
+ "generated": "2026-12-21T00:16+01:00",
+ "date": "2026-12-21",
  "matches": [
   {
-   "id": "foot-401874836",
+   "id": "foot-401879202",
    "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-12-20T11:30:00+00:00",
-   "time": "12:30",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "state": "post",
-   "xgH": 1.12,
-   "xgA": 1.23,
-   "pH": 33,
-   "pD": 28,
-   "pA": 39,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Bologna",
-     "p": 0.6668,
-     "prob": 67,
-     "fair": 1.5,
-     "stars": 3,
-     "why": "10 derniers matchs : Fiorentina 14 marqués / 19 encaissés · Bologna 16 / 11"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Bologna",
-     "p": 0.3877,
-     "prob": 39,
-     "fair": 2.58,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.117,
-     "prob": 12,
-     "fair": 8.55,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Bologna gagne sans encaisser de but",
-     "p": 0.2308,
-     "prob": 23,
-     "fair": 4.33,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Tommaso Pobega marque",
-     "p": 0.17,
-     "prob": 17,
-     "fair": 5.88,
-     "stars": 1,
-     "player": "Tommaso Pobega",
-     "team": "Bologna",
-     "pid": "276654",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 9 sur 10) · Bologna annoncé gagnant (39 %) · 1,2 but attendu pour Bologna"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Tommaso Pobega buteur ou passeur",
-     "p": 0.2,
-     "prob": 20,
-     "fair": 5.0,
-     "stars": 1,
-     "player": "Tommaso Pobega",
-     "team": "Bologna",
-     "base": [
-      14,
-      3,
-      0
-     ],
-     "pid": "276654",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 9 sur 10) · Bologna annoncé gagnant (39 %) · 1,2 but attendu pour Bologna"
-    }
-   }
-  },
-  {
-   "id": "foot-401882759",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-12-20T13:00:00+00:00",
-   "time": "14:00",
-   "home": "Rayo",
-   "away": "Málaga",
-   "state": "post",
-   "xgH": 2.16,
-   "xgA": 0.91,
-   "pH": 66,
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "time": "21:00",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "state": "pre",
+   "xgH": 2.34,
+   "xgA": 2.08,
+   "pH": 45,
    "pD": 19,
-   "pA": 15,
-   "edate": "20261220",
+   "pA": 35,
+   "edate": "20261221",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Rayo ou nul",
-     "p": 0.8534,
-     "prob": 85,
-     "fair": 1.17,
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.817,
+     "prob": 82,
+     "fair": 1.22,
      "stars": 5,
-     "why": "10 derniers matchs : Rayo 8 marqués / 15 encaissés · Málaga 10 / 29"
+     "why": "10 derniers matchs : Chelsea 20 marqués / 15 encaissés · Aston Villa 23 / 14"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Rayo",
-     "p": 0.6598,
-     "prob": 66,
-     "fair": 1.52,
-     "stars": 3
+     "label": "Victoire Chelsea",
+     "p": 0.4506,
+     "prob": 45,
+     "fair": 2.22,
+     "stars": 1
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1084,
-     "prob": 11,
-     "fair": 9.23,
+     "label": "Score exact 2-1",
+     "p": 0.0686,
+     "prob": 7,
+     "fair": 14.58,
      "stars": 1,
-     "value": "2-0"
+     "value": "2-1"
     },
     "fun": {
-     "market": "scw",
-     "label": "Jorge de Frutos marque et Rayo gagne",
-     "p": 0.3859,
+     "market": "wh_o25",
+     "label": "Chelsea gagne et plus de 2,5 buts",
+     "p": 0.3894,
      "prob": 39,
-     "fair": 2.59,
-     "stars": 1,
-     "player": "Jorge de Frutos",
-     "team": "Rayo",
-     "side": "h"
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Jorge de Frutos marque",
-     "p": 0.47,
-     "prob": 47,
-     "fair": 2.13,
-     "stars": 1,
-     "player": "Jorge de Frutos",
-     "team": "Rayo",
-     "pid": "260740",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "4 buts et 2 passes en 14 matchs · 10 derniers matchs : 5 buts, 1 passe · Rayo favori (66 %) · 2,2 buts attendus pour Rayo"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Jorge de Frutos buteur ou passeur",
-     "p": 0.58,
-     "prob": 58,
-     "fair": 1.72,
-     "stars": 2,
-     "player": "Jorge de Frutos",
-     "team": "Rayo",
-     "base": [
-      14,
-      4,
-      2
-     ],
-     "pid": "260740",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "4 buts et 2 passes en 14 matchs · 10 derniers matchs : 5 buts, 1 passe · Rayo favori (66 %) · 2,2 buts attendus pour Rayo"
-    }
-   }
-  },
-  {
-   "id": "foot-401878739",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "time": "15:00",
-   "home": "Brighton",
-   "away": "Ipswich",
-   "state": "post",
-   "xgH": 2.26,
-   "xgA": 0.61,
-   "pH": 75,
-   "pD": 17,
-   "pA": 8,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Brighton ou nul",
-     "p": 0.9161,
-     "prob": 92,
-     "fair": 1.09,
-     "stars": 5,
-     "why": "10 derniers matchs : Brighton 12 marqués / 6 encaissés · Ipswich 11 / 20"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Brighton",
-     "p": 0.7502,
-     "prob": 75,
-     "fair": 1.33,
-     "stars": 4
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1449,
-     "prob": 14,
-     "fair": 6.9,
-     "stars": 1,
-     "value": "2-0"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3241,
-     "prob": 32,
-     "fair": 3.09,
+     "fair": 2.57,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Pascal Gross marque",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
-     "stars": 1,
-     "player": "Pascal Gross",
-     "team": "Brighton",
-     "pid": "132659",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "5 buts et 4 passes en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Brighton favori (75 %) · 2,3 buts attendus pour Brighton"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Pascal Gross buteur ou passeur",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
-     "player": "Pascal Gross",
-     "team": "Brighton",
-     "base": [
-      15,
-      5,
-      4
-     ],
-     "pid": "132659",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "5 buts et 4 passes en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Brighton favori (75 %) · 2,3 buts attendus pour Brighton"
-    }
-   }
-  },
-  {
-   "id": "foot-401879198",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "time": "15:00",
-   "home": "Nottm Forest",
-   "away": "Everton",
-   "state": "post",
-   "xgH": 1.35,
-   "xgA": 1.1,
-   "pH": 42,
-   "pD": 27,
-   "pA": 30,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Nottm Forest ou nul",
-     "p": 0.6955,
-     "prob": 70,
-     "fair": 1.44,
-     "stars": 3,
-     "why": "10 derniers matchs : Nottm Forest 11 marqués / 15 encaissés · Everton 11 / 18"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Nottm Forest",
-     "p": 0.425,
-     "prob": 42,
-     "fair": 2.35,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1165,
-     "prob": 12,
-     "fair": 8.59,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "htft_h",
-     "label": "Nottm Forest mène à la mi-temps et gagne le match",
-     "p": 0.2509,
-     "prob": 25,
-     "fair": 3.99,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Liam Delap marque",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
-     "stars": 1,
-     "player": "Liam Delap",
-     "team": "Nottm Forest",
-     "pid": "307114",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Nottm Forest annoncé gagnant (42 %) · 1,4 but attendu pour Nottm Forest"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Liam Delap buteur ou passeur",
+     "label": "Morgan Rogers marque",
      "p": 0.32,
      "prob": 32,
      "fair": 3.12,
      "stars": 1,
-     "player": "Liam Delap",
-     "team": "Nottm Forest",
-     "base": [
-      13,
-      4,
-      0
-     ],
-     "pid": "307114",
+     "player": "Morgan Rogers",
+     "team": "Chelsea",
+     "pid": "265653",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "4 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 9 sur 10) · Nottm Forest annoncé gagnant (42 %) · 1,4 but attendu pour Nottm Forest"
-    }
-   }
-  },
-  {
-   "id": "foot-401878738",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "time": "15:00",
-   "home": "Sunderland",
-   "away": "C Palace",
-   "state": "post",
-   "xgH": 1.28,
-   "xgA": 1.09,
-   "pH": 41,
-   "pD": 28,
-   "pA": 31,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Sunderland ou nul",
-     "p": 0.6854,
-     "prob": 69,
-     "fair": 1.46,
-     "stars": 3,
-     "why": "10 derniers matchs : Sunderland 6 marqués / 13 encaissés · C Palace 14 / 25"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Sunderland",
-     "p": 0.4085,
-     "prob": 41,
-     "fair": 2.45,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1197,
-     "prob": 12,
-     "fair": 8.35,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "wh_nil",
-     "label": "Sunderland gagne sans encaisser de but",
-     "p": 0.2432,
-     "prob": 24,
-     "fair": 4.11,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Wilson Isidor marque",
-     "p": 0.24,
-     "prob": 24,
-     "fair": 4.17,
-     "stars": 1,
-     "player": "Wilson Isidor",
-     "team": "Sunderland",
-     "pid": "265915",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe (joué 7 sur 10) · Sunderland annoncé gagnant (41 %) · 1,3 but attendu pour Sunderland"
+     "why": "6 buts et 2 passes en 15 matchs · 10 derniers matchs : 3 buts, 1 passe · Chelsea favori (45 %) · 2,3 buts attendus pour Chelsea"
     },
     "decisive": {
      "market": "dec",
-     "label": "Wilson Isidor buteur ou passeur",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
-     "stars": 1,
-     "player": "Wilson Isidor",
-     "team": "Sunderland",
-     "base": [
-      13,
-      3,
-      0
-     ],
-     "pid": "265915",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "3 buts et 0 passe en 13 matchs · 10 derniers matchs : 2 buts, 0 passe (joué 7 sur 10) · Sunderland annoncé gagnant (41 %) · 1,3 but attendu pour Sunderland"
-    }
-   }
-  },
-  {
-   "id": "foot-401874785",
-   "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "time": "15:00",
-   "home": "Torino",
-   "away": "Cagliari",
-   "state": "post",
-   "xgH": 1.57,
-   "xgA": 0.89,
-   "pH": 53,
-   "pD": 25,
-   "pA": 21,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Torino ou nul",
-     "p": 0.7872,
-     "prob": 79,
-     "fair": 1.27,
-     "stars": 4,
-     "why": "10 derniers matchs : Torino 16 marqués / 17 encaissés · Cagliari 6 / 19"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Torino",
-     "p": 0.5333,
-     "prob": 53,
-     "fair": 1.88,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1346,
-     "prob": 13,
-     "fair": 7.43,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "htft_h",
-     "label": "Torino mène à la mi-temps et gagne le match",
-     "p": 0.3271,
-     "prob": 33,
-     "fair": 3.06,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Ché Adams marque",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
-     "stars": 1,
-     "player": "Ché Adams",
-     "team": "Torino",
-     "pid": "213725",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe · Torino favori (53 %) · 1,6 buts attendus pour Torino"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Ché Adams buteur ou passeur",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
-     "stars": 1,
-     "player": "Ché Adams",
-     "team": "Torino",
-     "base": [
-      13,
-      6,
-      0
-     ],
-     "pid": "213725",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 0 passe en 13 matchs · 10 derniers matchs : 4 buts, 0 passe · Torino favori (53 %) · 1,6 buts attendus pour Torino"
-    }
-   }
-  },
-  {
-   "id": "foot-401875118",
-   "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-12-20T14:00:00+00:00",
-   "time": "15:00",
-   "home": "Venezia",
-   "away": "Monza",
-   "state": "post",
-   "xgH": 1.2,
-   "xgA": 1.32,
-   "pH": 34,
-   "pD": 27,
-   "pA": 39,
-   "edate": "20261220",
-   "picks": {
-    "winner": {
-     "market": "2",
-     "label": "Victoire Monza",
-     "p": 0.3941,
-     "prob": 39,
-     "fair": 2.54,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1058,
-     "prob": 11,
-     "fair": 9.45,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "scw",
-     "label": "Gustavo Varela marque et Monza gagne",
-     "p": 0.2873,
-     "prob": 29,
-     "fair": 3.48,
-     "stars": 1,
-     "player": "Gustavo Varela",
-     "team": "Monza",
-     "side": "a"
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Gustavo Varela marque",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
-     "stars": 1,
-     "player": "Gustavo Varela",
-     "team": "Monza",
-     "pid": "384482",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "12 buts et 1 passe en 14 matchs · 10 derniers matchs : 9 buts, 1 passe · Monza annoncé gagnant (39 %) · 1,3 but attendu pour Monza"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Gustavo Varela buteur ou passeur",
-     "p": 0.53,
-     "prob": 53,
-     "fair": 1.89,
-     "stars": 2,
-     "player": "Gustavo Varela",
-     "team": "Monza",
-     "base": [
-      14,
-      12,
-      1
-     ],
-     "pid": "384482",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "12 buts et 1 passe en 14 matchs · 10 derniers matchs : 9 buts, 1 passe · Monza annoncé gagnant (39 %) · 1,3 but attendu pour Monza"
-    }
-   }
-  },
-  {
-   "id": "foot-401884697",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-12-20T14:30:00+00:00",
-   "time": "15:30",
-   "home": "Freiburg",
-   "away": "Stuttgart",
-   "state": "post",
-   "xgH": 1.75,
-   "xgA": 1.14,
-   "pH": 51,
-   "pD": 24,
-   "pA": 25,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Freiburg ou nul",
-     "p": 0.7509,
-     "prob": 75,
-     "fair": 1.33,
-     "stars": 4,
-     "why": "10 derniers matchs : Freiburg 18 marqués / 13 encaissés · Stuttgart 15 / 15"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Freiburg",
-     "p": 0.5148,
-     "prob": 51,
-     "fair": 1.94,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.0973,
-     "prob": 10,
-     "fair": 10.28,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "wh_o25",
-     "label": "Freiburg gagne et plus de 2,5 buts",
-     "p": 0.3328,
-     "prob": 33,
-     "fair": 3.01,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Igor Matanovic marque",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
-     "stars": 1,
-     "player": "Igor Matanovic",
-     "team": "Freiburg",
-     "pid": "310883",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "8 buts et 1 passe en 13 matchs · 10 derniers matchs : 5 buts, 0 passe · Freiburg favori (51 %) · 1,7 buts attendus pour Freiburg"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Igor Matanovic buteur ou passeur",
+     "label": "Morgan Rogers buteur ou passeur",
      "p": 0.43,
      "prob": 43,
      "fair": 2.33,
      "stars": 1,
-     "player": "Igor Matanovic",
-     "team": "Freiburg",
+     "player": "Morgan Rogers",
+     "team": "Chelsea",
      "base": [
-      13,
-      8,
-      1
+      15,
+      6,
+      2
      ],
-     "pid": "310883",
-     "stats_league": "ger.1",
+     "pid": "265653",
+     "stats_league": "eng.1",
      "season": 2026,
-     "why": "8 buts et 1 passe en 13 matchs · 10 derniers matchs : 5 buts, 0 passe · Freiburg favori (51 %) · 1,7 buts attendus pour Freiburg"
+     "why": "6 buts et 2 passes en 15 matchs · 10 derniers matchs : 3 buts, 1 passe · Chelsea favori (45 %) · 2,3 buts attendus pour Chelsea"
     }
    }
   },
   {
-   "id": "foot-401882764",
+   "id": "foot-401882765",
    "sport": "foot",
    "league": "LaLiga",
    "code": "esp.1",
-   "kickoff": "2026-12-20T15:15:00+00:00",
-   "time": "16:15",
-   "home": "Celta Vigo",
-   "away": "Atlético",
-   "state": "post",
-   "xgH": 0.97,
-   "xgA": 1.33,
-   "pH": 27,
-   "pD": 28,
-   "pA": 45,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Atlético",
-     "p": 0.7271,
-     "prob": 73,
-     "fair": 1.38,
-     "stars": 4,
-     "why": "10 derniers matchs : Celta Vigo 11 marqués / 13 encaissés · Atlético 21 / 15"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Atlético",
-     "p": 0.4493,
-     "prob": 45,
-     "fair": 2.23,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1332,
-     "prob": 13,
-     "fair": 7.51,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Atlético gagne sans encaisser de but",
-     "p": 0.2785,
-     "prob": 28,
-     "fair": 3.59,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Álex Baena marque",
-     "p": 0.2,
-     "prob": 20,
-     "fair": 5.0,
-     "stars": 1,
-     "player": "Álex Baena",
-     "team": "Atlético",
-     "pid": "297373",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "7 buts et 4 passes en 16 matchs · 10 derniers matchs : 3 buts, 2 passes (joué 8 sur 10) · Atlético annoncé gagnant (45 %) · 1,3 but attendu pour Atlético"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Álex Baena buteur ou passeur",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
-     "stars": 1,
-     "player": "Álex Baena",
-     "team": "Atlético",
-     "base": [
-      16,
-      7,
-      4
-     ],
-     "pid": "297373",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "7 buts et 4 passes en 16 matchs · 10 derniers matchs : 3 buts, 2 passes (joué 8 sur 10) · Atlético annoncé gagnant (45 %) · 1,3 but attendu pour Atlético"
-    }
-   }
-  },
-  {
-   "id": "foot-401879204",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-20T16:30:00+00:00",
-   "time": "17:30",
-   "home": "Arsenal",
-   "away": "Man Utd",
-   "state": "post",
-   "xgH": 2.65,
-   "xgA": 0.76,
-   "pH": 78,
-   "pD": 14,
-   "pA": 8,
-   "edate": "20261220",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "time": "21:00",
+   "home": "Athletic",
+   "away": "Betis",
+   "state": "pre",
+   "xgH": 1.87,
+   "xgA": 1.49,
+   "pH": 47,
+   "pD": 22,
+   "pA": 31,
+   "edate": "20261221",
    "picks": {
     "main": {
      "market": "1N",
-     "label": "Arsenal ou nul",
-     "p": 0.9179,
-     "prob": 92,
-     "fair": 1.09,
-     "stars": 5,
-     "why": "10 derniers matchs : Arsenal 17 marqués / 8 encaissés · Man Utd 11 / 24"
+     "label": "Athletic ou nul",
+     "p": 0.6916,
+     "prob": 69,
+     "fair": 1.45,
+     "stars": 3,
+     "why": "10 derniers matchs : Athletic 19 marqués / 11 encaissés · Betis 20 / 17"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Arsenal",
-     "p": 0.7768,
-     "prob": 78,
-     "fair": 1.29,
-     "stars": 4
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-0",
-     "p": 0.1165,
-     "prob": 12,
-     "fair": 8.58,
-     "stars": 1,
-     "value": "2-0"
-    },
-    "fun": {
-     "market": "scw",
-     "label": "Kai Havertz marque et Arsenal gagne",
-     "p": 0.3784,
-     "prob": 38,
-     "fair": 2.64,
-     "stars": 1,
-     "player": "Kai Havertz",
-     "team": "Arsenal",
-     "side": "h"
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Kai Havertz marque",
-     "p": 0.42,
-     "prob": 42,
-     "fair": 2.38,
-     "stars": 1,
-     "player": "Kai Havertz",
-     "team": "Arsenal",
-     "pid": "231182",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 4 buts, 1 passe · Arsenal favori (78 %) · 2,7 buts attendus pour Arsenal"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Kai Havertz buteur ou passeur",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
-     "player": "Kai Havertz",
-     "team": "Arsenal",
-     "base": [
-      15,
-      5,
-      1
-     ],
-     "pid": "231182",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 4 buts, 1 passe · Arsenal favori (78 %) · 2,7 buts attendus pour Arsenal"
-    }
-   }
-  },
-  {
-   "id": "foot-401884694",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-12-20T16:30:00+00:00",
-   "time": "17:30",
-   "home": "Union Berlin",
-   "away": "Hoffenheim",
-   "state": "post",
-   "xgH": 1.04,
-   "xgA": 1.55,
-   "pH": 25,
-   "pD": 25,
-   "pA": 49,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Hoffenheim",
-     "p": 0.7461,
-     "prob": 75,
-     "fair": 1.34,
-     "stars": 4,
-     "why": "10 derniers matchs : Union Berlin 7 marqués / 22 encaissés · Hoffenheim 14 / 17"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Hoffenheim",
-     "p": 0.492,
-     "prob": 49,
-     "fair": 2.03,
+     "label": "Victoire Athletic",
+     "p": 0.4679,
+     "prob": 47,
+     "fair": 2.14,
      "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1163,
-     "prob": 12,
-     "fair": 8.6,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "htft_a",
-     "label": "Hoffenheim mène à la mi-temps et gagne le match",
-     "p": 0.2995,
-     "prob": 30,
-     "fair": 3.34,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Adam Hlozek marque",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
-     "stars": 1,
-     "player": "Adam Hlozek",
-     "team": "Hoffenheim",
-     "pid": "292169",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "4 buts et 1 passe en 13 matchs · 10 derniers matchs : 3 buts, 1 passe · Hoffenheim favori (49 %) · 1,6 buts attendus pour Hoffenheim"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Adam Hlozek buteur ou passeur",
-     "p": 0.32,
-     "prob": 32,
-     "fair": 3.12,
-     "stars": 1,
-     "player": "Adam Hlozek",
-     "team": "Hoffenheim",
-     "base": [
-      13,
-      4,
-      1
-     ],
-     "pid": "292169",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "4 buts et 1 passe en 13 matchs · 10 derniers matchs : 3 buts, 1 passe · Hoffenheim favori (49 %) · 1,6 buts attendus pour Hoffenheim"
-    }
-   }
-  },
-  {
-   "id": "foot-401875045",
-   "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-12-20T17:00:00+00:00",
-   "time": "18:00",
-   "home": "Genoa",
-   "away": "Udinese",
-   "state": "post",
-   "xgH": 1.85,
-   "xgA": 1.09,
-   "pH": 55,
-   "pD": 23,
-   "pA": 22,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Genoa ou nul",
-     "p": 0.7783,
-     "prob": 78,
-     "fair": 1.28,
-     "stars": 4,
-     "why": "10 derniers matchs : Genoa 12 marqués / 15 encaissés · Udinese 8 / 22"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Genoa",
-     "p": 0.5515,
-     "prob": 55,
-     "fair": 1.81,
-     "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0986,
-     "prob": 10,
-     "fair": 10.14,
+     "p": 0.0905,
+     "prob": 9,
+     "fair": 11.05,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_o25",
-     "label": "Genoa gagne et plus de 2,5 buts",
-     "p": 0.3634,
-     "prob": 36,
-     "fair": 2.75,
+     "label": "Athletic gagne et plus de 2,5 buts",
+     "p": 0.3423,
+     "prob": 34,
+     "fair": 2.92,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Milutin Osmajic marque",
-     "p": 0.45,
-     "prob": 45,
-     "fair": 2.22,
-     "stars": 1,
-     "player": "Milutin Osmajic",
-     "team": "Genoa",
-     "pid": "275444",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 1 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe · Genoa favori (55 %) · 1,9 buts attendus pour Genoa"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Milutin Osmajic buteur ou passeur",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
-     "stars": 2,
-     "player": "Milutin Osmajic",
-     "team": "Genoa",
-     "base": [
-      14,
-      6,
-      1
-     ],
-     "pid": "275444",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "6 buts et 1 passe en 14 matchs · 10 derniers matchs : 3 buts, 0 passe · Genoa favori (55 %) · 1,9 buts attendus pour Genoa"
-    }
-   }
-  },
-  {
-   "id": "foot-401882766",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-12-20T17:30:00+00:00",
-   "time": "18:30",
-   "home": "Alavés",
-   "away": "Elche",
-   "state": "post",
-   "xgH": 1.6,
-   "xgA": 0.97,
-   "pH": 52,
-   "pD": 25,
-   "pA": 23,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Alavés ou nul",
-     "p": 0.7699,
-     "prob": 77,
-     "fair": 1.3,
-     "stars": 4,
-     "why": "10 derniers matchs : Alavés 14 marqués / 18 encaissés · Elche 9 / 10"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Alavés",
-     "p": 0.5197,
-     "prob": 52,
-     "fair": 1.92,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.122,
-     "prob": 12,
-     "fair": 8.2,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "htft_h",
-     "label": "Alavés mène à la mi-temps et gagne le match",
-     "p": 0.319,
-     "prob": 32,
-     "fair": 3.13,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Lucas Boyé marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
-     "stars": 1,
-     "player": "Lucas Boyé",
-     "team": "Alavés",
-     "pid": "207236",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "7 buts et 1 passe en 13 matchs · 10 derniers matchs : 4 buts, 1 passe (joué 8 sur 10) · Alavés favori (52 %) · 1,6 buts attendus pour Alavés"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Lucas Boyé buteur ou passeur",
-     "p": 0.39,
-     "prob": 39,
-     "fair": 2.56,
-     "stars": 1,
-     "player": "Lucas Boyé",
-     "team": "Alavés",
-     "base": [
-      13,
-      7,
-      1
-     ],
-     "pid": "207236",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "7 buts et 1 passe en 13 matchs · 10 derniers matchs : 4 buts, 1 passe (joué 8 sur 10) · Alavés favori (52 %) · 1,6 buts attendus pour Alavés"
-    }
-   }
-  },
-  {
-   "id": "foot-401882761",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-12-20T17:30:00+00:00",
-   "time": "18:30",
-   "home": "Getafe",
-   "away": "Levante",
-   "state": "post",
-   "xgH": 0.96,
-   "xgA": 1.17,
-   "pH": 30,
-   "pD": 29,
-   "pA": 41,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Levante",
-     "p": 0.7018,
-     "prob": 70,
-     "fair": 1.42,
-     "stars": 4,
-     "why": "10 derniers matchs : Getafe 5 marqués / 19 encaissés · Levante 14 / 18"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Levante",
-     "p": 0.4073,
-     "prob": 41,
-     "fair": 2.46,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1391,
-     "prob": 14,
-     "fair": 7.19,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Levante gagne sans encaisser de but",
-     "p": 0.2648,
-     "prob": 26,
-     "fair": 3.78,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Roger Brugué marque",
-     "p": 0.19,
-     "prob": 19,
-     "fair": 5.26,
-     "stars": 1,
-     "player": "Roger Brugué",
-     "team": "Levante",
-     "pid": "267591",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · Levante annoncé gagnant (41 %) · 1,2 but attendu pour Levante"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Roger Brugué buteur ou passeur",
-     "p": 0.24,
-     "prob": 24,
-     "fair": 4.17,
-     "stars": 1,
-     "player": "Roger Brugué",
-     "team": "Levante",
-     "base": [
-      15,
-      5,
-      1
-     ],
-     "pid": "267591",
-     "stats_league": "esp.1",
-     "season": 2026,
-     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · Levante annoncé gagnant (41 %) · 1,2 but attendu pour Levante"
-    }
-   }
-  },
-  {
-   "id": "foot-401884693",
-   "sport": "foot",
-   "league": "Bundesliga",
-   "code": "ger.1",
-   "kickoff": "2026-12-20T18:30:00+00:00",
-   "time": "19:30",
-   "home": "Schalke",
-   "away": "Gladbach",
-   "state": "post",
-   "xgH": 1.23,
-   "xgA": 1.14,
-   "pH": 38,
-   "pD": 28,
-   "pA": 34,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Schalke ou nul",
-     "p": 0.6632,
-     "prob": 66,
-     "fair": 1.51,
-     "stars": 3,
-     "why": "10 derniers matchs : Schalke 6 marqués / 17 encaissés · Gladbach 15 / 22"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Schalke",
-     "p": 0.3849,
-     "prob": 38,
-     "fair": 2.6,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1154,
-     "prob": 12,
-     "fair": 8.67,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "wh_nil",
-     "label": "Schalke gagne sans encaisser de but",
-     "p": 0.2276,
-     "prob": 23,
-     "fair": 4.39,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Kenan Karaman marque",
-     "p": 0.23,
-     "prob": 23,
-     "fair": 4.35,
-     "stars": 1,
-     "player": "Kenan Karaman",
-     "team": "Schalke",
-     "pid": "188057",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Schalke annoncé gagnant (38 %) · 1,2 but attendu pour Schalke"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Kenan Karaman buteur ou passeur",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
-     "stars": 1,
-     "player": "Kenan Karaman",
-     "team": "Schalke",
-     "base": [
-      11,
-      2,
-      1
-     ],
-     "pid": "188057",
-     "stats_league": "ger.1",
-     "season": 2026,
-     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Schalke annoncé gagnant (38 %) · 1,2 but attendu pour Schalke"
-    }
-   }
-  },
-  {
-   "id": "foot-401874777",
-   "sport": "foot",
-   "league": "Serie A",
-   "code": "ita.1",
-   "kickoff": "2026-12-20T19:45:00+00:00",
-   "time": "20:45",
-   "home": "Atalanta",
-   "away": "Napoli",
-   "state": "post",
-   "xgH": 1.65,
-   "xgA": 1.27,
-   "pH": 46,
-   "pD": 24,
-   "pA": 29,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Atalanta ou nul",
-     "p": 0.7054,
-     "prob": 71,
-     "fair": 1.42,
-     "stars": 4,
-     "why": "10 derniers matchs : Atalanta 23 marqués / 20 encaissés · Napoli 13 / 10"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Atalanta",
-     "p": 0.4631,
-     "prob": 46,
-     "fair": 2.16,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 2-1",
-     "p": 0.0932,
-     "prob": 9,
-     "fair": 10.73,
-     "stars": 1,
-     "value": "2-1"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3331,
-     "prob": 33,
-     "fair": 3.0,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Nikola Krstovic marque",
-     "p": 0.42,
-     "prob": 42,
-     "fair": 2.38,
-     "stars": 1,
-     "player": "Nikola Krstovic",
-     "team": "Atalanta",
-     "pid": "258158",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "10 buts et 2 passes en 15 matchs · 10 derniers matchs : 8 buts, 1 passe · Atalanta favori (46 %) · 1,6 buts attendus pour Atalanta"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Nikola Krstovic buteur ou passeur",
-     "p": 0.48,
-     "prob": 48,
-     "fair": 2.08,
-     "stars": 1,
-     "player": "Nikola Krstovic",
-     "team": "Atalanta",
-     "base": [
-      15,
-      10,
-      2
-     ],
-     "pid": "258158",
-     "stats_league": "ita.1",
-     "season": 2026,
-     "why": "10 buts et 2 passes en 15 matchs · 10 derniers matchs : 8 buts, 1 passe · Atalanta favori (46 %) · 1,6 buts attendus pour Atalanta"
-    }
-   }
-  },
-  {
-   "id": "foot-401882763",
-   "sport": "foot",
-   "league": "LaLiga",
-   "code": "esp.1",
-   "kickoff": "2026-12-20T20:00:00+00:00",
-   "time": "21:00",
-   "home": "Deportivo",
-   "away": "Real Madrid",
-   "state": "post",
-   "xgH": 0.88,
-   "xgA": 2.15,
-   "pH": 14,
-   "pD": 19,
-   "pA": 66,
-   "edate": "20261220",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Real Madrid",
-     "p": 0.8578,
-     "prob": 86,
-     "fair": 1.17,
-     "stars": 5,
-     "why": "10 derniers matchs : Deportivo 11 marqués / 17 encaissés · Real Madrid 26 / 6"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Real Madrid",
-     "p": 0.6642,
-     "prob": 66,
-     "fair": 1.51,
-     "stars": 3
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-2",
-     "p": 0.1118,
-     "prob": 11,
-     "fair": 8.94,
-     "stars": 1,
-     "value": "0-2"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Real Madrid gagne sans encaisser de but",
-     "p": 0.3666,
+     "label": "Álex Berenguer marque",
+     "p": 0.37,
      "prob": 37,
-     "fair": 2.73,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Kylian Mbappé marque",
-     "p": 0.52,
-     "prob": 52,
-     "fair": 1.92,
-     "stars": 2,
-     "player": "Kylian Mbappé",
-     "team": "Real Madrid",
-     "pid": "231388",
+     "fair": 2.7,
+     "stars": 1,
+     "player": "Álex Berenguer",
+     "team": "Athletic",
+     "pid": "209579",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "15 buts et 3 passes en 17 matchs · 10 derniers matchs : 10 buts, 2 passes · Real Madrid favori (66 %) · 2,1 buts attendus pour Real Madrid"
+     "why": "6 buts et 6 passes en 16 matchs · 10 derniers matchs : 5 buts, 5 passes · Athletic favori (47 %) · 1,9 buts attendus pour Athletic"
     },
     "decisive": {
      "market": "dec",
-     "label": "Kylian Mbappé buteur ou passeur",
+     "label": "Álex Berenguer buteur ou passeur",
      "p": 0.59,
      "prob": 59,
      "fair": 1.69,
      "stars": 2,
-     "player": "Kylian Mbappé",
-     "team": "Real Madrid",
+     "player": "Álex Berenguer",
+     "team": "Athletic",
      "base": [
-      17,
-      15,
-      3
+      16,
+      6,
+      6
      ],
-     "pid": "231388",
+     "pid": "209579",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "15 buts et 3 passes en 17 matchs · 10 derniers matchs : 10 buts, 2 passes · Real Madrid favori (66 %) · 2,1 buts attendus pour Real Madrid"
+     "why": "6 buts et 6 passes en 16 matchs · 10 derniers matchs : 5 buts, 5 passes · Athletic favori (47 %) · 1,9 buts attendus pour Athletic"
     }
    }
   },
@@ -1749,7 +459,7 @@
    "time": "00:00",
    "home": "Buffalo Sabres",
    "away": "Los Angeles Kings",
-   "state": "PRE",
+   "state": "LIVE",
    "xgH": 2.94,
    "xgA": 3.06,
    "pH": 40,
@@ -1779,7 +489,7 @@
     "fun": {
      "market": "a2",
      "label": "Los Angeles Kings gagne par 2 buts d'écart ou plus",
-     "p": 0.3189,
+     "p": 0.319,
      "prob": 32,
      "fair": 3.14,
      "stars": 1
@@ -2091,14 +801,20 @@
   }
  ],
  "summary": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "yesterday": {
-   "n": 266,
-   "ok": 143
+   "n": 121,
+   "ok": 70
   },
-  "foot": 17,
+  "foot": 2,
   "nhl": 9,
   "top": [
+   {
+    "label": "Plus de 2,5 buts",
+    "prob": 82,
+    "time": "21:00",
+    "match": "Chelsea – Aston Villa"
+   },
    {
     "label": "Connor McDavid : au moins 1 point",
     "prob": 79,
@@ -2108,12 +824,6 @@
    {
     "label": "Victoire Colorado Avalanche",
     "prob": 76,
-    "time": "02:00",
-    "match": "Colorado Avalanche – Seattle Kraken"
-   },
-   {
-    "label": "Martin Necas : au moins 1 point",
-    "prob": 70,
     "time": "02:00",
     "match": "Colorado Avalanche – Seattle Kraken"
    }
