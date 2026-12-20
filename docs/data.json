@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:01+01:00",
+ "generated": "2026-12-20T23:26+01:00",
  "date": "2026-12-20",
  "nhl_date": "2026-12-20",
  "foot": [
@@ -6189,10 +6189,10 @@
       "n": 10,
       "gp": 10,
       "g": 2,
-      "a": 1
+      "a": 0
      },
      "p_goal": 11,
-     "p_dec": 20,
+     "p_dec": 18,
      "pid": "297353",
      "stats_league": "esp.1",
      "season": 2026
@@ -6212,8 +6212,28 @@
       "a": 0
      },
      "p_goal": 7,
-     "p_dec": 10,
+     "p_dec": 11,
      "pid": "312392",
+     "stats_league": "esp.1",
+     "season": 2026
+    },
+    {
+     "name": "Giacomo Quagliata",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Deportivo",
+     "goals": 1,
+     "assists": 0,
+     "apps": 16,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "275924",
      "stats_league": "esp.1",
      "season": 2026
     },
@@ -6236,26 +6256,6 @@
      "pid": "324166",
      "stats_league": "esp.1",
      "season": 2026
-    },
-    {
-     "name": "Giacomo Quagliata",
-     "pos": "Défenseur",
-     "side": "h",
-     "team": "Deportivo",
-     "goals": 1,
-     "assists": 0,
-     "apps": 16,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 5,
-     "p_dec": 6,
-     "pid": "275924",
-     "stats_league": "esp.1",
-     "season": 2026
     }
    ],
    "squad_a": [
@@ -6270,11 +6270,11 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 8,
-      "a": 1
+      "g": 10,
+      "a": 2
      },
-     "p_goal": 50,
-     "p_dec": 57,
+     "p_goal": 52,
+     "p_dec": 59,
      "pid": "231388",
      "stats_league": "esp.1",
      "season": 2026
@@ -6291,10 +6291,10 @@
       "n": 10,
       "gp": 10,
       "g": 4,
-      "a": 5
+      "a": 6
      },
      "p_goal": 23,
-     "p_dec": 47,
+     "p_dec": 48,
      "pid": "310452",
      "stats_league": "esp.1",
      "season": 2026
@@ -6310,11 +6310,11 @@
      "l10": {
       "n": 10,
       "gp": 9,
-      "g": 2,
+      "g": 3,
       "a": 4
      },
-     "p_goal": 19,
-     "p_dec": 41,
+     "p_goal": 21,
+     "p_dec": 42,
      "pid": "291281",
      "stats_league": "esp.1",
      "season": 2026
@@ -6330,11 +6330,11 @@
      "l10": {
       "n": 10,
       "gp": 9,
-      "g": 3,
+      "g": 2,
       "a": 2
      },
-     "p_goal": 18,
-     "p_dec": 30,
+     "p_goal": 16,
+     "p_dec": 28,
      "pid": "402479",
      "stats_league": "esp.1",
      "season": 2026
@@ -6353,7 +6353,7 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 16,
+     "p_goal": 15,
      "p_dec": 24,
      "pid": "252107",
      "stats_league": "esp.1",
@@ -6373,7 +6373,7 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 16,
+     "p_goal": 15,
      "p_dec": 16,
      "pid": "380286",
      "stats_league": "esp.1",
@@ -6383,8 +6383,8 @@
    "ctx": [
     "Deportivo : 13e, 19 points, 20 buts marqués et 27 encaissés en 17 matchs.",
     "Real Madrid : 2e, 43 points, 47 buts marqués et 14 encaissés en 18 matchs.",
-    "Deportivo : 11 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Real Madrid : 26 buts marqués et 6 encaissés sur ses 10 derniers matchs de championnat."
+    "Deportivo : 10 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
+    "Real Madrid : 28 buts marqués et 6 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Real Madrid est nettement favori (66 %).",
    "stakes": "Real Madrid (2e) défend une place qualificative pour la Ligue des champions.",
@@ -6416,25 +6416,14 @@
      "value": "0-2"
     },
     "fun": {
-     "market": "scw",
-     "label": "Kylian Mbappé marque et Real Madrid gagne",
-     "p": 0.4115,
-     "prob": 41,
-     "fair": 2.43,
-     "stars": 1,
-     "player": "Kylian Mbappé",
-     "team": "Real Madrid",
-     "side": "a"
+     "market": "wa_nil",
+     "label": "Real Madrid gagne sans encaisser de but",
+     "p": 0.3666,
+     "prob": 37,
+     "fair": 2.73,
+     "stars": 1
     },
     "fun_alt": [
-     {
-      "market": "wa_nil",
-      "label": "Real Madrid gagne sans encaisser de but",
-      "p": 0.3666,
-      "prob": 37,
-      "fair": 2.73,
-      "stars": 1
-     },
      {
       "market": "o35",
       "label": "Plus de 3,5 buts",
@@ -6442,28 +6431,36 @@
       "prob": 36,
       "fair": 2.79,
       "stars": 1
+     },
+     {
+      "market": "wa_btts",
+      "label": "Real Madrid gagne et les deux équipes marquent",
+      "p": 0.2976,
+      "prob": 30,
+      "fair": 3.36,
+      "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Kylian Mbappé marque",
-     "p": 0.5,
-     "prob": 50,
-     "fair": 2.0,
+     "p": 0.52,
+     "prob": 52,
+     "fair": 1.92,
      "stars": 2,
      "player": "Kylian Mbappé",
      "team": "Real Madrid",
      "pid": "231388",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "15 buts et 3 passes en 17 matchs · 10 derniers matchs : 8 buts, 1 passe · Real Madrid favori (66 %) · 2,1 buts attendus pour Real Madrid"
+     "why": "15 buts et 3 passes en 17 matchs · 10 derniers matchs : 10 buts, 2 passes · Real Madrid favori (66 %) · 2,1 buts attendus pour Real Madrid"
     },
     "decisive": {
      "market": "dec",
      "label": "Kylian Mbappé buteur ou passeur",
-     "p": 0.57,
-     "prob": 57,
-     "fair": 1.75,
+     "p": 0.59,
+     "prob": 59,
+     "fair": 1.69,
      "stars": 2,
      "player": "Kylian Mbappé",
      "team": "Real Madrid",
@@ -6475,7 +6472,7 @@
      "pid": "231388",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "15 buts et 3 passes en 17 matchs · 10 derniers matchs : 8 buts, 1 passe · Real Madrid favori (66 %) · 2,1 buts attendus pour Real Madrid"
+     "why": "15 buts et 3 passes en 17 matchs · 10 derniers matchs : 10 buts, 2 passes · Real Madrid favori (66 %) · 2,1 buts attendus pour Real Madrid"
     }
    },
    "second": {
@@ -7274,8 +7271,8 @@
    "league": "NHL",
    "kickoff": "2026-12-20T22:00:00+00:00",
    "time": "23:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Detroit Red Wings",
    "away": "Tampa Bay Lightning",
    "rec_h": "12-18-5 · 8e Atlantic · 1 défaite de suite",
@@ -7287,7 +7284,7 @@
    "pA": 50,
    "source": "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés",
    "xgH": 2.9,
-   "xgA": 3.39,
+   "xgA": 3.4,
    "total": 6.3,
    "scores": [
     "2-3",
@@ -7575,7 +7572,6 @@
     "Detroit Red Wings : 91 buts marqués et 111 encaissés en 35 matchs.",
     "Tampa Bay Lightning : 113 buts marqués et 105 encaissés en 35 matchs.",
     "Tampa Bay Lightning a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Gardien probable de Detroit Red Wings : John Gibson (85,6 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 9 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Tampa Bay Lightning est favori (57 % en comptant la prolongation).",
@@ -7585,7 +7581,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6002,
+     "p": 0.6003,
      "prob": 60,
      "fair": 1.67,
      "stars": 3,
@@ -7665,8 +7661,8 @@
    "league": "NHL",
    "kickoff": "2026-12-20T22:00:00+00:00",
    "time": "23:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Winnipeg Jets",
    "away": "Dallas Stars",
    "rec_h": "18-14-5 · 7e Central · 2 victoires de suite",
@@ -7967,7 +7963,6 @@
     "Winnipeg Jets a joué hier soir : deuxième match en deux soirs, fatigue probable.",
     "Dallas Stars : 103 buts marqués et 92 encaissés en 34 matchs.",
     "Dallas Stars a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Gardien probable de Dallas Stars : Casey DeSmith (87,1 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 4 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
@@ -7994,7 +7989,7 @@
     "fun": {
      "market": "o65",
      "label": "Plus de 6,5 buts",
-     "p": 0.405,
+     "p": 0.4051,
      "prob": 41,
      "fair": 2.47,
      "stars": 1
@@ -49082,7 +49077,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 7,
+   "ok": 5,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95001 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
