@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:40+01:00",
+ "generated": "2026-12-20T15:05+01:00",
  "date": "2026-12-20",
  "matches": [
   {
@@ -188,7 +188,7 @@
    "time": "15:00",
    "home": "Brighton",
    "away": "Ipswich",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.26,
    "xgA": 0.61,
    "pH": 75,
@@ -216,7 +216,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.145,
+     "p": 0.1449,
      "prob": 14,
      "fair": 6.9,
      "stars": 1,
@@ -276,7 +276,7 @@
    "time": "15:00",
    "home": "Nottm Forest",
    "away": "Everton",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.35,
    "xgA": 1.1,
    "pH": 42,
@@ -313,9 +313,9 @@
     "fun": {
      "market": "htft_h",
      "label": "Nottm Forest mène à la mi-temps et gagne le match",
-     "p": 0.251,
+     "p": 0.2509,
      "prob": 25,
-     "fair": 3.98,
+     "fair": 3.99,
      "stars": 1
     },
     "player": {
@@ -364,7 +364,7 @@
    "time": "15:00",
    "home": "Sunderland",
    "away": "C Palace",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.28,
    "xgA": 1.09,
    "pH": 41,
@@ -394,14 +394,14 @@
      "label": "Score exact 1-0",
      "p": 0.1197,
      "prob": 12,
-     "fair": 8.36,
+     "fair": 8.35,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Sunderland gagne sans encaisser de but",
-     "p": 0.2431,
+     "p": 0.2432,
      "prob": 24,
      "fair": 4.11,
      "stars": 1
@@ -452,7 +452,7 @@
    "time": "15:00",
    "home": "Torino",
    "away": "Cagliari",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.57,
    "xgA": 0.89,
    "pH": 53,
@@ -480,16 +480,16 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1347,
+     "p": 0.1346,
      "prob": 13,
-     "fair": 7.42,
+     "fair": 7.43,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "htft_h",
      "label": "Torino mène à la mi-temps et gagne le match",
-     "p": 0.327,
+     "p": 0.3271,
      "prob": 33,
      "fair": 3.06,
      "stars": 1
@@ -540,7 +540,7 @@
    "time": "15:00",
    "home": "Venezia",
    "away": "Monza",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.2,
    "xgA": 1.32,
    "pH": 34,
@@ -2102,12 +2102,6 @@
   "nhl": 9,
   "top": [
    {
-    "label": "Brighton ou nul",
-    "prob": 92,
-    "time": "15:00",
-    "match": "Brighton – Ipswich"
-   },
-   {
     "label": "Arsenal ou nul",
     "prob": 91,
     "time": "17:30",
@@ -2118,6 +2112,12 @@
     "prob": 87,
     "time": "21:00",
     "match": "Deportivo – Real Madrid"
+   },
+   {
+    "label": "Connor McDavid : au moins 1 point",
+    "prob": 79,
+    "time": "01:00",
+    "match": "Edmonton Oilers – Anaheim Ducks"
    }
   ]
  }
