@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:21+01:00",
+ "generated": "2026-12-20T17:46+01:00",
  "date": "2026-12-20",
  "matches": [
   {
@@ -610,7 +610,7 @@
    "time": "15:30",
    "home": "Freiburg",
    "away": "Stuttgart",
-   "state": "in",
+   "state": "post",
    "xgH": 1.75,
    "xgA": 1.14,
    "pH": 51,
@@ -654,38 +654,36 @@
     },
     "player": {
      "market": "scorer",
-     "label": "Yuito Suzuki marque",
-     "p": 0.28,
-     "prob": 28,
-     "fair": 3.57,
+     "label": "Igor Matanovic marque",
+     "p": 0.4,
+     "prob": 40,
+     "fair": 2.5,
      "stars": 1,
-     "player": "Yuito Suzuki",
+     "player": "Igor Matanovic",
      "team": "Freiburg",
-     "lineup": "start",
-     "pid": "303031",
+     "pid": "310883",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 9 sur 10) · titulaire · Freiburg favori (51 %) · 1,7 buts attendus pour Freiburg"
+     "why": "8 buts et 1 passe en 13 matchs · 10 derniers matchs : 5 buts, 0 passe · Freiburg favori (51 %) · 1,7 buts attendus pour Freiburg"
     },
     "decisive": {
      "market": "dec",
-     "label": "Yuito Suzuki buteur ou passeur",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
+     "label": "Igor Matanovic buteur ou passeur",
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
      "stars": 1,
-     "player": "Yuito Suzuki",
+     "player": "Igor Matanovic",
      "team": "Freiburg",
      "base": [
-      12,
-      6,
-      0
+      13,
+      8,
+      1
      ],
-     "lineup": "start",
-     "pid": "303031",
+     "pid": "310883",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 12 matchs · 10 derniers matchs : 3 buts, 0 passe (joué 9 sur 10) · titulaire · Freiburg favori (51 %) · 1,7 buts attendus pour Freiburg"
+     "why": "8 buts et 1 passe en 13 matchs · 10 derniers matchs : 5 buts, 0 passe · Freiburg favori (51 %) · 1,7 buts attendus pour Freiburg"
     }
    }
   },
@@ -786,7 +784,7 @@
    "time": "17:30",
    "home": "Arsenal",
    "away": "Man Utd",
-   "state": "pre",
+   "state": "in",
    "xgH": 2.65,
    "xgA": 0.76,
    "pH": 78,
@@ -877,7 +875,7 @@
    "time": "17:30",
    "home": "Union Berlin",
    "away": "Hoffenheim",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.04,
    "xgA": 1.55,
    "pH": 25,
@@ -905,7 +903,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1162,
+     "p": 0.1163,
      "prob": 12,
      "fair": 8.6,
      "stars": 1,
@@ -914,7 +912,7 @@
     "fun": {
      "market": "htft_a",
      "label": "Hoffenheim mène à la mi-temps et gagne le match",
-     "p": 0.2994,
+     "p": 0.2995,
      "prob": 30,
      "fair": 3.34,
      "stars": 1
@@ -1054,17 +1052,17 @@
    "home": "Alavés",
    "away": "Elche",
    "state": "pre",
-   "xgH": 1.72,
-   "xgA": 1.06,
-   "pH": 53,
-   "pD": 24,
+   "xgH": 1.6,
+   "xgA": 0.97,
+   "pH": 52,
+   "pD": 25,
    "pA": 23,
    "edate": "20261220",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Alavés ou nul",
-     "p": 0.7672,
+     "p": 0.7699,
      "prob": 77,
      "fair": 1.3,
      "stars": 4,
@@ -1073,48 +1071,49 @@
     "winner": {
      "market": "1",
      "label": "Victoire Alavés",
-     "p": 0.5286,
-     "prob": 53,
-     "fair": 1.89,
+     "p": 0.5195,
+     "prob": 52,
+     "fair": 1.92,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1071,
-     "prob": 11,
-     "fair": 9.34,
+     "p": 0.1222,
+     "prob": 12,
+     "fair": 8.18,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "wh_o25",
-     "label": "Alavés gagne et plus de 2,5 buts",
-     "p": 0.3295,
-     "prob": 33,
-     "fair": 3.04,
+     "market": "htft_h",
+     "label": "Alavés mène à la mi-temps et gagne le match",
+     "p": 0.3188,
+     "prob": 32,
+     "fair": 3.14,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Lucas Boyé marque",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
+     "p": 0.32,
+     "prob": 32,
+     "fair": 3.12,
      "stars": 1,
      "player": "Lucas Boyé",
      "team": "Alavés",
+     "lineup": "start",
      "pid": "207236",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 1 passe en 13 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 8 sur 10) · Alavés favori (53 %) · 1,7 buts attendus pour Alavés"
+     "why": "7 buts et 1 passe en 13 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 8 sur 10) · titulaire · Alavés favori (52 %) · 1,6 buts attendus pour Alavés"
     },
     "decisive": {
      "market": "dec",
      "label": "Lucas Boyé buteur ou passeur",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
+     "p": 0.38,
+     "prob": 38,
+     "fair": 2.63,
      "stars": 1,
      "player": "Lucas Boyé",
      "team": "Alavés",
@@ -1123,10 +1122,11 @@
       7,
       1
      ],
+     "lineup": "start",
      "pid": "207236",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "7 buts et 1 passe en 13 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 8 sur 10) · Alavés favori (53 %) · 1,7 buts attendus pour Alavés"
+     "why": "7 buts et 1 passe en 13 matchs · 10 derniers matchs : 3 buts, 1 passe (joué 8 sur 10) · titulaire · Alavés favori (52 %) · 1,6 buts attendus pour Alavés"
     }
    }
   },
@@ -1140,67 +1140,59 @@
    "home": "Getafe",
    "away": "Levante",
    "state": "pre",
-   "xgH": 1.19,
-   "xgA": 1.29,
-   "pH": 34,
-   "pD": 27,
-   "pA": 39,
+   "xgH": 0.96,
+   "xgA": 1.17,
+   "pH": 30,
+   "pD": 29,
+   "pA": 41,
    "edate": "20261220",
    "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Levante",
-     "p": 0.6602,
-     "prob": 66,
-     "fair": 1.51,
-     "stars": 3,
-     "why": "10 derniers matchs : Getafe 5 marqués / 19 encaissés · Levante 14 / 18"
-    },
     "winner": {
      "market": "2",
      "label": "Victoire Levante",
-     "p": 0.3895,
-     "prob": 39,
-     "fair": 2.57,
+     "p": 0.4071,
+     "prob": 41,
+     "fair": 2.46,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1081,
-     "prob": 11,
-     "fair": 9.25,
+     "p": 0.1392,
+     "prob": 14,
+     "fair": 7.18,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
-     "market": "htft_a",
-     "label": "Levante mène à la mi-temps et gagne le match",
-     "p": 0.2275,
-     "prob": 23,
-     "fair": 4.39,
+     "market": "wa_nil",
+     "label": "Levante gagne sans encaisser de but",
+     "p": 0.2647,
+     "prob": 26,
+     "fair": 3.78,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Roger Brugué marque",
-     "p": 0.2,
-     "prob": 20,
-     "fair": 5.0,
+     "p": 0.18,
+     "prob": 18,
+     "fair": 5.56,
      "stars": 1,
      "player": "Roger Brugué",
      "team": "Levante",
+     "lineup": "start",
      "pid": "267591",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 1 passe · Levante annoncé gagnant (39 %) · 1,3 but attendu pour Levante"
+     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Levante annoncé gagnant (41 %) · 1,2 but attendu pour Levante"
     },
     "decisive": {
      "market": "dec",
      "label": "Roger Brugué buteur ou passeur",
-     "p": 0.27,
-     "prob": 27,
-     "fair": 3.7,
+     "p": 0.25,
+     "prob": 25,
+     "fair": 4.0,
      "stars": 1,
      "player": "Roger Brugué",
      "team": "Levante",
@@ -1209,10 +1201,11 @@
       5,
       1
      ],
+     "lineup": "start",
      "pid": "267591",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 1 passe · Levante annoncé gagnant (39 %) · 1,3 but attendu pour Levante"
+     "why": "5 buts et 1 passe en 15 matchs · 10 derniers matchs : 2 buts, 1 passe · titulaire · Levante annoncé gagnant (41 %) · 1,2 but attendu pour Levante"
     }
    }
   },
@@ -1227,7 +1220,7 @@
    "away": "Gladbach",
    "state": "pre",
    "xgH": 1.49,
-   "xgA": 1.28,
+   "xgA": 1.29,
    "pH": 42,
    "pD": 25,
    "pA": 33,
@@ -1236,7 +1229,7 @@
     "main": {
      "market": "1N",
      "label": "Schalke ou nul",
-     "p": 0.673,
+     "p": 0.6729,
      "prob": 67,
      "fair": 1.49,
      "stars": 3,
@@ -1253,18 +1246,18 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.0929,
+     "p": 0.0928,
      "prob": 9,
-     "fair": 10.76,
+     "fair": 10.77,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.3025,
+     "p": 0.3028,
      "prob": 30,
-     "fair": 3.31,
+     "fair": 3.3,
      "stars": 1
     },
     "player": {
@@ -1482,7 +1475,7 @@
    "time": "14:00",
    "home": "Chicago Blackhawks",
    "away": "Ottawa Senators",
-   "state": "FINAL",
+   "state": "OFF",
    "xgH": 2.27,
    "xgA": 3.59,
    "pH": 22,
@@ -1528,7 +1521,7 @@
      "player": "Tim Stützle",
      "pid": 8482116,
      "team": "Ottawa Senators",
-     "why": "19 buts et 22 passes en 37 matchs · 10 derniers matchs : 5 buts, 5 passes · Ottawa Senators favori (70 %) · 3,6 buts attendus pour Ottawa Senators"
+     "why": "20 buts et 23 passes en 38 matchs · 10 derniers matchs : 5 buts, 5 passes · Ottawa Senators favori (70 %) · 3,6 buts attendus pour Ottawa Senators"
     },
     "scorer": {
      "market": "goal",
@@ -1540,7 +1533,7 @@
      "player": "Tim Stützle",
      "pid": 8482116,
      "team": "Ottawa Senators",
-     "why": "19 buts et 22 passes en 37 matchs · 10 derniers matchs : 5 buts, 5 passes · Ottawa Senators favori (70 %) · 3,6 buts attendus pour Ottawa Senators"
+     "why": "20 buts et 23 passes en 38 matchs · 10 derniers matchs : 5 buts, 5 passes · Ottawa Senators favori (70 %) · 3,6 buts attendus pour Ottawa Senators"
     }
    }
   },
@@ -2103,18 +2096,12 @@
  "summary": {
   "date": "2026-12-20",
   "yesterday": {
-   "n": 210,
-   "ok": 110
+   "n": 216,
+   "ok": 115
   },
   "foot": 17,
   "nhl": 9,
   "top": [
-   {
-    "label": "Arsenal ou nul",
-    "prob": 92,
-    "time": "17:30",
-    "match": "Arsenal – Man Utd"
-   },
    {
     "label": "Nul ou Real Madrid",
     "prob": 87,
@@ -2126,6 +2113,12 @@
     "prob": 79,
     "time": "01:00",
     "match": "Edmonton Oilers – Anaheim Ducks"
+   },
+   {
+    "label": "Genoa ou nul",
+    "prob": 78,
+    "time": "18:00",
+    "match": "Genoa – Udinese"
    }
   ]
  }
