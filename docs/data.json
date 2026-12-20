@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:31+01:00",
+ "generated": "2026-12-20T18:56+01:00",
  "date": "2026-12-20",
  "nhl_date": "2026-12-20",
  "foot": [
@@ -3447,7 +3447,7 @@
    "kickoff": "2026-12-20T16:30:00+00:00",
    "time": "17:30",
    "state": "in",
-   "score": "2-1",
+   "score": "3-2",
    "home": "Arsenal",
    "away": "Man Utd",
    "form_h": "NDNNN",
@@ -3846,7 +3846,7 @@
    "kickoff": "2026-12-20T16:30:00+00:00",
    "time": "17:30",
    "state": "in",
-   "score": "0-3",
+   "score": "0-4",
    "home": "Union Berlin",
    "away": "Hoffenheim",
    "form_h": "NDDDD",
@@ -4637,8 +4637,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-20T17:30:00+00:00",
    "time": "18:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Alavés",
    "away": "Elche",
    "form_h": "VNNVV",
@@ -4924,8 +4924,6 @@
     "Elche : 19e, 12 points, 17 buts marqués et 26 encaissés en 16 matchs.",
     "Alavés : 14 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
     "Elche : 9 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
-    "Alavés : attaque revue à la baisse (−7 %) d'après la compo officielle (Mariano Díaz ne commence pas).",
-    "Elche : attaque revue à la baisse (−8 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Mariano Díaz (remplaçant) ne commence pas le match."
    ],
    "reading": "Alavés est favori sans écraser le match (52 %).",
@@ -4962,7 +4960,7 @@
      "label": "Alavés mène à la mi-temps et gagne le match",
      "p": 0.319,
      "prob": 32,
-     "fair": 3.14,
+     "fair": 3.13,
      "stars": 1
     },
     "fun_alt": [
@@ -5032,8 +5030,8 @@
    "league": "LaLiga",
    "kickoff": "2026-12-20T17:30:00+00:00",
    "time": "18:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Getafe",
    "away": "Levante",
    "form_h": "VDVDD",
@@ -5319,8 +5317,6 @@
     "Levante : 17e, 13 points, 22 buts marqués et 30 encaissés en 16 matchs.",
     "Getafe : 5 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
     "Levante : 14 buts marqués et 18 encaissés sur ses 10 derniers matchs de championnat.",
-    "Getafe : attaque revue à la baisse (−19 %) d'après la compo officielle (Orel Mangala, Ramón Terrats, Enes Ünal ne commencent pas).",
-    "Levante : attaque revue à la baisse (−9 %) d'après la compo officielle.",
     "Compositions officielles prises en compte : Enes Ünal (remplaçant) ne commence pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (29 %).",
@@ -5355,7 +5351,7 @@
     "fun": {
      "market": "wa_nil",
      "label": "Levante gagne sans encaisser de but",
-     "p": 0.2647,
+     "p": 0.2648,
      "prob": 26,
      "fair": 3.78,
      "stars": 1
@@ -5364,7 +5360,7 @@
      {
       "market": "htft_a",
       "label": "Levante mène à la mi-temps et gagne le match",
-      "p": 0.2352,
+      "p": 0.2353,
       "prob": 24,
       "fair": 4.25,
       "stars": 1
@@ -5372,7 +5368,7 @@
      {
       "market": "wa_by1",
       "label": "Levante gagne d'un seul but",
-      "p": 0.2335,
+      "p": 0.2336,
       "prob": 23,
       "fair": 4.28,
       "stars": 1
@@ -5435,24 +5431,24 @@
    "form_a": "NDDND",
    "rank_h": 16,
    "rank_a": 18,
-   "pH": 42,
-   "pD": 25,
-   "pA": 33,
+   "pH": 38,
+   "pD": 28,
+   "pA": 34,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 1.49,
-   "xgA": 1.29,
+   "xgH": 1.23,
+   "xgA": 1.14,
    "scores": [
     "1-1",
     "1-0",
-    "2-1"
+    "0-1"
    ],
    "scorep": [
+    13,
     12,
-    9,
-    9
+    11
    ],
-   "over25": 52,
-   "btts": 56,
+   "over25": 42,
+   "btts": 48,
    "squad_h": [
     {
      "name": "Kenan Karaman",
@@ -5468,51 +5464,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 29,
-     "p_dec": 41,
+     "p_goal": 25,
+     "p_dec": 35,
      "pid": "188057",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Adil Aouchiche",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Schalke",
-     "goals": 2,
-     "assists": 0,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 20,
-     "p_dec": 26,
-     "pid": "290166",
-     "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Junior Adamu",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Schalke",
-     "goals": 1,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 17,
-     "p_dec": 25,
-     "pid": "305957",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Hwang Hee-Chan",
@@ -5528,11 +5485,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 17,
-     "p_dec": 24,
+     "p_goal": 14,
+     "p_dec": 20,
      "pid": "237224",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Moussa Sylla",
@@ -5548,15 +5506,37 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 16,
-     "p_dec": 19,
+     "p_goal": 14,
+     "p_dec": 16,
      "pid": "40791",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Robin Gosens",
-     "pos": "Défenseur",
+     "name": "Adil Aouchiche",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Schalke",
+     "goals": 2,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 7,
+     "pid": "290166",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Junior Adamu",
+     "pos": "Attaquant",
      "side": "h",
      "team": "Schalke",
      "goals": 1,
@@ -5564,15 +5544,37 @@
      "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 8,
+      "gp": 9,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 7,
+     "pid": "305957",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Soufian El-Faouzi",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Schalke",
+     "goals": 0,
+     "assists": 1,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 9,
       "g": 0,
       "a": 1
      },
-     "p_goal": 7,
-     "p_dec": 20,
-     "pid": "198087",
+     "p_goal": 3,
+     "p_dec": 18,
+     "pid": "318343",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -5590,11 +5592,12 @@
       "g": 4,
       "a": 2
      },
-     "p_goal": 23,
-     "p_dec": 35,
+     "p_goal": 21,
+     "p_dec": 31,
      "pid": "408539",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Joe Scally",
@@ -5610,31 +5613,12 @@
       "g": 2,
       "a": 2
      },
-     "p_goal": 15,
-     "p_dec": 26,
+     "p_goal": 13,
+     "p_dec": 23,
      "pid": "272135",
      "stats_league": "ger.1",
-     "season": 2026
-    },
-    {
-     "name": "Shuto Machino",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Gladbach",
-     "goals": 2,
-     "assists": 1,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 14,
-     "p_dec": 21,
-     "pid": "271352",
-     "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Florian Neuhaus",
@@ -5650,11 +5634,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 13,
-     "p_dec": 21,
+     "p_goal": 12,
+     "p_dec": 18,
      "pid": "238527",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Franck Honorat",
@@ -5670,38 +5655,64 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 19,
+     "p_goal": 11,
+     "p_dec": 17,
      "pid": "196029",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Hugo Bolin",
-     "pos": "Milieu",
+     "name": "Kevin Diks",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Gladbach",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 7,
+     "pid": "206863",
+     "stats_league": "ger.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Shuto Machino",
+     "pos": "Attaquant",
      "side": "a",
      "team": "Gladbach",
      "goals": 2,
-     "assists": 0,
-     "apps": 9,
+     "assists": 1,
+     "apps": 11,
      "l10": {
       "n": 10,
-      "gp": 6,
-      "g": 0,
-      "a": 0
+      "gp": 10,
+      "g": 2,
+      "a": 1
      },
-     "p_goal": 7,
-     "p_dec": 9,
-     "pid": "330239",
+     "p_goal": 4,
+     "p_dec": 6,
+     "pid": "271352",
      "stats_league": "ger.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Schalke : 16e, 10 points, 9 buts marqués et 21 encaissés en 13 matchs.",
     "Gladbach : 18e, 6 points, 18 buts marqués et 34 encaissés en 13 matchs.",
     "Schalke : 6 buts marqués et 17 encaissés sur ses 10 derniers matchs de championnat.",
-    "Gladbach : 15 buts marqués et 22 encaissés sur ses 10 derniers matchs de championnat."
+    "Gladbach : 15 buts marqués et 22 encaissés sur ses 10 derniers matchs de championnat.",
+    "Schalke : attaque revue à la baisse (−17 %) d'après la compo officielle (Robin Gosens, Adil Aouchiche, Junior Adamu ne commencent pas).",
+    "Gladbach : attaque revue à la baisse (−12 %) d'après la compo officielle (Hugo Bolin, Shuto Machino ne commencent pas).",
+    "Compositions officielles prises en compte : Adil Aouchiche (remplaçant) ne commence pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Schalke (16e) est en zone de relégation : match vital. Gladbach (18e) est en zone de relégation : match vital.",
@@ -5709,75 +5720,76 @@
     "main": {
      "market": "1N",
      "label": "Schalke ou nul",
-     "p": 0.6729,
-     "prob": 67,
-     "fair": 1.49,
+     "p": 0.6632,
+     "prob": 66,
+     "fair": 1.51,
      "stars": 3,
      "why": "10 derniers matchs : Schalke 6 marqués / 17 encaissés · Gladbach 15 / 22"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Schalke",
-     "p": 0.4204,
-     "prob": 42,
-     "fair": 2.38,
+     "p": 0.3849,
+     "prob": 38,
+     "fair": 2.6,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.0928,
-     "prob": 9,
-     "fair": 10.77,
+     "p": 0.1154,
+     "prob": 12,
+     "fair": 8.67,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3028,
-     "prob": 30,
-     "fair": 3.3,
+     "market": "wh_nil",
+     "label": "Schalke gagne sans encaisser de but",
+     "p": 0.2277,
+     "prob": 23,
+     "fair": 4.39,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_o25",
-      "label": "Schalke gagne et plus de 2,5 buts",
-      "p": 0.2584,
-      "prob": 26,
-      "fair": 3.87,
+      "market": "htft_h",
+      "label": "Schalke mène à la mi-temps et gagne le match",
+      "p": 0.2233,
+      "prob": 22,
+      "fair": 4.48,
       "stars": 1
      },
      {
-      "market": "htft_h",
-      "label": "Schalke mène à la mi-temps et gagne le match",
-      "p": 0.2516,
-      "prob": 25,
-      "fair": 3.97,
+      "market": "wh_by1",
+      "label": "Schalke gagne d'un seul but",
+      "p": 0.2175,
+      "prob": 22,
+      "fair": 4.6,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Kenan Karaman marque",
-     "p": 0.29,
-     "prob": 29,
-     "fair": 3.45,
+     "p": 0.25,
+     "prob": 25,
+     "fair": 4.0,
      "stars": 1,
      "player": "Kenan Karaman",
      "team": "Schalke",
+     "lineup": "start",
      "pid": "188057",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Schalke annoncé gagnant (42 %) · 1,5 but attendu pour Schalke"
+     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · titulaire · Schalke annoncé gagnant (38 %) · 1,2 but attendu pour Schalke"
     },
     "decisive": {
      "market": "dec",
      "label": "Kenan Karaman buteur ou passeur",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
+     "p": 0.35,
+     "prob": 35,
+     "fair": 2.86,
      "stars": 1,
      "player": "Kenan Karaman",
      "team": "Schalke",
@@ -5786,10 +5798,11 @@
       2,
       1
      ],
+     "lineup": "start",
      "pid": "188057",
      "stats_league": "ger.1",
      "season": 2026,
-     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · Schalke annoncé gagnant (42 %) · 1,5 but attendu pour Schalke"
+     "why": "2 buts et 1 passe en 11 matchs · 10 derniers matchs : 2 buts, 1 passe (joué 9 sur 10) · titulaire · Schalke annoncé gagnant (38 %) · 1,2 but attendu pour Schalke"
     }
    },
    "second": {
@@ -48566,7 +48579,7 @@
  },
  "second": {
   "foot": {
-   "ok": 5,
+   "ok": 3,
    "elo": {
     "eng.1": 897,
     "esp.1": 900,
