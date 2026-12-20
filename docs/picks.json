@@ -126897,7 +126897,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875045|1|": {
   "match": "foot-401875045",
@@ -126921,7 +126921,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875045|scorer|Milutin Osmajic": {
   "match": "foot-401875045",
@@ -126945,7 +126945,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875045|dec|Milutin Osmajic": {
   "match": "foot-401875045",
@@ -126997,7 +126997,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875045|exact|": {
   "match": "foot-401875045",
@@ -127021,7 +127021,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882766|1N|": {
   "match": "foot-401882766",
@@ -127380,8 +127380,8 @@
   "away": "Napoli",
   "market": "1N",
   "label": "Atalanta ou nul",
-  "p": 0.66,
-  "stars": 3,
+  "p": 0.7054,
+  "stars": 4,
   "player": null,
   "pid_player": null,
   "value": null,
@@ -127404,7 +127404,7 @@
   "away": "Napoli",
   "market": "1",
   "label": "Victoire Atalanta",
-  "p": 0.4291,
+  "p": 0.4631,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -127428,7 +127428,7 @@
   "away": "Napoli",
   "market": "scorer",
   "label": "Nikola Krstovic marque",
-  "p": 0.45,
+  "p": 0.43,
   "stars": 1,
   "player": "Nikola Krstovic",
   "pid_player": "258158",
@@ -127452,7 +127452,7 @@
   "away": "Napoli",
   "market": "dec",
   "label": "Nikola Krstovic buteur ou passeur",
-  "p": 0.52,
+  "p": 0.51,
   "stars": 2,
   "player": "Nikola Krstovic",
   "pid_player": "258158",
@@ -127480,7 +127480,7 @@
   "away": "Napoli",
   "market": "o35",
   "label": "Plus de 3,5 buts",
-  "p": 0.4086,
+  "p": 0.3329,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -127504,7 +127504,7 @@
   "away": "Napoli",
   "market": "exact",
   "label": "Score exact 2-1",
-  "p": 0.0882,
+  "p": 0.0932,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -127528,7 +127528,7 @@
   "away": "Real Madrid",
   "market": "N2",
   "label": "Nul ou Real Madrid",
-  "p": 0.8678,
+  "p": 0.8577,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -127552,7 +127552,7 @@
   "away": "Real Madrid",
   "market": "2",
   "label": "Victoire Real Madrid",
-  "p": 0.6887,
+  "p": 0.6635,
   "stars": 3,
   "player": null,
   "pid_player": null,
@@ -127576,7 +127576,7 @@
   "away": "Real Madrid",
   "market": "scorer",
   "label": "Kylian Mbappé marque",
-  "p": 0.53,
+  "p": 0.5,
   "stars": 2,
   "player": "Kylian Mbappé",
   "pid_player": "231388",
@@ -127600,8 +127600,8 @@
   "away": "Real Madrid",
   "market": "dec",
   "label": "Kylian Mbappé buteur ou passeur",
-  "p": 0.6,
-  "stars": 3,
+  "p": 0.57,
+  "stars": 2,
   "player": "Kylian Mbappé",
   "pid_player": "231388",
   "value": null,
@@ -127619,30 +127619,6 @@
   ],
   "result": null
  },
- "foot-401882763|o35|": {
-  "match": "foot-401882763",
-  "sport": "foot",
-  "league": "LaLiga",
-  "date": "2026-12-20",
-  "home": "Deportivo",
-  "away": "Real Madrid",
-  "market": "o35",
-  "label": "Plus de 3,5 buts",
-  "p": 0.4048,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401882763|exact|": {
   "match": "foot-401882763",
   "sport": "foot",
@@ -127652,7 +127628,7 @@
   "away": "Real Madrid",
   "market": "exact",
   "label": "Score exact 0-2",
-  "p": 0.1061,
+  "p": 0.1123,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -129121,6 +129097,30 @@
   "season": null,
   "base": null,
   "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401882763|scw|Kylian Mbappé": {
+  "match": "foot-401882763",
+  "sport": "foot",
+  "league": "LaLiga",
+  "date": "2026-12-20",
+  "home": "Deportivo",
+  "away": "Real Madrid",
+  "market": "scw",
+  "label": "Kylian Mbappé marque et Real Madrid gagne",
+  "p": 0.4114,
+  "stars": 1,
+  "player": "Kylian Mbappé",
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": "a",
   "group": "fun",
   "kinds": [
    "fun"
