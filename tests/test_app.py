@@ -200,8 +200,8 @@ class AppTest(unittest.TestCase):
         m = self.data["foot"][0]
         raw = [app.implied("+230"), app.implied(275), app.implied("+105")]
         fair = [x / sum(raw) for x in raw]
-        # analyse maison (Elo + buts), pas les cotes : Liverpool à domicile, Elo 50 points sous City
-        self.assertEqual(m["source"], app.SRC_FOOT_ELO)
+        # analyse maison (Elo + buts) recoupée avec les cotes : Liverpool à domicile, Elo 50 points sous City
+        self.assertEqual(m["source"], app.SRC_FOOT_ELO + app.SRC_MIX)
         self.assertNotEqual([m["pH"], m["pD"], m["pA"]], [round(x * 100) for x in fair])
         h, d, a = app.outcome_probs(m["xgH"], m["xgA"])
         self.assertAlmostEqual(h * 100, m["pH"], delta=1)
@@ -326,6 +326,27 @@ class AppTest(unittest.TestCase):
                                  p=[0.4, 0.3, 0.3], source="Cotes X", result=None, score=None)}
         m = app.foot_match(e, "L", {}, 1.4, {}, hist)
         self.assertEqual([m["pH"], m["pD"], m["pA"]], [40, 30, 30])
+
+    def test_foot_mixes_house_and_market(self):
+        odds = [dict(provider=dict(name="X"), drawOdds=dict(moneyLine=250),
+                     moneyline=dict(home=dict(close=dict(odds="+300")), away=dict(close=dict(odds="-110"))))]
+        e = espn_soccer_event("403", "2026-12-21T20:00Z", "pre", False, ("1", "A", "0"), ("2", "B", "0"), odds)
+        hist = {}
+        m = app.foot_match(e, "L", {}, 1.4, {}, hist, model=dict(lam=(1.8, 0.9)))
+        h = hist["foot-403"]
+        self.assertEqual(h["p_house"], [round(x, 4) for x in app.outcome_probs(1.8, 0.9)])
+        for i in range(3):     # 1N2 affiché = moitié maison, moitié marché
+            self.assertAlmostEqual(h["p"][i], (h["p_house"][i] + h["p_mkt"][i]) / 2, places=3)
+        self.assertLess(h["p"][0], h["p_house"][0])           # le marché doute de A : le mélange aussi
+        self.assertIn(app.SRC_MIX, m["source"])
+        self.assertNotIn(app.SRC_MIX, h["source"])            # l'historique garde l'étiquette « Analyse maison »
+        old, app.MKT_WEIGHT = app.MKT_WEIGHT, 0                # réglage à 0 : analyse maison seule
+        try:
+            hist2 = {}
+            app.foot_match(e, "L", {}, 1.4, {}, hist2, model=dict(lam=(1.8, 0.9)))
+            self.assertNotIn("p_house", hist2["foot-403"])
+        finally:
+            app.MKT_WEIGHT = old
 
     def test_relieved_goalie_is_not_projected(self):
         profile = dict(goalies=[goalie(30, "Igor", "Shesterkin", 5, .927), goalie(31, "Dylan", "Garand", 1, .971)],
@@ -686,7 +707,7 @@ class AppTest(unittest.TestCase):
             app.get_text = old
             app.SECOND.clear()
         foot, nhl = self.data["foot"][0], self.data["nhl"][0]
-        self.assertEqual(foot["source"], app.SRC_FOOT_ELO)       # Elo maison calculé : il compte pour moitié
+        self.assertEqual(foot["source"], app.SRC_FOOT_ELO + app.SRC_MIX)   # Elo maison calculé : il compte pour moitié
         self.assertFalse(any("Elo" in c for c in foot["ctx"]), foot["ctx"])          # jamais affiché
         self.assertEqual(foot["second"]["src"], "marché des paris")
         self.assertTrue(foot["second"]["agree"])

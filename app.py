@@ -304,6 +304,10 @@ SRC_FOOT = "Analyse maison : buts marqués et encaissés (saison et 10 derniers 
 SRC_FOOT_ELO = "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain"
 SRC_FOOT_ELO_ONLY = "Analyse maison : classement maison (tous les résultats depuis deux saisons), avantage du terrain"
 ELO_WEIGHT = 0.5         # part du classement Elo dans le verdict 1N2 (l'autre moitié : les buts)
+MKT_WEIGHT = 0.5         # recalibrage du 21/12 : verdict 1N2 foot = moitié analyse maison, moitié marché des paris.
+                         # Sur 405 matchs (27/10–19/12), ce mélange bat l'analyse seule sur chaque période
+                         # (−0,009 de note d'erreur, 2,2 fois la marge du hasard). 0 = analyse maison seule.
+SRC_MIX = " ; recoupée à parts égales avec les cotes du marché"
 SRC_NHL = "Analyse maison : buts attendus (xG) de chaque équipe, données MoneyPuck.com, fatigue des matchs rapprochés"
 B2B_FACTOR = 0.95        # NHL : une équipe qui a joué la veille marque environ 5 % de moins
 HOME_ADV = 1.12
@@ -1163,9 +1167,12 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
     odds = espn_odds(comp, three_way=True)
     over = None
     absents, tired = [], []
+    house, mixed = None, False       # house : 1N2 de l'analyse maison seule, avant le mélange avec le marché
     if state != "pre" and saved and len(saved) == 3:
         # après le coup d'envoi : on garde l'analyse d'avant-match
         p_h, p_d, p_a = saved
+        house = history[key].get("p_house")
+        mixed = bool(house)
         over = history[key].get("over")
         lh, la = history[key].get("lam") or foot_lambdas(p_h, p_a, over)
         source = history[key].get("source", "Analyse d'avant-match")
@@ -1205,6 +1212,12 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
                 lh, la = lh / TIRED_FACTOR, la * TIRED_FACTOR
             tired.append((home, rh_) if tired_h else (away, ra_))
         p_h, p_d, p_a = outcome_probs(lh, la)
+        house = (p_h, p_d, p_a)
+        if odds and MKT_WEIGHT:
+            # mélange avec le marché ; buts attendus réajustés au nouveau 1N2, total de buts inchangé
+            p_h, p_d, p_a = ((1 - MKT_WEIGHT) * x + MKT_WEIGHT * y for x, y in zip(house, odds["p"]))
+            lh, la = foot_lambdas(p_h, p_a, dict(line=2.5, p=p_over(lh + la, 2.5)))
+            mixed = True
     elif odds and state == "pre":
         p_h, p_d, p_a = odds["p"]
         over = odds.get("over")
@@ -1249,6 +1262,8 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
                             lam=[round(lh, 3), round(la, 3)], source=source, result=old.get("result"), score=old.get("score"))
         if odds:          # marché des paris : garde-fou invisible et point de comparaison du Bilan
             history[key]["p_mkt"] = [round(x, 4) for x in odds["p"]]
+        if mixed:         # l'analyse maison seule reste archivée pour mesurer l'apport du mélange
+            history[key]["p_house"] = [round(x, 4) for x in house]
         if (model or {}).get("elo"):
             history[key]["elo"] = [model["elo"]["h"], model["elo"]["a"]]
         if book:
@@ -1294,7 +1309,8 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
     # garde-fou : le marché des paris (jamais affiché) ; s'il contredit nettement l'analyse, pas de Safe
     mkt = history.get(key, {}).get("p_mkt")
     second = dict(src="marché des paris", p=mkt) if mkt and source in (SRC_FOOT, SRC_FOOT_ELO, SRC_FOOT_ELO_ONLY) else None
-    agree = concord("foot", picks, (p_h, p_d, p_a), second)
+    # le garde-fou compare toujours l'analyse maison seule au marché (même règle qu'avant le mélange)
+    agree = concord("foot", picks, house or (p_h, p_d, p_a), second)
 
     fav, pf = (home, p_h) if p_h >= p_a else (away, p_a)
     if pf >= 0.6:
@@ -1315,7 +1331,7 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
         state=state, score=(f"{H.get('score')}-{A.get('score')}" if state != "pre" else None),
         home=home, away=away, form_h=form(H), form_a=form(A),
         rank_h=(sh or {}).get("rank"), rank_a=(sa or {}).get("rank"),
-        pH=pct(p_h), pD=pct(p_d), pA=pct(p_a), source=source,
+        pH=pct(p_h), pD=pct(p_d), pA=pct(p_a), source=source + (SRC_MIX if mixed else ""),
         xgH=round(lh, 2), xgA=round(la, 2), scores=scores, scorep=scorep,
         over25=pct(over25), btts=pct(btts), squad_h=team_rows["h"], squad_a=team_rows["a"],
         ctx=ctx, reading=reading, stakes=stakes, picks=picks, second=agree,
