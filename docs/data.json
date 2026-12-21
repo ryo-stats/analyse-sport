@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T01:06+01:00",
+ "generated": "2026-12-21T01:31+01:00",
  "date": "2026-12-21",
  "nhl_date": "2026-12-20",
  "foot": [
@@ -1551,8 +1551,8 @@
    "league": "NHL",
    "kickoff": "2026-12-20T22:00:00+00:00",
    "time": "23:00",
-   "state": "LIVE",
-   "score": "2-1",
+   "state": "CRIT",
+   "score": "3-1",
    "home": "Detroit Red Wings",
    "away": "Tampa Bay Lightning",
    "rec_h": "12-18-5 · 8e Atlantic · 1 défaite de suite",
@@ -1941,8 +1941,8 @@
    "league": "NHL",
    "kickoff": "2026-12-20T22:00:00+00:00",
    "time": "23:00",
-   "state": "LIVE",
-   "score": "1-3",
+   "state": "CRIT",
+   "score": "2-4",
    "home": "Winnipeg Jets",
    "away": "Dallas Stars",
    "rec_h": "18-14-5 · 7e Central · 2 victoires de suite",
@@ -2722,8 +2722,8 @@
    "league": "NHL",
    "kickoff": "2026-12-21T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "1-0",
    "home": "New Jersey Devils",
    "away": "Nashville Predators",
    "rec_h": "27-9-0 · 2e Metropolitan · 2 victoires de suite",
@@ -3067,7 +3067,7 @@
      {
       "market": "wh_o65",
       "label": "New Jersey Devils gagne et plus de 6,5 buts",
-      "p": 0.2526,
+      "p": 0.2527,
       "prob": 25,
       "fair": 3.96,
       "stars": 1
@@ -3114,7 +3114,7 @@
    "kickoff": "2026-12-21T00:00:00+00:00",
    "time": "01:00",
    "state": "LIVE",
-   "score": "0-0",
+   "score": "0-1",
    "home": "New York Islanders",
    "away": "New York Rangers",
    "rec_h": "16-12-7 · 3e Metropolitan · 1 victoire de suite",
@@ -3503,8 +3503,8 @@
    "league": "NHL",
    "kickoff": "2026-12-21T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Edmonton Oilers",
    "away": "Anaheim Ducks",
    "rec_h": "26-8-4 · 1e Pacific · 2 victoires de suite",
@@ -3804,7 +3804,6 @@
     "Edmonton Oilers : 138 buts marqués et 103 encaissés en 38 matchs.",
     "Edmonton Oilers a joué hier soir : deuxième match en deux soirs, fatigue probable.",
     "Anaheim Ducks : 135 buts marqués et 137 encaissés en 37 matchs.",
-    "Gardien probable de Anaheim Ducks : Lukas Dostal (84,7 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 11 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Edmonton Oilers est favori (60 % en comptant la prolongation).",
@@ -3832,7 +3831,7 @@
     "fun": {
      "market": "h2",
      "label": "Edmonton Oilers gagne par 2 buts d'écart ou plus",
-     "p": 0.3926,
+     "p": 0.3927,
      "prob": 39,
      "fair": 2.55,
      "stars": 1
@@ -3895,7 +3894,7 @@
    "league": "NHL",
    "kickoff": "2026-12-21T01:00:00+00:00",
    "time": "02:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Colorado Avalanche",
    "away": "Seattle Kraken",
@@ -43353,7 +43352,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 3,
+   "ok": 1,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95001 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
