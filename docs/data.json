@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:22+01:00",
+ "generated": "2026-12-21T02:30+01:00",
  "date": "2026-12-21",
  "nhl_date": "2026-12-20",
  "foot": [
@@ -2332,7 +2332,7 @@
    "league": "NHL",
    "kickoff": "2026-12-20T23:00:00+00:00",
    "time": "00:00",
-   "state": "LIVE",
+   "state": "CRIT",
    "score": "3-2",
    "home": "Buffalo Sabres",
    "away": "Los Angeles Kings",
@@ -2723,7 +2723,7 @@
    "kickoff": "2026-12-21T00:00:00+00:00",
    "time": "01:00",
    "state": "LIVE",
-   "score": "1-1",
+   "score": "2-1",
    "home": "New Jersey Devils",
    "away": "Nashville Predators",
    "rec_h": "27-9-0 · 2e Metropolitan · 2 victoires de suite",
@@ -3895,7 +3895,7 @@
    "kickoff": "2026-12-21T01:00:00+00:00",
    "time": "02:00",
    "state": "LIVE",
-   "score": "0-0",
+   "score": "1-0",
    "home": "Colorado Avalanche",
    "away": "Seattle Kraken",
    "rec_h": "21-9-5 · 2e Central · 1 défaite en prolongation de suite",
@@ -43347,20 +43347,27 @@
     "eng.1": 901,
     "esp.1": 905
    },
-   "elo_fetch": {
-    "eng.1": {
-     "2026": 159
-    },
-    "esp.1": {
-     "2026": 171
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
    "ok": 0,
    "missing": [],
    "fetch": {}
+  },
+  "xg": {
+   "errors": {
+    "eng.1": "JSONDecodeError",
+    "esp.1": "JSONDecodeError"
+   },
+   "leagues": {
+    "eng.1": 0,
+    "esp.1": 0
+   },
+   "fetch": {
+    "https://understat.com/getLeagueData/EPL/2026": "HTTP 200, 26719 car., début : '<!DOCTYPE html>\\n<html>\\n    <head>\\n\\t\\t<title>Understat.com</ti'",
+    "https://understat.com/getLeagueData/La_liga/2026": "HTTP 200, 26719 car., début : '<!DOCTYPE html>\\n<html>\\n    <head>\\n\\t\\t<title>Understat.com</ti'"
+   }
   }
  }
 }
