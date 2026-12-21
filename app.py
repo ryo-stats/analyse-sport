@@ -484,6 +484,108 @@ def table_lambdas(sh, sa, league_gpg):
     return league_gpg * att_h * def_a * 1.12, league_gpg * att_a * def_h * 0.88
 
 
+# ---------------------------------------------------------------- foot : xG Understat, en essai invisible
+# Même calcul que l'analyse maison, avec les buts attendus (xG) d'Understat à la place des buts marqués et
+# encaissés. Archivé dans l'historique (p_xg, lam_xg), jamais affiché : comparé à l'analyse actuelle le 20/01.
+
+XG_SLUG = {"eng.1": "EPL", "esp.1": "La_liga", "ger.1": "Bundesliga", "ita.1": "Serie_A", "fra.1": "Ligue_1"}
+XG_ALIAS = {"internazionale": "inter", "rb leipzig": "rasenballsport leipzig", "1 koln": "cologne",
+            "koln": "cologne", "brighton hove albion": "brighton", "leeds united": "leeds",
+            "deportivo alaves": "alaves", "hellas verona": "verona", "1 fsv mainz": "mainz", "fsv mainz": "mainz",
+            "rennais": "rennes", "borussia monchengladbach": "borussia m gladbach"}
+XG_DATA = {}        # championnat → matchs Understat de la saison (lus une fois par passage)
+XG_STATS = {}       # diagnostic publié dans data.json › second › xg
+
+
+def xg_name(name):
+    n = norm(name)
+    return XG_ALIAS.get(n, n)
+
+
+def understat(code, day):
+    """Matchs de la saison d'un championnat sur Understat : équipes, date, xG des matchs joués."""
+    if code not in XG_DATA:
+        slug, season = XG_SLUG[code], day.year if day.month >= 7 else day.year - 1
+        url = f"https://understat.com/getLeagueData/{slug}/{season}"
+        text = get_text(url, headers=dict(HEADERS, **{"X-Requested-With": "XMLHttpRequest",
+                                                      "Referer": f"https://understat.com/league/{slug}/{season}"}),
+                        tries=2, timeout=20)
+        rows = []
+        try:
+            for d in (json.loads(text) if text else {}).get("dates", []):
+                played = str(d.get("isResult")).lower() == "true"
+                rows.append(dict(h=d["h"]["title"], a=d["a"]["title"], date=str(d["datetime"])[:10], played=played,
+                                 xh=float(d["xG"]["h"]) if played else None, xa=float(d["xG"]["a"]) if played else None))
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            XG_STATS.setdefault("errors", {})[code] = exc.__class__.__name__
+            rows = []
+        XG_DATA[code] = rows
+        XG_STATS.setdefault("leagues", {})[code] = sum(r["played"] for r in rows)
+    return XG_DATA[code]
+
+
+def xg_fixture(rows, home, away, day):
+    """Le match Understat correspondant (même jour à un jour près, les deux noms ensemble) : (titre dom., titre ext.)."""
+    near = {(day + dt.timedelta(days=k)).isoformat() for k in (-1, 0, 1)}
+    best, score = None, 0.0
+    for r in rows:
+        if r["date"] in near:
+            sh, sa = similarity(xg_name(home), xg_name(r["h"])), similarity(xg_name(away), xg_name(r["a"]))
+            if min(sh, sa) >= 0.5 and sh + sa > score:
+                best, score = (r["h"], r["a"]), sh + sa
+    return best if score >= 1.3 else None
+
+
+def xg_title(rows, name):
+    """Nom Understat d'une équipe sans match à rapprocher (coupes d'Europe) : ressemblance d'au moins 0,75."""
+    titles = {r["h"] for r in rows} | {r["a"] for r in rows}
+    scored = sorted(((similarity(xg_name(name), xg_name(t)), t) for t in titles), reverse=True)
+    return scored[0][1] if scored and scored[0][0] >= 0.75 else None
+
+
+def xg_form(rows, title, day):
+    """xG produits et concédés avant ce jour : saison (gp, gf, ga) et 10 derniers matchs (n10, gf10, ga10)."""
+    games = sorted(((r["date"], r["xh"], r["xa"]) if r["h"] == title else (r["date"], r["xa"], r["xh"])
+                    for r in rows if r["played"] and r["date"] < day.isoformat() and title in (r["h"], r["a"])))
+    if not games:
+        return None, None
+    last = games[-10:]
+    return (dict(gp=len(games), gf=sum(g[1] for g in games), ga=sum(g[2] for g in games)),
+            dict(n10=len(last), gf10=sum(g[1] for g in last), ga10=sum(g[2] for g in last)))
+
+
+def xg_mean(rows):
+    played = [r for r in rows if r["played"]]
+    return sum(r["xh"] + r["xa"] for r in played) / (2 * len(played)) if played else None
+
+
+def xg_lambdas(code, ch, ca, home, away, day):
+    """Buts attendus de l'essai xG pour un match, ou None (championnat non couvert, équipe introuvable)."""
+    if code in XG_SLUG:
+        rows = understat(code, day)
+        pair = xg_fixture(rows, home, away, day) if rows else None
+        if not pair:
+            if rows:
+                XG_STATS.setdefault("unmatched", []).append(f"{home} - {away}")
+            return None
+        (st_h, rec_h), (st_a, rec_a) = xg_form(rows, pair[0], day), xg_form(rows, pair[1], day)
+        mu = xg_mean(rows)
+        lam = foot_model(st_h, st_a, rec_h, rec_a, mu) if mu else None
+    elif code in EUROPE and ch in XG_SLUG and ca in XG_SLUG:
+        rh, ra = understat(ch, day), understat(ca, day)
+        th, ta = (xg_title(rh, home) if rh else None), (xg_title(ra, away) if ra else None)
+        if not th or not ta:
+            XG_STATS.setdefault("unmatched", []).append(f"{home} - {away}")
+            return None
+        (st_h, rec_h), (st_a, rec_a) = xg_form(rh, th, day), xg_form(ra, ta, day)
+        mh, ma = xg_mean(rh), xg_mean(ra)
+        lam = foot_model(st_h, st_a, rec_h, rec_a, mh, ma, ch, ca) if mh and ma else None
+    else:
+        return None
+    XG_STATS["matched"] = XG_STATS.get("matched", 0) + bool(lam)
+    return lam
+
+
 def top_scores(lh, la, k=3, n=9, exclude_draws=False):
     g = score_grid(lh, la, n)
     cells = sorted(((g[i][j], f"{i}-{j}") for i in range(n) for j in range(n)
@@ -1099,7 +1201,15 @@ def foot_league(today, history, league, code):
         except Exception as err:
             print(f"Elo maison {code} {e.get('id')} : {err!r}")
             elo = None
-        model = dict(lam=lam, elo=elo)
+        lam_xg = None
+        if state == "pre":      # essai xG invisible : une erreur ici ne touche jamais l'analyse affichée
+            try:
+                name = lambda c: c["team"].get("displayName") or c["team"].get("shortDisplayName")
+                lam_xg = xg_lambdas(code, ch, ca, name(H), name(A), today)
+            except Exception as err:
+                print(f"Essai xG {code} {e.get('id')} : {err!r}")
+                XG_STATS.setdefault("errors", {})[str(e.get("id"))] = err.__class__.__name__
+        model = dict(lam=lam, elo=elo, lam_xg=lam_xg)
         rows.append(foot_match(e, league, table, league_gpg or 1.4, leaders, history, squads, lineup, recents, model))
     return rows
 
@@ -1168,6 +1278,7 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
     over = None
     absents, tired = [], []
     house, mixed = None, False       # house : 1N2 de l'analyse maison seule, avant le mélange avec le marché
+    shadow = None                    # essai xG invisible : (1N2, buts attendus), archivé, jamais affiché
     if state != "pre" and saved and len(saved) == 3:
         # après le coup d'envoi : on garde l'analyse d'avant-match
         p_h, p_d, p_a = saved
@@ -1192,6 +1303,7 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
         else:
             lh, la = foot_lambdas(elo["p"][0], elo["p"][2])
             source = SRC_FOOT_ELO_ONLY
+        mult = [1.0, 1.0]       # corrections compo / fatigue, reprises telles quelles par l'essai xG
         # compo officielle connue : un buteur important absent fait baisser l'attaque de son équipe
         for side in ("h", "a"):
             loss, who = lineup_loss((squads or {}).get(side), (lineup or {}).get(side), (recents or {}).get(side))
@@ -1199,20 +1311,29 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
             if cut >= 0.03:
                 if side == "h":
                     lh *= 1 - cut
+                    mult[0] *= 1 - cut
                 else:
                     la *= 1 - cut
+                    mult[1] *= 1 - cut
                 absents.append((home if side == "h" else away, who, cut))
         # fatigue : seulement si l'une est fatiguée et pas l'autre
         rh_, ra_ = rest_hours(hid, kickoff), rest_hours(aid, kickoff)
         tired_h, tired_a = (rh_ is not None and rh_ <= TIRED_HOURS), (ra_ is not None and ra_ <= TIRED_HOURS)
         if tired_h != tired_a:
-            if tired_h:
-                lh, la = lh * TIRED_FACTOR, la / TIRED_FACTOR
-            else:
-                lh, la = lh / TIRED_FACTOR, la * TIRED_FACTOR
+            f = TIRED_FACTOR if tired_h else 1 / TIRED_FACTOR
+            lh, la = lh * f, la / f
+            mult = [mult[0] * f, mult[1] / f]
             tired.append((home, rh_) if tired_h else (away, ra_))
         p_h, p_d, p_a = outcome_probs(lh, la)
         house = (p_h, p_d, p_a)
+        if model.get("lam_xg"):     # essai xG invisible : même recette, xG à la place des buts
+            xh, xa = model["lam_xg"]
+            q = outcome_probs(xh, xa)
+            if elo:
+                q = [ELO_WEIGHT * e_ + (1 - ELO_WEIGHT) * m_ for e_, m_ in zip(elo["p"], q)]
+                xh, xa = foot_lambdas(q[0], q[2], dict(line=2.5, p=p_over(xh + xa, 2.5)))
+            xh, xa = xh * mult[0], xa * mult[1]
+            shadow = (outcome_probs(xh, xa), (xh, xa))
         if odds and MKT_WEIGHT:
             # mélange avec le marché ; buts attendus réajustés au nouveau 1N2, total de buts inchangé
             p_h, p_d, p_a = ((1 - MKT_WEIGHT) * x + MKT_WEIGHT * y for x, y in zip(house, odds["p"]))
@@ -1264,6 +1385,9 @@ def foot_match(e, league, table, league_gpg, leaders, history, squads=None, line
             history[key]["p_mkt"] = [round(x, 4) for x in odds["p"]]
         if mixed:         # l'analyse maison seule reste archivée pour mesurer l'apport du mélange
             history[key]["p_house"] = [round(x, 4) for x in house]
+        if shadow:        # essai xG : archivé pour le contrôle du 20/01, jamais envoyé au site
+            history[key]["p_xg"] = [round(float(x), 4) for x in shadow[0]]
+            history[key]["lam_xg"] = [round(float(x), 3) for x in shadow[1]]
         if (model or {}).get("elo"):
             history[key]["elo"] = [model["elo"]["h"], model["elo"]["a"]]
         if book:
@@ -2394,6 +2518,8 @@ def main(now=None):
     EVENTS.clear()
     SECOND_STATS.clear()
     SECOND_STATS.update(foot=[0, []], nhl=[0, []])
+    XG_DATA.clear()
+    XG_STATS.clear()
     prev = load_json(DATA_FILE, {})          # passage précédent : repli si une étape échoue
     load_squad_cache(today)
     load_form()
@@ -2422,7 +2548,8 @@ def main(now=None):
                               status="ok" if any(v >= ELO_MIN for v in ELO_STATS.values()) or not ELO_STATS
                               else "Classement maison indisponible (résultats ESPN illisibles)"),
                     nhl=dict(ok=SECOND_STATS["nhl"][0], missing=sorted(set(SECOND_STATS["nhl"][1])),
-                             fetch={u: v for u, v in FETCH_LOG.items() if "moneypuck" in u})))
+                             fetch={u: v for u, v in FETCH_LOG.items() if "moneypuck" in u}),
+                    xg=dict(XG_STATS, fetch={u: v for u, v in FETCH_LOG.items() if "understat" in u})))
     save_json(HIST_FILE, history)
     save_json(PICKS_FILE, store)
     save_json(DATA_FILE, data)

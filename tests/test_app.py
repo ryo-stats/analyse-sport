@@ -348,6 +348,49 @@ class AppTest(unittest.TestCase):
         finally:
             app.MKT_WEIGHT = old
 
+    def test_xg_trial_is_invisible(self):
+        def game(d, h, a, xh, xa, played=True):
+            return dict(id="1", isResult=played, h=dict(title=h), a=dict(title=a), goals=dict(h="1", a="1"),
+                        xG=dict(h=str(xh), a=str(xa)) if played else dict(h=None, a=None), datetime=f"{d} 15:00:00")
+        others = ["Arsenal", "Chelsea"]
+        dates = [game("2026-09-%02d" % (i + 1), "Liverpool", others[i % 2], 2.4, 0.7) for i in range(6)]
+        dates += [game("2026-09-%02d" % (i + 10), others[i % 2], "Manchester City", 0.9, 1.1) for i in range(6)]
+        dates += [game("2026-10-11", "Liverpool", "Manchester City", 0, 0, played=False)]
+        old = app.get_text
+        app.get_text = lambda url, headers=None, tries=3, timeout=30: (
+            json.dumps(dict(dates=dates, teams={}, players=[])) if "getLeagueData/EPL/2026" in url
+            else fake_get_text(url, headers, tries, timeout))
+        try:
+            data = app.main(NOW)
+        finally:
+            app.get_text = old
+        before, after = self.data["foot"][0], data["foot"][0]
+        for k in ("pH", "pD", "pA", "xgH", "xgA", "source"):      # le site ne change pas d'un chiffre
+            self.assertEqual(before[k], after[k], k)
+        self.assertEqual(json.dumps(before["picks"], sort_keys=True), json.dumps(after["picks"], sort_keys=True))
+        h = app.load_json(app.HIST_FILE, {})["foot-401"]
+        self.assertEqual(len(h["p_xg"]), 3)
+        self.assertAlmostEqual(sum(h["p_xg"]), 1, places=2)
+        self.assertNotEqual(h["p_xg"], h["p_house"])
+        self.assertEqual(data["second"]["xg"]["leagues"]["eng.1"], 12)
+        self.assertEqual(data["second"]["xg"]["matched"], 1)       # « Man City » rapproché de « Manchester City »
+        # rapprochement des noms
+        rows = [dict(h="Brighton", a="Leeds", date="2026-12-20", played=False, xh=None, xa=None),
+                dict(h="Inter", a="AC Milan", date="2026-12-21", played=False, xh=None, xa=None)]
+        self.assertEqual(app.xg_fixture(rows, "Brighton & Hove Albion", "Leeds United", dt.date(2026, 12, 21)), ("Brighton", "Leeds"))
+        self.assertEqual(app.xg_title(rows, "Internazionale"), "Inter")
+        self.assertIsNone(app.xg_title(rows, "Lech Poznan"))
+        self.assertIsNone(app.xg_fixture(rows, "Chelsea", "Arsenal", dt.date(2026, 12, 21)))
+        # réponse illisible : aucun plantage, l'erreur est notée
+        app.XG_DATA.clear()
+        app.XG_STATS.clear()
+        app.get_text = lambda url, headers=None, tries=3, timeout=30: "<html>bloqué</html>"
+        try:
+            self.assertIsNone(app.xg_lambdas("eng.1", "eng.1", "eng.1", "Liverpool", "Man City", dt.date(2026, 10, 11)))
+        finally:
+            app.get_text = old
+        self.assertEqual(app.XG_STATS["errors"]["eng.1"], "JSONDecodeError")
+
     def test_relieved_goalie_is_not_projected(self):
         profile = dict(goalies=[goalie(30, "Igor", "Shesterkin", 5, .927), goalie(31, "Dylan", "Garand", 1, .971)],
                        last=dict(starter=30, relieved=30, goalies_dressed={30, 31}))
