@@ -1,36 +1,122 @@
 {
- "generated": "2026-12-26T23:46+01:00",
- "date": "2026-12-26",
+ "generated": "2026-12-27T00:11+01:00",
+ "date": "2026-12-27",
  "matches": [
   {
-   "id": "foot-401878737",
+   "id": "foot-401878736",
    "sport": "foot",
    "league": "Premier League",
    "code": "eng.1",
-   "kickoff": "2026-12-26T12:30:00+00:00",
-   "time": "13:30",
-   "home": "Aston Villa",
-   "away": "Leeds",
-   "state": "post",
-   "xgH": 1.22,
-   "xgA": 0.98,
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "time": "15:00",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "state": "pre",
+   "xgH": 1.63,
+   "xgA": 2.38,
+   "pH": 25,
+   "pD": 21,
+   "pA": 54,
+   "edate": "20261227",
+   "picks": {
+    "main": {
+     "market": "o25",
+     "label": "Plus de 2,5 buts",
+     "p": 0.7625,
+     "prob": 76,
+     "fair": 1.31,
+     "stars": 4,
+     "why": "10 derniers matchs : Coventry 12 marqués / 23 encaissés · Chelsea 15 / 16"
+    },
+    "winner": {
+     "market": "2",
+     "label": "Victoire Chelsea",
+     "p": 0.5372,
+     "prob": 54,
+     "fair": 1.86,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-2",
+     "p": 0.0838,
+     "prob": 8,
+     "fair": 11.93,
+     "stars": 1,
+     "value": "1-2"
+    },
+    "fun": {
+     "market": "wa_btts",
+     "label": "Chelsea gagne et les deux équipes marquent",
+     "p": 0.3663,
+     "prob": 37,
+     "fair": 2.73,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Morgan Rogers marque",
+     "p": 0.32,
+     "prob": 32,
+     "fair": 3.12,
+     "stars": 1,
+     "player": "Morgan Rogers",
+     "team": "Chelsea",
+     "pid": "265653",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "6 buts et 2 passes en 16 matchs · 10 derniers matchs : 2 buts, 1 passe · Chelsea favori (54 %) · 2,4 buts attendus pour Chelsea"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Morgan Rogers buteur ou passeur",
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
+     "stars": 1,
+     "player": "Morgan Rogers",
+     "team": "Chelsea",
+     "base": [
+      16,
+      6,
+      2
+     ],
+     "pid": "265653",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "6 buts et 2 passes en 16 matchs · 10 derniers matchs : 2 buts, 1 passe · Chelsea favori (54 %) · 2,4 buts attendus pour Chelsea"
+    }
+   }
+  },
+  {
+   "id": "foot-401879195",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2026-12-27T16:30:00+00:00",
+   "time": "17:30",
+   "home": "Man Utd",
+   "away": "Nottm Forest",
+   "state": "pre",
+   "xgH": 1.71,
+   "xgA": 1.5,
    "pH": 42,
-   "pD": 28,
-   "pA": 30,
-   "edate": "20261226",
+   "pD": 25,
+   "pA": 33,
+   "edate": "20261227",
    "picks": {
     "main": {
      "market": "1N",
-     "label": "Aston Villa ou nul",
-     "p": 0.7031,
-     "prob": 70,
-     "fair": 1.42,
-     "stars": 4,
-     "why": "10 derniers matchs : Aston Villa 23 marqués / 12 encaissés · Leeds 14 / 7"
+     "label": "Man Utd ou nul",
+     "p": 0.6668,
+     "prob": 67,
+     "fair": 1.5,
+     "stars": 3,
+     "why": "10 derniers matchs : Man Utd 12 marqués / 26 encaissés · Nottm Forest 12 / 13"
     },
     "winner": {
      "market": "1",
-     "label": "Victoire Aston Villa",
+     "label": "Victoire Man Utd",
      "p": 0.4208,
      "prob": 42,
      "fair": 2.38,
@@ -38,569 +124,139 @@
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1355,
-     "prob": 14,
-     "fair": 7.38,
+     "label": "Score exact 2-1",
+     "p": 0.0884,
+     "prob": 9,
+     "fair": 11.32,
      "stars": 1,
-     "value": "1-0"
+     "value": "2-1"
     },
     "fun": {
-     "market": "wh_nil",
-     "label": "Aston Villa gagne sans encaisser de but",
-     "p": 0.2657,
-     "prob": 27,
-     "fair": 3.76,
+     "market": "o35",
+     "label": "Plus de 3,5 buts",
+     "p": 0.4004,
+     "prob": 40,
+     "fair": 2.5,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Nicolas Jackson marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
-     "stars": 1,
-     "player": "Nicolas Jackson",
-     "team": "Aston Villa",
-     "pid": "308524",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "9 buts et 1 passe en 15 matchs · 10 derniers matchs : 8 buts, 1 passe · Aston Villa annoncé gagnant (42 %) · 1,2 but attendu pour Aston Villa"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Nicolas Jackson buteur ou passeur",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
-     "stars": 1,
-     "player": "Nicolas Jackson",
-     "team": "Aston Villa",
-     "base": [
-      15,
-      9,
-      1
-     ],
-     "pid": "308524",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "9 buts et 1 passe en 15 matchs · 10 derniers matchs : 8 buts, 1 passe · Aston Villa annoncé gagnant (42 %) · 1,2 but attendu pour Aston Villa"
-    }
-   }
-  },
-  {
-   "id": "foot-401879197",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-26T15:00:00+00:00",
-   "time": "16:00",
-   "home": "Everton",
-   "away": "Sunderland",
-   "state": "post",
-   "xgH": 1.41,
-   "xgA": 0.77,
-   "pH": 52,
-   "pD": 27,
-   "pA": 21,
-   "edate": "20261226",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Everton ou nul",
-     "p": 0.7942,
-     "prob": 79,
-     "fair": 1.26,
-     "stars": 4,
-     "why": "10 derniers matchs : Everton 10 marqués / 18 encaissés · Sunderland 8 / 13"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Everton",
-     "p": 0.523,
-     "prob": 52,
-     "fair": 1.91,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1587,
-     "prob": 16,
-     "fair": 6.3,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "wh_nil",
-     "label": "Everton gagne sans encaisser de but",
-     "p": 0.3494,
-     "prob": 35,
-     "fair": 2.86,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Thierno Barry marque",
-     "p": 0.41,
-     "prob": 41,
-     "fair": 2.44,
-     "stars": 1,
-     "player": "Thierno Barry",
-     "team": "Everton",
-     "pid": "301166",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "7 buts et 2 passes en 16 matchs · 10 derniers matchs : 4 buts, 2 passes · Everton favori (52 %) · 1,4 but attendu pour Everton"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Thierno Barry buteur ou passeur",
-     "p": 0.52,
-     "prob": 52,
-     "fair": 1.92,
-     "stars": 2,
-     "player": "Thierno Barry",
-     "team": "Everton",
-     "base": [
-      16,
-      7,
-      2
-     ],
-     "pid": "301166",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "7 buts et 2 passes en 16 matchs · 10 derniers matchs : 4 buts, 2 passes · Everton favori (52 %) · 1,4 but attendu pour Everton"
-    }
-   }
-  },
-  {
-   "id": "foot-401878734",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-26T15:00:00+00:00",
-   "time": "16:00",
-   "home": "Fulham",
-   "away": "Brighton",
-   "state": "post",
-   "xgH": 0.64,
-   "xgA": 1.36,
-   "pH": 18,
-   "pD": 26,
-   "pA": 55,
-   "edate": "20261226",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Brighton",
-     "p": 0.815,
-     "prob": 82,
-     "fair": 1.23,
-     "stars": 5,
-     "why": "10 derniers matchs : Fulham 9 marqués / 13 encaissés · Brighton 14 / 6"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Brighton",
-     "p": 0.5502,
-     "prob": 55,
-     "fair": 1.82,
-     "stars": 2
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1833,
-     "prob": 18,
-     "fair": 5.46,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Brighton gagne sans encaisser de but",
-     "p": 0.3913,
+     "label": "Bruno Fernandes marque",
+     "p": 0.39,
      "prob": 39,
      "fair": 2.56,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Pascal Gross marque",
-     "p": 0.23,
-     "prob": 23,
-     "fair": 4.35,
      "stars": 1,
-     "player": "Pascal Gross",
-     "team": "Brighton",
-     "pid": "132659",
+     "player": "Bruno Fernandes",
+     "team": "Man Utd",
+     "pid": "124091",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 4 passes en 16 matchs · 10 derniers matchs : 3 buts, 0 passe · Brighton favori (55 %) · 1,4 but attendu pour Brighton"
+     "why": "7 buts et 4 passes en 15 matchs · 10 derniers matchs : 4 buts, 3 passes (joué 9 sur 10) · Man Utd annoncé gagnant (42 %) · 1,7 buts attendus pour Man Utd"
     },
     "decisive": {
      "market": "dec",
-     "label": "Pascal Gross buteur ou passeur",
-     "p": 0.34,
-     "prob": 34,
-     "fair": 2.94,
-     "stars": 1,
-     "player": "Pascal Gross",
-     "team": "Brighton",
+     "label": "Bruno Fernandes buteur ou passeur",
+     "p": 0.57,
+     "prob": 57,
+     "fair": 1.75,
+     "stars": 2,
+     "player": "Bruno Fernandes",
+     "team": "Man Utd",
      "base": [
-      16,
-      6,
+      15,
+      7,
       4
      ],
-     "pid": "132659",
+     "pid": "124091",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 4 passes en 16 matchs · 10 derniers matchs : 3 buts, 0 passe · Brighton favori (55 %) · 1,4 but attendu pour Brighton"
+     "why": "7 buts et 4 passes en 15 matchs · 10 derniers matchs : 4 buts, 3 passes (joué 9 sur 10) · Man Utd annoncé gagnant (42 %) · 1,7 buts attendus pour Man Utd"
     }
    }
   },
   {
-   "id": "foot-401879196",
+   "id": "foot-401878735",
    "sport": "foot",
    "league": "Premier League",
    "code": "eng.1",
-   "kickoff": "2026-12-26T15:00:00+00:00",
-   "time": "16:00",
-   "home": "Ipswich",
-   "away": "Brentford",
-   "state": "post",
-   "xgH": 1.03,
-   "xgA": 2.01,
-   "pH": 19,
-   "pD": 21,
-   "pA": 60,
-   "edate": "20261226",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "time": "20:00",
+   "home": "C Palace",
+   "away": "Arsenal",
+   "state": "pre",
+   "xgH": 1.13,
+   "xgA": 2.64,
+   "pH": 13,
+   "pD": 18,
+   "pA": 69,
+   "edate": "20261227",
    "picks": {
     "main": {
      "market": "N2",
-     "label": "Nul ou Brentford",
-     "p": 0.8148,
-     "prob": 81,
-     "fair": 1.23,
+     "label": "Nul ou Arsenal",
+     "p": 0.8683,
+     "prob": 87,
+     "fair": 1.15,
      "stars": 5,
-     "why": "10 derniers matchs : Ipswich 9 marqués / 23 encaissés · Brentford 17 / 11"
+     "why": "10 derniers matchs : C Palace 13 marqués / 26 encaissés · Arsenal 18 / 9"
     },
     "winner": {
      "market": "2",
-     "label": "Victoire Brentford",
-     "p": 0.6001,
-     "prob": 60,
-     "fair": 1.67,
+     "label": "Victoire Arsenal",
+     "p": 0.6903,
+     "prob": 69,
+     "fair": 1.45,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0995,
-     "prob": 10,
-     "fair": 10.05,
+     "p": 0.0907,
+     "prob": 9,
+     "fair": 11.03,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
-     "market": "wa_o25",
-     "label": "Brentford gagne et plus de 2,5 buts",
-     "p": 0.408,
-     "prob": 41,
-     "fair": 2.45,
+     "market": "wa_btts",
+     "label": "Arsenal gagne et les deux équipes marquent",
+     "p": 0.3967,
+     "prob": 40,
+     "fair": 2.52,
      "stars": 1
     },
     "player": {
      "market": "scorer",
-     "label": "Keane Lewis-Potter marque",
-     "p": 0.31,
-     "prob": 31,
-     "fair": 3.23,
+     "label": "Kai Havertz marque",
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
      "stars": 1,
-     "player": "Keane Lewis-Potter",
-     "team": "Brentford",
-     "pid": "284490",
+     "player": "Kai Havertz",
+     "team": "Arsenal",
+     "pid": "231182",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford favori (60 %) · 2,0 buts attendus pour Brentford"
+     "why": "6 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 1 passe · Arsenal favori (69 %) · 2,6 buts attendus pour Arsenal"
     },
     "decisive": {
      "market": "dec",
-     "label": "Keane Lewis-Potter buteur ou passeur",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
-     "stars": 1,
-     "player": "Keane Lewis-Potter",
-     "team": "Brentford",
+     "label": "Kai Havertz buteur ou passeur",
+     "p": 0.5,
+     "prob": 50,
+     "fair": 2.0,
+     "stars": 2,
+     "player": "Kai Havertz",
+     "team": "Arsenal",
      "base": [
       16,
-      5,
+      6,
       1
      ],
-     "pid": "284490",
+     "pid": "231182",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 3 buts, 0 passe · Brentford favori (60 %) · 2,0 buts attendus pour Brentford"
-    }
-   }
-  },
-  {
-   "id": "foot-401878731",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-26T15:00:00+00:00",
-   "time": "16:00",
-   "home": "Spurs",
-   "away": "Bournemouth",
-   "state": "post",
-   "xgH": 1.13,
-   "xgA": 0.94,
-   "pH": 41,
-   "pD": 29,
-   "pA": 31,
-   "edate": "20261226",
-   "picks": {
-    "main": {
-     "market": "1N",
-     "label": "Spurs ou nul",
-     "p": 0.6929,
-     "prob": 69,
-     "fair": 1.44,
-     "stars": 3,
-     "why": "10 derniers matchs : Spurs 14 marqués / 8 encaissés · Bournemouth 15 / 9"
-    },
-    "winner": {
-     "market": "1",
-     "label": "Victoire Spurs",
-     "p": 0.4056,
-     "prob": 41,
-     "fair": 2.47,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-0",
-     "p": 0.1424,
-     "prob": 14,
-     "fair": 7.02,
-     "stars": 1,
-     "value": "1-0"
-    },
-    "fun": {
-     "market": "wh_nil",
-     "label": "Spurs gagne sans encaisser de but",
-     "p": 0.2646,
-     "prob": 26,
-     "fair": 3.78,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "James Maddison marque",
-     "p": 0.23,
-     "prob": 23,
-     "fair": 4.35,
-     "stars": 1,
-     "player": "James Maddison",
-     "team": "Spurs",
-     "pid": "194450",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 0 passe en 11 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (41 %) · 1,1 but attendu pour Spurs"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "James Maddison buteur ou passeur",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
-     "stars": 1,
-     "player": "James Maddison",
-     "team": "Spurs",
-     "base": [
-      11,
-      4,
-      0
-     ],
-     "pid": "194450",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "4 buts et 0 passe en 11 matchs · 10 derniers matchs : 4 buts, 0 passe (joué 7 sur 10) · Spurs annoncé gagnant (41 %) · 1,1 but attendu pour Spurs"
-    }
-   }
-  },
-  {
-   "id": "foot-401878733",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-26T17:30:00+00:00",
-   "time": "18:30",
-   "home": "Hull",
-   "away": "Liverpool",
-   "state": "post",
-   "xgH": 0.75,
-   "xgA": 1.18,
-   "pH": 25,
-   "pD": 27,
-   "pA": 48,
-   "edate": "20261226",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Liverpool",
-     "p": 0.7478,
-     "prob": 75,
-     "fair": 1.34,
-     "stars": 4,
-     "why": "10 derniers matchs : Hull 14 marqués / 10 encaissés · Liverpool 16 / 9"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Liverpool",
-     "p": 0.4762,
-     "prob": 48,
-     "fair": 2.1,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 0-1",
-     "p": 0.1712,
-     "prob": 17,
-     "fair": 5.84,
-     "stars": 1,
-     "value": "0-1"
-    },
-    "fun": {
-     "market": "wa_nil",
-     "label": "Liverpool gagne sans encaisser de but",
-     "p": 0.3275,
-     "prob": 33,
-     "fair": 3.05,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Alexander Isak marque",
-     "p": 0.25,
-     "prob": 25,
-     "fair": 4.0,
-     "stars": 1,
-     "player": "Alexander Isak",
-     "team": "Liverpool",
-     "pid": "235662",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · Liverpool favori (48 %) · 1,2 but attendu pour Liverpool"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Alexander Isak buteur ou passeur",
-     "p": 0.26,
-     "prob": 26,
-     "fair": 3.85,
-     "stars": 1,
-     "player": "Alexander Isak",
-     "team": "Liverpool",
-     "base": [
-      15,
-      7,
-      0
-     ],
-     "pid": "235662",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 2 buts, 0 passe · Liverpool favori (48 %) · 1,2 but attendu pour Liverpool"
-    }
-   }
-  },
-  {
-   "id": "foot-401878732",
-   "sport": "foot",
-   "league": "Premier League",
-   "code": "eng.1",
-   "kickoff": "2026-12-26T20:00:00+00:00",
-   "time": "21:00",
-   "home": "Newcastle",
-   "away": "Man City",
-   "state": "post",
-   "xgH": 1.36,
-   "xgA": 1.62,
-   "pH": 32,
-   "pD": 25,
-   "pA": 43,
-   "edate": "20261226",
-   "picks": {
-    "main": {
-     "market": "N2",
-     "label": "Nul ou Man City",
-     "p": 0.6802,
-     "prob": 68,
-     "fair": 1.47,
-     "stars": 3,
-     "why": "10 derniers matchs : Newcastle 15 marqués / 8 encaissés · Man City 16 / 16"
-    },
-    "winner": {
-     "market": "2",
-     "label": "Victoire Man City",
-     "p": 0.4317,
-     "prob": 43,
-     "fair": 2.32,
-     "stars": 1
-    },
-    "score": {
-     "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0905,
-     "prob": 9,
-     "fair": 11.05,
-     "stars": 1,
-     "value": "1-2"
-    },
-    "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.3485,
-     "prob": 35,
-     "fair": 2.87,
-     "stars": 1
-    },
-    "player": {
-     "market": "scorer",
-     "label": "Erling Haaland marque",
-     "p": 0.53,
-     "prob": 53,
-     "fair": 1.89,
-     "stars": 2,
-     "player": "Erling Haaland",
-     "team": "Man City",
-     "pid": "253989",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "15 buts et 0 passe en 16 matchs · 10 derniers matchs : 8 buts, 1 passe · Man City annoncé gagnant (43 %) · 1,6 buts attendus pour Man City"
-    },
-    "decisive": {
-     "market": "dec",
-     "label": "Erling Haaland buteur ou passeur",
-     "p": 0.56,
-     "prob": 56,
-     "fair": 1.79,
-     "stars": 2,
-     "player": "Erling Haaland",
-     "team": "Man City",
-     "base": [
-      16,
-      15,
-      0
-     ],
-     "pid": "253989",
-     "stats_league": "eng.1",
-     "season": 2026,
-     "why": "15 buts et 0 passe en 16 matchs · 10 derniers matchs : 8 buts, 1 passe · Man City annoncé gagnant (43 %) · 1,6 buts attendus pour Man City"
+     "why": "6 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 1 passe · Arsenal favori (69 %) · 2,6 buts attendus pour Arsenal"
     }
    }
   },
@@ -612,7 +268,7 @@
    "time": "00:00",
    "home": "Florida Panthers",
    "away": "Tampa Bay Lightning",
-   "state": "PRE",
+   "state": "LIVE",
    "xgH": 3.04,
    "xgA": 3.33,
    "pH": 37,
@@ -1369,31 +1025,31 @@
   }
  ],
  "summary": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "yesterday": {
    "n": 38,
    "ok": 21
   },
-  "foot": 7,
+  "foot": 3,
   "nhl": 11,
   "top": [
    {
-    "label": "Nikita Kucherov : au moins 1 point",
-    "prob": 75,
-    "time": "00:00",
-    "match": "Florida Panthers – Tampa Bay Lightning"
+    "label": "Nul ou Arsenal",
+    "prob": 87,
+    "time": "20:00",
+    "match": "C Palace – Arsenal"
+   },
+   {
+    "label": "Plus de 2,5 buts",
+    "prob": 76,
+    "time": "15:00",
+    "match": "Coventry – Chelsea"
    },
    {
     "label": "Victoire Carolina Hurricanes",
     "prob": 75,
     "time": "01:00",
     "match": "Carolina Hurricanes – Pittsburgh Penguins"
-   },
-   {
-    "label": "Jack Hughes : au moins 1 point",
-    "prob": 74,
-    "time": "01:00",
-    "match": "Buffalo Sabres – New Jersey Devils"
    }
   ]
  }
