@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:42+01:00",
+ "generated": "2026-12-26T16:22+01:00",
  "date": "2026-12-26",
  "matches": [
   {
@@ -97,7 +97,7 @@
    "time": "16:00",
    "home": "Everton",
    "away": "Sunderland",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.41,
    "xgA": 0.77,
    "pH": 52,
@@ -125,7 +125,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1588,
+     "p": 0.1587,
      "prob": 16,
      "fair": 6.3,
      "stars": 1,
@@ -134,7 +134,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Everton gagne sans encaisser de but",
-     "p": 0.3495,
+     "p": 0.3494,
      "prob": 35,
      "fair": 2.86,
      "stars": 1
@@ -185,10 +185,10 @@
    "time": "16:00",
    "home": "Fulham",
    "away": "Brighton",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.64,
    "xgA": 1.36,
-   "pH": 19,
+   "pH": 18,
    "pD": 26,
    "pA": 55,
    "edate": "20261226",
@@ -197,7 +197,7 @@
      "market": "N2",
      "label": "Nul ou Brighton",
      "p": 0.815,
-     "prob": 81,
+     "prob": 82,
      "fair": 1.23,
      "stars": 5,
      "why": "10 derniers matchs : Fulham 9 marqués / 13 encaissés · Brighton 14 / 6"
@@ -213,7 +213,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1832,
+     "p": 0.1833,
      "prob": 18,
      "fair": 5.46,
      "stars": 1,
@@ -222,7 +222,7 @@
     "fun": {
      "market": "wa_nil",
      "label": "Brighton gagne sans encaisser de but",
-     "p": 0.3912,
+     "p": 0.3913,
      "prob": 39,
      "fair": 2.56,
      "stars": 1
@@ -273,7 +273,7 @@
    "time": "16:00",
    "home": "Ipswich",
    "away": "Brentford",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.03,
    "xgA": 2.01,
    "pH": 19,
@@ -284,7 +284,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Brentford",
-     "p": 0.8149,
+     "p": 0.8148,
      "prob": 81,
      "fair": 1.23,
      "stars": 5,
@@ -310,7 +310,7 @@
     "fun": {
      "market": "wa_o25",
      "label": "Brentford gagne et plus de 2,5 buts",
-     "p": 0.4081,
+     "p": 0.408,
      "prob": 41,
      "fair": 2.45,
      "stars": 1
@@ -361,7 +361,7 @@
    "time": "16:00",
    "home": "Spurs",
    "away": "Bournemouth",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.13,
    "xgA": 0.94,
    "pH": 41,
@@ -389,7 +389,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1425,
+     "p": 0.1424,
      "prob": 14,
      "fair": 7.02,
      "stars": 1,
@@ -630,6 +630,15 @@
    "espn_id": "401892994",
    "edate": "20261226",
    "picks": {
+    "main": {
+     "market": "o55",
+     "label": "Plus de 5,5 buts",
+     "p": 0.6127,
+     "prob": 61,
+     "fair": 1.63,
+     "stars": 3,
+     "why": "10 derniers matchs : Florida Panthers 6 victoires · Tampa Bay Lightning 3"
+    },
     "winner": {
      "market": "win_a",
      "label": "Victoire Tampa Bay Lightning",
@@ -1377,22 +1386,22 @@
   "nhl": 11,
   "top": [
    {
-    "label": "Nul ou Brighton",
-    "prob": 81,
-    "time": "16:00",
-    "match": "Fulham – Brighton"
+    "label": "Nikita Kucherov : au moins 1 point",
+    "prob": 75,
+    "time": "00:00",
+    "match": "Florida Panthers – Tampa Bay Lightning"
    },
    {
-    "label": "Nul ou Brentford",
-    "prob": 81,
-    "time": "16:00",
-    "match": "Ipswich – Brentford"
+    "label": "Victoire Carolina Hurricanes",
+    "prob": 75,
+    "time": "01:00",
+    "match": "Carolina Hurricanes – Pittsburgh Penguins"
    },
    {
-    "label": "Everton ou nul",
-    "prob": 79,
-    "time": "16:00",
-    "match": "Everton – Sunderland"
+    "label": "Nul ou Liverpool",
+    "prob": 74,
+    "time": "18:30",
+    "match": "Hull – Liverpool"
    }
   ]
  }
