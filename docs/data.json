@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:35+01:00",
+ "generated": "2026-12-26T22:56+01:00",
  "date": "2026-12-26",
  "nhl_date": "2026-12-26",
  "foot": [
@@ -2298,8 +2298,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-26T20:00:00+00:00",
    "time": "21:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "1-2",
    "home": "Newcastle",
    "away": "Man City",
    "form_h": "NVDVV",
@@ -2585,8 +2585,6 @@
     "Man City : 3e, 31 points, 32 buts marqués et 21 encaissés en 16 matchs.",
     "Newcastle : 15 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
     "Man City : 16 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Newcastle : attaque revue à la baisse (−9 %) d'après la compo officielle.",
-    "Man City : attaque revue à la baisse (−8 %) d'après la compo officielle (Rayan Cherki ne commence pas).",
     "Compositions officielles prises en compte : Rayan Cherki (remplaçant) ne commence pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -2630,7 +2628,7 @@
      {
       "market": "scw",
       "label": "Erling Haaland marque et Man City gagne",
-      "p": 0.3286,
+      "p": 0.3285,
       "prob": 33,
       "fair": 3.04,
       "stars": 1,
@@ -2641,7 +2639,7 @@
      {
       "market": "wa_o25",
       "label": "Man City gagne et plus de 2,5 buts",
-      "p": 0.2865,
+      "p": 0.2864,
       "prob": 29,
       "fair": 3.49,
       "stars": 1
@@ -42496,15 +42494,11 @@
  },
  "second": {
   "foot": {
-   "ok": 1,
+   "ok": 0,
    "elo": {
     "eng.1": 908
    },
-   "elo_fetch": {
-    "eng.1": {
-     "2026": 166
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
@@ -42516,15 +42510,7 @@
    }
   },
   "xg": {
-   "errors": {
-    "eng.1": "JSONDecodeError"
-   },
-   "leagues": {
-    "eng.1": 0
-   },
-   "fetch": {
-    "https://understat.com/getLeagueData/EPL/2026": "HTTP 200, 26719 car., début : '<!DOCTYPE html>\\n<html>\\n    <head>\\n\\t\\t<title>Understat.com</ti'"
-   }
+   "fetch": {}
   }
  }
 }
