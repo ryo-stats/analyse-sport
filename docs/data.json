@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:16+01:00",
+ "generated": "2026-12-26T17:41+01:00",
  "date": "2026-12-26",
  "nhl_date": "2026-12-26",
  "foot": [
@@ -391,7 +391,7 @@
    "kickoff": "2026-12-26T15:00:00+00:00",
    "time": "16:00",
    "state": "in",
-   "score": "0-1",
+   "score": "0-2",
    "home": "Everton",
    "away": "Sunderland",
    "form_h": "NVDND",
@@ -790,7 +790,7 @@
    "kickoff": "2026-12-26T15:00:00+00:00",
    "time": "16:00",
    "state": "in",
-   "score": "0-2",
+   "score": "0-3",
    "home": "Fulham",
    "away": "Brighton",
    "form_h": "DDNND",
@@ -1985,45 +1985,25 @@
    "form_a": "VVNDD",
    "rank_h": 9,
    "rank_a": 4,
-   "pH": 26,
-   "pD": 24,
-   "pA": 50,
+   "pH": 25,
+   "pD": 27,
+   "pA": 48,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 0.93,
-   "xgA": 1.42,
+   "xgH": 0.74,
+   "xgA": 1.18,
    "scores": [
     "0-1",
-    "1-1",
-    "0-2"
+    "0-0",
+    "1-1"
    ],
    "scorep": [
-    14,
-    13,
-    10
+    17,
+    15,
+    13
    ],
-   "over25": 42,
-   "btts": 46,
+   "over25": 30,
+   "btts": 36,
    "squad_h": [
-    {
-     "name": "Oliver McBurnie",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Hull",
-     "goals": 7,
-     "assists": 3,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 7,
-      "a": 2
-     },
-     "p_goal": 30,
-     "p_dec": 38,
-     "pid": "193010",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
     {
      "name": "Mohamed Belloumi",
      "pos": "Attaquant",
@@ -2038,11 +2018,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 13,
-     "p_dec": 22,
+     "p_goal": 11,
+     "p_dec": 18,
      "pid": "320417",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Regan Slater",
@@ -2058,11 +2039,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 6,
-     "p_dec": 15,
+     "p_goal": 5,
+     "p_dec": 12,
      "pid": "249851",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sorba Thomas",
@@ -2078,11 +2060,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 9,
+     "p_goal": 5,
+     "p_dec": 7,
      "pid": "250478",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Lucas Gourna-Douath",
@@ -2098,31 +2081,54 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 5,
-     "p_dec": 10,
+     "p_goal": 4,
+     "p_dec": 8,
      "pid": "303338",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Tim Iroegbunam",
-     "pos": "Milieu",
+     "name": "Ilyas Ansah",
+     "pos": "Attaquant",
      "side": "h",
      "team": "Hull",
      "goals": 1,
      "assists": 0,
-     "apps": 8,
+     "apps": 4,
      "l10": {
       "n": 10,
-      "gp": 5,
+      "gp": 4,
       "g": 1,
       "a": 0
      },
-     "p_goal": 5,
-     "p_dec": 6,
-     "pid": "310599",
+     "p_goal": 4,
+     "p_dec": 4,
+     "pid": "366363",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Semi Ajayi",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Hull",
+     "goals": 1,
+     "assists": 0,
+     "apps": 16,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 3,
+     "pid": "178051",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -2140,51 +2146,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 30,
-     "p_dec": 32,
+     "p_goal": 26,
+     "p_dec": 28,
      "pid": "235662",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Florian Wirtz",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Liverpool",
-     "goals": 3,
-     "assists": 6,
-     "apps": 16,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 3,
-      "a": 5
-     },
-     "p_goal": 19,
-     "p_dec": 45,
-     "pid": "303748",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Cody Gakpo",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Liverpool",
-     "goals": 3,
-     "assists": 3,
-     "apps": 10,
-     "l10": {
-      "n": 10,
-      "gp": 5,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 17,
-     "p_dec": 26,
-     "pid": "249524",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Víctor Muñoz",
@@ -2200,11 +2167,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 17,
-     "p_dec": 23,
+     "p_goal": 14,
+     "p_dec": 20,
      "pid": "397545",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Dominik Szoboszlai",
@@ -2220,114 +2188,162 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 16,
-     "p_dec": 24,
+     "p_goal": 13,
+     "p_dec": 20,
      "pid": "257206",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Bradley Barcola",
+     "name": "Rio Ngumoha",
      "pos": "Attaquant",
      "side": "a",
      "team": "Liverpool",
      "goals": 1,
-     "assists": 5,
-     "apps": 13,
+     "assists": 1,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 1
+     },
+     "p_goal": 6,
+     "p_dec": 12,
+     "pid": "379588",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Alexis Mac Allister",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Liverpool",
+     "goals": 1,
+     "assists": 0,
+     "apps": 15,
      "l10": {
       "n": 10,
       "gp": 9,
       "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 9,
+     "pid": "249299",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Florian Wirtz",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Liverpool",
+     "goals": 3,
+     "assists": 6,
+     "apps": 16,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 3,
       "a": 5
      },
-     "p_goal": 9,
-     "p_dec": 35,
-     "pid": "328238",
+     "p_goal": 5,
+     "p_dec": 14,
+     "pid": "303748",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Hull : 9e, 24 points, 22 buts marqués et 16 encaissés en 16 matchs.",
     "Liverpool : 4e, 29 points, 23 buts marqués et 16 encaissés en 16 matchs.",
     "Hull : 14 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
-    "Liverpool : 16 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat."
+    "Liverpool : 16 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
+    "Hull : attaque revue à la baisse (−23 %) d'après la compo officielle (Oliver McBurnie ne commence pas).",
+    "Liverpool : attaque revue à la baisse (−14 %) d'après la compo officielle (Florian Wirtz, Cody Gakpo ne commencent pas).",
+    "Compositions officielles prises en compte : Oliver McBurnie (absent), Florian Wirtz (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Liverpool est favori sans écraser le match (50 %).",
+   "reading": "Liverpool est favori sans écraser le match (48 %).",
    "stakes": "Liverpool (4e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Liverpool",
-     "p": 0.7382,
-     "prob": 74,
-     "fair": 1.35,
+     "p": 0.7498,
+     "prob": 75,
+     "fair": 1.33,
      "stars": 4,
      "why": "10 derniers matchs : Hull 14 marqués / 10 encaissés · Liverpool 16 / 9"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Liverpool",
-     "p": 0.4961,
-     "prob": 50,
-     "fair": 2.02,
+     "p": 0.4801,
+     "prob": 48,
+     "fair": 2.08,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1354,
-     "prob": 14,
-     "fair": 7.39,
+     "p": 0.1728,
+     "prob": 17,
+     "fair": 5.79,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
      "market": "wa_nil",
      "label": "Liverpool gagne sans encaisser de but",
-     "p": 0.299,
-     "prob": 30,
-     "fair": 3.34,
+     "p": 0.3308,
+     "prob": 33,
+     "fair": 3.02,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_a",
       "label": "Liverpool mène à la mi-temps et gagne le match",
-      "p": 0.2899,
-      "prob": 29,
-      "fair": 3.45,
+      "p": 0.2699,
+      "prob": 27,
+      "fair": 3.7,
       "stars": 1
      },
      {
-      "market": "wa_o25",
-      "label": "Liverpool gagne et plus de 2,5 buts",
-      "p": 0.2522,
-      "prob": 25,
-      "fair": 3.97,
+      "market": "wa_by1",
+      "label": "Liverpool gagne d'un seul but",
+      "p": 0.2604,
+      "prob": 26,
+      "fair": 3.84,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Alexander Isak marque",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
+     "p": 0.26,
+     "prob": 26,
+     "fair": 3.85,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
+     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Liverpool favori (50 %) · 1,4 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Liverpool favori (48 %) · 1,2 but attendu pour Liverpool"
     },
     "decisive": {
      "market": "dec",
      "label": "Alexander Isak buteur ou passeur",
-     "p": 0.32,
-     "prob": 32,
-     "fair": 3.12,
+     "p": 0.28,
+     "prob": 28,
+     "fair": 3.57,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
@@ -2336,10 +2352,11 @@
       7,
       0
      ],
+     "lineup": "start",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Liverpool favori (50 %) · 1,4 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Liverpool favori (48 %) · 1,2 but attendu pour Liverpool"
     }
    },
    "second": {
