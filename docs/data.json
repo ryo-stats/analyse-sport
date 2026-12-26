@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:05+01:00",
+ "generated": "2026-12-26T14:27+01:00",
  "date": "2026-12-26",
  "nhl_date": "2026-12-26",
  "foot": [
@@ -9,8 +9,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-26T12:30:00+00:00",
    "time": "13:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "2-0",
    "home": "Aston Villa",
    "away": "Leeds",
    "form_h": "VVNNV",
@@ -296,8 +296,6 @@
     "Leeds : 5e, 27 points, 22 buts marqués et 12 encaissés en 16 matchs.",
     "Aston Villa : 23 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
     "Leeds : 14 buts marqués et 7 encaissés sur ses 10 derniers matchs de championnat.",
-    "Aston Villa : attaque revue à la baisse (−23 %) d'après la compo officielle (Alysson ne commence pas).",
-    "Leeds : attaque revue à la baisse (−11 %) d'après la compo officielle (Noah Okafor ne commence pas).",
     "Compositions officielles prises en compte : Alysson (absent), Noah Okafor (remplaçant) ne commencent pas le match."
    ],
    "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
@@ -332,7 +330,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Aston Villa gagne sans encaisser de but",
-     "p": 0.2658,
+     "p": 0.2657,
      "prob": 27,
      "fair": 3.76,
      "stars": 1
@@ -341,7 +339,7 @@
      {
       "market": "htft_h",
       "label": "Aston Villa mène à la mi-temps et gagne le match",
-      "p": 0.2431,
+      "p": 0.243,
       "prob": 24,
       "fair": 4.11,
       "stars": 1
@@ -417,9 +415,9 @@
    "rank_a": 16,
    "pH": 49,
    "pD": 27,
-   "pA": 24,
+   "pA": 23,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.47,
+   "xgH": 1.48,
    "xgA": 0.94,
    "scores": [
     "1-0",
@@ -689,8 +687,8 @@
     "main": {
      "market": "1N",
      "label": "Everton ou nul",
-     "p": 0.7627,
-     "prob": 76,
+     "p": 0.7655,
+     "prob": 77,
      "fair": 1.31,
      "stars": 4,
      "why": "10 derniers matchs : Everton 10 marqués / 18 encaissés · Sunderland 8 / 13"
@@ -698,46 +696,46 @@
     "winner": {
      "market": "1",
      "label": "Victoire Everton",
-     "p": 0.4896,
+     "p": 0.4947,
      "prob": 49,
-     "fair": 2.04,
+     "fair": 2.02,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1316,
+     "p": 0.1323,
      "prob": 13,
-     "fair": 7.6,
+     "fair": 7.56,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "scw",
-     "label": "Thierno Barry marque et Everton gagne",
-     "p": 0.2999,
+     "market": "wh_nil",
+     "label": "Everton gagne sans encaisser de but",
+     "p": 0.3031,
      "prob": 30,
-     "fair": 3.33,
-     "stars": 1,
-     "player": "Thierno Barry",
-     "team": "Everton",
-     "side": "h"
+     "fair": 3.3,
+     "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_nil",
-      "label": "Everton gagne sans encaisser de but",
-      "p": 0.2997,
+      "market": "scw",
+      "label": "Thierno Barry marque et Everton gagne",
+      "p": 0.3016,
       "prob": 30,
-      "fair": 3.34,
-      "stars": 1
+      "fair": 3.32,
+      "stars": 1,
+      "player": "Thierno Barry",
+      "team": "Everton",
+      "side": "h"
      },
      {
       "market": "htft_h",
       "label": "Everton mène à la mi-temps et gagne le match",
-      "p": 0.298,
+      "p": 0.3012,
       "prob": 30,
-      "fair": 3.36,
+      "fair": 3.32,
       "stars": 1
      }
     ],
@@ -799,7 +797,7 @@
    "form_a": "VNVNN",
    "rank_h": 17,
    "rank_a": 3,
-   "pH": 22,
+   "pH": 21,
    "pD": 26,
    "pA": 52,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
@@ -833,7 +831,7 @@
       "a": 1
      },
      "p_goal": 22,
-     "p_dec": 28,
+     "p_dec": 27,
      "pid": "301525",
      "stats_league": "eng.1",
      "season": 2026
@@ -1073,16 +1071,16 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Brighton",
-     "p": 0.7823,
-     "prob": 78,
-     "fair": 1.28,
+     "p": 0.785,
+     "prob": 79,
+     "fair": 1.27,
      "stars": 4,
      "why": "10 derniers matchs : Fulham 9 marqués / 13 encaissés · Brighton 14 / 6"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Brighton",
-     "p": 0.5221,
+     "p": 0.5216,
      "prob": 52,
      "fair": 1.92,
      "stars": 2
@@ -1090,33 +1088,33 @@
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.146,
+     "p": 0.1464,
      "prob": 15,
-     "fair": 6.85,
+     "fair": 6.83,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
      "market": "wa_nil",
      "label": "Brighton gagne sans encaisser de but",
-     "p": 0.3326,
+     "p": 0.3336,
      "prob": 33,
-     "fair": 3.01,
+     "fair": 3.0,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_a",
       "label": "Brighton mène à la mi-temps et gagne le match",
-      "p": 0.3149,
-      "prob": 31,
-      "fair": 3.18,
+      "p": 0.3156,
+      "prob": 32,
+      "fair": 3.17,
       "stars": 1
      },
      {
       "market": "wa_o25",
       "label": "Brighton gagne et plus de 2,5 buts",
-      "p": 0.2665,
+      "p": 0.2668,
       "prob": 27,
       "fair": 3.75,
       "stars": 1
@@ -1184,8 +1182,8 @@
    "pD": 21,
    "pA": 60,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.21,
-   "xgA": 2.26,
+   "xgH": 1.23,
+   "xgA": 2.24,
    "scores": [
     "1-2",
     "1-1",
@@ -1213,7 +1211,7 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 16,
+     "p_goal": 17,
      "p_dec": 21,
      "pid": "322654",
      "stats_league": "eng.1",
@@ -1294,7 +1292,7 @@
       "a": 1
      },
      "p_goal": 12,
-     "p_dec": 21,
+     "p_dec": 22,
      "pid": "269343",
      "stats_league": "eng.1",
      "season": 2026
@@ -1313,7 +1311,7 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 11,
+     "p_goal": 12,
      "p_dec": 12,
      "pid": "261598",
      "stats_league": "eng.1",
@@ -1335,8 +1333,8 @@
       "g": 4,
       "a": 0
      },
-     "p_goal": 37,
-     "p_dec": 42,
+     "p_goal": 36,
+     "p_dec": 41,
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026
@@ -1355,7 +1353,7 @@
       "g": 3,
       "a": 3
      },
-     "p_goal": 27,
+     "p_goal": 26,
      "p_dec": 45,
      "pid": "315530",
      "stats_league": "eng.1",
@@ -1448,81 +1446,81 @@
     "Ipswich : 9 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
     "Brentford : 17 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
-   "reading": "Brentford est nettement favori (60 %).",
+   "reading": "Brentford est favori sans écraser le match (60 %).",
    "stakes": "Ipswich (19e) est en zone de relégation : match vital. Brentford (6e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Brentford",
-     "p": 0.8117,
+     "p": 0.8063,
      "prob": 81,
-     "fair": 1.23,
+     "fair": 1.24,
      "stars": 5,
      "why": "10 derniers matchs : Ipswich 9 marqués / 23 encaissés · Brentford 17 / 11"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Brentford",
-     "p": 0.6027,
+     "p": 0.5964,
      "prob": 60,
-     "fair": 1.66,
-     "stars": 3
+     "fair": 1.68,
+     "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0961,
+     "p": 0.096,
      "prob": 10,
-     "fair": 10.4,
+     "fair": 10.42,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "htft_a",
      "label": "Brentford mène à la mi-temps et gagne le match",
-     "p": 0.3989,
-     "prob": 40,
-     "fair": 2.51,
+     "p": 0.3936,
+     "prob": 39,
+     "fair": 2.54,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "a2",
       "label": "Brentford gagne avec 2 buts d'écart ou plus",
-      "p": 0.3866,
-      "prob": 39,
-      "fair": 2.59,
+      "p": 0.3803,
+      "prob": 38,
+      "fair": 2.63,
       "stars": 1
      },
      {
       "market": "wa_btts",
       "label": "Brentford gagne et les deux équipes marquent",
-      "p": 0.3427,
+      "p": 0.3408,
       "prob": 34,
-      "fair": 2.92,
+      "fair": 2.93,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Keane Lewis-Potter marque",
-     "p": 0.37,
-     "prob": 37,
-     "fair": 2.7,
+     "p": 0.36,
+     "prob": 36,
+     "fair": 2.78,
      "stars": 1,
      "player": "Keane Lewis-Potter",
      "team": "Brentford",
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (60 %) · 2,3 buts attendus pour Brentford"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (60 %) · 2,2 buts attendus pour Brentford"
     },
     "decisive": {
      "market": "dec",
      "label": "Keane Lewis-Potter buteur ou passeur",
-     "p": 0.42,
-     "prob": 42,
-     "fair": 2.38,
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
      "stars": 1,
      "player": "Keane Lewis-Potter",
      "team": "Brentford",
@@ -1534,7 +1532,7 @@
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (60 %) · 2,3 buts attendus pour Brentford"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (60 %) · 2,2 buts attendus pour Brentford"
     }
    },
    "second": {
@@ -43178,11 +43176,15 @@
  },
  "second": {
   "foot": {
-   "ok": 7,
+   "ok": 6,
    "elo": {
     "eng.1": 902
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 160
+    }
+   },
    "status": "ok"
   },
   "nhl": {
