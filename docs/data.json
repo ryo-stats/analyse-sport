@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T12:15+01:00",
+ "generated": "2026-12-26T12:40+01:00",
  "date": "2026-12-26",
  "nhl_date": "2026-12-26",
  "foot": [
@@ -17,24 +17,24 @@
    "form_a": "VNVDV",
    "rank_h": 7,
    "rank_a": 5,
-   "pH": 46,
-   "pD": 26,
-   "pA": 28,
+   "pH": 42,
+   "pD": 28,
+   "pA": 30,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.53,
-   "xgA": 1.14,
+   "xgH": 1.22,
+   "xgA": 0.98,
    "scores": [
-    "1-1",
     "1-0",
-    "2-1"
+    "1-1",
+    "0-0"
    ],
    "scorep": [
-    12,
-    11,
-    9
+    14,
+    13,
+    11
    ],
-   "over25": 50,
-   "btts": 53,
+   "over25": 38,
+   "btts": 44,
    "squad_h": [
     {
      "name": "Nicolas Jackson",
@@ -50,31 +50,12 @@
       "g": 7,
       "a": 1
      },
-     "p_goal": 36,
-     "p_dec": 40,
+     "p_goal": 30,
+     "p_dec": 34,
      "pid": "308524",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Alysson",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Aston Villa",
-     "goals": 8,
-     "assists": 0,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 7,
-      "a": 0
-     },
-     "p_goal": 33,
-     "p_dec": 34,
-     "pid": "382839",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Johan Manzambi",
@@ -90,51 +71,12 @@
       "g": 2,
       "a": 5
      },
-     "p_goal": 13,
-     "p_dec": 37,
+     "p_goal": 10,
+     "p_dec": 31,
      "pid": "386992",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "João Gomes",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Aston Villa",
-     "goals": 2,
-     "assists": 1,
-     "apps": 12,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 10,
-     "p_dec": 16,
-     "pid": "301524",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Brian Madjo",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Aston Villa",
-     "goals": 2,
-     "assists": 0,
-     "apps": 6,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 10,
-     "p_dec": 10,
-     "pid": "401451",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "John McGinn",
@@ -150,11 +92,75 @@
       "g": 1,
       "a": 3
      },
-     "p_goal": 9,
-     "p_dec": 28,
+     "p_goal": 7,
+     "p_dec": 23,
      "pid": "162843",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Emiliano Buendía",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Aston Villa",
+     "goals": 1,
+     "assists": 2,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
+      "a": 2
+     },
+     "p_goal": 3,
+     "p_dec": 12,
+     "pid": "214375",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Ibrahim Mbaye",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Aston Villa",
+     "goals": 1,
+     "assists": 2,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 1,
+      "a": 2
+     },
+     "p_goal": 2,
+     "p_dec": 4,
+     "pid": "388522",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Brian Madjo",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Aston Villa",
+     "goals": 2,
+     "assists": 0,
+     "apps": 6,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 2,
+     "pid": "401451",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "squad_a": [
@@ -172,31 +178,12 @@
       "g": 7,
       "a": 1
      },
-     "p_goal": 37,
-     "p_dec": 44,
+     "p_goal": 33,
+     "p_dec": 39,
      "pid": "197717",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Noah Okafor",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Leeds",
-     "goals": 4,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 3,
-      "a": 0
-     },
-     "p_goal": 19,
-     "p_dec": 20,
-     "pid": "270641",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sean Longstaff",
@@ -212,31 +199,12 @@
       "g": 2,
       "a": 1
      },
-     "p_goal": 11,
-     "p_dec": 16,
+     "p_goal": 9,
+     "p_dec": 14,
      "pid": "251658",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Daniel James",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Leeds",
-     "goals": 1,
-     "assists": 1,
-     "apps": 6,
-     "l10": {
-      "n": 10,
-      "gp": 3,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 6,
-     "p_dec": 11,
-     "pid": "203072",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Jayden Bogle",
@@ -252,114 +220,162 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 7,
+     "p_goal": 5,
+     "p_dec": 6,
      "pid": "243408",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Brenden Aaronson",
-     "pos": "Milieu",
+     "name": "Noah Okafor",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Leeds",
+     "goals": 4,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 3,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 5,
+     "pid": "270641",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "James Justin",
+     "pos": "Défenseur",
      "side": "a",
      "team": "Leeds",
      "goals": 1,
      "assists": 0,
-     "apps": 12,
+     "apps": 16,
      "l10": {
       "n": 10,
-      "gp": 6,
-      "g": 1,
+      "gp": 10,
+      "g": 0,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 6,
-     "pid": "259653",
+     "p_goal": 3,
+     "p_dec": 4,
+     "pid": "231863",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Harry Wilson",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Leeds",
+     "goals": 0,
+     "assists": 2,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 2,
+     "p_dec": 9,
+     "pid": "194801",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "ctx": [
     "Aston Villa : 7e, 25 points, 29 buts marqués et 23 encaissés en 16 matchs.",
     "Leeds : 5e, 27 points, 22 buts marqués et 12 encaissés en 16 matchs.",
     "Aston Villa : 23 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
-    "Leeds : 14 buts marqués et 7 encaissés sur ses 10 derniers matchs de championnat."
+    "Leeds : 14 buts marqués et 7 encaissés sur ses 10 derniers matchs de championnat.",
+    "Aston Villa : attaque revue à la baisse (−23 %) d'après la compo officielle (Alysson ne commence pas).",
+    "Leeds : attaque revue à la baisse (−11 %) d'après la compo officielle (Noah Okafor ne commence pas).",
+    "Compositions officielles prises en compte : Alysson (absent), Noah Okafor (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Aston Villa est favori sans écraser le match (46 %).",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %.",
    "stakes": "Aston Villa (7e) est dans la course à l'Europe. Leeds (5e) est dans la course à l'Europe. Adversaires directs au classement : 2 points d'écart.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Aston Villa ou nul",
-     "p": 0.7221,
-     "prob": 72,
-     "fair": 1.38,
+     "p": 0.7031,
+     "prob": 70,
+     "fair": 1.42,
      "stars": 4,
      "why": "10 derniers matchs : Aston Villa 23 marqués / 12 encaissés · Leeds 14 / 7"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Aston Villa",
-     "p": 0.4574,
-     "prob": 46,
-     "fair": 2.19,
+     "p": 0.4208,
+     "prob": 42,
+     "fair": 2.38,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1062,
-     "prob": 11,
-     "fair": 9.41,
+     "p": 0.1355,
+     "prob": 14,
+     "fair": 7.38,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Aston Villa mène à la mi-temps et gagne le match",
-     "p": 0.2793,
-     "prob": 28,
-     "fair": 3.58,
+     "market": "wh_nil",
+     "label": "Aston Villa gagne sans encaisser de but",
+     "p": 0.2658,
+     "prob": 27,
+     "fair": 3.76,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "o35",
-      "label": "Plus de 3,5 buts",
-      "p": 0.2783,
-      "prob": 28,
-      "fair": 3.59,
+      "market": "htft_h",
+      "label": "Aston Villa mène à la mi-temps et gagne le match",
+      "p": 0.2431,
+      "prob": 24,
+      "fair": 4.11,
       "stars": 1
      },
      {
-      "market": "wh_o25",
-      "label": "Aston Villa gagne et plus de 2,5 buts",
-      "p": 0.2749,
-      "prob": 27,
-      "fair": 3.64,
+      "market": "wh_by1",
+      "label": "Aston Villa gagne d'un seul but",
+      "p": 0.2344,
+      "prob": 23,
+      "fair": 4.27,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Nicolas Jackson marque",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "9 buts et 1 passe en 15 matchs · 10 derniers matchs : 7 buts, 1 passe · Aston Villa favori (46 %) · 1,5 buts attendus pour Aston Villa"
+     "why": "9 buts et 1 passe en 15 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Aston Villa annoncé gagnant (42 %) · 1,2 but attendu pour Aston Villa"
     },
     "decisive": {
      "market": "dec",
      "label": "Nicolas Jackson buteur ou passeur",
-     "p": 0.4,
-     "prob": 40,
-     "fair": 2.5,
+     "p": 0.34,
+     "prob": 34,
+     "fair": 2.94,
      "stars": 1,
      "player": "Nicolas Jackson",
      "team": "Aston Villa",
@@ -368,10 +384,11 @@
       9,
       1
      ],
+     "lineup": "start",
      "pid": "308524",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "9 buts et 1 passe en 15 matchs · 10 derniers matchs : 7 buts, 1 passe · Aston Villa favori (46 %) · 1,5 buts attendus pour Aston Villa"
+     "why": "9 buts et 1 passe en 15 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Aston Villa annoncé gagnant (42 %) · 1,2 but attendu pour Aston Villa"
     }
    },
    "second": {
