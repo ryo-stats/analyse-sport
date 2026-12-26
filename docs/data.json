@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:06+01:00",
+ "generated": "2026-12-26T19:45+01:00",
  "date": "2026-12-26",
  "nhl_date": "2026-12-26",
  "foot": [
@@ -1192,12 +1192,12 @@
      "apps": 15,
      "l10": {
       "n": 10,
-      "gp": 9,
+      "gp": 8,
       "g": 1,
       "a": 0
      },
-     "p_goal": 14,
-     "p_dec": 18,
+     "p_goal": 15,
+     "p_dec": 19,
      "pid": "322654",
      "stats_league": "eng.1",
      "season": 2026
@@ -1217,8 +1217,28 @@
       "a": 1
      },
      "p_goal": 13,
-     "p_dec": 25,
+     "p_dec": 26,
      "pid": "20975",
+     "stats_league": "eng.1",
+     "season": 2026
+    },
+    {
+     "name": "Florentino",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Ipswich",
+     "goals": 2,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 2,
+      "a": 0
+     },
+     "p_goal": 13,
+     "p_dec": 14,
+     "pid": "256607",
      "stats_league": "eng.1",
      "season": 2026
     },
@@ -1237,28 +1257,8 @@
       "a": 0
      },
      "p_goal": 12,
-     "p_dec": 15,
+     "p_dec": 16,
      "pid": "283086",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Florentino",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Ipswich",
-     "goals": 2,
-     "assists": 0,
-     "apps": 13,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 12,
-     "p_dec": 14,
-     "pid": "256607",
      "stats_league": "eng.1",
      "season": 2026
     },
@@ -1276,8 +1276,8 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 10,
-     "p_dec": 18,
+     "p_goal": 11,
+     "p_dec": 19,
      "pid": "269343",
      "stats_league": "eng.1",
      "season": 2026
@@ -1293,11 +1293,11 @@
      "l10": {
       "n": 10,
       "gp": 10,
-      "g": 1,
+      "g": 0,
       "a": 0
      },
-     "p_goal": 10,
-     "p_dec": 11,
+     "p_goal": 7,
+     "p_dec": 8,
      "pid": "261598",
      "stats_league": "eng.1",
      "season": 2026
@@ -1428,7 +1428,7 @@
    "ctx": [
     "Ipswich : 18e, 13 points, 18 buts marqués et 35 encaissés en 17 matchs.",
     "Brentford : 7e, 26 points, 29 buts marqués et 17 encaissés en 17 matchs.",
-    "Ipswich : 9 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
+    "Ipswich : 7 buts marqués et 20 encaissés sur ses 10 derniers matchs de championnat.",
     "Brentford : 16 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat."
    ],
    "reading": "Brentford est nettement favori (60 %).",
@@ -1917,8 +1917,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-26T17:30:00+00:00",
    "time": "18:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-1",
    "home": "Hull",
    "away": "Liverpool",
    "form_h": "DVVNV",
@@ -2022,7 +2022,7 @@
       "a": 1
      },
      "p_goal": 4,
-     "p_dec": 9,
+     "p_dec": 8,
      "pid": "303338",
      "stats_league": "eng.1",
      "season": 2026,
@@ -2204,8 +2204,6 @@
     "Liverpool : 4e, 29 points, 23 buts marqués et 16 encaissés en 16 matchs.",
     "Hull : 14 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Liverpool : 16 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
-    "Hull : attaque revue à la baisse (−23 %) d'après la compo officielle (Oliver McBurnie ne commence pas).",
-    "Liverpool : attaque revue à la baisse (−14 %) d'après la compo officielle (Florian Wirtz, Cody Gakpo ne commencent pas).",
     "Compositions officielles prises en compte : Oliver McBurnie (absent), Florian Wirtz (remplaçant) ne commencent pas le match."
    ],
    "reading": "Liverpool est favori sans écraser le match (48 %).",
@@ -2240,7 +2238,7 @@
     "fun": {
      "market": "wa_nil",
      "label": "Liverpool gagne sans encaisser de but",
-     "p": 0.3274,
+     "p": 0.3275,
      "prob": 33,
      "fair": 3.05,
      "stars": 1
@@ -2249,7 +2247,7 @@
      {
       "market": "htft_a",
       "label": "Liverpool mène à la mi-temps et gagne le match",
-      "p": 0.2681,
+      "p": 0.2682,
       "prob": 27,
       "fair": 3.73,
       "stars": 1
@@ -2257,7 +2255,7 @@
      {
       "market": "wa_by1",
       "label": "Liverpool gagne d'un seul but",
-      "p": 0.2591,
+      "p": 0.2592,
       "prob": 26,
       "fair": 3.86,
       "stars": 1
@@ -42431,7 +42429,7 @@
  },
  "second": {
   "foot": {
-   "ok": 2,
+   "ok": 1,
    "elo": {
     "eng.1": 902
    },
