@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:28+01:00",
+ "generated": "2026-12-26T12:15+01:00",
  "date": "2026-12-26",
  "nhl_date": "2026-12-26",
  "foot": [
@@ -21,7 +21,7 @@
    "pD": 26,
    "pA": 28,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.52,
+   "xgH": 1.53,
    "xgA": 1.14,
    "scores": [
     "1-1",
@@ -172,7 +172,7 @@
       "g": 7,
       "a": 1
      },
-     "p_goal": 38,
+     "p_goal": 37,
      "p_dec": 44,
      "pid": "197717",
      "stats_league": "eng.1",
@@ -213,7 +213,7 @@
       "a": 1
      },
      "p_goal": 11,
-     "p_dec": 17,
+     "p_dec": 16,
      "pid": "251658",
      "stats_league": "eng.1",
      "season": 2026
@@ -291,16 +291,16 @@
     "main": {
      "market": "1N",
      "label": "Aston Villa ou nul",
-     "p": 0.719,
+     "p": 0.7221,
      "prob": 72,
-     "fair": 1.39,
+     "fair": 1.38,
      "stars": 4,
      "why": "10 derniers matchs : Aston Villa 23 marqués / 12 encaissés · Leeds 14 / 7"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Aston Villa",
-     "p": 0.4566,
+     "p": 0.4574,
      "prob": 46,
      "fair": 2.19,
      "stars": 1
@@ -308,35 +308,35 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1059,
+     "p": 0.1062,
      "prob": 11,
-     "fair": 9.45,
+     "fair": 9.41,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "o35",
-     "label": "Plus de 3,5 buts",
-     "p": 0.2786,
+     "market": "htft_h",
+     "label": "Aston Villa mène à la mi-temps et gagne le match",
+     "p": 0.2793,
      "prob": 28,
-     "fair": 3.59,
+     "fair": 3.58,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "htft_h",
-      "label": "Aston Villa mène à la mi-temps et gagne le match",
-      "p": 0.2779,
+      "market": "o35",
+      "label": "Plus de 3,5 buts",
+      "p": 0.2783,
       "prob": 28,
-      "fair": 3.6,
+      "fair": 3.59,
       "stars": 1
      },
      {
       "market": "wh_o25",
       "label": "Aston Villa gagne et plus de 2,5 buts",
-      "p": 0.2738,
+      "p": 0.2749,
       "prob": 27,
-      "fair": 3.65,
+      "fair": 3.64,
       "stars": 1
      }
     ],
@@ -399,8 +399,8 @@
    "rank_h": 14,
    "rank_a": 16,
    "pH": 49,
-   "pD": 28,
-   "pA": 23,
+   "pD": 27,
+   "pA": 24,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
    "xgH": 1.47,
    "xgA": 0.94,
@@ -672,8 +672,8 @@
     "main": {
      "market": "1N",
      "label": "Everton ou nul",
-     "p": 0.7652,
-     "prob": 77,
+     "p": 0.7627,
+     "prob": 76,
      "fair": 1.31,
      "stars": 4,
      "why": "10 derniers matchs : Everton 10 marqués / 18 encaissés · Sunderland 8 / 13"
@@ -681,7 +681,7 @@
     "winner": {
      "market": "1",
      "label": "Victoire Everton",
-     "p": 0.4899,
+     "p": 0.4896,
      "prob": 49,
      "fair": 2.04,
      "stars": 1
@@ -689,38 +689,38 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.132,
+     "p": 0.1316,
      "prob": 13,
-     "fair": 7.58,
+     "fair": 7.6,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "wh_nil",
-     "label": "Everton gagne sans encaisser de but",
-     "p": 0.3009,
+     "market": "scw",
+     "label": "Thierno Barry marque et Everton gagne",
+     "p": 0.2999,
      "prob": 30,
-     "fair": 3.32,
-     "stars": 1
+     "fair": 3.33,
+     "stars": 1,
+     "player": "Thierno Barry",
+     "team": "Everton",
+     "side": "h"
     },
     "fun_alt": [
      {
-      "market": "scw",
-      "label": "Thierno Barry marque et Everton gagne",
-      "p": 0.3005,
+      "market": "wh_nil",
+      "label": "Everton gagne sans encaisser de but",
+      "p": 0.2997,
       "prob": 30,
-      "fair": 3.33,
-      "stars": 1,
-      "player": "Thierno Barry",
-      "team": "Everton",
-      "side": "h"
+      "fair": 3.34,
+      "stars": 1
      },
      {
       "market": "htft_h",
       "label": "Everton mène à la mi-temps et gagne le match",
-      "p": 0.299,
+      "p": 0.298,
       "prob": 30,
-      "fair": 3.35,
+      "fair": 3.36,
       "stars": 1
      }
     ],
@@ -1165,7 +1165,7 @@
    "rank_a": 6,
    "pH": 19,
    "pD": 21,
-   "pA": 61,
+   "pA": 60,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
    "xgH": 1.21,
    "xgA": 2.26,
@@ -1431,13 +1431,13 @@
     "Ipswich : 9 buts marqués et 23 encaissés sur ses 10 derniers matchs de championnat.",
     "Brentford : 17 buts marqués et 11 encaissés sur ses 10 derniers matchs de championnat."
    ],
-   "reading": "Brentford est nettement favori (61 %).",
+   "reading": "Brentford est nettement favori (60 %).",
    "stakes": "Ipswich (19e) est en zone de relégation : match vital. Brentford (6e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Brentford",
-     "p": 0.8129,
+     "p": 0.8117,
      "prob": 81,
      "fair": 1.23,
      "stars": 5,
@@ -1446,9 +1446,9 @@
     "winner": {
      "market": "2",
      "label": "Victoire Brentford",
-     "p": 0.6055,
-     "prob": 61,
-     "fair": 1.65,
+     "p": 0.6027,
+     "prob": 60,
+     "fair": 1.66,
      "stars": 3
     },
     "score": {
@@ -1463,26 +1463,26 @@
     "fun": {
      "market": "htft_a",
      "label": "Brentford mène à la mi-temps et gagne le match",
-     "p": 0.4008,
+     "p": 0.3989,
      "prob": 40,
-     "fair": 2.49,
+     "fair": 2.51,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "a2",
       "label": "Brentford gagne avec 2 buts d'écart ou plus",
-      "p": 0.3889,
+      "p": 0.3866,
       "prob": 39,
-      "fair": 2.57,
+      "fair": 2.59,
       "stars": 1
      },
      {
       "market": "wa_btts",
       "label": "Brentford gagne et les deux équipes marquent",
-      "p": 0.3434,
+      "p": 0.3427,
       "prob": 34,
-      "fair": 2.91,
+      "fair": 2.92,
       "stars": 1
      }
     ],
@@ -1498,7 +1498,7 @@
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (61 %) · 2,3 buts attendus pour Brentford"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (60 %) · 2,3 buts attendus pour Brentford"
     },
     "decisive": {
      "market": "dec",
@@ -1517,7 +1517,7 @@
      "pid": "284490",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (61 %) · 2,3 buts attendus pour Brentford"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 4 buts, 0 passe · Brentford favori (60 %) · 2,3 buts attendus pour Brentford"
     }
    },
    "second": {
@@ -1925,19 +1925,19 @@
    "form_a": "VVNDD",
    "rank_h": 9,
    "rank_a": 4,
-   "pH": 27,
+   "pH": 26,
    "pD": 24,
-   "pA": 49,
+   "pA": 50,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 0.94,
-   "xgA": 1.41,
+   "xgH": 0.92,
+   "xgA": 1.43,
    "scores": [
     "0-1",
     "1-1",
-    "0-0"
+    "0-2"
    ],
    "scorep": [
-    13,
+    14,
     13,
     10
    ],
@@ -1958,8 +1958,8 @@
       "g": 7,
       "a": 2
      },
-     "p_goal": 30,
-     "p_dec": 39,
+     "p_goal": 29,
+     "p_dec": 38,
      "pid": "193010",
      "stats_league": "eng.1",
      "season": 2026
@@ -1999,7 +1999,7 @@
       "a": 1
      },
      "p_goal": 6,
-     "p_dec": 15,
+     "p_dec": 14,
      "pid": "249851",
      "stats_league": "eng.1",
      "season": 2026
@@ -2039,7 +2039,7 @@
       "a": 1
      },
      "p_goal": 5,
-     "p_dec": 11,
+     "p_dec": 10,
      "pid": "303338",
      "stats_league": "eng.1",
      "season": 2026
@@ -2080,8 +2080,8 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 30,
-     "p_dec": 32,
+     "p_goal": 31,
+     "p_dec": 33,
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026
@@ -2141,7 +2141,7 @@
       "a": 1
      },
      "p_goal": 17,
-     "p_dec": 23,
+     "p_dec": 24,
      "pid": "397545",
      "stats_league": "eng.1",
      "season": 2026
@@ -2161,7 +2161,7 @@
       "a": 1
      },
      "p_goal": 16,
-     "p_dec": 23,
+     "p_dec": 24,
      "pid": "257206",
      "stats_league": "eng.1",
      "season": 2026
@@ -2193,81 +2193,81 @@
     "Hull : 14 buts marqués et 10 encaissés sur ses 10 derniers matchs de championnat.",
     "Liverpool : 16 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat."
    ],
-   "reading": "Liverpool est favori sans écraser le match (49 %).",
+   "reading": "Liverpool est favori sans écraser le match (50 %).",
    "stakes": "Liverpool (4e) défend une place qualificative pour la Ligue des champions.",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Liverpool",
-     "p": 0.7346,
-     "prob": 73,
-     "fair": 1.36,
+     "p": 0.7417,
+     "prob": 74,
+     "fair": 1.35,
      "stars": 4,
      "why": "10 derniers matchs : Hull 14 marqués / 10 encaissés · Liverpool 16 / 9"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Liverpool",
-     "p": 0.4927,
-     "prob": 49,
-     "fair": 2.03,
-     "stars": 1
+     "p": 0.5038,
+     "prob": 50,
+     "fair": 1.99,
+     "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1348,
-     "prob": 13,
-     "fair": 7.42,
+     "p": 0.1366,
+     "prob": 14,
+     "fair": 7.32,
      "stars": 1,
      "value": "0-1"
     },
     "fun": {
      "market": "wa_nil",
      "label": "Liverpool gagne sans encaisser de but",
-     "p": 0.2962,
+     "p": 0.3039,
      "prob": 30,
-     "fair": 3.38,
+     "fair": 3.29,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_a",
       "label": "Liverpool mène à la mi-temps et gagne le match",
-      "p": 0.2872,
+      "p": 0.2944,
       "prob": 29,
-      "fair": 3.48,
+      "fair": 3.4,
       "stars": 1
      },
      {
       "market": "wa_o25",
       "label": "Liverpool gagne et plus de 2,5 buts",
-      "p": 0.2498,
-      "prob": 25,
-      "fair": 4.0,
+      "p": 0.2555,
+      "prob": 26,
+      "fair": 3.91,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Alexander Isak marque",
-     "p": 0.3,
-     "prob": 30,
-     "fair": 3.33,
+     "p": 0.31,
+     "prob": 31,
+     "fair": 3.23,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Liverpool favori (49 %) · 1,4 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Liverpool favori (50 %) · 1,4 but attendu pour Liverpool"
     },
     "decisive": {
      "market": "dec",
      "label": "Alexander Isak buteur ou passeur",
-     "p": 0.32,
-     "prob": 32,
-     "fair": 3.12,
+     "p": 0.33,
+     "prob": 33,
+     "fair": 3.03,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
@@ -2279,7 +2279,7 @@
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Liverpool favori (49 %) · 1,4 but attendu pour Liverpool"
+     "why": "7 buts et 0 passe en 15 matchs · 10 derniers matchs : 3 buts, 0 passe · Liverpool favori (50 %) · 1,4 but attendu pour Liverpool"
     }
    },
    "second": {
@@ -2306,12 +2306,12 @@
    "form_a": "VVNDN",
    "rank_h": 8,
    "rank_a": 2,
-   "pH": 33,
+   "pH": 34,
    "pD": 24,
-   "pA": 43,
+   "pA": 42,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.5,
-   "xgA": 1.74,
+   "xgH": 1.52,
+   "xgA": 1.72,
    "scores": [
     "1-1",
     "1-2",
@@ -2340,7 +2340,7 @@
       "a": 1
      },
      "p_goal": 40,
-     "p_dec": 49,
+     "p_dec": 50,
      "pid": "243386",
      "stats_league": "eng.1",
      "season": 2026
@@ -2359,7 +2359,7 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 19,
+     "p_goal": 20,
      "p_dec": 20,
      "pid": "359651",
      "stats_league": "eng.1",
@@ -2406,6 +2406,26 @@
      "season": 2026
     },
     {
+     "name": "Joe Willock",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Newcastle",
+     "goals": 2,
+     "assists": 1,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 8,
+     "p_dec": 16,
+     "pid": "259517",
+     "stats_league": "eng.1",
+     "season": 2026
+    },
+    {
      "name": "Jacob Murphy",
      "pos": "Milieu",
      "side": "h",
@@ -2422,26 +2442,6 @@
      "p_goal": 7,
      "p_dec": 30,
      "pid": "172836",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Joe Willock",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Newcastle",
-     "goals": 2,
-     "assists": 1,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 0,
-      "a": 1
-     },
-     "p_goal": 7,
-     "p_dec": 16,
-     "pid": "259517",
      "stats_league": "eng.1",
      "season": 2026
     }
@@ -2462,7 +2462,7 @@
       "a": 0
      },
      "p_goal": 56,
-     "p_dec": 58,
+     "p_dec": 57,
      "pid": "253989",
      "stats_league": "eng.1",
      "season": 2026
@@ -2502,7 +2502,7 @@
       "a": 1
      },
      "p_goal": 16,
-     "p_dec": 24,
+     "p_dec": 23,
      "pid": "285450",
      "stats_league": "eng.1",
      "season": 2026
@@ -2542,7 +2542,7 @@
       "a": 0
      },
      "p_goal": 9,
-     "p_dec": 19,
+     "p_dec": 18,
      "pid": "273292",
      "stats_league": "eng.1",
      "season": 2026
@@ -2580,44 +2580,44 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Man City",
-     "p": 0.6703,
-     "prob": 67,
-     "fair": 1.49,
+     "p": 0.6636,
+     "prob": 66,
+     "fair": 1.51,
      "stars": 3,
      "why": "10 derniers matchs : Newcastle 15 marqués / 8 encaissés · Man City 16 / 16"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Man City",
-     "p": 0.4331,
-     "prob": 43,
-     "fair": 2.31,
+     "p": 0.4226,
+     "prob": 42,
+     "fair": 2.37,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.089,
+     "p": 0.0881,
      "prob": 9,
-     "fair": 11.23,
+     "fair": 11.35,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "o35",
      "label": "Plus de 3,5 buts",
-     "p": 0.4058,
+     "p": 0.4055,
      "prob": 41,
-     "fair": 2.46,
+     "fair": 2.47,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "scw",
       "label": "Erling Haaland marque et Man City gagne",
-      "p": 0.3342,
+      "p": 0.329,
       "prob": 33,
-      "fair": 2.99,
+      "fair": 3.04,
       "stars": 1,
       "player": "Erling Haaland",
       "team": "Man City",
@@ -2626,9 +2626,9 @@
      {
       "market": "wa_o25",
       "label": "Man City gagne et plus de 2,5 buts",
-      "p": 0.3083,
-      "prob": 31,
-      "fair": 3.24,
+      "p": 0.3015,
+      "prob": 30,
+      "fair": 3.32,
       "stars": 1
      }
     ],
@@ -2644,14 +2644,14 @@
      "pid": "253989",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "15 buts et 0 passe en 16 matchs · 10 derniers matchs : 9 buts, 0 passe · Man City annoncé gagnant (43 %) · 1,7 buts attendus pour Man City"
+     "why": "15 buts et 0 passe en 16 matchs · 10 derniers matchs : 9 buts, 0 passe · Man City annoncé gagnant (42 %) · 1,7 buts attendus pour Man City"
     },
     "decisive": {
      "market": "dec",
      "label": "Erling Haaland buteur ou passeur",
-     "p": 0.58,
-     "prob": 58,
-     "fair": 1.72,
+     "p": 0.57,
+     "prob": 57,
+     "fair": 1.75,
      "stars": 2,
      "player": "Erling Haaland",
      "team": "Man City",
@@ -2663,7 +2663,7 @@
      "pid": "253989",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "15 buts et 0 passe en 16 matchs · 10 derniers matchs : 9 buts, 0 passe · Man City annoncé gagnant (43 %) · 1,7 buts attendus pour Man City"
+     "why": "15 buts et 0 passe en 16 matchs · 10 derniers matchs : 9 buts, 0 passe · Man City annoncé gagnant (42 %) · 1,7 buts attendus pour Man City"
     }
    },
    "second": {
@@ -43165,11 +43165,7 @@
    "elo": {
     "eng.1": 902
    },
-   "elo_fetch": {
-    "eng.1": {
-     "2026": 160
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
