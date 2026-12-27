@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:00+01:00",
+ "generated": "2026-12-27T20:25+01:00",
  "date": "2026-12-27",
  "nhl_date": "2026-12-27",
  "foot": [
@@ -771,8 +771,8 @@
    "league": "Premier League",
    "kickoff": "2026-12-27T19:00:00+00:00",
    "time": "20:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "C Palace",
    "away": "Arsenal",
    "form_h": "NVVNN",
@@ -783,7 +783,7 @@
    "pD": 18,
    "pA": 68,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain",
-   "xgH": 0.93,
+   "xgH": 0.94,
    "xgA": 2.3,
    "scores": [
     "0-2",
@@ -1058,8 +1058,6 @@
     "Arsenal : 1er, 37 points, 28 buts marqués et 14 encaissés en 16 matchs.",
     "C Palace : 13 buts marqués et 26 encaissés sur ses 10 derniers matchs de championnat.",
     "Arsenal : 18 buts marqués et 9 encaissés sur ses 10 derniers matchs de championnat.",
-    "C Palace : attaque revue à la baisse (−19 %) d'après la compo officielle (Jean-Philippe Mateta, Jørgen Strand Larsen ne commencent pas).",
-    "Arsenal : attaque revue à la baisse (−12 %) d'après la compo officielle (Bruno Guimarães ne commence pas).",
     "Compositions officielles prises en compte : Jean-Philippe Mateta (absent), Bruno Guimarães (remplaçant), Eberechi Eze (remplaçant), Bukayo Saka (absent), Noni Madueke (remplaçant) ne commencent pas le match."
    ],
    "reading": "Arsenal est nettement favori (68 %).",
@@ -1111,7 +1109,7 @@
      {
       "market": "wa_btts",
       "label": "Arsenal gagne et les deux équipes marquent",
-      "p": 0.3273,
+      "p": 0.3274,
       "prob": 33,
       "fair": 3.05,
       "stars": 1
@@ -39609,7 +39607,7 @@
  },
  "second": {
   "foot": {
-   "ok": 1,
+   "ok": 0,
    "elo": {
     "eng.1": 910
    },
@@ -39625,15 +39623,7 @@
    }
   },
   "xg": {
-   "errors": {
-    "eng.1": "JSONDecodeError"
-   },
-   "leagues": {
-    "eng.1": 0
-   },
-   "fetch": {
-    "https://understat.com/getLeagueData/EPL/2026": "HTTP 200, 26719 car., début : '<!DOCTYPE html>\\n<html>\\n    <head>\\n\\t\\t<title>Understat.com</ti'"
-   }
+   "fetch": {}
   }
  }
 }
