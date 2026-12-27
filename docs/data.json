@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T22:44+01:00",
+ "generated": "2026-12-27T23:09+01:00",
  "date": "2026-12-27",
  "nhl_date": "2026-12-27",
  "foot": [
@@ -1545,8 +1545,8 @@
    "league": "NHL",
    "kickoff": "2026-12-27T22:00:00+00:00",
    "time": "23:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "St. Louis Blues",
    "away": "New York Rangers",
    "rec_h": "21-14-4 · 5e Central · 4 victoires de suite",
@@ -1846,7 +1846,6 @@
     "St. Louis Blues : 132 buts marqués et 127 encaissés en 39 matchs.",
     "New York Rangers : 106 buts marqués et 119 encaissés en 38 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de St. Louis Blues : Joel Hofer (92,0 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 6 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
@@ -1856,7 +1855,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.5703,
+     "p": 0.5702,
      "prob": 57,
      "fair": 1.75,
      "stars": 2,
@@ -1873,7 +1872,7 @@
     "fun": {
      "market": "h2",
      "label": "St. Louis Blues gagne par 2 buts d'écart ou plus",
-     "p": 0.332,
+     "p": 0.3321,
      "prob": 33,
      "fair": 3.01,
      "stars": 1
@@ -1890,7 +1889,7 @@
      {
       "market": "wh_o65",
       "label": "St. Louis Blues gagne et plus de 6,5 buts",
-      "p": 0.247,
+      "p": 0.2469,
       "prob": 25,
       "fair": 4.05,
       "stars": 1
@@ -39681,7 +39680,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 6,
+   "ok": 5,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95376 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
