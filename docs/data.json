@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:52+01:00",
+ "generated": "2026-12-27T18:45+01:00",
  "date": "2026-12-27",
  "nhl_date": "2026-12-27",
  "foot": [
@@ -391,7 +391,7 @@
    "kickoff": "2026-12-27T16:30:00+00:00",
    "time": "17:30",
    "state": "in",
-   "score": "0-0",
+   "score": "2-0",
    "home": "Man Utd",
    "away": "Nottm Forest",
    "form_h": "DDNVD",
@@ -798,8 +798,8 @@
    "pD": 18,
    "pA": 69,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.12,
-   "xgA": 2.65,
+   "xgH": 1.13,
+   "xgA": 2.64,
    "scores": [
     "1-2",
     "0-2",
@@ -828,7 +828,7 @@
       "a": 0
      },
      "p_goal": 25,
-     "p_dec": 25,
+     "p_dec": 26,
      "pid": "241187",
      "stats_league": "eng.1",
      "season": 2026
@@ -868,7 +868,7 @@
       "a": 3
      },
      "p_goal": 14,
-     "p_dec": 28,
+     "p_dec": 29,
      "pid": "297370",
      "stats_league": "eng.1",
      "season": 2026
@@ -887,7 +887,7 @@
       "g": 2,
       "a": 3
      },
-     "p_goal": 10,
+     "p_goal": 11,
      "p_dec": 24,
      "pid": "315668",
      "stats_league": "eng.1",
@@ -908,7 +908,7 @@
       "a": 0
      },
      "p_goal": 7,
-     "p_dec": 12,
+     "p_dec": 13,
      "pid": "333419",
      "stats_league": "eng.1",
      "season": 2026
@@ -990,7 +990,7 @@
       "a": 0
      },
      "p_goal": 22,
-     "p_dec": 25,
+     "p_dec": 24,
      "pid": "293236",
      "stats_league": "eng.1",
      "season": 2026
@@ -1030,7 +1030,7 @@
       "a": 0
      },
      "p_goal": 19,
-     "p_dec": 23,
+     "p_dec": 22,
      "pid": "218522",
      "stats_league": "eng.1",
      "season": 2026
@@ -1068,7 +1068,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Arsenal",
-     "p": 0.8716,
+     "p": 0.868,
      "prob": 87,
      "fair": 1.15,
      "stars": 5,
@@ -1077,35 +1077,35 @@
     "winner": {
      "market": "2",
      "label": "Victoire Arsenal",
-     "p": 0.6931,
+     "p": 0.6876,
      "prob": 69,
-     "fair": 1.44,
+     "fair": 1.45,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0907,
+     "p": 0.0908,
      "prob": 9,
-     "fair": 11.03,
+     "fair": 11.01,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "wa_btts",
      "label": "Arsenal gagne et les deux équipes marquent",
-     "p": 0.3963,
+     "p": 0.3956,
      "prob": 40,
-     "fair": 2.52,
+     "fair": 2.53,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "scw",
       "label": "Kai Havertz marque et Arsenal gagne",
-      "p": 0.3598,
+      "p": 0.358,
       "prob": 36,
-      "fair": 2.78,
+      "fair": 2.79,
       "stars": 1,
       "player": "Kai Havertz",
       "team": "Arsenal",
@@ -1114,9 +1114,9 @@
      {
       "market": "wa_nil",
       "label": "Arsenal gagne sans encaisser de but",
-      "p": 0.3033,
+      "p": 0.2987,
       "prob": 30,
-      "fair": 3.3,
+      "fair": 3.35,
       "stars": 1
      }
     ],
@@ -39550,9 +39550,13 @@
   "foot": {
    "ok": 1,
    "elo": {
-    "eng.1": 909
+    "eng.1": 910
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 168
+    }
+   },
    "status": "ok"
   },
   "nhl": {
