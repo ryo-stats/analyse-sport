@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:38+01:00",
+ "generated": "2026-12-28T20:33+01:00",
  "date": "2026-12-28",
  "nhl_date": "2026-12-28",
  "foot": [],
@@ -10,8 +10,8 @@
    "league": "NHL",
    "kickoff": "2026-12-28T19:00:00+00:00",
    "time": "20:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "1-0",
    "home": "Minnesota Wild",
    "away": "Vegas Golden Knights",
    "rec_h": "24-9-7 · 1e Central · 2 défaites de suite",
@@ -338,7 +338,7 @@
     "fun": {
      "market": "h2",
      "label": "Minnesota Wild gagne par 2 buts d'écart ou plus",
-     "p": 0.3806,
+     "p": 0.3805,
      "prob": 38,
      "fair": 2.63,
      "stars": 1
@@ -347,7 +347,7 @@
      {
       "market": "wh_o55",
       "label": "Minnesota Wild gagne et plus de 5,5 buts",
-      "p": 0.3395,
+      "p": 0.3394,
       "prob": 34,
       "fair": 2.95,
       "stars": 1
@@ -36741,7 +36741,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 7,
+   "ok": 6,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95462 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
