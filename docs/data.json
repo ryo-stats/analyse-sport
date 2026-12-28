@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T00:49+01:00",
+ "generated": "2026-12-28T01:14+01:00",
  "date": "2026-12-28",
  "nhl_date": "2026-12-27",
  "foot": [],
@@ -1182,8 +1182,8 @@
    "league": "NHL",
    "kickoff": "2026-12-28T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Montréal Canadiens",
    "away": "Dallas Stars",
    "rec_h": "19-12-8 · 3e Atlantic · 1 victoire de suite",
@@ -1519,7 +1519,7 @@
      {
       "market": "wa_o55",
       "label": "Dallas Stars gagne et plus de 5,5 buts",
-      "p": 0.3048,
+      "p": 0.3047,
       "prob": 30,
       "fair": 3.28,
       "stars": 1
@@ -1527,7 +1527,7 @@
      {
       "market": "wa_o65",
       "label": "Dallas Stars gagne et plus de 6,5 buts",
-      "p": 0.2392,
+      "p": 0.2391,
       "prob": 24,
       "fair": 4.18,
       "stars": 1
@@ -1573,8 +1573,8 @@
    "league": "NHL",
    "kickoff": "2026-12-28T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-1",
    "home": "New Jersey Devils",
    "away": "Boston Bruins",
    "rec_h": "27-12-0 · 2e Metropolitan · 3 défaites de suite",
@@ -1875,8 +1875,6 @@
     "New Jersey Devils a joué hier soir : deuxième match en deux soirs, fatigue probable.",
     "Boston Bruins : 128 buts marqués et 121 encaissés en 38 matchs.",
     "Boston Bruins a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Gardien probable de New Jersey Devils : Jake Allen (88,0 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 4 % de buts en plus.",
-    "Gardien probable de Boston Bruins : Michael DiPietro (92,0 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 4 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "New Jersey Devils est favori (62 % en comptant la prolongation).",
@@ -1904,7 +1902,7 @@
     "fun": {
      "market": "h2",
      "label": "New Jersey Devils gagne par 2 buts d'écart ou plus",
-     "p": 0.4112,
+     "p": 0.4113,
      "prob": 41,
      "fair": 2.43,
      "stars": 1
@@ -1913,7 +1911,7 @@
      {
       "market": "wh_o55",
       "label": "New Jersey Devils gagne et plus de 5,5 buts",
-      "p": 0.3588,
+      "p": 0.3587,
       "prob": 36,
       "fair": 2.79,
       "stars": 1
@@ -1967,8 +1965,8 @@
    "league": "NHL",
    "kickoff": "2026-12-28T00:00:00+00:00",
    "time": "01:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "New York Islanders",
    "away": "Ottawa Senators",
    "rec_h": "18-13-7 · 3e Metropolitan · 1 défaite de suite",
@@ -2268,7 +2266,6 @@
     "New York Islanders : 112 buts marqués et 111 encaissés en 38 matchs.",
     "New York Islanders a joué hier soir : deuxième match en deux soirs, fatigue probable.",
     "Ottawa Senators : 122 buts marqués et 104 encaissés en 38 matchs.",
-    "Gardien probable de Ottawa Senators : Linus Ullmark (92,8 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 7 % de buts en moins.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Ottawa Senators est nettement favori (68 % en comptant la prolongation).",
@@ -2296,7 +2293,7 @@
     "fun": {
      "market": "o65",
      "label": "Plus de 6,5 buts",
-     "p": 0.4022,
+     "p": 0.4023,
      "prob": 40,
      "fair": 2.49,
      "stars": 1
@@ -2305,7 +2302,7 @@
      {
       "market": "wa_o55",
       "label": "Ottawa Senators gagne et plus de 5,5 buts",
-      "p": 0.3637,
+      "p": 0.3638,
       "prob": 36,
       "fair": 2.75,
       "stars": 1
@@ -38534,7 +38531,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 4,
+   "ok": 1,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95376 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
