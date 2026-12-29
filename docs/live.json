@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:06+01:00",
+ "generated": "2026-12-29T20:32+01:00",
  "date": "2026-12-29",
  "matches": [
   {
@@ -11,7 +11,7 @@
    "time": "20:30",
    "home": "Hull",
    "away": "Leeds",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.73,
    "xgA": 1.09,
    "pH": 25,
@@ -39,7 +39,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 0-1",
-     "p": 0.1774,
+     "p": 0.1773,
      "prob": 18,
      "fair": 5.64,
      "stars": 1,
@@ -48,7 +48,7 @@
     "fun": {
      "market": "wa_nil",
      "label": "Leeds gagne sans encaisser de but",
-     "p": 0.3213,
+     "p": 0.3212,
      "prob": 32,
      "fair": 3.11,
      "stars": 1
@@ -99,7 +99,7 @@
    "time": "20:30",
    "home": "Spurs",
    "away": "Brighton",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.69,
    "xgA": 1.07,
    "pH": 25,
@@ -110,7 +110,7 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Brighton",
-     "p": 0.752,
+     "p": 0.7519,
      "prob": 75,
      "fair": 1.33,
      "stars": 4,
@@ -136,7 +136,7 @@
     "fun": {
      "market": "wa_nil",
      "label": "Brighton gagne sans encaisser de but",
-     "p": 0.329,
+     "p": 0.3291,
      "prob": 33,
      "fair": 3.04,
      "stars": 1
@@ -188,67 +188,68 @@
    "home": "Everton",
    "away": "Man City",
    "state": "pre",
-   "xgH": 1.14,
-   "xgA": 2.02,
-   "pH": 20,
-   "pD": 22,
-   "pA": 57,
+   "xgH": 0.97,
+   "xgA": 1.87,
+   "pH": 19,
+   "pD": 23,
+   "pA": 58,
    "edate": "20261229",
    "picks": {
     "main": {
      "market": "N2",
      "label": "Nul ou Man City",
-     "p": 0.7959,
-     "prob": 80,
-     "fair": 1.26,
-     "stars": 4,
+     "p": 0.8108,
+     "prob": 81,
+     "fair": 1.23,
+     "stars": 5,
      "why": "10 derniers matchs : Everton 10 marqués / 18 encaissés · Man City 15 / 15"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Man City",
-     "p": 0.5722,
-     "prob": 57,
-     "fair": 1.75,
+     "p": 0.5843,
+     "prob": 58,
+     "fair": 1.71,
      "stars": 2
     },
     "score": {
      "market": "exact",
-     "label": "Score exact 1-2",
-     "p": 0.0986,
-     "prob": 10,
-     "fair": 10.14,
+     "label": "Score exact 0-1",
+     "p": 0.1091,
+     "prob": 11,
+     "fair": 9.17,
      "stars": 1,
-     "value": "1-2"
+     "value": "0-1"
     },
     "fun": {
      "market": "wa_o25",
      "label": "Man City gagne et plus de 2,5 buts",
-     "p": 0.4053,
-     "prob": 41,
-     "fair": 2.47,
+     "p": 0.3745,
+     "prob": 37,
+     "fair": 2.67,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Erling Haaland marque",
-     "p": 0.61,
-     "prob": 61,
-     "fair": 1.64,
-     "stars": 3,
+     "p": 0.58,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2,
      "player": "Erling Haaland",
      "team": "Man City",
+     "lineup": "start",
      "pid": "253989",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "16 buts et 1 passe en 17 matchs · 10 derniers matchs : 8 buts, 1 passe · Man City favori (57 %) · 2,0 buts attendus pour Man City"
+     "why": "16 buts et 1 passe en 17 matchs · 10 derniers matchs : 8 buts, 1 passe · titulaire · Man City favori (58 %) · 1,9 buts attendus pour Man City"
     },
     "decisive": {
      "market": "dec",
      "label": "Erling Haaland buteur ou passeur",
-     "p": 0.65,
-     "prob": 65,
-     "fair": 1.54,
+     "p": 0.63,
+     "prob": 63,
+     "fair": 1.59,
      "stars": 3,
      "player": "Erling Haaland",
      "team": "Man City",
@@ -257,10 +258,11 @@
       16,
       1
      ],
+     "lineup": "start",
      "pid": "253989",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "16 buts et 1 passe en 17 matchs · 10 derniers matchs : 8 buts, 1 passe · Man City favori (57 %) · 2,0 buts attendus pour Man City"
+     "why": "16 buts et 1 passe en 17 matchs · 10 derniers matchs : 8 buts, 1 passe · titulaire · Man City favori (58 %) · 1,9 buts attendus pour Man City"
     }
    }
   },
@@ -1040,21 +1042,21 @@
   "top": [
    {
     "label": "Nul ou Man City",
-    "prob": 80,
+    "prob": 81,
     "time": "21:15",
     "match": "Everton – Man City"
-   },
-   {
-    "label": "Nul ou Brighton",
-    "prob": 75,
-    "time": "20:30",
-    "match": "Spurs – Brighton"
    },
    {
     "label": "Macklin Celebrini : au moins 1 point",
     "prob": 75,
     "time": "02:00",
     "match": "Calgary Flames – San Jose Sharks"
+   },
+   {
+    "label": "Nathan MacKinnon : au moins 1 point",
+    "prob": 74,
+    "time": "03:00",
+    "match": "Colorado Avalanche – St. Louis Blues"
    }
   ]
  }
