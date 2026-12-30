@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:23+01:00",
+ "generated": "2026-12-30T16:31+01:00",
  "date": "2026-12-30",
  "nhl_date": "2026-12-30",
  "foot": [
@@ -22,7 +22,7 @@
    "pA": 59,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
    "xgH": 1.21,
-   "xgA": 2.18,
+   "xgA": 2.19,
    "scores": [
     "1-2",
     "1-1",
@@ -71,7 +71,7 @@
       "a": 0
      },
      "p_goal": 19,
-     "p_dec": 22,
+     "p_dec": 21,
      "pid": "302002",
      "stats_league": "eng.1",
      "season": 2026
@@ -193,7 +193,7 @@
       "a": 3
      },
      "p_goal": 26,
-     "p_dec": 44,
+     "p_dec": 45,
      "pid": "315530",
      "stats_league": "eng.1",
      "season": 2026
@@ -292,52 +292,52 @@
     "main": {
      "market": "N2",
      "label": "Nul ou Brentford",
-     "p": 0.8021,
+     "p": 0.8049,
      "prob": 80,
-     "fair": 1.25,
+     "fair": 1.24,
      "stars": 5,
      "why": "10 derniers matchs : Coventry 12 marqués / 23 encaissés · Brentford 16 / 9"
     },
     "winner": {
      "market": "2",
      "label": "Victoire Brentford",
-     "p": 0.5892,
+     "p": 0.5924,
      "prob": 59,
-     "fair": 1.7,
+     "fair": 1.69,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-2",
-     "p": 0.0968,
+     "p": 0.0969,
      "prob": 10,
-     "fair": 10.33,
+     "fair": 10.32,
      "stars": 1,
      "value": "1-2"
     },
     "fun": {
      "market": "htft_a",
      "label": "Brentford mène à la mi-temps et gagne le match",
-     "p": 0.3866,
+     "p": 0.3893,
      "prob": 39,
-     "fair": 2.59,
+     "fair": 2.57,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "a2",
       "label": "Brentford gagne avec 2 buts d'écart ou plus",
-      "p": 0.3706,
+      "p": 0.3738,
       "prob": 37,
-      "fair": 2.7,
+      "fair": 2.68,
       "stars": 1
      },
      {
       "market": "wa_btts",
       "label": "Brentford gagne et les deux équipes marquent",
-      "p": 0.3304,
+      "p": 0.3314,
       "prob": 33,
-      "fair": 3.03,
+      "fair": 3.02,
       "stars": 1
      }
     ],
@@ -1547,7 +1547,7 @@
    "rank_a": 14,
    "pH": 53,
    "pD": 25,
-   "pA": 23,
+   "pA": 22,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
    "xgH": 1.74,
    "xgA": 1.06,
@@ -1820,8 +1820,8 @@
     "main": {
      "market": "1N",
      "label": "Newcastle ou nul",
-     "p": 0.7745,
-     "prob": 77,
+     "p": 0.7753,
+     "prob": 78,
      "fair": 1.29,
      "stars": 4,
      "why": "10 derniers matchs : Newcastle 16 marqués / 9 encaissés · Nottm Forest 12 / 14"
@@ -1829,43 +1829,43 @@
     "winner": {
      "market": "1",
      "label": "Victoire Newcastle",
-     "p": 0.5277,
+     "p": 0.5294,
      "prob": 53,
-     "fair": 1.9,
+     "fair": 1.89,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1056,
+     "p": 0.1057,
      "prob": 11,
-     "fair": 9.47,
+     "fair": 9.46,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_o25",
      "label": "Newcastle gagne et plus de 2,5 buts",
-     "p": 0.3348,
-     "prob": 33,
-     "fair": 2.99,
+     "p": 0.3358,
+     "prob": 34,
+     "fair": 2.98,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_h",
       "label": "Newcastle mène à la mi-temps et gagne le match",
-      "p": 0.3314,
+      "p": 0.3325,
       "prob": 33,
-      "fair": 3.02,
+      "fair": 3.01,
       "stars": 1
      },
      {
       "market": "scw",
       "label": "Harvey Barnes marque et Newcastle gagne",
-      "p": 0.3129,
+      "p": 0.3134,
       "prob": 31,
-      "fair": 3.2,
+      "fair": 3.19,
       "stars": 1,
       "player": "Harvey Barnes",
       "team": "Newcastle",
@@ -36954,11 +36954,7 @@
    "elo": {
     "eng.1": 915
    },
-   "elo_fetch": {
-    "eng.1": {
-     "2026": 173
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {
