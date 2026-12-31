@@ -1,7 +1,93 @@
 {
- "generated": "2026-12-31T23:35+01:00",
- "date": "2026-12-31",
+ "generated": "2027-01-01T00:00+01:00",
+ "date": "2027-01-01",
  "matches": [
+  {
+   "id": "foot-401879182",
+   "sport": "foot",
+   "league": "Premier League",
+   "code": "eng.1",
+   "kickoff": "2027-01-01T20:00:00+00:00",
+   "time": "21:00",
+   "home": "Leeds",
+   "away": "Everton",
+   "state": "pre",
+   "xgH": 1.75,
+   "xgA": 0.86,
+   "pH": 58,
+   "pD": 24,
+   "pA": 17,
+   "edate": "20270101",
+   "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Leeds ou nul",
+     "p": 0.8251,
+     "prob": 83,
+     "fair": 1.21,
+     "stars": 5,
+     "why": "10 derniers matchs : Leeds 18 marqués / 8 encaissés · Everton 10 / 16"
+    },
+    "winner": {
+     "market": "1",
+     "label": "Victoire Leeds",
+     "p": 0.582,
+     "prob": 58,
+     "fair": 1.72,
+     "stars": 2
+    },
+    "score": {
+     "market": "exact",
+     "label": "Score exact 1-0",
+     "p": 0.1291,
+     "prob": 13,
+     "fair": 7.74,
+     "stars": 1,
+     "value": "1-0"
+    },
+    "fun": {
+     "market": "htft_h",
+     "label": "Leeds mène à la mi-temps et gagne le match",
+     "p": 0.369,
+     "prob": 37,
+     "fair": 2.71,
+     "stars": 1
+    },
+    "player": {
+     "market": "scorer",
+     "label": "Dominic Calvert-Lewin marque",
+     "p": 0.47,
+     "prob": 47,
+     "fair": 2.13,
+     "stars": 1,
+     "player": "Dominic Calvert-Lewin",
+     "team": "Leeds",
+     "pid": "197717",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,8 buts attendus pour Leeds"
+    },
+    "decisive": {
+     "market": "dec",
+     "label": "Dominic Calvert-Lewin buteur ou passeur",
+     "p": 0.53,
+     "prob": 53,
+     "fair": 1.89,
+     "stars": 2,
+     "player": "Dominic Calvert-Lewin",
+     "team": "Leeds",
+     "base": [
+      18,
+      10,
+      2
+     ],
+     "pid": "197717",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,8 buts attendus pour Leeds"
+    }
+   }
+  },
   {
    "id": "nhl-2026020642",
    "sport": "nhl",
@@ -80,7 +166,7 @@
    "time": "20:00",
    "home": "Detroit Red Wings",
    "away": "Carolina Hurricanes",
-   "state": "FINAL",
+   "state": "OFF",
    "xgH": 2.46,
    "xgA": 3.98,
    "pH": 21,
@@ -126,7 +212,7 @@
      "player": "Sebastian Aho",
      "pid": 8478427,
      "team": "Carolina Hurricanes",
-     "why": "20 buts et 32 passes en 39 matchs · 10 derniers matchs : 5 buts, 7 passes · Carolina Hurricanes favori (72 %) · 4,0 buts attendus pour Carolina Hurricanes"
+     "why": "21 buts et 32 passes en 40 matchs · 10 derniers matchs : 5 buts, 7 passes · Carolina Hurricanes favori (72 %) · 4,0 buts attendus pour Carolina Hurricanes"
     },
     "scorer": {
      "market": "goal",
@@ -138,7 +224,7 @@
      "player": "Seth Jarvis",
      "pid": 8482093,
      "team": "Carolina Hurricanes",
-     "why": "10 buts et 18 passes en 28 matchs · 10 derniers matchs : 7 buts, 4 passes · Carolina Hurricanes favori (72 %) · 4,0 buts attendus pour Carolina Hurricanes"
+     "why": "10 buts et 18 passes en 29 matchs · 10 derniers matchs : 7 buts, 4 passes · Carolina Hurricanes favori (72 %) · 4,0 buts attendus pour Carolina Hurricanes"
     }
    }
   },
@@ -288,7 +374,7 @@
    "time": "21:00",
    "home": "Vegas Golden Knights",
    "away": "St. Louis Blues",
-   "state": "CRIT",
+   "state": "FINAL",
    "xgH": 3.27,
    "xgA": 2.78,
    "pH": 50,
@@ -334,19 +420,19 @@
      "player": "Jack Eichel",
      "pid": 8478403,
      "team": "Vegas Golden Knights",
-     "why": "14 buts et 33 passes en 41 matchs · 10 derniers matchs : 1 but, 7 passes · Vegas Golden Knights favori (58 %) · 3,3 buts attendus pour Vegas Golden Knights"
+     "why": "14 buts et 33 passes en 41 matchs · 10 derniers matchs : 1 but, 6 passes · Vegas Golden Knights favori (58 %) · 3,3 buts attendus pour Vegas Golden Knights"
     },
     "scorer": {
      "market": "goal",
      "label": "Mark Stone marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "p": 0.32,
+     "prob": 32,
+     "fair": 3.12,
      "stars": 1,
      "player": "Mark Stone",
      "pid": 8475913,
      "team": "Vegas Golden Knights",
-     "why": "16 buts et 18 passes en 37 matchs · 10 derniers matchs : 5 buts, 6 passes · Vegas Golden Knights favori (58 %) · 3,3 buts attendus pour Vegas Golden Knights"
+     "why": "16 buts et 18 passes en 37 matchs · 10 derniers matchs : 4 buts, 4 passes · Vegas Golden Knights favori (58 %) · 3,3 buts attendus pour Vegas Golden Knights"
     }
    }
   },
@@ -560,14 +646,20 @@
   }
  ],
  "summary": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "yesterday": {
-   "n": 116,
-   "ok": 65
+   "n": 19,
+   "ok": 11
   },
-  "foot": 0,
+  "foot": 1,
   "nhl": 8,
   "top": [
+   {
+    "label": "Leeds ou nul",
+    "prob": 83,
+    "time": "21:00",
+    "match": "Leeds – Everton"
+   },
    {
     "label": "Kyle Connor : au moins 1 point",
     "prob": 73,
@@ -579,12 +671,6 @@
     "prob": 72,
     "time": "00:00",
     "match": "Utah Mammoth – Colorado Avalanche"
-   },
-   {
-    "label": "Plus de 5,5 buts",
-    "prob": 66,
-    "time": "02:00",
-    "match": "Calgary Flames – Winnipeg Jets"
    }
   ]
  }
