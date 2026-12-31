@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:48+01:00",
+ "generated": "2026-12-31T20:13+01:00",
  "date": "2026-12-31",
  "nhl_date": "2026-12-31",
  "foot": [],
@@ -10,8 +10,8 @@
    "league": "NHL",
    "kickoff": "2026-12-31T19:00:00+00:00",
    "time": "20:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Ottawa Senators",
    "away": "Pittsburgh Penguins",
    "rec_h": "24-11-5 · 1e Atlantic · 1 victoire de suite",
@@ -311,8 +311,6 @@
     "Ottawa Senators : 128 buts marqués et 108 encaissés en 40 matchs.",
     "Pittsburgh Penguins : 121 buts marqués et 142 encaissés en 39 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Ottawa Senators : Linus Ullmark (92,8 % d'arrêts), au-dessus de la moyenne : l'adversaire devrait marquer environ 7 % de buts en moins.",
-    "Gardien probable de Pittsburgh Penguins : Arturs Silovs (87,3 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 7 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Ottawa Senators est nettement favori (65 % en comptant la prolongation).",
@@ -403,8 +401,8 @@
    "league": "NHL",
    "kickoff": "2026-12-31T19:00:00+00:00",
    "time": "20:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Detroit Red Wings",
    "away": "Carolina Hurricanes",
    "rec_h": "15-20-5 · 7e Atlantic · 1 défaite de suite",
@@ -748,7 +746,7 @@
      {
       "market": "wa_by1",
       "label": "Carolina Hurricanes gagne d'un seul but (prolongation comprise)",
-      "p": 0.1847,
+      "p": 0.1846,
       "prob": 18,
       "fair": 5.42,
       "stars": 1
@@ -794,8 +792,8 @@
    "league": "NHL",
    "kickoff": "2026-12-31T19:00:00+00:00",
    "time": "20:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Tampa Bay Lightning",
    "away": "Montréal Canadiens",
    "rec_h": "20-14-6 · 4e Atlantic · 1 défaite en prolongation de suite",
@@ -1184,8 +1182,8 @@
    "league": "NHL",
    "kickoff": "2026-12-31T19:00:00+00:00",
    "time": "20:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-1",
    "home": "Columbus Blue Jackets",
    "away": "Washington Capitals",
    "rec_h": "19-18-2 · 6e Metropolitan · 1 victoire de suite",
@@ -1485,8 +1483,6 @@
     "Columbus Blue Jackets : 112 buts marqués et 130 encaissés en 39 matchs.",
     "Washington Capitals : 135 buts marqués et 120 encaissés en 37 matchs.",
     "Washington Capitals a joué hier soir : deuxième match en deux soirs, fatigue probable.",
-    "Gardien probable de Columbus Blue Jackets : Jet Greaves (88,7 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 3 % de buts en plus.",
-    "Gardien probable de Washington Capitals : Charlie Lindgren (84,9 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 6 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Match très équilibré : au hockey, c'est presque un pile ou face.",
@@ -1496,7 +1492,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6559,
+     "p": 0.6557,
      "prob": 66,
      "fair": 1.52,
      "stars": 3,
@@ -1513,7 +1509,7 @@
     "fun": {
      "market": "wa_o55",
      "label": "Washington Capitals gagne et plus de 5,5 buts",
-     "p": 0.3508,
+     "p": 0.3507,
      "prob": 35,
      "fair": 2.85,
      "stars": 1
@@ -1530,7 +1526,7 @@
      {
       "market": "wa_o65",
       "label": "Washington Capitals gagne et plus de 6,5 buts",
-      "p": 0.2923,
+      "p": 0.2922,
       "prob": 29,
       "fair": 3.42,
       "stars": 1
@@ -34051,7 +34047,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 8,
+   "ok": 4,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95672 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
