@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:34+01:00",
+ "generated": "2027-01-01T14:26+01:00",
  "date": "2027-01-01",
  "nhl_date": "2027-01-01",
  "foot": [
@@ -33426,14 +33426,18 @@
    "elo": {
     "eng.1": 922
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 180
+    }
+   },
    "status": "ok"
   },
   "nhl": {
    "ok": 5,
    "missing": [],
    "fetch": {
-    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95751 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
+    "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95769 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2025/regular/teams.csv": "HTTP 200, 99689 car., début : 'team,season,name,team,position,situation,games_played,xGoals'"
    }
   },
