@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T21:03+01:00",
+ "generated": "2027-01-01T21:28+01:00",
  "date": "2027-01-01",
  "nhl_date": "2027-01-01",
  "foot": [
@@ -10,7 +10,7 @@
    "kickoff": "2027-01-01T20:00:00+00:00",
    "time": "21:00",
    "state": "in",
-   "score": "0-0",
+   "score": "2-0",
    "home": "Leeds",
    "away": "Everton",
    "form_h": "VDVNV",
@@ -800,8 +800,8 @@
    "league": "NHL",
    "kickoff": "2027-01-01T20:00:00+00:00",
    "time": "21:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Chicago Blackhawks",
    "away": "Boston Bruins",
    "rec_h": "14-22-2 · 8e Central · 1 défaite de suite",
@@ -1101,8 +1101,6 @@
     "Chicago Blackhawks : 95 buts marqués et 144 encaissés en 38 matchs.",
     "Boston Bruins : 133 buts marqués et 126 encaissés en 40 matchs.",
     "Aucune des deux équipes n'a joué hier.",
-    "Gardien probable de Chicago Blackhawks : Spencer Knight (88,3 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 5 % de buts en plus.",
-    "Gardien probable de Boston Bruins : Jeremy Swayman (88,3 % d'arrêts), sous la moyenne : l'adversaire devrait marquer environ 5 % de buts en plus.",
     "Blessés : non vérifiés automatiquement. Seuls les joueurs alignés au dernier match sont retenus."
    ],
    "reading": "Boston Bruins est favori (55 % en comptant la prolongation).",
@@ -1112,7 +1110,7 @@
     "main": {
      "market": "o55",
      "label": "Plus de 5,5 buts",
-     "p": 0.6277,
+     "p": 0.6278,
      "prob": 63,
      "fair": 1.59,
      "stars": 3,
@@ -1138,9 +1136,9 @@
      {
       "market": "wa_o55",
       "label": "Boston Bruins gagne et plus de 5,5 buts",
-      "p": 0.3502,
+      "p": 0.3503,
       "prob": 35,
-      "fair": 2.86,
+      "fair": 2.85,
       "stars": 1
      },
      {
@@ -33445,7 +33443,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 4,
+   "ok": 3,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95769 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
