@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:48+01:00",
+ "generated": "2027-01-01T20:13+01:00",
  "date": "2027-01-01",
  "nhl_date": "2027-01-01",
  "foot": [
@@ -17,24 +17,24 @@
    "form_a": "NDDVD",
    "rank_h": 5,
    "rank_a": 14,
-   "pH": 58,
+   "pH": 59,
    "pD": 25,
-   "pA": 17,
+   "pA": 16,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.74,
-   "xgA": 0.86,
+   "xgH": 1.63,
+   "xgA": 0.73,
    "scores": [
     "1-0",
     "2-0",
     "1-1"
    ],
    "scorep": [
+    15,
     13,
-    11,
     11
    ],
-   "over25": 48,
-   "btts": 48,
+   "over25": 42,
+   "btts": 42,
    "squad_h": [
     {
      "name": "Dominic Calvert-Lewin",
@@ -50,11 +50,12 @@
       "g": 7,
       "a": 1
      },
-     "p_goal": 47,
-     "p_dec": 53,
+     "p_goal": 44,
+     "p_dec": 51,
      "pid": "197717",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Noah Okafor",
@@ -70,31 +71,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 23,
-     "p_dec": 25,
+     "p_goal": 22,
+     "p_dec": 23,
      "pid": "270641",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Anton Stach",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Leeds",
-     "goals": 3,
-     "assists": 0,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 16,
-     "p_dec": 18,
-     "pid": "304802",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Sean Longstaff",
@@ -111,10 +93,11 @@
       "a": 3
      },
      "p_goal": 13,
-     "p_dec": 31,
+     "p_dec": 29,
      "pid": "251658",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "James Justin",
@@ -134,7 +117,8 @@
      "p_dec": 11,
      "pid": "231863",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Nico Elvedi",
@@ -151,33 +135,35 @@
       "a": 1
      },
      "p_goal": 7,
-     "p_dec": 14,
+     "p_dec": 13,
      "pid": "212237",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Jayden Bogle",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Leeds",
+     "goals": 2,
+     "assists": 0,
+     "apps": 17,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 7,
+     "p_dec": 8,
+     "pid": "243408",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
-    {
-     "name": "Thierno Barry",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Everton",
-     "goals": 7,
-     "assists": 2,
-     "apps": 18,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 4,
-      "a": 2
-     },
-     "p_goal": 27,
-     "p_dec": 36,
-     "pid": "301166",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
     {
      "name": "Kiernan Dewsbury-Hall",
      "pos": "Milieu",
@@ -192,11 +178,33 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 20,
+     "p_goal": 13,
+     "p_dec": 18,
      "pid": "252389",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Thierno Barry",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Everton",
+     "goals": 7,
+     "assists": 2,
+     "apps": 18,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 4,
+      "a": 2
+     },
+     "p_goal": 8,
+     "p_dec": 11,
+     "pid": "301166",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Harrison Armstrong",
@@ -212,51 +220,12 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 11,
+     "p_goal": 5,
+     "p_dec": 9,
      "pid": "378458",
      "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Tyler Dibling",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Everton",
-     "goals": 1,
-     "assists": 0,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 6,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 6,
-     "p_dec": 7,
-     "pid": "340640",
-     "stats_league": "eng.1",
-     "season": 2026
-    },
-    {
-     "name": "Tyrique George",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Everton",
-     "goals": 1,
-     "assists": 0,
-     "apps": 18,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 5,
-     "p_dec": 7,
-     "pid": "368864",
-     "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Jake O'Brien",
@@ -272,97 +241,144 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 5,
-     "p_dec": 6,
+     "p_goal": 4,
+     "p_dec": 5,
      "pid": "283586",
      "stats_league": "eng.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "James Tarkowski",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Everton",
+     "goals": 1,
+     "assists": 1,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 7,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 3,
+     "p_dec": 5,
+     "pid": "155226",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Tyler Dibling",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Everton",
+     "goals": 1,
+     "assists": 0,
+     "apps": 9,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 2,
+     "pid": "340640",
+     "stats_league": "eng.1",
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Leeds : 5e, 30 points, 27 buts marqués et 14 encaissés en 18 matchs.",
     "Everton : 14e, 19 points, 18 buts marqués et 25 encaissés en 18 matchs.",
     "Leeds : 18 buts marqués et 8 encaissés sur ses 10 derniers matchs de championnat.",
-    "Everton : 10 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
+    "Everton : 10 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Leeds : attaque revue à la baisse (−6 %) d'après la compo officielle (Anton Stach ne commence pas).",
+    "Everton : attaque revue à la baisse (−19 %) d'après la compo officielle (Thierno Barry ne commence pas).",
+    "Compositions officielles prises en compte : Anton Stach (remplaçant), Thierno Barry (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Leeds est favori sans écraser le match (58 %).",
+   "reading": "Leeds est favori sans écraser le match (59 %).",
    "stakes": "Leeds (5e) est dans la course à l'Europe.",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Leeds ou nul",
-     "p": 0.8252,
-     "prob": 83,
-     "fair": 1.21,
+     "p": 0.8373,
+     "prob": 84,
+     "fair": 1.19,
      "stars": 5,
      "why": "10 derniers matchs : Leeds 18 marqués / 8 encaissés · Everton 10 / 16"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Leeds",
-     "p": 0.5765,
-     "prob": 58,
-     "fair": 1.73,
+     "p": 0.5869,
+     "prob": 59,
+     "fair": 1.7,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1288,
-     "prob": 13,
-     "fair": 7.76,
+     "p": 0.1538,
+     "prob": 15,
+     "fair": 6.5,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Leeds mène à la mi-temps et gagne le match",
-     "p": 0.3662,
-     "prob": 37,
-     "fair": 2.73,
+     "market": "wh_nil",
+     "label": "Leeds gagne sans encaisser de but",
+     "p": 0.387,
+     "prob": 39,
+     "fair": 2.58,
      "stars": 1
     },
     "fun_alt": [
      {
+      "market": "htft_h",
+      "label": "Leeds mène à la mi-temps et gagne le match",
+      "p": 0.3668,
+      "prob": 37,
+      "fair": 2.73,
+      "stars": 1
+     },
+     {
       "market": "scw",
       "label": "Dominic Calvert-Lewin marque et Leeds gagne",
-      "p": 0.3648,
-      "prob": 36,
-      "fair": 2.74,
+      "p": 0.3514,
+      "prob": 35,
+      "fair": 2.85,
       "stars": 1,
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds",
       "side": "h"
-     },
-     {
-      "market": "wh_nil",
-      "label": "Leeds gagne sans encaisser de but",
-      "p": 0.3485,
-      "prob": 35,
-      "fair": 2.87,
-      "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Dominic Calvert-Lewin marque",
-     "p": 0.47,
-     "prob": 47,
-     "fair": 2.13,
+     "p": 0.44,
+     "prob": 44,
+     "fair": 2.27,
      "stars": 1,
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds",
+     "lineup": "start",
      "pid": "197717",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,7 buts attendus pour Leeds"
+     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Leeds favori (59 %) · 1,6 buts attendus pour Leeds"
     },
     "decisive": {
      "market": "dec",
      "label": "Dominic Calvert-Lewin buteur ou passeur",
-     "p": 0.53,
-     "prob": 53,
-     "fair": 1.89,
+     "p": 0.51,
+     "prob": 51,
+     "fair": 1.96,
      "stars": 2,
      "player": "Dominic Calvert-Lewin",
      "team": "Leeds",
@@ -371,10 +387,11 @@
       10,
       2
      ],
+     "lineup": "start",
      "pid": "197717",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,7 buts attendus pour Leeds"
+     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · titulaire · Leeds favori (59 %) · 1,6 buts attendus pour Leeds"
     }
    },
    "second": {
@@ -395,8 +412,8 @@
    "league": "NHL",
    "kickoff": "2027-01-01T19:00:00+00:00",
    "time": "20:00",
-   "state": "PRE",
-   "score": null,
+   "state": "LIVE",
+   "score": "0-0",
    "home": "Nashville Predators",
    "away": "Florida Panthers",
    "rec_h": "21-10-9 · 3e Central · 1 victoire de suite",
@@ -733,7 +750,7 @@
       "label": "Nashville Predators gagne et plus de 5,5 buts",
       "p": 0.3091,
       "prob": 31,
-      "fair": 3.23,
+      "fair": 3.24,
       "stars": 1
      },
      {
@@ -33430,7 +33447,7 @@
    "status": "ok"
   },
   "nhl": {
-   "ok": 5,
+   "ok": 4,
    "missing": [],
    "fetch": {
     "https://moneypuck.com/moneypuck/playerData/seasonSummary/2026/regular/teams.csv": "HTTP 200, 95769 car., début : 'team,season,name,team,position,situation,games_played,xGoals'",
