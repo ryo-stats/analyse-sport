@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:13+01:00",
+ "generated": "2027-01-01T20:38+01:00",
  "date": "2027-01-01",
  "nhl_date": "2027-01-01",
  "foot": [
@@ -21,8 +21,8 @@
    "pD": 25,
    "pA": 16,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.63,
-   "xgA": 0.73,
+   "xgH": 1.64,
+   "xgA": 0.72,
    "scores": [
     "1-0",
     "2-0",
@@ -34,7 +34,7 @@
     11
    ],
    "over25": 42,
-   "btts": 42,
+   "btts": 41,
    "squad_h": [
     {
      "name": "Dominic Calvert-Lewin",
@@ -179,7 +179,7 @@
       "a": 0
      },
      "p_goal": 13,
-     "p_dec": 18,
+     "p_dec": 17,
      "pid": "252389",
      "stats_league": "eng.1",
      "season": 2026,
@@ -306,7 +306,7 @@
     "main": {
      "market": "1N",
      "label": "Leeds ou nul",
-     "p": 0.8373,
+     "p": 0.84,
      "prob": 84,
      "fair": 1.19,
      "stars": 5,
@@ -315,43 +315,43 @@
     "winner": {
      "market": "1",
      "label": "Victoire Leeds",
-     "p": 0.5869,
+     "p": 0.5903,
      "prob": 59,
-     "fair": 1.7,
+     "fair": 1.69,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1538,
+     "p": 0.1544,
      "prob": 15,
-     "fair": 6.5,
+     "fair": 6.48,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Leeds gagne sans encaisser de but",
-     "p": 0.387,
+     "p": 0.3904,
      "prob": 39,
-     "fair": 2.58,
+     "fair": 2.56,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "htft_h",
       "label": "Leeds mène à la mi-temps et gagne le match",
-      "p": 0.3668,
+      "p": 0.3694,
       "prob": 37,
-      "fair": 2.73,
+      "fair": 2.71,
       "stars": 1
      },
      {
       "market": "scw",
       "label": "Dominic Calvert-Lewin marque et Leeds gagne",
-      "p": 0.3514,
+      "p": 0.3527,
       "prob": 35,
-      "fair": 2.85,
+      "fair": 2.84,
       "stars": 1,
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds",
@@ -413,7 +413,7 @@
    "kickoff": "2027-01-01T19:00:00+00:00",
    "time": "20:00",
    "state": "LIVE",
-   "score": "0-0",
+   "score": "2-2",
    "home": "Nashville Predators",
    "away": "Florida Panthers",
    "rec_h": "21-10-9 · 3e Central · 1 victoire de suite",
@@ -802,7 +802,7 @@
    "league": "NHL",
    "kickoff": "2027-01-01T20:00:00+00:00",
    "time": "21:00",
-   "state": "FUT",
+   "state": "PRE",
    "score": null,
    "home": "Chicago Blackhawks",
    "away": "Boston Bruins",
@@ -33443,7 +33443,11 @@
    "elo": {
     "eng.1": 922
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "eng.1": {
+     "2026": 180
+    }
+   },
    "status": "ok"
   },
   "nhl": {
