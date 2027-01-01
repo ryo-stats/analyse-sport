@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:58+01:00",
+ "generated": "2027-01-01T19:23+01:00",
  "date": "2027-01-01",
  "nhl_date": "2027-01-01",
  "foot": [
@@ -18,10 +18,10 @@
    "rank_h": 5,
    "rank_a": 14,
    "pH": 58,
-   "pD": 24,
+   "pD": 25,
    "pA": 17,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.75,
+   "xgH": 1.74,
    "xgA": 0.86,
    "scores": [
     "1-0",
@@ -239,6 +239,26 @@
      "season": 2026
     },
     {
+     "name": "Tyrique George",
+     "pos": "Attaquant",
+     "side": "a",
+     "team": "Everton",
+     "goals": 1,
+     "assists": 0,
+     "apps": 18,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 5,
+     "p_dec": 7,
+     "pid": "368864",
+     "stats_league": "eng.1",
+     "season": 2026
+    },
+    {
      "name": "Jake O'Brien",
      "pos": "Défenseur",
      "side": "a",
@@ -257,26 +277,6 @@
      "pid": "283586",
      "stats_league": "eng.1",
      "season": 2026
-    },
-    {
-     "name": "Tyrique George",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Everton",
-     "goals": 1,
-     "assists": 0,
-     "apps": 18,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 0,
-      "a": 0
-     },
-     "p_goal": 5,
-     "p_dec": 6,
-     "pid": "368864",
-     "stats_league": "eng.1",
-     "season": 2026
     }
    ],
    "ctx": [
@@ -291,7 +291,7 @@
     "main": {
      "market": "1N",
      "label": "Leeds ou nul",
-     "p": 0.8255,
+     "p": 0.8252,
      "prob": 83,
      "fair": 1.21,
      "stars": 5,
@@ -300,35 +300,35 @@
     "winner": {
      "market": "1",
      "label": "Victoire Leeds",
-     "p": 0.581,
+     "p": 0.5765,
      "prob": 58,
-     "fair": 1.72,
+     "fair": 1.73,
      "stars": 2
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1291,
+     "p": 0.1288,
      "prob": 13,
-     "fair": 7.74,
+     "fair": 7.76,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "htft_h",
      "label": "Leeds mène à la mi-temps et gagne le match",
-     "p": 0.3686,
+     "p": 0.3662,
      "prob": 37,
-     "fair": 2.71,
+     "fair": 2.73,
      "stars": 1
     },
     "fun_alt": [
      {
       "market": "scw",
       "label": "Dominic Calvert-Lewin marque et Leeds gagne",
-      "p": 0.366,
-      "prob": 37,
-      "fair": 2.73,
+      "p": 0.3648,
+      "prob": 36,
+      "fair": 2.74,
       "stars": 1,
       "player": "Dominic Calvert-Lewin",
       "team": "Leeds",
@@ -337,9 +337,9 @@
      {
       "market": "wh_nil",
       "label": "Leeds gagne sans encaisser de but",
-      "p": 0.351,
+      "p": 0.3485,
       "prob": 35,
-      "fair": 2.85,
+      "fair": 2.87,
       "stars": 1
      }
     ],
@@ -355,7 +355,7 @@
      "pid": "197717",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,8 buts attendus pour Leeds"
+     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,7 buts attendus pour Leeds"
     },
     "decisive": {
      "market": "dec",
@@ -374,7 +374,7 @@
      "pid": "197717",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,8 buts attendus pour Leeds"
+     "why": "10 buts et 2 passes en 18 matchs · 10 derniers matchs : 7 buts, 1 passe · Leeds favori (58 %) · 1,7 buts attendus pour Leeds"
     }
    },
    "second": {
