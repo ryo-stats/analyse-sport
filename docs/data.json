@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T11:41+01:00",
+ "generated": "2027-01-02T12:06+01:00",
  "date": "2027-01-02",
  "nhl_date": "2027-01-02",
  "foot": [
@@ -18,23 +18,23 @@
    "rank_h": 13,
    "rank_a": 14,
    "pH": 35,
-   "pD": 32,
-   "pA": 33,
+   "pD": 33,
+   "pA": 32,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.05,
-   "xgA": 1.0,
+   "xgH": 0.92,
+   "xgA": 0.86,
    "scores": [
-    "1-1",
+    "0-0",
     "1-0",
     "0-1"
    ],
    "scorep": [
-    14,
-    13,
-    13
+    17,
+    15,
+    15
    ],
-   "over25": 34,
-   "btts": 41,
+   "over25": 26,
+   "btts": 35,
    "squad_h": [
     {
      "name": "Daniel Maldini",
@@ -50,11 +50,12 @@
       "g": 1,
       "a": 1
      },
-     "p_goal": 28,
-     "p_dec": 36,
+     "p_goal": 25,
+     "p_dec": 32,
      "pid": "290545",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Michel Adopo",
@@ -70,51 +71,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 18,
-     "p_dec": 29,
+     "p_goal": 16,
+     "p_dec": 26,
      "pid": "272745",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "M'Bala Nzola",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Cagliari",
-     "goals": 2,
-     "assists": 0,
-     "apps": 8,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 2,
-      "a": 0
-     },
-     "p_goal": 18,
-     "p_dec": 19,
-     "pid": "261173",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Paul Mendy",
-     "pos": "Attaquant",
-     "side": "h",
-     "team": "Cagliari",
-     "goals": 1,
-     "assists": 2,
-     "apps": 14,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 0,
-      "a": 1
-     },
-     "p_goal": 9,
-     "p_dec": 23,
-     "pid": "418819",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Alessandro Romano",
@@ -130,31 +92,75 @@
       "g": 0,
       "a": 0
      },
-     "p_goal": 7,
-     "p_dec": 12,
+     "p_goal": 6,
+     "p_dec": 10,
      "pid": "6729",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
-     "name": "Alieu Fadera",
-     "pos": "Attaquant",
+     "name": "Alessandro Deiola",
+     "pos": "Milieu",
      "side": "h",
      "team": "Cagliari",
      "goals": 0,
-     "assists": 1,
-     "apps": 14,
+     "assists": 0,
+     "apps": 15,
      "l10": {
       "n": 10,
       "gp": 9,
       "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 6,
+     "pid": "186437",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Paul Mendy",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Cagliari",
+     "goals": 1,
+     "assists": 2,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 0,
       "a": 1
      },
      "p_goal": 2,
-     "p_dec": 12,
-     "pid": "324705",
+     "p_dec": 6,
+     "pid": "418819",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
+    },
+    {
+     "name": "Harry Winks",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Cagliari",
+     "goals": 0,
+     "assists": 0,
+     "apps": 12,
+     "l10": {
+      "n": 10,
+      "gp": 6,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 2,
+     "p_dec": 5,
+     "pid": "202332",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -172,31 +178,12 @@
       "g": 3,
       "a": 0
      },
-     "p_goal": 27,
-     "p_dec": 31,
+     "p_goal": 24,
+     "p_dec": 28,
      "pid": "275444",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Junior Messias",
-     "pos": "Attaquant",
-     "side": "a",
-     "team": "Genoa",
-     "goals": 3,
-     "assists": 1,
-     "apps": 16,
-     "l10": {
-      "n": 10,
-      "gp": 10,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 17,
-     "p_dec": 23,
-     "pid": "261054",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Mikael Ellertsson",
@@ -212,11 +199,12 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 13,
-     "p_dec": 19,
+     "p_goal": 11,
+     "p_dec": 16,
      "pid": "324256",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Hamed Traoré",
@@ -232,11 +220,33 @@
       "g": 1,
       "a": 2
      },
-     "p_goal": 7,
-     "p_dec": 19,
+     "p_goal": 6,
+     "p_dec": 17,
      "pid": "257058",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Johan Vásquez",
+     "pos": "Défenseur",
+     "side": "a",
+     "team": "Genoa",
+     "goals": 1,
+     "assists": 0,
+     "apps": 15,
+     "l10": {
+      "n": 10,
+      "gp": 10,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 3,
+     "p_dec": 4,
+     "pid": "259975",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Tommaso Baldanzi",
@@ -252,11 +262,12 @@
       "g": 1,
       "a": 2
      },
-     "p_goal": 7,
-     "p_dec": 19,
+     "p_goal": 2,
+     "p_dec": 5,
      "pid": "309518",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Kingsley Ehizibue",
@@ -272,94 +283,82 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 6,
-     "p_dec": 7,
+     "p_goal": 2,
+     "p_dec": 2,
      "pid": "212476",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     }
    ],
    "ctx": [
     "Cagliari : 13e, 17 points, 11 buts marqués et 22 encaissés en 16 matchs.",
     "Genoa : 14e, 17 points, 15 buts marqués et 27 encaissés en 16 matchs.",
     "Cagliari : 5 buts marqués et 19 encaissés sur ses 10 derniers matchs de championnat.",
-    "Genoa : 10 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat."
+    "Genoa : 10 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
+    "Cagliari : attaque revue à la baisse (−12 %) d'après la compo officielle (M'Bala Nzola ne commence pas).",
+    "Genoa : attaque revue à la baisse (−15 %) d'après la compo officielle (Junior Messias ne commence pas).",
+    "Compositions officielles prises en compte : M'Bala Nzola (absent), Junior Messias (absent) ne commencent pas le match."
    ],
-   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (32 %).",
+   "reading": "Match très ouvert : aucune équipe ne dépasse 45 %. Le nul est une issue sérieuse (33 %).",
    "stakes": "Match de milieu de tableau : enjeu modéré au classement. Adversaires directs au classement : même nombre de points.",
    "picks": {
     "main": {
-     "market": "1N",
-     "label": "Cagliari ou nul",
-     "p": 0.6709,
-     "prob": 67,
-     "fair": 1.49,
-     "stars": 3,
+     "market": "u25",
+     "label": "Moins de 2,5 buts",
+     "p": 0.7351,
+     "prob": 74,
+     "fair": 1.36,
+     "stars": 4,
      "why": "10 derniers matchs : Cagliari 5 marqués / 19 encaissés · Genoa 10 / 16"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Cagliari",
-     "p": 0.354,
+     "p": 0.3493,
      "prob": 35,
-     "fair": 2.83,
+     "fair": 2.86,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1349,
-     "prob": 13,
-     "fair": 7.41,
+     "p": 0.1544,
+     "prob": 15,
+     "fair": 6.48,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "wh_nil",
      "label": "Cagliari gagne sans encaisser de but",
-     "p": 0.2386,
-     "prob": 24,
-     "fair": 4.19,
+     "p": 0.253,
+     "prob": 25,
+     "fair": 3.95,
      "stars": 1
     },
-    "fun_alt": [
-     {
-      "market": "wh_by1",
-      "label": "Cagliari gagne d'un seul but",
-      "p": 0.2194,
-      "prob": 22,
-      "fair": 4.56,
-      "stars": 1
-     },
-     {
-      "market": "htft_h",
-      "label": "Cagliari mène à la mi-temps et gagne le match",
-      "p": 0.2039,
-      "prob": 20,
-      "fair": 4.91,
-      "stars": 1
-     }
-    ],
+    "fun_alt": [],
     "player": {
      "market": "scorer",
      "label": "Daniel Maldini marque",
-     "p": 0.28,
-     "prob": 28,
-     "fair": 3.57,
+     "p": 0.25,
+     "prob": 25,
+     "fair": 4.0,
      "stars": 1,
      "player": "Daniel Maldini",
      "team": "Cagliari",
+     "lineup": "start",
      "pid": "290545",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 1 but, 1 passe · Cagliari annoncé gagnant (35 %) · 1,0 but attendu pour Cagliari"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 1 but, 1 passe · titulaire · Cagliari annoncé gagnant (35 %) · 0,9 but attendu pour Cagliari"
     },
     "decisive": {
      "market": "dec",
      "label": "Daniel Maldini buteur ou passeur",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.32,
+     "prob": 32,
+     "fair": 3.12,
      "stars": 1,
      "player": "Daniel Maldini",
      "team": "Cagliari",
@@ -368,10 +367,11 @@
       5,
       1
      ],
+     "lineup": "start",
      "pid": "290545",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 1 but, 1 passe · Cagliari annoncé gagnant (35 %) · 1,0 but attendu pour Cagliari"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 1 but, 1 passe · titulaire · Cagliari annoncé gagnant (35 %) · 0,9 but attendu pour Cagliari"
     }
    },
    "second": {
