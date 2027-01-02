@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:46+01:00",
+ "generated": "2027-01-02T14:11+01:00",
  "date": "2027-01-02",
  "nhl_date": "2027-01-02",
  "foot": [
@@ -787,8 +787,8 @@
    "league": "LaLiga",
    "kickoff": "2027-01-02T13:00:00+00:00",
    "time": "14:00",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "0-0",
    "home": "Rayo",
    "away": "Atlético",
    "form_h": "VDDVD",
@@ -1074,7 +1074,6 @@
     "Atlético : 3e, 38 points, 39 buts marqués et 22 encaissés en 18 matchs.",
     "Rayo : 10 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
     "Atlético : 21 buts marqués et 14 encaissés sur ses 10 derniers matchs de championnat.",
-    "Atlético : attaque revue à la baisse (−14 %) d'après la compo officielle (Álex Baena ne commence pas).",
     "Compositions officielles prises en compte : Álex Baena (absent) ne commence pas le match."
    ],
    "reading": "Atlético est favori sans écraser le match (53 %).",
@@ -1118,7 +1117,7 @@
      {
       "market": "wa_o25",
       "label": "Atlético gagne et plus de 2,5 buts",
-      "p": 0.3811,
+      "p": 0.381,
       "prob": 38,
       "fair": 2.62,
       "stars": 1
@@ -1126,7 +1125,7 @@
      {
       "market": "htft_a",
       "label": "Atlético mène à la mi-temps et gagne le match",
-      "p": 0.3419,
+      "p": 0.3418,
       "prob": 34,
       "fair": 2.93,
       "stars": 1
@@ -1573,24 +1572,24 @@
    "form_a": "DNVND",
    "rank_h": 11,
    "rank_a": 19,
-   "pH": 50,
-   "pD": 26,
-   "pA": 24,
+   "pH": 46,
+   "pD": 28,
+   "pA": 26,
    "source": "Analyse maison : classement maison (tous les résultats depuis deux saisons) et buts marqués et encaissés (saison et 10 derniers matchs), avantage du terrain ; recoupée à parts égales avec les cotes du marché",
-   "xgH": 1.54,
-   "xgA": 0.99,
+   "xgH": 1.29,
+   "xgA": 0.9,
    "scores": [
     "1-0",
     "1-1",
-    "2-0"
+    "0-0"
    ],
    "scorep": [
-    12,
-    12,
-    9
+    14,
+    13,
+    11
    ],
-   "over25": 46,
-   "btts": 49,
+   "over25": 38,
+   "btts": 43,
    "squad_h": [
     {
      "name": "Ché Adams",
@@ -1606,11 +1605,12 @@
       "g": 4,
       "a": 0
      },
-     "p_goal": 33,
-     "p_dec": 35,
+     "p_goal": 29,
+     "p_dec": 30,
      "pid": "213725",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
     },
     {
      "name": "Giovanni Simeone",
@@ -1626,71 +1626,12 @@
       "g": 3,
       "a": 1
      },
-     "p_goal": 23,
-     "p_dec": 31,
+     "p_goal": 6,
+     "p_dec": 9,
      "pid": "189974",
      "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Rolando Mandragora",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Torino",
-     "goals": 3,
-     "assists": 2,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 7,
-      "g": 2,
-      "a": 1
-     },
-     "p_goal": 18,
-     "p_dec": 28,
-     "pid": "210392",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Kian Fitz-Jim",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Torino",
-     "goals": 1,
-     "assists": 1,
-     "apps": 9,
-     "l10": {
-      "n": 10,
-      "gp": 4,
-      "g": 1,
-      "a": 1
-     },
-     "p_goal": 8,
-     "p_dec": 16,
-     "pid": "305589",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Nikola Vlasic",
-     "pos": "Milieu",
-     "side": "h",
-     "team": "Torino",
-     "goals": 1,
-     "assists": 0,
-     "apps": 15,
-     "l10": {
-      "n": 10,
-      "gp": 9,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 8,
-     "p_dec": 12,
-     "pid": "206378",
-     "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "bench"
     },
     {
      "name": "Cesare Casadei",
@@ -1706,11 +1647,75 @@
       "g": 1,
       "a": 0
      },
-     "p_goal": 8,
-     "p_dec": 9,
+     "p_goal": 6,
+     "p_dec": 8,
      "pid": "336394",
      "stats_league": "ita.1",
-     "season": 2026
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Pietro Pellegri",
+     "pos": "Attaquant",
+     "side": "h",
+     "team": "Torino",
+     "goals": 1,
+     "assists": 0,
+     "apps": 4,
+     "l10": {
+      "n": 10,
+      "gp": 4,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 6,
+     "p_dec": 6,
+     "pid": "251141",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Pietro Comuzzo",
+     "pos": "Défenseur",
+     "side": "h",
+     "team": "Torino",
+     "goals": 1,
+     "assists": 1,
+     "apps": 14,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 1
+     },
+     "p_goal": 4,
+     "p_dec": 10,
+     "pid": "367168",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
+    },
+    {
+     "name": "Daniel Bragança",
+     "pos": "Milieu",
+     "side": "h",
+     "team": "Torino",
+     "goals": 1,
+     "assists": 0,
+     "apps": 13,
+     "l10": {
+      "n": 10,
+      "gp": 9,
+      "g": 0,
+      "a": 0
+     },
+     "p_goal": 4,
+     "p_dec": 6,
+     "pid": "290592",
+     "stats_league": "ita.1",
+     "season": 2026,
+     "lineup": "start"
     }
    ],
    "squad_a": [
@@ -1728,8 +1733,8 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 23,
-     "p_dec": 26,
+     "p_goal": 21,
+     "p_dec": 24,
      "pid": "288472",
      "stats_league": "ita.1",
      "season": 2026
@@ -1748,8 +1753,8 @@
       "g": 2,
       "a": 0
      },
-     "p_goal": 15,
-     "p_dec": 15,
+     "p_goal": 14,
+     "p_dec": 14,
      "pid": "286317",
      "stats_league": "ita.1",
      "season": 2026
@@ -1769,28 +1774,8 @@
       "a": 0
      },
      "p_goal": 9,
-     "p_dec": 13,
+     "p_dec": 12,
      "pid": "276636",
-     "stats_league": "ita.1",
-     "season": 2026
-    },
-    {
-     "name": "Toma Basic",
-     "pos": "Milieu",
-     "side": "a",
-     "team": "Venezia",
-     "goals": 1,
-     "assists": 0,
-     "apps": 11,
-     "l10": {
-      "n": 10,
-      "gp": 8,
-      "g": 1,
-      "a": 0
-     },
-     "p_goal": 9,
-     "p_dec": 11,
-     "pid": "221057",
      "stats_league": "ita.1",
      "season": 2026
     },
@@ -1809,8 +1794,28 @@
       "a": 2
      },
      "p_goal": 8,
-     "p_dec": 26,
+     "p_dec": 24,
      "pid": "346916",
+     "stats_league": "ita.1",
+     "season": 2026
+    },
+    {
+     "name": "Toma Basic",
+     "pos": "Milieu",
+     "side": "a",
+     "team": "Venezia",
+     "goals": 1,
+     "assists": 0,
+     "apps": 11,
+     "l10": {
+      "n": 10,
+      "gp": 8,
+      "g": 1,
+      "a": 0
+     },
+     "p_goal": 8,
+     "p_dec": 10,
+     "pid": "221057",
      "stats_league": "ita.1",
      "season": 2026
     },
@@ -1829,7 +1834,7 @@
       "a": 0
      },
      "p_goal": 8,
-     "p_dec": 11,
+     "p_dec": 10,
      "pid": "265926",
      "stats_league": "ita.1",
      "season": 2026
@@ -1839,74 +1844,86 @@
     "Torino : 11e, 19 points, 22 buts marqués et 25 encaissés en 16 matchs.",
     "Venezia : 19e, 11 points, 11 buts marqués et 28 encaissés en 16 matchs.",
     "Torino : 15 buts marqués et 16 encaissés sur ses 10 derniers matchs de championnat.",
-    "Venezia : 6 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat."
+    "Venezia : 6 buts marqués et 12 encaissés sur ses 10 derniers matchs de championnat.",
+    "Torino : attaque revue à la baisse (−20 %) d'après la compo officielle (Rolando Mandragora, Giovanni Simeone ne commencent pas).",
+    "Compositions officielles prises en compte : Rolando Mandragora (absent), Giovanni Simeone (remplaçant) ne commencent pas le match."
    ],
-   "reading": "Torino est favori sans écraser le match (50 %).",
+   "reading": "Torino est favori sans écraser le match (46 %).",
    "stakes": "Venezia (19e) est en zone de relégation : match vital.",
    "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Torino ou nul",
+     "p": 0.7379,
+     "prob": 74,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Torino 15 marqués / 16 encaissés · Venezia 6 / 12"
+    },
     "winner": {
      "market": "1",
      "label": "Victoire Torino",
-     "p": 0.4987,
-     "prob": 50,
-     "fair": 2.01,
+     "p": 0.4557,
+     "prob": 46,
+     "fair": 2.19,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1229,
-     "prob": 12,
-     "fair": 8.14,
+     "p": 0.1438,
+     "prob": 14,
+     "fair": 6.96,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Torino mène à la mi-temps et gagne le match",
-     "p": 0.3051,
-     "prob": 31,
-     "fair": 3.28,
+     "market": "wh_nil",
+     "label": "Torino gagne sans encaisser de but",
+     "p": 0.2936,
+     "prob": 29,
+     "fair": 3.41,
      "stars": 1
     },
     "fun_alt": [
      {
-      "market": "wh_nil",
-      "label": "Torino gagne sans encaisser de but",
-      "p": 0.2925,
-      "prob": 29,
-      "fair": 3.42,
+      "market": "htft_h",
+      "label": "Torino mène à la mi-temps et gagne le match",
+      "p": 0.2677,
+      "prob": 27,
+      "fair": 3.74,
       "stars": 1
      },
      {
-      "market": "wh_o25",
-      "label": "Torino gagne et plus de 2,5 buts",
-      "p": 0.2838,
-      "prob": 28,
-      "fair": 3.52,
+      "market": "wh_by1",
+      "label": "Torino gagne d'un seul but",
+      "p": 0.2457,
+      "prob": 25,
+      "fair": 4.07,
       "stars": 1
      }
     ],
     "player": {
      "market": "scorer",
      "label": "Ché Adams marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "p": 0.29,
+     "prob": 29,
+     "fair": 3.45,
      "stars": 1,
      "player": "Ché Adams",
      "team": "Torino",
+     "lineup": "start",
      "pid": "213725",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · Torino favori (50 %) · 1,5 buts attendus pour Torino"
+     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Torino favori (46 %) · 1,3 but attendu pour Torino"
     },
     "decisive": {
      "market": "dec",
      "label": "Ché Adams buteur ou passeur",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Ché Adams",
      "team": "Torino",
@@ -1915,26 +1932,16 @@
       6,
       0
      ],
+     "lineup": "start",
      "pid": "213725",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · Torino favori (50 %) · 1,5 buts attendus pour Torino"
-    },
-    "held": {
-     "market": "1N",
-     "label": "Torino ou nul",
-     "p": 0.7605,
-     "prob": 76,
-     "fair": 1.31,
-     "stars": 4,
-     "why": "10 derniers matchs : Torino 15 marqués / 16 encaissés · Venezia 6 / 12",
-     "note": "« Torino ou nul » : 83 % selon l'analyse, le marché des paris est nettement moins confiant"
+     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Torino favori (46 %) · 1,3 but attendu pour Torino"
     }
    },
    "second": {
     "src": "marché des paris",
-    "agree": false,
-    "note": "« Torino ou nul » : 83 % selon l'analyse, le marché des paris est nettement moins confiant"
+    "agree": true
    },
    "country": "Italie",
    "code": "ita.1",
@@ -45001,27 +45008,14 @@
  },
  "second": {
   "foot": {
-   "ok": 19,
+   "ok": 18,
    "elo": {
     "fra.1": 723,
     "eng.1": 923,
     "esp.1": 906,
     "ita.1": 912
    },
-   "elo_fetch": {
-    "fra.1": {
-     "2026": 126
-    },
-    "eng.1": {
-     "2026": 181
-    },
-    "esp.1": {
-     "2026": 172
-    },
-    "ita.1": {
-     "2026": 160
-    }
-   },
+   "elo_fetch": {},
    "status": "ok"
   },
   "nhl": {

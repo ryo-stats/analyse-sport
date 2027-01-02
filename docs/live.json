@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:46+01:00",
+ "generated": "2027-01-02T14:11+01:00",
  "date": "2027-01-02",
  "matches": [
   {
@@ -187,7 +187,7 @@
    "time": "14:00",
    "home": "Rayo",
    "away": "Atlético",
-   "state": "pre",
+   "state": "in",
    "xgH": 1.24,
    "xgA": 1.95,
    "pH": 23,
@@ -362,58 +362,68 @@
    "home": "Torino",
    "away": "Venezia",
    "state": "pre",
-   "xgH": 1.54,
-   "xgA": 0.99,
-   "pH": 50,
-   "pD": 26,
-   "pA": 24,
+   "xgH": 1.29,
+   "xgA": 0.9,
+   "pH": 46,
+   "pD": 28,
+   "pA": 26,
    "edate": "20270102",
    "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Torino ou nul",
+     "p": 0.7379,
+     "prob": 74,
+     "fair": 1.36,
+     "stars": 4,
+     "why": "10 derniers matchs : Torino 15 marqués / 16 encaissés · Venezia 6 / 12"
+    },
     "winner": {
      "market": "1",
      "label": "Victoire Torino",
-     "p": 0.4987,
-     "prob": 50,
-     "fair": 2.01,
+     "p": 0.4557,
+     "prob": 46,
+     "fair": 2.19,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1229,
-     "prob": 12,
-     "fair": 8.14,
+     "p": 0.1438,
+     "prob": 14,
+     "fair": 6.96,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
-     "market": "htft_h",
-     "label": "Torino mène à la mi-temps et gagne le match",
-     "p": 0.3051,
-     "prob": 31,
-     "fair": 3.28,
+     "market": "wh_nil",
+     "label": "Torino gagne sans encaisser de but",
+     "p": 0.2936,
+     "prob": 29,
+     "fair": 3.41,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Ché Adams marque",
-     "p": 0.33,
-     "prob": 33,
-     "fair": 3.03,
+     "p": 0.29,
+     "prob": 29,
+     "fair": 3.45,
      "stars": 1,
      "player": "Ché Adams",
      "team": "Torino",
+     "lineup": "start",
      "pid": "213725",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · Torino favori (50 %) · 1,5 buts attendus pour Torino"
+     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Torino favori (46 %) · 1,3 but attendu pour Torino"
     },
     "decisive": {
      "market": "dec",
      "label": "Ché Adams buteur ou passeur",
-     "p": 0.35,
-     "prob": 35,
-     "fair": 2.86,
+     "p": 0.3,
+     "prob": 30,
+     "fair": 3.33,
      "stars": 1,
      "player": "Ché Adams",
      "team": "Torino",
@@ -422,10 +432,11 @@
       6,
       0
      ],
+     "lineup": "start",
      "pid": "213725",
      "stats_league": "ita.1",
      "season": 2026,
-     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · Torino favori (50 %) · 1,5 buts attendus pour Torino"
+     "why": "6 buts et 0 passe en 14 matchs · 10 derniers matchs : 4 buts, 0 passe · titulaire · Torino favori (46 %) · 1,3 but attendu pour Torino"
     }
    }
   },
