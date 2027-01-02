@@ -140240,7 +140240,7 @@
   "kinds": [
    "winner"
   ],
-  "result": null
+  "result": true
  },
  "foot-401875057|scorer|Daniel Maldini": {
   "match": "foot-401875057",
@@ -140264,7 +140264,7 @@
   "kinds": [
    "player"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875057|dec|Daniel Maldini": {
   "match": "foot-401875057",
@@ -140316,7 +140316,7 @@
   "kinds": [
    "fun"
   ],
-  "result": null
+  "result": false
  },
  "foot-401875057|exact|": {
   "match": "foot-401875057",
@@ -140340,7 +140340,7 @@
   "kinds": [
    "score"
   ],
-  "result": null
+  "result": false
  },
  "foot-401878728|1|": {
   "match": "foot-401878728",
@@ -140538,30 +140538,6 @@
   ],
   "result": null
  },
- "foot-401875014|o25|": {
-  "match": "foot-401875014",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2027-01-02",
-  "home": "Fiorentina",
-  "away": "Lazio",
-  "market": "o25",
-  "label": "Plus de 2,5 buts",
-  "p": 0.7835,
-  "stars": 4,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "safe",
-  "kinds": [
-   "main"
-  ],
-  "result": null
- },
  "foot-401875014|2|": {
   "match": "foot-401875014",
   "sport": "foot",
@@ -140571,7 +140547,7 @@
   "away": "Lazio",
   "market": "2",
   "label": "Victoire Lazio",
-  "p": 0.5723,
+  "p": 0.5764,
   "stars": 2,
   "player": null,
   "pid_player": null,
@@ -140595,7 +140571,7 @@
   "away": "Lazio",
   "market": "scorer",
   "label": "Tijjani Noslin marque",
-  "p": 0.36,
+  "p": 0.34,
   "stars": 1,
   "player": "Tijjani Noslin",
   "pid_player": "323113",
@@ -140619,7 +140595,7 @@
   "away": "Lazio",
   "market": "dec",
   "label": "Tijjani Noslin buteur ou passeur",
-  "p": 0.53,
+  "p": 0.5,
   "stars": 2,
   "player": "Tijjani Noslin",
   "pid_player": "323113",
@@ -140638,30 +140614,6 @@
   ],
   "result": null
  },
- "foot-401875014|wa_btts|": {
-  "match": "foot-401875014",
-  "sport": "foot",
-  "league": "Serie A",
-  "date": "2027-01-02",
-  "home": "Fiorentina",
-  "away": "Lazio",
-  "market": "wa_btts",
-  "label": "Lazio gagne et les deux équipes marquent",
-  "p": 0.3965,
-  "stars": 1,
-  "player": null,
-  "pid_player": null,
-  "value": null,
-  "stats_league": null,
-  "season": null,
-  "base": null,
-  "side": null,
-  "group": "fun",
-  "kinds": [
-   "fun"
-  ],
-  "result": null
- },
  "foot-401875014|exact|": {
   "match": "foot-401875014",
   "sport": "foot",
@@ -140671,7 +140623,7 @@
   "away": "Lazio",
   "market": "exact",
   "label": "Score exact 1-2",
-  "p": 0.0819,
+  "p": 0.0905,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -140795,7 +140747,7 @@
   "away": "Venezia",
   "market": "exact",
   "label": "Score exact 1-0",
-  "p": 0.1438,
+  "p": 0.1437,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -141855,7 +141807,7 @@
   "away": "Frosinone",
   "market": "o25",
   "label": "Plus de 2,5 buts",
-  "p": 0.9172,
+  "p": 0.9173,
   "stars": 5,
   "player": null,
   "pid_player": null,
@@ -141955,7 +141907,7 @@
   "away": "Frosinone",
   "market": "h3",
   "label": "AS Roma gagne avec 3 buts d'écart ou plus",
-  "p": 0.372,
+  "p": 0.3721,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -144728,7 +144680,7 @@
   "away": "Milan",
   "market": "wa_o25",
   "label": "Milan gagne et plus de 2,5 buts",
-  "p": 0.4167,
+  "p": 0.4168,
   "stars": 1,
   "player": null,
   "pid_player": null,
@@ -144765,7 +144717,7 @@
   "kinds": [
    "main"
   ],
-  "result": null
+  "result": false
  },
  "foot-401882750|scorer|Alejandro Grimaldo": {
   "match": "foot-401882750",
@@ -144853,6 +144805,30 @@
   "market": "wh_nil",
   "label": "Torino gagne sans encaisser de but",
   "p": 0.2936,
+  "stars": 1,
+  "player": null,
+  "pid_player": null,
+  "value": null,
+  "stats_league": null,
+  "season": null,
+  "base": null,
+  "side": null,
+  "group": "fun",
+  "kinds": [
+   "fun"
+  ],
+  "result": null
+ },
+ "foot-401875014|htft_a|": {
+  "match": "foot-401875014",
+  "sport": "foot",
+  "league": "Serie A",
+  "date": "2027-01-02",
+  "home": "Fiorentina",
+  "away": "Lazio",
+  "market": "htft_a",
+  "label": "Lazio mène à la mi-temps et gagne le match",
+  "p": 0.3819,
   "stars": 1,
   "player": null,
   "pid_player": null,
