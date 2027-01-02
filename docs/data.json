@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T13:21+01:00",
+ "generated": "2027-01-02T13:46+01:00",
  "date": "2027-01-02",
  "nhl_date": "2027-01-02",
  "foot": [
@@ -10,7 +10,7 @@
    "kickoff": "2027-01-02T11:30:00+00:00",
    "time": "12:30",
    "state": "in",
-   "score": "1-1",
+   "score": "2-1",
    "home": "Cagliari",
    "away": "Genoa",
    "form_h": "DNDDD",
@@ -388,8 +388,8 @@
    "league": "Premier League",
    "kickoff": "2027-01-02T12:30:00+00:00",
    "time": "13:30",
-   "state": "pre",
-   "score": null,
+   "state": "in",
+   "score": "1-0",
    "home": "Brighton",
    "away": "Man Utd",
    "form_h": "NVVNV",
@@ -675,9 +675,6 @@
     "Man Utd : 15e, 17 points, 25 buts marqués et 35 encaissés en 18 matchs.",
     "Brighton : 14 buts marqués et 5 encaissés sur ses 10 derniers matchs de championnat.",
     "Man Utd : 15 buts marqués et 22 encaissés sur ses 10 derniers matchs de championnat.",
-    "Man Utd a joué il y a 3 jours : fatigue probable, chances un peu réduites.",
-    "Brighton : attaque revue à la baisse (−6 %) d'après la compo officielle (Yasin Ayari ne commence pas).",
-    "Man Utd : attaque revue à la baisse (−10 %) d'après la compo officielle (Matheus Cunha ne commence pas).",
     "Compositions officielles prises en compte : Yasin Ayari (remplaçant) ne commence pas le match."
    ],
    "reading": "Brighton est nettement favori (65 %).",
@@ -686,7 +683,7 @@
     "main": {
      "market": "1N",
      "label": "Brighton ou nul",
-     "p": 0.8368,
+     "p": 0.8367,
      "prob": 84,
      "fair": 1.2,
      "stars": 5,
@@ -712,7 +709,7 @@
     "fun": {
      "market": "wh_btts",
      "label": "Brighton gagne et les deux équipes marquent",
-     "p": 0.3442,
+     "p": 0.3443,
      "prob": 34,
      "fair": 2.9,
      "stars": 1
@@ -721,7 +718,7 @@
      {
       "market": "wh_nil",
       "label": "Brighton gagne sans encaisser de but",
-      "p": 0.303,
+      "p": 0.3029,
       "prob": 30,
       "fair": 3.3,
       "stars": 1
@@ -45004,14 +45001,27 @@
  },
  "second": {
   "foot": {
-   "ok": 20,
+   "ok": 19,
    "elo": {
     "fra.1": 723,
     "eng.1": 923,
     "esp.1": 906,
     "ita.1": 912
    },
-   "elo_fetch": {},
+   "elo_fetch": {
+    "fra.1": {
+     "2026": 126
+    },
+    "eng.1": {
+     "2026": 181
+    },
+    "esp.1": {
+     "2026": 172
+    },
+    "ita.1": {
+     "2026": 160
+    }
+   },
    "status": "ok"
   },
   "nhl": {
