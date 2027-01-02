@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:06+01:00",
+ "generated": "2027-01-02T12:31+01:00",
  "date": "2027-01-02",
  "matches": [
   {
@@ -11,7 +11,7 @@
    "time": "12:30",
    "home": "Cagliari",
    "away": "Genoa",
-   "state": "pre",
+   "state": "in",
    "xgH": 0.92,
    "xgA": 0.86,
    "pH": 35,
@@ -22,7 +22,7 @@
     "main": {
      "market": "u25",
      "label": "Moins de 2,5 buts",
-     "p": 0.7351,
+     "p": 0.7352,
      "prob": 74,
      "fair": 1.36,
      "stars": 4,
@@ -39,7 +39,7 @@
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1544,
+     "p": 0.1543,
      "prob": 15,
      "fair": 6.48,
      "stars": 1,
@@ -48,7 +48,7 @@
     "fun": {
      "market": "wh_nil",
      "label": "Cagliari gagne sans encaisser de but",
-     "p": 0.253,
+     "p": 0.2529,
      "prob": 25,
      "fair": 3.95,
      "stars": 1
@@ -100,58 +100,68 @@
    "home": "Brighton",
    "away": "Man Utd",
    "state": "pre",
-   "xgH": 2.43,
-   "xgA": 1.23,
-   "pH": 63,
-   "pD": 19,
-   "pA": 17,
+   "xgH": 2.31,
+   "xgA": 1.09,
+   "pH": 64,
+   "pD": 20,
+   "pA": 16,
    "edate": "20270102",
    "picks": {
+    "main": {
+     "market": "1N",
+     "label": "Brighton ou nul",
+     "p": 0.8379,
+     "prob": 84,
+     "fair": 1.19,
+     "stars": 5,
+     "why": "10 derniers matchs : Brighton 14 marqués / 5 encaissés · Man Utd 15 / 22"
+    },
     "winner": {
      "market": "1",
      "label": "Victoire Brighton",
-     "p": 0.6336,
-     "prob": 63,
-     "fair": 1.58,
+     "p": 0.6427,
+     "prob": 64,
+     "fair": 1.56,
      "stars": 3
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-1",
-     "p": 0.0934,
-     "prob": 9,
-     "fair": 10.7,
+     "p": 0.0971,
+     "prob": 10,
+     "fair": 10.3,
      "stars": 1,
      "value": "2-1"
     },
     "fun": {
      "market": "wh_btts",
      "label": "Brighton gagne et les deux équipes marquent",
-     "p": 0.3714,
-     "prob": 37,
-     "fair": 2.69,
+     "p": 0.3438,
+     "prob": 34,
+     "fair": 2.91,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Charalambos Kostoulas marque",
-     "p": 0.36,
-     "prob": 36,
-     "fair": 2.78,
+     "p": 0.34,
+     "prob": 34,
+     "fair": 2.94,
      "stars": 1,
      "player": "Charalambos Kostoulas",
      "team": "Brighton",
+     "lineup": "start",
      "pid": "387655",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 2 passes en 18 matchs · 10 derniers matchs : 3 buts, 0 passe · Brighton favori (63 %) · 2,4 buts attendus pour Brighton"
+     "why": "6 buts et 2 passes en 18 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Brighton favori (64 %) · 2,3 buts attendus pour Brighton"
     },
     "decisive": {
      "market": "dec",
      "label": "Charalambos Kostoulas buteur ou passeur",
-     "p": 0.43,
-     "prob": 43,
-     "fair": 2.33,
+     "p": 0.41,
+     "prob": 41,
+     "fair": 2.44,
      "stars": 1,
      "player": "Charalambos Kostoulas",
      "team": "Brighton",
@@ -160,10 +170,11 @@
       6,
       2
      ],
+     "lineup": "start",
      "pid": "387655",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "6 buts et 2 passes en 18 matchs · 10 derniers matchs : 3 buts, 0 passe · Brighton favori (63 %) · 2,4 buts attendus pour Brighton"
+     "why": "6 buts et 2 passes en 18 matchs · 10 derniers matchs : 3 buts, 0 passe · titulaire · Brighton favori (64 %) · 2,3 buts attendus pour Brighton"
     }
    }
   },
@@ -601,9 +612,9 @@
    "home": "Liverpool",
    "away": "Coventry",
    "state": "pre",
-   "xgH": 2.96,
-   "xgA": 0.96,
-   "pH": 78,
+   "xgH": 2.95,
+   "xgA": 0.97,
+   "pH": 77,
    "pD": 14,
    "pA": 9,
    "edate": "20270102",
@@ -611,7 +622,7 @@
     "main": {
      "market": "1N",
      "label": "Liverpool ou nul",
-     "p": 0.9131,
+     "p": 0.9108,
      "prob": 91,
      "fair": 1.1,
      "stars": 5,
@@ -620,26 +631,26 @@
     "winner": {
      "market": "1",
      "label": "Victoire Liverpool",
-     "p": 0.7754,
-     "prob": 78,
+     "p": 0.7728,
+     "prob": 77,
      "fair": 1.29,
      "stars": 4
     },
     "score": {
      "market": "exact",
      "label": "Score exact 2-0",
-     "p": 0.0873,
+     "p": 0.0867,
      "prob": 9,
-     "fair": 11.46,
+     "fair": 11.53,
      "stars": 1,
      "value": "2-0"
     },
     "fun": {
      "market": "wh_btts",
      "label": "Liverpool gagne et les deux équipes marquent",
-     "p": 0.4136,
+     "p": 0.4141,
      "prob": 41,
-     "fair": 2.42,
+     "fair": 2.41,
      "stars": 1
     },
     "player": {
@@ -654,14 +665,14 @@
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 17 matchs · 10 derniers matchs : 1 but, 0 passe · Liverpool favori (78 %) · 3,0 buts attendus pour Liverpool"
+     "why": "7 buts et 0 passe en 17 matchs · 10 derniers matchs : 1 but, 0 passe · Liverpool favori (77 %) · 2,9 buts attendus pour Liverpool"
     },
     "decisive": {
      "market": "dec",
      "label": "Alexander Isak buteur ou passeur",
-     "p": 0.44,
-     "prob": 44,
-     "fair": 2.27,
+     "p": 0.43,
+     "prob": 43,
+     "fair": 2.33,
      "stars": 1,
      "player": "Alexander Isak",
      "team": "Liverpool",
@@ -673,7 +684,7 @@
      "pid": "235662",
      "stats_league": "eng.1",
      "season": 2026,
-     "why": "7 buts et 0 passe en 17 matchs · 10 derniers matchs : 1 but, 0 passe · Liverpool favori (78 %) · 3,0 buts attendus pour Liverpool"
+     "why": "7 buts et 0 passe en 17 matchs · 10 derniers matchs : 1 but, 0 passe · Liverpool favori (77 %) · 2,9 buts attendus pour Liverpool"
     }
    }
   },
@@ -859,60 +870,60 @@
    "home": "Levante",
    "away": "Valencia",
    "state": "pre",
-   "xgH": 1.31,
-   "xgA": 1.25,
-   "pH": 37,
+   "xgH": 1.32,
+   "xgA": 1.24,
+   "pH": 38,
    "pD": 28,
-   "pA": 35,
+   "pA": 34,
    "edate": "20270102",
    "picks": {
     "main": {
      "market": "1N",
      "label": "Levante ou nul",
-     "p": 0.6543,
-     "prob": 65,
-     "fair": 1.53,
+     "p": 0.6607,
+     "prob": 66,
+     "fair": 1.51,
      "stars": 3,
      "why": "10 derniers matchs : Levante 11 marqués / 16 encaissés · Valencia 11 / 12"
     },
     "winner": {
      "market": "1",
      "label": "Victoire Levante",
-     "p": 0.3724,
-     "prob": 37,
-     "fair": 2.69,
+     "p": 0.3788,
+     "prob": 38,
+     "fair": 2.64,
      "stars": 1
     },
     "score": {
      "market": "exact",
      "label": "Score exact 1-0",
-     "p": 0.1015,
+     "p": 0.1025,
      "prob": 10,
-     "fair": 9.85,
+     "fair": 9.75,
      "stars": 1,
      "value": "1-0"
     },
     "fun": {
      "market": "htft_h",
      "label": "Levante mène à la mi-temps et gagne le match",
-     "p": 0.222,
-     "prob": 22,
-     "fair": 4.5,
+     "p": 0.2263,
+     "prob": 23,
+     "fair": 4.42,
      "stars": 1
     },
     "player": {
      "market": "scorer",
      "label": "Roger Brugué marque",
-     "p": 0.21,
-     "prob": 21,
-     "fair": 4.76,
+     "p": 0.22,
+     "prob": 22,
+     "fair": 4.55,
      "stars": 1,
      "player": "Roger Brugué",
      "team": "Levante",
      "pid": "267591",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 2 buts, 0 passe · Levante annoncé gagnant (37 %) · 1,3 but attendu pour Levante"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 2 buts, 0 passe · Levante annoncé gagnant (38 %) · 1,3 but attendu pour Levante"
     },
     "decisive": {
      "market": "dec",
@@ -931,7 +942,7 @@
      "pid": "267591",
      "stats_league": "esp.1",
      "season": 2026,
-     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 2 buts, 0 passe · Levante annoncé gagnant (37 %) · 1,3 but attendu pour Levante"
+     "why": "5 buts et 1 passe en 16 matchs · 10 derniers matchs : 2 buts, 0 passe · Levante annoncé gagnant (38 %) · 1,3 but attendu pour Levante"
     }
    }
   },
